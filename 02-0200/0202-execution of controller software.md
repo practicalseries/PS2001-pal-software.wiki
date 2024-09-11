@@ -1,5 +1,5 @@
 ###### $${\color{white}Top}$$
-<img width="896px" src="https://practicalseries.com/2001-pal/00-comres/11-resources/02-images/pal-logo-github-wiki.svg?bxno=1144" alt="PAL Logo showing Wiki Documentation heading">
+<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1144" alt="PAL Logo showing Wiki Documentation heading">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dij-blue.svg"></p>
 
 ## 2.2.&emsp;&emsp;Execution of Controller software
@@ -20,7 +20,7 @@ The Controller triggers a main cyclic event that cause the Controller to write o
 When the end of OB1 is reached, the Controller retriggers the main cyclic event and the process is repeated indefinitely (see the figure below):
 
 
-<img src="https://github.com/practicalseries/PS2001-pal-software/wiki/02-0200-controller/02-images/fig-02-01.png" alt="Heading alignment image">
+<img src="https://github.com/practicalseries/PS2001-pal-software/wiki/02-0200/02-images/fig-02-01.png" alt="Heading alignment image">
 <p align="center"><em>Figure 2.1 &mdash; Cyclic event interrupt (OB 1)</em></p>
 
 **[:arrow_up: Top](#colorwhitetop)**
