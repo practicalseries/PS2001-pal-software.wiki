@@ -18,8 +18,8 @@ All the software developed as part of the PAL is developed using the Siemens Sim
 
 
 > [!NOTE]
-> <sup>1</sup>&emsp;STL or statement list is a text-based programming language similar to assembler language<br>
-> <sup>2</sup>&emsp;Ladder logic is a graphical programming language widely used to programme Controllers and PLCs
+> <sup>1</sup>&emsp;STL or statement list is a text-based programming language similar to assembler language.<br>
+> <sup>2</sup>&emsp;Ladder logic is a graphical programming language widely used to programme Controllers and PLCs.
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
