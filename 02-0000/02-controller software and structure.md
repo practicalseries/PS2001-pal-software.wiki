@@ -1,5 +1,5 @@
 ###### $${\color{white}Top}$$
-<img width="896px" src="https://practicalseries.com/2001-pal/00-comres/11-resources/02-images/pal-logo-github-wiki.svg?bxno=1144" alt="PAL Logo showing Wiki Documentation heading">
+<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dij-blue.svg"></p>
 
 # 2.&emsp;&nbsp;&nbsp;&puncsp;The controller software and structure
