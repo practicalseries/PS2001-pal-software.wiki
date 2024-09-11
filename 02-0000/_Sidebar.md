@@ -13,7 +13,7 @@
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next page" title="Next chapter"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/0202-execution-of-controller-software">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02.02-execution-of-controller-software">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next chapter" title="Next page"></a></td>
 </tr></table>
 
@@ -60,6 +60,6 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [User data types (UDTs)](02-controller-software-and-structure#user-data-types-udts)<br>
 &emsp;&emsp;&ensp; [2.1.3 &emsp;Built-in system blocks](02-controller-software-and-structure#213built-in-system-blocks)<br>
 &emsp;&emsp;&ensp; [2.1.4 &emsp;Block numbering and quantities](02-controller-software-and-structure#214block-numbering-and-quantities)<br>
-&emsp;&emsp;&ensp; [2.2. &emsp; &nbsp;Execution of Controller software](0202-execution-of-controller-software#22execution-of-controller-software)<br>
-&emsp;&emsp;&ensp; [2.2.1 &emsp;Cyclic programme execution](0202-execution-of-controller-software#221cyclic-programme-execution)<br>
+&emsp;&emsp;&ensp; [2.2. &emsp; &nbsp;Execution of Controller software](02.02-execution-of-controller-software#22execution-of-controller-software)<br>
+&emsp;&emsp;&ensp; [2.2.1 &emsp;Cyclic programme execution](02.02-execution-of-controller-software#221cyclic-programme-execution)<br>
 </details>

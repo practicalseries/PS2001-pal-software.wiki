@@ -12,7 +12,7 @@
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next page" title="Next chapter"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/0202-execution-of-controller-software">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02.02-execution-of-controller-software">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next chapter" title="Next page"></a></td>
 </tr></table>
 

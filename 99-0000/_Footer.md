@@ -1,6 +1,6 @@
 <table><tr>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/0202-execution-of-controller-software">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02.02-execution-of-controller-software">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">
