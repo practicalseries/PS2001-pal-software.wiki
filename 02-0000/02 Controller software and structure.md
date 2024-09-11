@@ -4,6 +4,9 @@
 
 # 2.&emsp;&nbsp;&nbsp;&puncsp;The controller software and structure
 
+
+[Home page](home)
+
 The PAL software is intended to run within the S7-1500 and S7-1200 ranges of Siemens Simatic Controllers, as such the PAL software must be compatible with the internal structures present within these Controllers.
 
 The S7-1500 and S7-1200 ranges of Controllers both operate in the same manner and (largely) support the same software modules, software commands and have the identical operating structures within them.
