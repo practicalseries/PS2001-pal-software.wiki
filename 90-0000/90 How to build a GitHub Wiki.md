@@ -4,28 +4,41 @@
 
 # 90.&nbsp;&nbsp;&puncsp;&puncsp;&thinsp;How to build a GitHub Wiki
 
+This page originally started life as a template page, a set of examples that I could quickly access and copy to the more relevant Wiki pages in this repository.
 
-A new section
+In doing so, I realised that there are various techniques (some might call them hacks) to get around the limitations of GitHub flavoured markdown (GFM), I also realised that while many features of the Wiki are documented by GitHub:
 
+The GitHub documentation 
 
+&emsp;&emsp;&emsp;https://docs.github.com/en/enterprise-cloud@latest
 
+Select **Get started** and then **Writing on GitHub**.
 
+The explanations don’t always cover everything (or at least the explanations can be hard to find).
 
+The upshot of all this is that what started as a simple template page has become a bit of a tutorial for producing GitHub Wiki files. I hope you find it useful.
 
-All Siemens Simatic Controllers (S7-1500 and S7-1200) are event driven devices, the CPU only ever responds to certain specific events (or interrupts). The CPU responds to a specific event by executing a particular organisation block (OB).
+The explanations in the GitHub documentation don’t always cover everything (or at least the explanations can be hard to find) and you end up looking around all sorts of websites to find the information.
 
-For example, if a CPU is started (either by applying power or switching the device from **STOP** to **RUN**) it will execute the *start-up* organisation block (OB 100). If OB 100 were to call any functions or function blocks, these would also be executed.
+The upshot of all this is that what started as a simple template page has become a bit of a tutorial for producing GitHub Wiki files. I hope you find it useful.
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-### 2.2.1&emsp;&emsp;&nbsp;Cyclic programme execution
+## 2.1.&emsp;&emsp;Internal structure of the Controllers
+## 90.1.&emsp;&emsp;Internal structure of the Controllers
 
-The principal event for running the PAL software is the main cyclic event interrupt. 
 
-The Controller triggers a main cyclic event that cause the Controller to write output data to the output cards, read input information from the input cards and then execute the main program cycle by calling organisation block 1 (OB 1), any user programme, and any blocks (FCs or FBs) configured by the user and called from within OB1 will also be executed. 
 
-When the end of OB1 is reached, the Controller retriggers the main cyclic event and the process is repeated indefinitely (see the figure below):
+
+
+
+
+
+
+
+
+
 
 
 <img src="https://github.com/practicalseries/PS2001-pal-software/wiki/02-0200/02-images/fig-02-01.png" alt="Heading alignment image">
