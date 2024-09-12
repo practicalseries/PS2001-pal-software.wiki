@@ -37,12 +37,31 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 > <sup>1</sup>&emsp;I’m not sure why there are differences, it seems a bit arbitrary. The main difference is that the ```[^1]:``` footnote format available in ```readme.md``` files is not supported in Wikis. I will document the differences as I find them in the template section of this Wiki.
 
 <br>
+
+<img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-01.png" alt="Accessing a Wiki">
+<p align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></p>
+
+Wiki pages are enabled for a new repository by default, but can be disabled if required.
+
+To disable the Wiki option for a repository, click **Settings** (point 2 in the figure above), select **General** in the left-hand menu bar and then in the **Features** area (main section) untick the **Wikis** box:
 <br>
 
-<img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-01.png" alt="Heading alignment image">
-<p align="center"><em>Figure 2.1 &mdash; Cyclic event interrupt (OB 1)</em></p>
+<img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png" alt="Disabling a Wiki">
+<p align="center"><em>Figure 90.1 &mdash; Disabling a Wiki</em></p>
+
+> [!NOTE]
+> Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).
+
+
+
+
+
+
+
+<br>
 
 **[:arrow_up: Top](#colorwhitetop)**
+<br><br>
 
 
 
