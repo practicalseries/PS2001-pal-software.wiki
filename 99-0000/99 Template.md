@@ -182,8 +182,12 @@ These are the actual headings with the correct formatting (note the use of emoji
 # 7.&emsp;&nbsp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;██████████
 # 8.&emsp;&nbsp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;██████████
 # 9.&emsp;&nbsp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;██████████
-# 0.&emsp;&nbsp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;██████████🚧 Wiki construction — initial development
-# 90.&nbsp;&nbsp;&puncsp;&puncsp;&thinsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+# 0.&emsp;&nbsp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;██████████
+# 90.&nbsp;&nbsp;&puncsp;&puncsp;&thinsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;██████████
+
+
+
+
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
