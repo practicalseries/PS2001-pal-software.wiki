@@ -44,15 +44,35 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 Wiki pages are enabled for a new repository by default, but can be disabled if required.
 
 To disable the Wiki option for a repository, click **Settings** (point 2 in the figure above), select **General** in the left-hand menu bar and then in the **Features** area (main section) untick the **Wikis** box:
+
 <br>
 
 <img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png" alt="Disabling a Wiki">
 <p align="center"><em>Figure 90.1 &mdash; Disabling a Wiki</em></p>
 
+<br>
+
 > [!NOTE]
 > Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).
 
 
+**[:arrow_up: Top](#colorwhitetop)**
+<br><br>
+## 90.2.&emsp;&puncsp;&thinsp;Understanding the Wiki pages
+
+The way the Wiki pages work and the way they link to a repository takes a bit of getting used to. In its simplest form a GitHub Wiki document is just a markdown file (just like readme.md) that lives in a separate area of a GitHub repository. In practice (and this can be slightly hard to grasp) it doesn’t actually get stored in the main repository (although it has the same start to its URL). For example, the readme.md file in the PS2001-PAL Software repository has the following URL:
+
+&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/blob/master/README.md
+
+The home (landing) page for the Wiki documents for the same repository is:
+
+&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki
+
+They both start with ```https://github.com/practicalseries/PS2001-pal-software/``` but the main repository is in the folder ```/blob/```, the Wiki files are under a different folder ```/wiki/```. This ```wiki``` folder is completely separate to the main folder.
+
+If you were to pull the PS2001 PAL software repository to a local machine, the Wiki files would not be present within the local repository.
+
+The Wiki pages are in fact a repository in their own right, they are associated with the main repository (PS2001-pal-software in this case) but are not part of it.
 
 
 
