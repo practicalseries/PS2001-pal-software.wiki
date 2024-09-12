@@ -4,13 +4,9 @@
 
 # PAL &mdash; Case Notes <img height="25px" src="https://img.shields.io/badge/CASENOTES.md-2024--05--08-4F81BD.svg">
 
-[Home page link](home)
 
-[02 page link](02-controller-software-and-structure)
 
-<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/02.02-execution-of-controller-software">2.2 page</a>
 
-<a href="02.02-execution-of-controller-software">2.2 page</a>
 
 These case notes are intended as a brief points list of current and upcoming items within the _PAL software development_. In short: notes to myself, a sort of _aide-memoire_ of things I need to do (or at least think about).
 
