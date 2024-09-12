@@ -174,7 +174,7 @@ These are the actual headings with the correct formatting (note the use of emoji
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
 # .&emsp;&nbsp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 0.&emsp;&emsp;&emsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█same for 2,3,5,6,8,9
+# 0.&emsp;&emsp;&emsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█ and 2,3,5,6,8,9
 # 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
 # 4.&emsp;&emsp;&ensp;&nbsp;&thinsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
 # 7.&emsp;&emsp;&ensp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
