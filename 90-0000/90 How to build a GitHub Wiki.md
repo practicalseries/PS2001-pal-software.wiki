@@ -4,6 +4,13 @@
 
 # 90.&nbsp;&nbsp;&puncsp;&puncsp;&thinsp;How to build a GitHub Wiki
 
+### 2.1.1&emsp;&emsp;&nbsp;Programmable blocks
+### 90.1.1&emsp;&emsp;&nbsp;Programmable blocks
+
+
+
+
+
 This page originally started life as a template page, a set of examples that I could quickly access and copy to the more relevant Wiki pages in this repository.
 
 In doing so, I realised that there are various techniques (some might call them hacks) to get around the limitations of GitHub flavoured markdown (GFM), I also realised that while many features of the Wiki are documented by GitHub:
@@ -60,7 +67,7 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 <br><br>
 ## 90.2.&emsp;&puncsp;&thinsp;Understanding the Wiki pages
 
-The way the Wiki pages work and the way they link to a repository takes a bit of getting used to. In its simplest form a GitHub Wiki document is just a markdown file (just like readme.md) that lives in a separate area of a GitHub repository. In practice (and this can be slightly hard to grasp) it doesn’t actually get stored in the main repository (although it has the same start to its URL). For example, the readme.md file in the PS2001-PAL Software repository has the following URL:
+The way the Wiki pages work and the way they link to a repository takes a bit of getting used to. In its simplest form a GitHub Wiki document is just a markdown file (just like ```readme.md```) that lives in a separate area of a GitHub repository. In practice (and this can be slightly hard to grasp) it doesn’t actually get stored in the main repository (although it has the same start to its URL). For example, the ``readme.md`` file in the PS2001-PAL Software repository has the following URL:
 
 &emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/blob/master/README.md
 
@@ -73,6 +80,10 @@ They both start with ```https://github.com/practicalseries/PS2001-pal-software/`
 If you were to pull the PS2001 PAL software repository to a local machine, the Wiki files would not be present within the local repository.
 
 The Wiki pages are in fact a repository in their own right, they are associated with the main repository (PS2001-pal-software in this case) but are not part of it.
+<br>
+
+**[:arrow_up: Top](#colorwhitetop)**
+<br><br>
 
 
 
