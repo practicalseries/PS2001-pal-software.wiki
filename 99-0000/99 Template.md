@@ -175,12 +175,16 @@ These are the actual headings with the correct formatting (note the use of emoji
 <br><br>
 # 1.&emsp;&nbsp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
 
+# 90.&nbsp;&nbsp;&puncsp;&puncsp;&thinsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
 ## 1.1.&emsp;&emsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 90.1.&emsp;&puncsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 90.90.&emsp;&puncsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
@@ -188,6 +192,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus l
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
 ### 1.1.1&emsp;&emsp;&nbsp;Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+### 90.1.1&emsp;&emsp;&nbsp;Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+### 90.90.90&emsp;&emsp;&nbsp;Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+### 90.1.1&emsp;&emsp;&nbsp;Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
