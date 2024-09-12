@@ -173,7 +173,7 @@ These are the actual headings with the correct formatting (note the use of emoji
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-# 1.&emsp;&nbsp;&nbsp;&puncsp;Heading 1 (Chapter)
+# 1.&emsp;&nbsp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&puncsp;█&thinsp;█&nbsp;█&ensp;█&emsp;█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
