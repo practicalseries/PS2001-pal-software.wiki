@@ -25,10 +25,16 @@ The upshot of all this is that what started as a simple template page has become
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-## 2.1.&emsp;&emsp;Internal structure of the Controllers
-## 90.1.&emsp;&emsp;Internal structure of the Controllers
+## 90.1.&emsp;&puncsp;&thinsp;What are GitHub Wiki pages?
 
+GitHub Wikis *(as they are called)* are simply a set of pages where the documentation for a repository can be stored.
 
+GitHub Wiki pages are constructed using the same markdown language used in ```readme.md``` files (more or less, there are some minor differences<sup>1</sup>)
+
+Every repository in GitHub can have Wiki pages, it’s a built-in function of GitHub. The Wiki option appears in the top bar of the repository, point 1 in the figure below:
+
+> [!NOTE]
+> <sup>1</sup>&emsp;I’m not sure why there are differences, it seems a bit arbitrary. The main difference is that the ```[^1]:``` footnote format available in ```readme.md``` files is not supported in Wikis. I will document the differences as I find them in the template section of this Wiki.
 
 
 
