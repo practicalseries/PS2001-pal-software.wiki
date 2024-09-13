@@ -2,10 +2,8 @@
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dil-blue.svg"></p>
 
-# 90.&nbsp;&nbsp;&puncsp;&puncsp;&thinsp;How to build a GitHub Wiki
-
-### 2.1.1&emsp;&emsp;&nbsp;Programmable blocks
-### 90.1.1&emsp;&emsp;&nbsp;Programmable blocks
+# 90.&emsp;&emsp;&puncsp;&thinsp;How to build a GitHub Wiki
+## 90.1.&emsp;&puncsp;&thinsp;HWhat are GitHub Wiki pages?
 
 
 
