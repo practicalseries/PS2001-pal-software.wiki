@@ -46,7 +46,7 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 <br>
 
 <img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-01.png" alt="Accessing a Wiki">
-<p align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></p>
+<table><tr><td><p align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></p></td></tr></table>
 
 Wiki pages are enabled for a new repository by default, but can be disabled if required.
 
@@ -54,8 +54,8 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 
 <br>
 
-<img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png" alt="Disabling a Wiki">
-<p align="center"><em>Figure 90.1 &mdash; Disabling a Wiki</em></p>
+<img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.pn" alt="Disabling a Wiki">
+<table><tr><td><p align="center"><em>Figure 90.1 &mdash; Disabling a Wiki</em></p></td></tr></table>
 
 <br>
 
