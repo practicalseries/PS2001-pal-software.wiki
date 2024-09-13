@@ -44,11 +44,12 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 > <sup>1</sup>&emsp;I’m not sure why there are differences, it seems a bit arbitrary. The main difference is that the ```[^1]:``` footnote format available in ```readme.md``` files is not supported in Wikis. I will document the differences as I find them in the template section of this Wiki.
 
 <br>
-
+<br>
 <table align="center">
     <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-01.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 
-<tr><td><p align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></p></td></tr></table><br><br>
+    <tr><td><p align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></p></td></tr>
+</table><br><br>
 
 Wiki pages are enabled for a new repository by default, but can be disabled if required.
 
