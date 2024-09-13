@@ -56,7 +56,7 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 
 <br>
 
-<img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png?bxno=1436" alt="Disabling a Wiki">
+<img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png?bxno=0932" alt="Disabling a Wiki">
 <table><tr><td><p align="center"><em>Figure 90.1 &mdash; Disabling a Wiki</em></p></td></tr></table>
 
 <br>
