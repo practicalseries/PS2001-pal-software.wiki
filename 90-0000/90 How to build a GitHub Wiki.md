@@ -3,11 +3,6 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dil-blue.svg"></p>
 
 # 90.&emsp;&emsp;&puncsp;&thinsp;How to build a GitHub Wiki
-## 90.1.&emsp;&puncsp;&thinsp;HWhat are GitHub Wiki pages?
-
-
-
-
 
 This page originally started life as a template page, a set of examples that I could quickly access and copy to the more relevant Wiki pages in this repository.
 
@@ -30,7 +25,7 @@ The upshot of all this is that what started as a simple template page has become
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-## 90.1.&emsp;&puncsp;&thinsp;What are GitHub Wiki pages?
+## 90.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;What are GitHub Wiki pages?
 
 GitHub Wikis *(as they are called)* are simply a set of pages where the documentation for a repository can be stored.
 
@@ -68,7 +63,7 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-## 90.2.&emsp;&puncsp;&thinsp;Understanding the Wiki pages
+## 90.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;Understanding the Wiki pages
 
 The way the Wiki pages work and the way they link to a repository takes a bit of getting used to. In its simplest form a GitHub Wiki document is just a markdown file (just like ```readme.md```) that lives in a separate area of a GitHub repository. In practice (and this can be slightly hard to grasp) it doesn’t actually get stored in the main repository (although it has the same start to its URL). For example, the ``readme.md`` file in the PS2001-PAL Software repository has the following URL:
 
