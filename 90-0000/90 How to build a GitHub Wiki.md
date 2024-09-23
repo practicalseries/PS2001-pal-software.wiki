@@ -58,7 +58,7 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 > Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).
 
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](home)**
 <br><br>
 ## 90.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;Understanding the Wiki pages
 
@@ -77,7 +77,7 @@ If you were to pull the PS2001 PAL software repository to a local machine, the W
 The Wiki pages are in fact a repository in their own right, they are associated with the main repository (PS2001-pal-software in this case) but are not part of it.
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](home)**
 <br><br>
 ## 90.3.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Creating a Wiki for a GitHub repository
 
@@ -134,7 +134,7 @@ To create the page, click **Save page** and that’s it, clicking the Wiki link 
 </table>
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](home)**
 <br><br>
 
 ## 90.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;Cloning a Wiki to a local machine
@@ -173,7 +173,7 @@ This is now a cloned copy of the Wiki on a local machine.
 
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](home)**
 <br><br>
 
 
