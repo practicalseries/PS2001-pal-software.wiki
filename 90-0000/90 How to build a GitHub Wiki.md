@@ -52,7 +52,7 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 <br><br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png?bxno=0944" alt="Disabling a Wiki">
-<tr><td><p align="center"><em>Figure 90.1 &mdash; Disabling a Wiki</em></p></td></tr>
+<tr><td><p align="center"><em>Figure 90.2 &mdash; Disabling a Wiki</em></p></td></tr>
 </table>
 <br><br>
 <br>
@@ -82,10 +82,99 @@ The Wiki pages are in fact a repository in their own right, they are associated 
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
+## 90.3.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Creating a Wiki for a GitHub repository
 
+This bit is easy, in the main repository, click the Wiki link at the top:
 
+<br><br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-03.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 90.3 &mdash; Creating a Wiki</em></p></td></tr>
+</table>
+<br><br>
 
+This opens the create first page screen:
 
+<br><br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-04.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 90.4 &mdash; Create the first page</em></p></td></tr>
+</table>
+<br><br>
+
+Click **Create the first page** button:
+
+This creates the main page of the Wiki; this page is always called ```Home``` (it’s actually called ```Home.md```):
+
+<br><br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-05.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 90.5 &mdash; Home page</em></p></td></tr>
+</table>
+<br><br>
+
+The important thing to note here is the Edit mode: this is automatically set to Markdown which is usually the best options. The other choices are:
+
+* AcsiiDoc
+* Creole
+* MediaWiki
+* Org-mode
+* Pod
+* RDoc
+* Textile
+* reStructuredText
+
+I’m not sure if any of these are better than Markdown (they all seem to do the same things in different ways, see here https://hyperpolyglot.org/lightweight-markup) I’ve not had time to learn them all, from what I’ve seen on Google, AsciiDoc perhaps has more flexibility, but seems hard to use. 
+
+For the purpose of everything in this document, I’m using Markdown.
+
+To create the page, click **Save page** and that’s it, clicking the Wiki link on the top line of the repository will show the new Home page:
+
+<br><br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-06.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 90.6 &mdash; The newly created Wiki</em></p></td></tr>
+</table>
+<br><br>
+
+<br>
+
+**[:arrow_up: Top](#colorwhitetop)**
+<br><br>
+
+## 90.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;Cloning a Wiki to a local machine
+
+The Wiki repository can be opened locally on a machine using the “**clone this wiki locally**” link on any Wiki page, clicking the link copies the wiki link to the clipboard, in this case it is:
+
+https://github.com/practicalseries/PS2001-pal-software.wiki.git
+
+To make a local copy of this repository using VS Code:
+
+1. open a new VS Code window and do the following:
+
+2. Select Source Control (in the left bar), ```Ctrl+Shift+G```
+
+3. Select **Clone Repository** 
+
+4. Paste the link above into the editor as shown below:
+
+<br><br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-07.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 90.7 &mdash; Clone a local copy of a Wiki</em></p></td></tr>
+</table>
+<br><br>
+
+5. Hit **enter** and when prompted select **open the repository**, the PS2001 PAL Software Wiki looks like this:
+
+<br><br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-08.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 90.8 &mdash; A local copy of the Wiki</em></p></td></tr>
+</table>
+<br><br>
+
+This is now a cloned copy of the Wiki on a local machine.
 
 <br>
 
@@ -93,22 +182,3 @@ The Wiki pages are in fact a repository in their own right, they are associated 
 <br><br>
 
 
-
-<hr>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
-
-Ut nec dignissim justo, quis auctor felis. Morbi fringilla ex sit amet nulla auctor, nec molestie massa viverra. In vulputate augue orci, finibus congue erat tincidunt eu. Nulla ultrices pharetra felis et imperdiet. Fusce eget cursus risus. Nam pretium id augue porta vehicula. Vivamus et velit id nisl tristique scelerisque eu non ex. Mauris nec congue ipsum. Fusce orci turpis, egestas at posuere eget, volutpat eu dolor.
-
-Vestibulum eu luctus augue, quis tempus lectus. Nulla facilisi. Praesent non magna et tortor porttitor feugiat vitae sed dolor. Nulla commodo lacinia ante eu pretium. Nam commodo at tellus at varius. In ornare nulla vel justo mollis laoreet. Sed ornare fringilla erat eu gravida. Nam quis velit nunc. Nam at nulla a est venenatis lacinia in at odio. Etiam varius feugiat ullamcorper. Donec tempus massa in nibh egestas consectetur.
-
-Vivamus eu dolor euismod libero porta porttitor nec in diam. Aenean augue felis, viverra eget suscipit at, euismod sed sapien. Suspendisse auctor neque pulvinar sollicitudin lobortis. Integer rhoncus eleifend mattis. Nunc eget eros id est volutpat convallis. Nullam rutrum a sem sit amet rutrum. Vivamus lobortis neque non quam luctus, nec molestie sapien auctor. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nullam mi augue, malesuada at tincidunt ac, consequat vel urna. Vivamus tempus, lacus in mattis sollicitudin, lectus metus tempus justo, sed euismod tellus neque id leo. Praesent vel mauris varius, aliquet magna eu, condimentum leo. Donec ligula nunc, laoreet ut ultrices at, condimentum varius velit. Nullam molestie massa nulla, non ornare felis semper ac. Curabitur condimentum mauris et elit congue dictum. Etiam a accumsan nulla, sit amet hendrerit mi.
-
-In lacinia purus magna, in venenatis metus volutpat sed. Vivamus viverra rutrum metus ut lacinia. Ut sed mauris et eros condimentum accumsan. Aliquam varius et dui ut posuere. In porta nisl vel tincidunt aliquet. Proin euismod sit amet lectus non imperdiet. Donec ultrices lectus nisl, commodo vehicula ligula tempor non. Morbi sed scelerisque augue. Sed interdum mattis dolor non ultrices.
-
-Curabitur non porta velit. Nulla finibus dictum lectus, at condimentum urna posuere quis. Vestibulum elit nisl, aliquet ac dolor maximus, feugiat laoreet purus. Curabitur pulvinar libero ex, et aliquam ex pretium id. Donec eget elementum nunc, id consequat lacus. Suspendisse felis nunc, ullamcorper ac arcu non, feugiat gravida arcu. Praesent id sapien dolor. Curabitur aliquam ex non urna interdum condimentum. Aliquam ac libero vel arcu tristique vulputate. Phasellus tincidunt, lorem vitae dapibus vulputate, lorem quam pulvinar neque, tristique mollis leo libero quis lacus.
-
-Nam eu lectus ligula. Nam posuere sapien vitae quam scelerisque, ac malesuada arcu ultrices. Curabitur at mollis leo. Vivamus gravida rutrum porta. In imperdiet tristique libero, ac euismod dui cursus vitae. Suspendisse eget tristique purus, at imperdiet ipsum. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vivamus mi lorem, luctus et pharetra a, cursus a nisl. Morbi at pretium nisl.
-
-<hr>
-
-**[:arrow_up: Top](#colorwhitetop)**
