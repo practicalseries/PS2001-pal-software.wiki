@@ -36,7 +36,7 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 > [!NOTE]
 > <sup>1</sup>&emsp;I’m not sure why there are differences, it seems a bit arbitrary. The main difference is that the ```[^1]:``` footnote format available in ```readme.md``` files is not supported in Wikis. I will document the differences as I find them in the template section of this Wiki.
 
-<br><br>
+<br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-01.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></p></td></tr>
@@ -47,15 +47,12 @@ Wiki pages are enabled for a new repository by default, but can be disabled if r
 
 To disable the Wiki option for a repository, click **Settings** (point 2 in the figure above), select **General** in the left-hand menu bar and then in the **Features** area (main section) untick the **Wikis** box:
 
-<br>
-
 <br><br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png?bxno=0944" alt="Disabling a Wiki">
 <tr><td><p align="center"><em>Figure 90.2 &mdash; Disabling a Wiki</em></p></td></tr>
 </table>
 <br><br>
-<br>
 
 > [!NOTE]
 > Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).
@@ -86,7 +83,7 @@ The Wiki pages are in fact a repository in their own right, they are associated 
 
 This bit is easy, in the main repository, click the Wiki link at the top:
 
-<br><br>
+<br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-03.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.3 &mdash; Creating a Wiki</em></p></td></tr>
@@ -95,7 +92,7 @@ This bit is easy, in the main repository, click the Wiki link at the top:
 
 This opens the create first page screen:
 
-<br><br>
+<br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-04.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.4 &mdash; Create the first page</em></p></td></tr>
@@ -106,7 +103,7 @@ Click **Create the first page** button:
 
 This creates the main page of the Wiki; this page is always called ```Home``` (it’s actually called ```Home.md```):
 
-<br><br>
+<br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-05.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.5 &mdash; Home page</em></p></td></tr>
@@ -130,13 +127,11 @@ For the purpose of everything in this document, I’m using Markdown.
 
 To create the page, click **Save page** and that’s it, clicking the Wiki link on the top line of the repository will show the new Home page:
 
-<br><br>
+<br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-06.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.6 &mdash; The newly created Wiki</em></p></td></tr>
 </table>
-<br><br>
-
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**
@@ -158,7 +153,7 @@ To make a local copy of this repository using VS Code:
 
 4. Paste the link above into the editor as shown below:
 
-<br><br>
+<br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-07.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.7 &mdash; Clone a local copy of a Wiki</em></p></td></tr>
@@ -167,7 +162,7 @@ To make a local copy of this repository using VS Code:
 
 5. Hit **enter** and when prompted select **open the repository**, the PS2001 PAL Software Wiki looks like this:
 
-<br><br>
+<br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-08.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.8 &mdash; A local copy of the Wiki</em></p></td></tr>
