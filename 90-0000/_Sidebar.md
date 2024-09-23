@@ -69,7 +69,7 @@
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a></summary>
 
 &emsp;&emsp;&ensp; [90.1. &emsp;Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
-&emsp;&emsp;&ensp; [2.1.1 &emsp;Programmable blocks](02-controller-software-and-structure#211programmable-blocks)<br>
+&emsp;&emsp;&ensp; [90.2. &emsp;Internal structure of the Controllers](02-controller-software-and-structure#211programmable-blocks)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Organisation blocks (OBs)](02-controller-software-and-structure#organisation-blocks-obs)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Functions (FCs)](02-controller-software-and-structure#functions-fcs)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Function blocks (FBs)](02-controller-software-and-structure#function-blocks-fbs)<br>
