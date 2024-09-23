@@ -1,10 +1,10 @@
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-0202-808080.svg"></p>
+### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-9000-808080.svg"></p>
 <table><tr>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02.02-Execution-of-Controller-software">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-Controller-software-and-structure">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
@@ -17,7 +17,7 @@
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next chapter" title="Next page"></a></td>
 </tr></table>
 
-&emsp;&emsp;&ensp;&thinsp;&hairsp;[HCasenotes](CaseNotes)<br>
+&emsp;&emsp;&ensp;&thinsp;&hairsp;[Casenotes](CaseNotes)<br>
 
 <details>
 <summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/licence">The licences and other details</a></summary>
