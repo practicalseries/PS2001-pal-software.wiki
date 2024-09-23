@@ -68,9 +68,9 @@
 <details open>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a></summary>
 
-&emsp;&emsp;&thinsp;[.90.1. &emsp;&hairsp;&hairsp;Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
-&emsp;&emsp;&ensp; [90.2. &emsp;&hairsp;&hairsp;Internal structure of the Controllers](02-controller-software-and-structure#211programmable-blocks)<br>
-&emsp;&emsp;&ensp; [90.90.9.&nbsp;Internal structure of the Controllers](02-controller-software-and-structure#211programmable-blocks)<br>
+&emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
+&emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Internal structure of the Controllers](02-controller-software-and-structure#211programmable-blocks)<br>
+&emsp;&emsp;&thinsp;[90.90.9.&nbsp;Internal structure of the Controllers](02-controller-software-and-structure#211programmable-blocks)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Organisation blocks (OBs)](02-controller-software-and-structure#organisation-blocks-obs)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Functions (FCs)](02-controller-software-and-structure#functions-fcs)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Function blocks (FBs)](02-controller-software-and-structure#function-blocks-fbs)<br>
