@@ -35,7 +35,7 @@
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a></summary>
 
 &emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
-&emsp;&emsp;&thinsp;[1.1. &emsp; &nbsp;&thinsp;IThe approach taken](home#11the-approach-taken)<br>
+&emsp;&emsp;&thinsp;[1.1. &emsp; &nbsp;&thin&hairsp;IThe approach taken](home#11the-approach-taken)<br>
 &emsp;&emsp;&thinsp;[1.1.1 &emsp;IThe structure of the software](home#111-the-structure-of-the-software)<br>
 &emsp;&emsp;&thinsp;[1.1.2 &emsp;IThe standard modules](home#112-the-standard-modules)<br>
 &emsp;&emsp;&thinsp;[1.1.3 &emsp;IThe user interface](home#113-the-user-interface)<br>
