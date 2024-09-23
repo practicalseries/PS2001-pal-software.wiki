@@ -41,10 +41,10 @@
 &emsp;&emsp;&thinsp;[1.1.3 &ensp;&nbsp;&nbsp;&puncsp;IThe user interface](home#113-the-user-interface)<br>
 &emsp;&emsp;&thinsp;[1.1.4 &ensp;&nbsp;&nbsp;&puncsp;ITemplates and documentation](home#114-templates-and-documentation)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[ITemplate modules](home#template-modules)<br>
-&emsp;&emsp;&thinsp;&emsp;&emsp; [IDocumentation modules](home#documentation-modules)<br>
-&emsp;&emsp;&thinsp;[1.2. &emsp; &nbsp;IBackground to the Project](home#12background-to-the-project)<br>
-&emsp;&emsp;&thinsp;[1.3. &emsp; &nbsp;IRegulations and standards](home#13regulations-and-standards)<br>
-&emsp;&emsp;&thinsp;[1.4. &emsp; &nbsp;IAssumptions and limitations](home#14assumptions-and-limitations)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[IDocumentation modules](home#documentation-modules)<br>
+&emsp;&emsp;&thinsp;[1.2. &emsp;&hairsp; &hairsp; IBackground to the Project](home#12background-to-the-project)<br>
+&emsp;&emsp;&thinsp;[1.3. &emsp;&hairsp; &hairsp; IRegulations and standards](home#13regulations-and-standards)<br>
+&emsp;&emsp;&thinsp;[1.4. &emsp;&hairsp; &hairsp; IAssumptions and limitations](home#14assumptions-and-limitations)<br>
 </details>
 
 <details>
