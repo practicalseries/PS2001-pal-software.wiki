@@ -41,18 +41,18 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-01.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></p></td></tr>
 </table>
-<br><br>
+<br>
 
 Wiki pages are enabled for a new repository by default, but can be disabled if required.
 
 To disable the Wiki option for a repository, click **Settings** (point 2 in the figure above), select **General** in the left-hand menu bar and then in the **Features** area (main section) untick the **Wikis** box:
 
-<br><br>
+<br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png?bxno=0944" alt="Disabling a Wiki">
 <tr><td><p align="center"><em>Figure 90.2 &mdash; Disabling a Wiki</em></p></td></tr>
 </table>
-<br><br>
+<br>
 
 > [!NOTE]
 > Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).
@@ -88,7 +88,7 @@ This bit is easy, in the main repository, click the Wiki link at the top:
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-03.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.3 &mdash; Creating a Wiki</em></p></td></tr>
 </table>
-<br><br>
+<br>
 
 This opens the create first page screen:
 
@@ -97,7 +97,7 @@ This opens the create first page screen:
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-04.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.4 &mdash; Create the first page</em></p></td></tr>
 </table>
-<br><br>
+<br>
 
 Click **Create the first page** button:
 
@@ -108,7 +108,7 @@ This creates the main page of the Wiki; this page is always called ```Home``` (i
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-05.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.5 &mdash; Home page</em></p></td></tr>
 </table>
-<br><br>
+<br>
 
 The important thing to note here is the Edit mode: this is automatically set to Markdown which is usually the best options. The other choices are:
 
@@ -158,7 +158,7 @@ To make a local copy of this repository using VS Code:
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-07.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.7 &mdash; Clone a local copy of a Wiki</em></p></td></tr>
 </table>
-<br><br>
+<br>
 
 5. Hit **enter** and when prompted select **open the repository**, the PS2001 PAL Software Wiki looks like this:
 
@@ -167,7 +167,7 @@ To make a local copy of this repository using VS Code:
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-08.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 90.8 &mdash; A local copy of the Wiki</em></p></td></tr>
 </table>
-<br><br>
+<br>
 
 This is now a cloned copy of the Wiki on a local machine.
 
