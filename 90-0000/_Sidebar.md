@@ -68,21 +68,13 @@
 <details open>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a></summary>
 
-&emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
-&emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Internal structure of the Controllers](02-controller-software-and-structure#211programmable-blocks)<br>
-&emsp;&emsp;&thinsp;[90.90.9.&puncsp;Internal structure of the Controllers](02-controller-software-and-structure#211programmable-blocks)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Organisation blocks (OBs)](02-controller-software-and-structure#organisation-blocks-obs)<br>
-&emsp;&emsp;&thinsp;[2.1. &emsp;&hairsp; &hairsp; Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
-&emsp;&emsp;&thinsp;[2.1.1 &ensp;&nbsp;&nbsp;&puncsp;Programmable blocks](02-controller-software-and-structure#211programmable-blocks)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Organisation blocks (OBs)](02-controller-software-and-structure#organisation-blocks-obs)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Functions (FCs)](02-controller-software-and-structure#functions-fcs)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Function blocks (FBs)](02-controller-software-and-structure#function-blocks-fbs)<br>
-&emsp;&emsp;&thinsp;[2.1.2 &ensp;&nbsp;&nbsp;&puncsp;Data storage blocks](02-controller-software-and-structure#212data-storage-blocks)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Data blocks (DBs)](02-controller-software-and-structure#data-blocks-dbs)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Instance data blocks (iDBs)](02-controller-software-and-structure#instance-data-blocks-idbs)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[User data types (UDTs)](02-controller-software-and-structure#user-data-types-udts)<br>
-&emsp;&emsp;&thinsp;[2.1.3 &ensp;&nbsp;&nbsp;&puncsp;Built-in system blocks](02-controller-software-and-structure#213built-in-system-blocks)<br>
-&emsp;&emsp;&thinsp;[2.1.4 &ensp;&nbsp;&nbsp;&puncsp;Block numbering and quantities](02-controller-software-and-structure#214block-numbering-and-quantities)<br>
-&emsp;&emsp;&thinsp;[2.2. &emsp;&hairsp; &hairsp; Execution of Controller software](02.02-execution-of-controller-software#22execution-of-controller-software)<br>
-&emsp;&emsp;&thinsp;[2.2.1 &ensp;&nbsp;&nbsp;&puncsp;Cyclic programme execution](02.02-execution-of-controller-software#221cyclic-programme-execution)<br>
+&emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](90-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](90-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a GitHub repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
+&emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
+</details>
+
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template">99.&nbsp;&thinsp;Template</a></summary>
+
 </details>
