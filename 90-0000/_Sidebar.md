@@ -34,20 +34,20 @@
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a></summary>
 
-&emsp;&emsp;&thinsp;[1.1. &emsp;&hairsp; &hairsp; IThe approach taken](home#11the-approach-taken)<br>
-&emsp;&emsp;&thinsp;[1.1.1 &ensp;&nbsp;&nbsp;&puncsp;IThe structure of the software](home#111-the-structure-of-the-software)<br>
-&emsp;&emsp;&thinsp;[1.1.2 &ensp;&nbsp;&nbsp;&puncsp;IThe standard modules](home#112-the-standard-modules)<br>
-&emsp;&emsp;&thinsp;[1.1.3 &ensp;&nbsp;&nbsp;&puncsp;IThe user interface](home#113-the-user-interface)<br>
-&emsp;&emsp;&thinsp;[1.1.4 &ensp;&nbsp;&nbsp;&puncsp;ITemplates and documentation](home#114-templates-and-documentation)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[ITemplate modules](home#template-modules)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[IDocumentation modules](home#documentation-modules)<br>
-&emsp;&emsp;&thinsp;[1.2. &emsp;&hairsp; &hairsp; IBackground to the Project](home#12background-to-the-project)<br>
-&emsp;&emsp;&thinsp;[1.3. &emsp;&hairsp; &hairsp; IRegulations and standards](home#13regulations-and-standards)<br>
-&emsp;&emsp;&thinsp;[1.4. &emsp;&hairsp; &hairsp; IAssumptions and limitations](home#14assumptions-and-limitations)<br>
+&emsp;&emsp;&thinsp;[1.1. &emsp;&hairsp; &hairsp; The approach taken](home#11the-approach-taken)<br>
+&emsp;&emsp;&thinsp;[1.1.1 &ensp;&nbsp;&nbsp;&puncsp;The structure of the software](home#111-the-structure-of-the-software)<br>
+&emsp;&emsp;&thinsp;[1.1.2 &ensp;&nbsp;&nbsp;&puncsp;The standard modules](home#112-the-standard-modules)<br>
+&emsp;&emsp;&thinsp;[1.1.3 &ensp;&nbsp;&nbsp;&puncsp;The user interface](home#113-the-user-interface)<br>
+&emsp;&emsp;&thinsp;[1.1.4 &ensp;&nbsp;&nbsp;&puncsp;Templates and documentation](home#114-templates-and-documentation)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Template modules](home#template-modules)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Documentation modules](home#documentation-modules)<br>
+&emsp;&emsp;&thinsp;[1.2. &emsp;&hairsp; &hairsp; Background to the Project](home#12background-to-the-project)<br>
+&emsp;&emsp;&thinsp;[1.3. &emsp;&hairsp; &hairsp; Regulations and standards](home#13regulations-and-standards)<br>
+&emsp;&emsp;&thinsp;[1.4. &emsp;&hairsp; &hairsp; Assumptions and limitations](home#14assumptions-and-limitations)<br>
 </details>
 
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">2.&emsp;IThe controller software and structure</a></summary>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">2.&emsp;The controller software and structure</a></summary>
 
 &emsp;&emsp;&thinsp;[2.1. &emsp;&hairsp; &hairsp; Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
 &emsp;&emsp;&thinsp;[2.1.1 &ensp;&nbsp;&nbsp;&puncsp;Programmable blocks](02-controller-software-and-structure#211programmable-blocks)<br>
