@@ -22,7 +22,7 @@
 <details>
 <summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/licence">The licences and other details</a></summary>
 
-&emsp;&emsp;&emsp;&emsp;&emsp;[IThe Licence](licence#the-licence)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;[IThe Licence](licence#the-licence)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Why did I choose the MIT Licence?](licence#why-did-i-choose-the-mit-licence)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Permissive licences](licence#permissive-licences)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Copyleft licence](licence#copyleft-licence)<br>
