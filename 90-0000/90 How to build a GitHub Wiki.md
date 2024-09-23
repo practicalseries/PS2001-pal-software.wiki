@@ -1,4 +1,5 @@
-<a id="idtext"></a> 
+<a id="top"></a> 
+
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt=" ###### $${\color{white}Top}$$">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dil-blue.svg"></p>
 
