@@ -17,12 +17,12 @@
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next chapter" title="Next page"></a></td>
 </tr></table>
 
-&emsp;&emsp;&ensp;&thinsp;&hairsp;[Casenotes](CaseNotes)<br>
+&emsp;&emsp;&ensp;&thinsp;&hairsp;[HCasenotes](CaseNotes)<br>
 
 <details>
-<summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/licence">The licences and other details</a></summary>
+<summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/licence">HThe licences and other details</a></summary>
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [The Licence](licence#the-licence)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [HThe Licence](licence#the-licence)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Why did I choose the MIT Licence?](licence#why-did-i-choose-the-mit-licence)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Permissive licences](licence#permissive-licences)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Copyleft licence](licence#copyleft-licence)<br>
@@ -34,16 +34,16 @@
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a></summary>
 
-&emsp;&emsp;&ensp; [1.1. &emsp; &nbsp;The approach taken](home#11the-approach-taken)<br>
-&emsp;&emsp;&ensp; [1.1.1 &emsp;The structure of the software](home#111-the-structure-of-the-software)<br>
-&emsp;&emsp;&ensp; [1.1.2 &emsp;The standard modules](home#112-the-standard-modules)<br>
-&emsp;&emsp;&ensp; [1.1.3 &emsp;The user interface](home#113-the-user-interface)<br>
-&emsp;&emsp;&ensp; [1.1.4 &emsp;Templates and documentation](home#114-templates-and-documentation)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Template modules](home#template-modules)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Documentation modules](home#documentation-modules)<br>
-&emsp;&emsp;&ensp; [1.2. &emsp; &nbsp;Background to the Project](home#12background-to-the-project)<br>
-&emsp;&emsp;&ensp; [1.3. &emsp; &nbsp;Regulations and standards](home#13regulations-and-standards)<br>
-&emsp;&emsp;&ensp; [1.4. &emsp; &nbsp;Assumptions and limitations](home#14assumptions-and-limitations)<br>
+&emsp;&emsp;&thinsp;[1.1. &emsp; &nbsp;The approach taken](home#11the-approach-taken)<br>
+&emsp;&emsp;&thinsp;[1.1.1 &emsp;The structure of the software](home#111-the-structure-of-the-software)<br>
+&emsp;&emsp;&thinsp;[1.1.2 &emsp;The standard modules](home#112-the-standard-modules)<br>
+&emsp;&emsp;&thinsp;[1.1.3 &emsp;The user interface](home#113-the-user-interface)<br>
+&emsp;&emsp;&thinsp;[1.1.4 &emsp;Templates and documentation](home#114-templates-and-documentation)<br>
+&emsp;&emsp;&thinsp;&emsp;&emsp; [Template modules](home#template-modules)<br>
+&emsp;&emsp;&thinsp;&emsp;&emsp; [Documentation modules](home#documentation-modules)<br>
+&emsp;&emsp;&thinsp;[1.2. &emsp; &nbsp;Background to the Project](home#12background-to-the-project)<br>
+&emsp;&emsp;&thinsp;[1.3. &emsp; &nbsp;Regulations and standards](home#13regulations-and-standards)<br>
+&emsp;&emsp;&thinsp;[1.4. &emsp; &nbsp;Assumptions and limitations](home#14assumptions-and-limitations)<br>
 </details>
 
 <details>
