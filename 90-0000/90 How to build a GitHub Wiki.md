@@ -1,4 +1,4 @@
-<a id="top"></a> 
+<a id="idtop"></a> 
 
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt=" ###### $${\color{white}Top}$$">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dil-blue.svg"></p>
@@ -24,7 +24,7 @@ The explanations in the GitHub documentation don’t always cover everything (or
 The upshot of all this is that what started as a simple template page has become a bit of a tutorial for producing GitHub Wiki files. I hope you find it useful.
 <br>
 
-**[:arrow_up: Top](#top)**
+**[:arrow_up: Top](#idtop)**
 <br><br>
 ## 90.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;What are GitHub Wiki pages?
 
@@ -59,7 +59,7 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 > Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).
 
 
-**[:arrow_up: Top](#top)**
+**[:arrow_up: Top](#idtop)**
 <br><br>
 ## 90.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;Understanding the Wiki pages
 
@@ -78,7 +78,7 @@ If you were to pull the PS2001 PAL software repository to a local machine, the W
 The Wiki pages are in fact a repository in their own right, they are associated with the main repository (PS2001-pal-software in this case) but are not part of it.
 <br>
 
-**[:arrow_up: Top](90-How-to-build-a-GitHub-Wiki)**
+**[:arrow_up: Top](#idtop)**
 <br><br>
 ## 90.3.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Creating a Wiki for a GitHub repository
 
@@ -135,7 +135,7 @@ To create the page, click **Save page** and that’s it, clicking the Wiki link 
 </table>
 <br>
 
-**[:arrow_up: Top](90-How-to-build-a-GitHub-Wiki)**
+**[:arrow_up: Top](#idtop)**
 <br><br>
 
 ## 90.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;Cloning a Wiki to a local machine
@@ -174,7 +174,7 @@ This is now a cloned copy of the Wiki on a local machine.
 
 <br>
 
-**[:arrow_up: Top](90-How-to-build-a-GitHub-Wiki)**
+**[:arrow_up: Top](#idtop)**
 <br><br>
 
 
