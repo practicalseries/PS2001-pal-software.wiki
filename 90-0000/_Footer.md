@@ -1,5 +1,3 @@
-**[:arrow_up: Top](#idtop)**
-
 <table><tr>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02.02-Execution-of-Controller-software">
