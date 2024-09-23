@@ -22,19 +22,19 @@
 <details>
 <summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/licence">The licences and other details</a></summary>
 
-&emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [IThe Licence](licence#the-licence)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Why did I choose the MIT Licence?](licence#why-did-i-choose-the-mit-licence)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Permissive licences](licence#permissive-licences)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Copyleft licence](licence#copyleft-licence)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Limiting liabilities](licence#limiting-liabilities)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [Which licence to use?](licence#which-licence-to-use)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; [A note on spelling](licence#a-note-on-spelling-licence-or-license)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [The Licence](licence#the-licence)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Why did I choose the MIT Licence?](licence#why-did-i-choose-the-mit-licence)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Permissive licences](licence#permissive-licences)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Copyleft licence](licence#copyleft-licence)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Limiting liabilities](licence#limiting-liabilities)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Which licence to use?](licence#which-licence-to-use)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [A note on spelling](licence#a-note-on-spelling-licence-or-license)<br>
 </details>
 
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a></summary>
 
+&emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
 &emsp;&emsp;&thinsp;[1.1. &emsp; &nbsp;IThe approach taken](home#11the-approach-taken)<br>
 &emsp;&emsp;&thinsp;[1.1.1 &emsp;IThe structure of the software](home#111-the-structure-of-the-software)<br>
 &emsp;&emsp;&thinsp;[1.1.2 &emsp;IThe standard modules](home#112-the-standard-modules)<br>
