@@ -176,5 +176,3 @@ This is now a cloned copy of the Wiki on a local machine.
 
 **[:arrow_up: Top](#idtop)**
 <br><br>
-
-- 
