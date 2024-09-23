@@ -1,4 +1,4 @@
-
+<a id="idtext"></a> 
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt=" ###### $${\color{white}Top}$$">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dil-blue.svg"></p>
 
@@ -23,7 +23,7 @@ The explanations in the GitHub documentation don’t always cover everything (or
 The upshot of all this is that what started as a simple template page has become a bit of a tutorial for producing GitHub Wiki files. I hope you find it useful.
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtext)**
 <br><br>
 ## 90.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;What are GitHub Wiki pages?
 
@@ -58,7 +58,7 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 > Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).
 
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtext)**
 <br><br>
 ## 90.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;Understanding the Wiki pages
 
