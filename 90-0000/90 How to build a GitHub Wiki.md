@@ -23,7 +23,7 @@ The explanations in the GitHub documentation don’t always cover everything (or
 The upshot of all this is that what started as a simple template page has become a bit of a tutorial for producing GitHub Wiki files. I hope you find it useful.
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](home)**
 <br><br>
 ## 90.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;What are GitHub Wiki pages?
 
