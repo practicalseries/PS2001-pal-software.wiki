@@ -40,7 +40,7 @@
 &emsp;&emsp;&thinsp;[1.1.2 &ensp;&nbsp;&nbsp;&puncsp;IThe standard modules](home#112-the-standard-modules)<br>
 &emsp;&emsp;&thinsp;[1.1.3 &ensp;&nbsp;&nbsp;&puncsp;IThe user interface](home#113-the-user-interface)<br>
 &emsp;&emsp;&thinsp;[1.1.4 &ensp;&nbsp;&nbsp;&puncsp;Templates and documentation](home#114-templates-and-documentation)<br>
-&emsp;&emsp;&thinsp;&emsp;&emsp; [Template modules](home#template-modules)<br>
+&emsp;&emsp;&thinsp;&emsp;&emsp;&emsp [ITemplate modules](home#template-modules)<br>
 &emsp;&emsp;&thinsp;&emsp;&emsp; [Documentation modules](home#documentation-modules)<br>
 &emsp;&emsp;&thinsp;[1.2. &emsp; &nbsp;Background to the Project](home#12background-to-the-project)<br>
 &emsp;&emsp;&thinsp;[1.3. &emsp; &nbsp;Regulations and standards](home#13regulations-and-standards)<br>
