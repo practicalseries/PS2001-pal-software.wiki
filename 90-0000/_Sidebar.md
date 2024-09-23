@@ -70,7 +70,7 @@
 
 &emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](90-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
 &emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](90-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
-&emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a GitHub repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
+&emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
 &emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
 </details>
 
