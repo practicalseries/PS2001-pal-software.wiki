@@ -51,11 +51,11 @@ The order of the pages in the Pages area is listed in alphanumeric order (based 
 
 Let’s say that a Wiki numbers its pages by Chapter and Section and has multiple instances of each. if pages were numbered directly with Chapter, Section and Division then the following pages:
 
-```5.5 The fifth section in chapter five```
+&emsp;&emsp;&emsp;```5.5 The fifth section in chapter five```
 
 And
 
-```5.10 The tenth section in chapter five```
+&emsp;&emsp;&emsp;```5.10 The tenth section in chapter five```
 
 Would appear in the Pages area as:
 
