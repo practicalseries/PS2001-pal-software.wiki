@@ -9,10 +9,45 @@ GitHub Wiki pages have various standard (and in some cases, optional) components
 
 <br>
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-01.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-01.png?bxno=0940" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.1 &mdash; The PAL Software Wiki home page</em></p></td></tr>
 </table>
 <br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Wiki pages are enabled for a new repository by default, but can be disabled if required.
 
