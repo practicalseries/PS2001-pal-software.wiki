@@ -1,6 +1,6 @@
 <a id="idtop"></a> 
 
-<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt=" ###### $${\color{white}Top}$$">
+<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dil-blue.svg"></p>
 
 # 90.&emsp;&emsp;&puncsp;&thinsp;How to build a GitHub Wiki
@@ -80,7 +80,7 @@ The Wiki pages are in fact a repository in their own right, they are associated 
 
 **[:arrow_up: Top](#idtop)**
 <br><br>
-## 90.3.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Creating a Wiki for a GitHub repository
+## 90.3.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Creating a Wiki for a repository
 
 This bit is easy, in the main repository, click the Wiki link at the top:
 
