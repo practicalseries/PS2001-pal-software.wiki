@@ -8,7 +8,7 @@
 
 <br>
 <table align="center">
-<tr><td><img src="/fig-90-xx.png?bxno=1520" alt="Accessing a Wiki"></td></tr>
+<tr><td><img src="..fig-90-xx.png?bxno=1520" alt="Accessing a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 91.1 &mdash; The PAL Software Wiki home page</em></p></td></tr>
 </table>
 <br>
