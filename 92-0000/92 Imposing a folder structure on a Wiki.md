@@ -5,6 +5,34 @@
 
 # 92.&emsp;&emsp;&puncsp;&thinsp;Imposing a folder structure on a Wiki
 
+It is perfectly possible to impose a folder structure on a GitHub Wiki, but it is not possible to do so within GitHub itself. It must be done in a local repository (I use VS Code as my editor) and the folders then pushed back to GitHub.
+
+It should be noted that GitHub largely ignores any applied folder structure, it will list any markdown files (files ending ```.md```) in its contents area and allow them to be accessed without referring to the folder structure (see section xxx). Other files need to be referred to (as a minimum) with the full path from the root directory of the Wiki (I.e. all folders and subfolders that follow the ```/wiki/``` directory).
+
+The big advantage to using a folder structure is that it allows different sidebars and footers for the pages in each subfolder.
+
+**[:arrow_up: Top](#idtop)**
+<br><br>
+## 92.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;The default arrangement
+
+By default, any page created by GitHub in a Wiki will be in the repository folder:
+
+&emsp;&emsp;&emsp; "https://github.com/[user]/[repositoryName]/wiki"
+
+In the case of the PAL Software Wiki, it is in:
+
+&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki
+
+Entering the above link in a web browser will take you to the Home page of the PAL Software Wiki:
+
+
+
+
+
+<hr>
+
+
+
 
 <br>
 <table align="center">
@@ -15,7 +43,7 @@
 
 
 
-![Text 1](91-0000/02-images/fig-91-07.png)
+![Text 1](./91-0000/02-images/fig-91-07.png)
 
 ![Text 2](02-images/fig-92-06.png)
 
