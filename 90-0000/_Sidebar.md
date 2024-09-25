@@ -10,11 +10,11 @@
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
-                <img height="30px" src="https://psop.uk/wi-d" alt="Next page" title="Next chapter"></a></td>
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki">
+                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
-                <img height="30px" src="https://psop.uk/wi-r" alt="Next chapter" title="Next page"></a></td>
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki">
+                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table>
 
 &emsp;&emsp;&ensp;&thinsp;&hairsp;[Casenotes](CaseNotes)<br>
@@ -72,6 +72,18 @@
 &emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](90-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
 &emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
 &emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
+</details>
+
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki-page">91.&nbsp;&thinsp;Basic components of a Wiki page</a></summary>
+
+&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;Title bar and revision](91-Basic-components-of-a-Wiki#911title-bar-and-revision)<br>
+&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;Contents area](91-Basic-components-of-a-Wiki#912contents-area)<br>
+&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Listing pages in the order you want](91-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
+&emsp;&emsp;&thinsp;[91.3. &emsp;&hairsp;&hairsp;Sidebars and footers](91-Basic-components-of-a-Wiki#913sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[91.3.1 &ensp;&thinsp;What are sidebars and footers?](91-Basic-components-of-a-Wiki#9131what-are-sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[91.3.2 &ensp;&thinsp;Create a sidebar or footer in GitHub](91-Basic-components-of-a-Wiki#9132create-a-sidebar-or-footer-in-github)<br>
+&emsp;&emsp;&thinsp;[91.3.3 &ensp;&thinsp;Create a sidebar or footer locally](91-Basic-components-of-a-Wiki##9133create-a-sidebar-or-footer-locally)<br>
 </details>
 
 <details>

@@ -1,7 +1,7 @@
 ### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-9100-808080.svg"></p>
 <table><tr>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/(90-How-to-build-a-GitHub-Wiki">
@@ -11,10 +11,10 @@
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
-                <img height="30px" src="https://psop.uk/wi-d" alt="Next page" title="Next chapter"></a></td>
+                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
-                <img height="30px" src="https://psop.uk/wi-r" alt="Next chapter" title="Next page"></a></td>
+                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table>
 
 &emsp;&emsp;&ensp;&thinsp;&hairsp;[Casenotes](CaseNotes)<br>
@@ -87,5 +87,4 @@
 
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template">99.&nbsp;&thinsp;Template</a></summary>
-
 </details>

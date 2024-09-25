@@ -1,7 +1,4 @@
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-0202-808080.svg"></p>
-
-
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<img height="15px" src="https://img.shields.io/badge/loc-99-808080.svg"></p>
+### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-9000-808080.svg"></p>
 
 ### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<img height="15px" src="https://img.shields.io/badge/loc-00-808080.svg"></p>
 ### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-0000-808080.svg"></p>
@@ -12,23 +9,21 @@
 
 <table><tr>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
-                <img height="30px" src="https://psop.uk/wi-d" alt="Next page" title="Next chapter"></a></td>
+                <img height="30px" src="https://psop.uk/wi-b"></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
-                <img height="30px" src="https://psop.uk/wi-r" alt="Next chapter" title="Next page"></a></td>
+                <img height="30px" src="https://psop.uk/wi-b"></td>
 </tr></table>
 
-&emsp;&emsp;&ensp;&thinsp;&hairsp;[HCasenotes](CaseNotes)<br>
+&emsp;&emsp;&ensp;&thinsp;&hairsp;[Casenotes](CaseNotes)<br>
 
 <details>
 <summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/licence">The licences and other details</a></summary>
@@ -45,20 +40,20 @@
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a></summary>
 
-&emsp;&emsp;&thinsp;[1.1. &emsp;&hairsp; &hairsp; IThe approach taken](home#11the-approach-taken)<br>
-&emsp;&emsp;&thinsp;[1.1.1 &ensp;&nbsp;&nbsp;&puncsp;IThe structure of the software](home#111-the-structure-of-the-software)<br>
-&emsp;&emsp;&thinsp;[1.1.2 &ensp;&nbsp;&nbsp;&puncsp;IThe standard modules](home#112-the-standard-modules)<br>
-&emsp;&emsp;&thinsp;[1.1.3 &ensp;&nbsp;&nbsp;&puncsp;IThe user interface](home#113-the-user-interface)<br>
-&emsp;&emsp;&thinsp;[1.1.4 &ensp;&nbsp;&nbsp;&puncsp;ITemplates and documentation](home#114-templates-and-documentation)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[ITemplate modules](home#template-modules)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[IDocumentation modules](home#documentation-modules)<br>
-&emsp;&emsp;&thinsp;[1.2. &emsp;&hairsp; &hairsp; IBackground to the Project](home#12background-to-the-project)<br>
-&emsp;&emsp;&thinsp;[1.3. &emsp;&hairsp; &hairsp; IRegulations and standards](home#13regulations-and-standards)<br>
-&emsp;&emsp;&thinsp;[1.4. &emsp;&hairsp; &hairsp; IAssumptions and limitations](home#14assumptions-and-limitations)<br>
+&emsp;&emsp;&thinsp;[1.1. &emsp;&hairsp; &hairsp; The approach taken](home#11the-approach-taken)<br>
+&emsp;&emsp;&thinsp;[1.1.1 &ensp;&nbsp;&nbsp;&puncsp;The structure of the software](home#111-the-structure-of-the-software)<br>
+&emsp;&emsp;&thinsp;[1.1.2 &ensp;&nbsp;&nbsp;&puncsp;The standard modules](home#112-the-standard-modules)<br>
+&emsp;&emsp;&thinsp;[1.1.3 &ensp;&nbsp;&nbsp;&puncsp;The user interface](home#113-the-user-interface)<br>
+&emsp;&emsp;&thinsp;[1.1.4 &ensp;&nbsp;&nbsp;&puncsp;Templates and documentation](home#114-templates-and-documentation)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Template modules](home#template-modules)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Documentation modules](home#documentation-modules)<br>
+&emsp;&emsp;&thinsp;[1.2. &emsp;&hairsp; &hairsp; Background to the Project](home#12background-to-the-project)<br>
+&emsp;&emsp;&thinsp;[1.3. &emsp;&hairsp; &hairsp; Regulations and standards](home#13regulations-and-standards)<br>
+&emsp;&emsp;&thinsp;[1.4. &emsp;&hairsp; &hairsp; Assumptions and limitations](home#14assumptions-and-limitations)<br>
 </details>
 
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">2.&emsp;IThe controller software and structure</a></summary>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">2.&emsp;The controller software and structure</a></summary>
 
 &emsp;&emsp;&thinsp;[2.1. &emsp;&hairsp; &hairsp; Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
 &emsp;&emsp;&thinsp;[2.1.1 &ensp;&nbsp;&nbsp;&puncsp;Programmable blocks](02-controller-software-and-structure#211programmable-blocks)<br>
@@ -75,6 +70,26 @@
 &emsp;&emsp;&thinsp;[2.2.1 &ensp;&nbsp;&nbsp;&puncsp;Cyclic programme execution](02.02-execution-of-controller-software#221cyclic-programme-execution)<br>
 </details>
 
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a></summary>
+
+&emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](90-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](90-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
+&emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
+</details>
+
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki-page">91.&nbsp;&thinsp;Basic components of a Wiki page</a></summary>
+
+&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;Title bar and revision](91-Basic-components-of-a-Wiki#911title-bar-and-revision)<br>
+&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;Contents area](91-Basic-components-of-a-Wiki#912contents-area)<br>
+&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Listing pages in the order you want](91-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
+&emsp;&emsp;&thinsp;[91.3. &emsp;&hairsp;&hairsp;Sidebars and footers](91-Basic-components-of-a-Wiki#913sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[91.3.1 &ensp;&thinsp;What are sidebars and footers?](91-Basic-components-of-a-Wiki#9131what-are-sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[91.3.2 &ensp;&thinsp;Create a sidebar or footer in GitHub](91-Basic-components-of-a-Wiki#9132create-a-sidebar-or-footer-in-github)<br>
+&emsp;&emsp;&thinsp;[91.3.3 &ensp;&thinsp;Create a sidebar or footer locally](91-Basic-components-of-a-Wiki##9133create-a-sidebar-or-footer-locally)<br>
+</details>
 
 <details open>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a></summary>
