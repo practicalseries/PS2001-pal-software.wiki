@@ -15,7 +15,7 @@
 
 
 
-![Text describing the image](../02-0200/02-images/fig-02-01.png)
+![Text describing the image](/02-0200/02-images/fig-02-01.png)
 
 
 
