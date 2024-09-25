@@ -183,3 +183,11 @@ The sidebar and footer are stored in the files ```_Sidebar.md``` and ```_Footer.
 Creating or changing these files within VS Code and pushing the changes to GitHub will change the common sidebar and footer used by all pages.
 
 **[:arrow_up: Top](#idtop)**
+- [91.     Basic components of a Wiki page](#91basic-components-of-a-wiki-page)
+  - [91.1.     Title bar and revision](#911title-bar-and-revision)
+  - [91.2.       Contents area](#912contents-area)
+    - [91.2.1       Listing pages in the order you want](#9121listing-pages-in-the-order-you-want)
+  - [91.3.       Sidebars and footers](#913sidebars-and-footers)
+    - [91.3.1       What are sidebars and footers?](#9131what-are-sidebars-and-footers)
+    - [91.3.2       Create a sidebar or footer in GitHub](#9132create-a-sidebar-or-footer-in-github)
+    - [91.3.3       Create a sidebar or footer locally](#9133create-a-sidebar-or-footer-locally)

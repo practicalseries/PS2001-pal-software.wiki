@@ -64,12 +64,22 @@
 &emsp;&emsp;&thinsp;[2.2.1 &ensp;&nbsp;&nbsp;&puncsp;Cyclic programme execution](02.02-execution-of-controller-software#221cyclic-programme-execution)<br>
 </details>
 
-
-<details open>
+<details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a></summary>
 
 &emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](90-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
 &emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](90-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[90.2.1 &ensp;&nbsp;&nbsp;&puncsp;Listing pages in the order you want](90-How-to-build-a-GitHub-Wiki#9121listing-pages-in-the-order-you-want)<br>
+
+&emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
+&emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
+</details>
+
+<details open>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki-page">91.&nbsp;&thinsp;Basic components of a Wiki page</a></summary>
+
+&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;Title bar and revision](91-Basic-components-of-a-Wiki#911title-bar-and-revision)<br>
+&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;Contents area](91-Basic-components-of-a-Wiki#912contents-area)<br>
 &emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
 &emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
 </details>
@@ -78,3 +88,15 @@
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template">99.&nbsp;&thinsp;Template</a></summary>
 
 </details>
+
+
+
+
+
+  - *[91.1.     Title bar and revision](#911title-bar-and-revision)
+  - *[91.2.       Contents area](#912contents-area)
+    - [91.2.1       Listing pages in the order you want](#9121listing-pages-in-the-order-you-want)
+  - [91.3.       Sidebars and footers](#913sidebars-and-footers)
+    - [91.3.1       What are sidebars and footers?](#9131what-are-sidebars-and-footers)
+    - [91.3.2       Create a sidebar or footer in GitHub](#9132create-a-sidebar-or-footer-in-github)
+    - [91.3.3       Create a sidebar or footer locally](#9133create-a-sidebar-or-footer-locally)
