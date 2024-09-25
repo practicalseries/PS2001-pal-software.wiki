@@ -17,38 +17,49 @@ The big advantage to using a folder structure is that it allows different sideba
 
 By default, any page created by GitHub in a Wiki will be in the repository folder:
 
-&emsp;&emsp;&emsp; 'https://github.com/[user]/[repositoryName]/wiki'
+&emsp;&emsp;&emsp;h<span>ttps://github.com/<em>[user]</em>/<em>[repositoryName]</em>/wiki</span>
 
 In the case of the PAL Software Wiki, it is in:
 
 &emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki
 
 Entering the above link in a web browser will take you to the Home page of the PAL Software Wiki:
+<br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1513" alt="The PAL Software Wiki home page"></td></tr>
+<tr><td><p align="center"><em>Figure 92.1 &mdash; The PAL Software Wiki home page</em></p></td></tr>
+</table>
+<br>
 
+In actuality, the link should be:
 
+&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki/home
 
+Or more properly still:
 
+&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki/home.md
 
-<hr>
+> [!NOTE]  
+> All of these work (the reason it is not necessary to use the home addition or the file extension is that the GitHub Wiki server know that if no page is specified, it will default to the home page. This is similar to a website not having to specify index.html in their base URL).
 
+To link to another page, the name of the page must be included:
 
+&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template
 
+The above will link to the template page **(note, if any spaces are in the name they must be replaced with a dash)**
+
+If all the Wiki pages were built using GitHub and if that Wiki repository were copied to a local machine, everything would be in one directory, like this:
 
 <br>
 <table align="center">
-<tr><td><img src="./fig-90-xx.png?bxno=1520" alt="Accessing a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 91.1 &mdash; The PAL Software Wiki home page</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 92.2 &mdash; The default GitHub arrangement for a Wiki</em></p></td></tr>
 </table>
 <br>
 
 
+<hr>
 
-![Text 1](./91-0000/02-images/fig-91-07.png)
-
-![Text 2](02-images/fig-92-06.png)
-
-
-![alt text](./02-images/fig-92-01.png)
 
 
 
