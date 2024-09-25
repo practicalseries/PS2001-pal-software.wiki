@@ -23,9 +23,6 @@
 
 
 
-
-
-
 GitHub Wiki pages have various standard (and in some cases, optional) components. These can be seen by examining the PAL Software Wiki home page as it currently appears (below):
 
 <br>
