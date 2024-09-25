@@ -20,7 +20,7 @@ Taking them in order:
 
 **[:arrow_up: Top](#idtop)**
 <br><br>
-## 90.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Title bar and revision
+## 91.1.&emsp;&emsp;&ensp;&ensp;&puncsp;Title bar and revision
 
 At the top left is the title of the particular page (point 1 in the above image, **Home** in this case). The title is always the name of the ```.md``` file containing the content of the page (in this case the file is called ```Home.md``` and the page title is thus “**Home**”).
 
@@ -30,7 +30,7 @@ Clicking the number of revisions (*2 revisions* in this case), will take you to 
 
 **[:arrow_up: Top](#idtop)**
 <br><br>
-## 90.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;Contents area
+## 91.2.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Contents area
 
 The third point (point 3 in Figure 91.1) is the Contents or Pages area, this contains a list of all the pages present in the Wiki. Clicking the little arrow will expand the area, for the PAL Software Wiki it looks like this:
 
@@ -72,7 +72,7 @@ It’s even worse if there are no section numbers and the pages are just given a
 
 **[:arrow_up: Top](#idtop)**
 <br><br>
-### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;Listing pages in the order you want
+### 91.2.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;Listing pages in the order you want
 
 The best way to get around the problem is to give pages a numbering structure, let’s say Chapter, Section and Division, each being a two-digit number with leading zeros. 
 
@@ -80,8 +80,8 @@ This can be seen in the following example:
 
 <br>
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 91.3 &mdash; Pages listed in the right order</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-04.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.4 &mdash; Pages listed in the right order</em></p></td></tr>
 </table>
 <br>
 
@@ -113,7 +113,7 @@ The rules are thus:
 
 **[:arrow_up: Top](#idtop)**
 <br><br>
-## 90.3.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;Sidebars and footers
+## 91.3.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Sidebars and footers
 
 The sidebar and footer are optional components of the GitHub Wiki and are configurable by the user.
 
@@ -123,7 +123,7 @@ By default there will be no sidebar or footer.
 
 **[:arrow_up: Top](#idtop)**
 <br><br>
-### 90.3.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;What are sidebars and footers?
+### 91.3.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;What are sidebars and footers?
 
 In the simplest terms, a sidebar is a common area to top-right of all Wiki document pages. When you create a sidebar (see below), that sidebar will appear on every page in the Wiki. 
 
@@ -139,154 +139,47 @@ It is possible to have separate sidebars and footers on each page, however GitHu
 
 First of all let’s examine what GitHub intended with a sidebar and a footer:
 
+**[:arrow_up: Top](#idtop)**
+<br><br>
+### 91.3.2&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;Create a sidebar or footer in GitHub
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<hr>
-
-Wiki pages are enabled for a new repository by default, but can be disabled if required.
-
-To disable the Wiki option for a repository, click **Settings** (point 2 in the figure above), select **General** in the left-hand menu bar and then in the **Features** area (main section) untick the **Wikis** box:
+If no sidebar or footer exists, GitHub will prompt for them to be made on the Home page:
 
 <br>
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png?bxno=0944" alt="Disabling a Wiki">
-<tr><td><p align="center"><em>Figure 90.2 &mdash; Disabling a Wiki</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-05.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.5 &mdash; Creating a sidebar or footer</em></p></td></tr>
 </table>
 <br>
 
-> [!NOTE]
-> Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).
+Clicking either option will open the correct editor and allow entries to be made.
 
+Sidebars and footers that already exist can be edited from the home page by clicking the pencil symbols at the top right of each area (highlighted below for the sidebar):
+
+<br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-06.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.6 &mdash; Editing a sidebar or footer</em></p></td></tr>
+</table>
+<br>
+
+Creating a sidebar or footer using this method creates common sidebars and footers that are visible on every page of the Wiki. Section xxx explains how to create individual sidebar and footer areas for each page.
 
 **[:arrow_up: Top](#idtop)**
 <br><br>
-## 90.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;Understanding the Wiki pages
+### 91.3.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;Create a sidebar or footer locally
 
-The way the Wiki pages work and the way they link to a repository takes a bit of getting used to. In its simplest form a GitHub Wiki document is just a markdown file (just like ```readme.md```) that lives in a separate area of a GitHub repository. In practice (and this can be slightly hard to grasp) it doesn’t actually get stored in the main repository (although it has the same start to its URL). For example, the ``readme.md`` file in the PS2001-PAL Software repository has the following URL:
+Sidebars and footers can also be created in a local copy of the Wiki and then pushed to GitHub, I use VS Code as my local text editor (hence the images below).
 
-&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/blob/master/README.md
+The sidebar and footer are stored in the files ```_Sidebar.md``` and ```_Footer.md``` in the root directory of the local repository. This can be seen below, the ```_Sidebar.md``` file is shown:
 
-The home (landing) page for the Wiki documents for the same repository is:
-
-&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki
-
-They both start with ```https://github.com/practicalseries/PS2001-pal-software/``` but the main repository is in the folder ```/blob/```, the Wiki files are under a different folder ```/wiki/```. This ```wiki``` folder is completely separate to the main folder.
-
-If you were to pull the PS2001 PAL software repository to a local machine, the Wiki files would not be present within the local repository.
-
-The Wiki pages are in fact a repository in their own right, they are associated with the main repository (PS2001-pal-software in this case) but are not part of it.
 <br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-07.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.7 &mdash; Editing a sidebar or footer in VS Code</em></p></td></tr>
+</table>
+<br>
+
+Creating or changing these files within VS Code and pushing the changes to GitHub will change the common sidebar and footer used by all pages.
 
 **[:arrow_up: Top](#idtop)**
-<br><br>
-## 90.3.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Creating a Wiki for a repository
-
-This bit is easy, in the main repository, click the Wiki link at the top:
-
-<br>
-<table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-03.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 90.3 &mdash; Creating a Wiki</em></p></td></tr>
-</table>
-<br>
-
-This opens the create first page screen:
-
-<br>
-<table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-04.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 90.4 &mdash; Create the first page</em></p></td></tr>
-</table>
-<br>
-
-Click **Create the first page** button:
-
-This creates the main page of the Wiki; this page is always called ```Home``` (it’s actually called ```Home.md```):
-
-<br>
-<table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-05.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 90.5 &mdash; Home page</em></p></td></tr>
-</table>
-<br>
-
-The important thing to note here is the Edit mode: this is automatically set to Markdown which is usually the best options. The other choices are:
-
-* AcsiiDoc
-* Creole
-* MediaWiki
-* Org-mode
-* Pod
-* RDoc
-* Textile
-* reStructuredText
-
-I’m not sure if any of these are better than Markdown (they all seem to do the same things in different ways, see here https://hyperpolyglot.org/lightweight-markup) I’ve not had time to learn them all, from what I’ve seen on Google, AsciiDoc perhaps has more flexibility, but seems hard to use. 
-
-For the purpose of everything in this document, I’m using Markdown.
-
-To create the page, click **Save page** and that’s it, clicking the Wiki link on the top line of the repository will show the new Home page:
-
-<br>
-<table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-06.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 90.6 &mdash; The newly created Wiki</em></p></td></tr>
-</table>
-<br>
-
-**[:arrow_up: Top](#idtop)**
-<br><br>
-
-## 90.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;Cloning a Wiki to a local machine
-
-The Wiki repository can be opened locally on a machine using the “**clone this wiki locally**” link on any Wiki page, clicking the link copies the wiki link to the clipboard, in this case it is:
-
-https://github.com/practicalseries/PS2001-pal-software.wiki.git
-
-To make a local copy of this repository using VS Code:
-
-1. open a new VS Code window and do the following:
-
-2. Select Source Control (in the left bar), ```Ctrl+Shift+G```
-
-3. Select **Clone Repository** 
-
-4. Paste the link above into the editor as shown below:
-
-<br>
-<table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-07.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 90.7 &mdash; Clone a local copy of a Wiki</em></p></td></tr>
-</table>
-<br>
-
-5. Hit **enter** and when prompted select **open the repository**, the PS2001 PAL Software Wiki looks like this:
-
-<br>
-<table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-08.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 90.8 &mdash; A local copy of the Wiki</em></p></td></tr>
-</table>
-<br>
-
-This is now a cloned copy of the Wiki on a local machine.
-
-<br>
-
-**[:arrow_up: Top](#idtop)**
-<br><br>
