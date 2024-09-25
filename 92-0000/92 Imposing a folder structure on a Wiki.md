@@ -6,6 +6,12 @@
 # 92.&emsp;&emsp;&puncsp;&thinsp;Imposing a folder structure on a Wiki
 
 
+<br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/fig-90-xx.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.1 &mdash; The PAL Software Wiki home page</em></p></td></tr>
+</table>
+<br>
 
 
 
