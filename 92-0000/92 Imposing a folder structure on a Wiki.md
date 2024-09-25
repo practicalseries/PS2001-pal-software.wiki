@@ -15,7 +15,7 @@
 
 
 
-![Text describing the image](/fig-90-xx.png)
+![Text describing the image](./fig-90-xx.png)
 
 
 
