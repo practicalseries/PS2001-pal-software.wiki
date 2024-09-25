@@ -78,7 +78,7 @@
 
 &emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;Title bar and revision](91-Basic-components-of-a-Wiki#911title-bar-and-revision)<br>
 &emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;Contents area](91-Basic-components-of-a-Wiki#912contents-area)<br>
-&emsp;&emsp;&thinsp;[90.2.1 &ensp;&hairsp;CListing pages in the order you want](91-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
+&emsp;&emsp;&thinsp;[90.2.1 &ensp;&thinsp;CListing pages in the order you want](91-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
 
 &emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
 &emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
