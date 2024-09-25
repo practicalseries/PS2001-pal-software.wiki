@@ -4,7 +4,7 @@
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/(90-How-to-build-a-GitHub-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
