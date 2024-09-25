@@ -17,7 +17,7 @@
 
 ![Text 1](./91-0000/02-images/fig-91-07.png)
 
-![Text 2](./92-0000/02-images/fig-92-01.png)
+![Text 2](/92-0000/02-images/fig-92-01.png)
 
 
 ![alt text](./02-images/fig-92-01.png)
