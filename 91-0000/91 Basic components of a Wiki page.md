@@ -70,13 +70,74 @@ I.e. the *5.10* Section appears before the *5.5* Section. GitHub puts them in th
 
 It’s even worse if there are no section numbers and the pages are just given a title, under these circumstances the pages will appear in alphabetical order and this is probably not the order that is required.
 
+**[:arrow_up: Top](#idtop)**
+<br><br>
+### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;Listing pages in the order you want
 
+The best way to get around the problem is to give pages a numbering structure, let’s say Chapter, Section and Division, each being a two-digit number with leading zeros. 
 
+This can be seen in the following example:
 
+<br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.3 &mdash; Pages listed in the right order</em></p></td></tr>
+</table>
+<br>
 
+The key is to always use leading zeros. This arrangement always works.
 
+To summarise, the rules for this naming convention are:
 
+Pages that start with a new Chapter should be named:
 
+```Cc Chapter title text.md```
+
+Pages that start with a new Section should be named:
+
+```Cc.Ss Section title text.md```
+
+And pages that start with a new Division should be named:
+
+```Cc.Ss.Dd Division title text.md```
+
+The rules are thus:
+
+1. ```Cc```, ```Ss``` and ```Dd``` must always be two numerical digits, leading spaces must be used where necessary
+
+2. ```Ss``` and ```Dd``` must be preceded by a full stop character ```.```, i.e. ```.Ss``` and ```.Dd``
+
+3. The title text must be separated from the last numerical digit with a space character
+
+4. The title text (the ```.md``` filename) must be correctly capitalised (this is how GitHub will generate the title).
+
+**[:arrow_up: Top](#idtop)**
+<br><br>
+## 90.3.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;Sidebars and footers
+
+The sidebar and footer are optional components of the GitHub Wiki and are configurable by the user.
+
+In Figure 91.1, the sidebar (point 4) is located in the top-right area below the GitHub generated Contents/pages section. The footer is at the bottom of the page (point 5).
+
+By default there will be no sidebar or footer.
+
+**[:arrow_up: Top](#idtop)**
+<br><br>
+### 90.3.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;What are sidebars and footers?
+
+In the simplest terms, a sidebar is a common area to top-right of all Wiki document pages. When you create a sidebar (see below), that sidebar will appear on every page in the Wiki. 
+
+Similarly, a footer is a common area that will, once created, appear at the bottom of every page in the Wiki.
+
+GitHub, I think, intends the sidebar to hold a custom navigation list that allows the user to specify the order in which pages appear &c. The footer is intended to hold common information such as a copyright or licence message.
+
+GitHub intends the sidebar and footer to be simple elements that are common to all pages.
+
+This approach may be fine for GitHub, but the PAL Software Wiki needs something a bit more advanced. The navigation tables shown in Figure 91.1 above (with the arrows and home symbol) take the user to previous or next chapters and pages, consequently, these have to be adaptable from one page to the next and this requires each page to have unique (ish) sidebars and footers.
+
+It is possible to have separate sidebars and footers on each page, however GitHub does not explain how to do it. This template contains a full description of how to have different sidebars and footers for each Wiki page, it is explained fully in section xxx.
+
+First of all let’s examine what GitHub intended with a sidebar and a footer:
 
 
 
