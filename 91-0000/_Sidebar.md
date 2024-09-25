@@ -1,10 +1,10 @@
 ### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-9100-808080.svg"></p>
 <table><tr>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02.02-Execution-of-Controller-software">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-Controller-software-and-structure">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/(90-How-to-build-a-GitHub-Wiki">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
@@ -78,7 +78,15 @@
 
 &emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;Title bar and revision](91-Basic-components-of-a-Wiki#911title-bar-and-revision)<br>
 &emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;Contents area](91-Basic-components-of-a-Wiki#912contents-area)<br>
-&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;CListing pages in the order you want](91-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
+&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Listing pages in the order you want](91-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
+
+&emsp;&emsp;&thinsp;[91.3. &emsp;&hairsp;&hairsp;Sidebars and footers](91-Basic-components-of-a-Wiki#913sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[91.3.1 &ensp;&thinsp;What are sidebars and footers?](91-Basic-components-of-a-Wiki#9131what-are-sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[91.3.2 &ensp;&thinsp;Create a sidebar or footer in GitHub](91-Basic-components-of-a-Wiki#9132create-a-sidebar-or-footer-in-github)<br>
+&emsp;&emsp;&thinsp;[91.3.3 &ensp;&thinsp;Create a sidebar or footer locally](91-Basic-components-of-a-Wiki##9133create-a-sidebar-or-footer-locally)<br>
+
+
+
 
 &emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
 &emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
@@ -88,15 +96,3 @@
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template">99.&nbsp;&thinsp;Template</a></summary>
 
 </details>
-
-
-
-
-
-  - *[91.1.     Title bar and revision](#911title-bar-and-revision)
-  - *[91.2.       Contents area](#912contents-area)
-    - [91.2.1       Listing pages in the order you want](#9121listing-pages-in-the-order-you-want)
-  - [91.3.       Sidebars and footers](#913sidebars-and-footers)
-    - [91.3.1       What are sidebars and footers?](#9131what-are-sidebars-and-footers)
-    - [91.3.2       Create a sidebar or footer in GitHub](#9132create-a-sidebar-or-footer-in-github)
-    - [91.3.3       Create a sidebar or footer locally](#9133create-a-sidebar-or-footer-locally)
