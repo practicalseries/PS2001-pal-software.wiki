@@ -11,8 +11,8 @@ It should be noted that GitHub largely ignores any applied folder structure, it 
 
 The big advantage to using a folder structure is that it allows different sidebars and footers for the pages in each subfolder.
 
-**[:arrow_up: Top](#idtop)**
-<br><br>
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br><!-- No blank line below -->                               <!-- LINK TO TOP END -->
 ## 92.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;The default arrangement
 
 By default, any page created by GitHub in a Wiki will be in the repository folder:
@@ -25,12 +25,12 @@ In the case of the PAL Software Wiki, it is in:
 
 Entering the above link in a web browser will take you to the Home page of the PAL Software Wiki:
 
-<br>
+<br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1513" alt="The PAL Software Wiki home page"></td></tr>
 <tr><td><p align="center"><em>Figure 92.1 &mdash; The PAL Software Wiki home page</em></p></td></tr>
 </table>
-<br>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
 In actuality, the link should be:
 
@@ -51,17 +51,17 @@ The above will link to the template page **(note, if any spaces are in the name 
 
 If all the Wiki pages were built using GitHub and if that Wiki repository were copied to a local machine, everything would be in one directory, like this:
 
-<br>
+<br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 92.2 &mdash; The default GitHub arrangement for a Wiki</em></p></td></tr>
 </table>
-<br>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
 Managing the repository locally gives much more flexibility to the structure of the repository. 
 
-**[:arrow_up: Top](#idtop)**
-<br><br>
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br><!-- No blank line below -->                               <!-- LINK TO TOP END -->
 ## 92.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;A practical Wiki folder structure
 
 The default arrangement may be enough for small Wikis, but it is not sufficient for more complex Wikis like the PracticalSeries (PS) Wiki repositories, these contain quite comprehensive sets of documentation and need a little more sophistication. This sophistication is achieved by storing each Wiki page in its own subfolder.
@@ -86,25 +86,91 @@ The PAL Software Wiki only has the Home page, a common logo image and the home p
 
 All the other pages (including this one) are in their own subfolder. This page (```92 Imposing a folder structure on a Wiki.md```), for example, is in the folder ```92-0000 ```, it can be seen here in VS Code:
 
-[//]: # (This is a comment.)
-[//]: # (This is a comment on a new line.)
-<!-- Comment line -->
-
-<br>
+<br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 92.2 &mdash; The default GitHub arrangement for a Wiki</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-03.png?bxno=1513" alt="Wiki page subdirectory"></td></tr>
+<tr><td><p align="center"><em>Figure 92.3 &mdash; Wiki page subdirectory</em></p></td></tr>
 </table>
-<br>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;Page Numbering in the Wiki structure
 
+All pages within the PAL Software Wiki are given chapter, section and division numbers (with the exception of the Home page, the CaseNotes page and the Licence page — all of which are covered in section xxx), the following diagram shows the folder and file structure for the first two chapters of the PAL Software Wiki:
 
+<br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-04.png?bxno=1513" alt="Chapter, section and division numbering"></td></tr>
+<tr><td><p align="center"><em>Figure 92.4 &mdash; Chapter, section and division numbering</em></p></td></tr>
+</table>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
+The numbering is always in the format:
 
+```Chapter.Section.Division```
 
+Thus, ```2.1.3  Built-in system blocks``` is **Division 3**, of **Section 1** in **Chapter 2**.
 
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 92.2.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;Rules for page numbering
 
+The rules for how Chapters, Sections and Divisions are split into Wiki pages is fairly arbitrary and generally depends on the resultant length of the Wiki page.
 
+To give some idea of the (very) rough rules of thumb employed on PS Wiki pages, the following conditions are applied:
+
+1. Limit the number of lines on a page (ignoring images, tables and code fragments) to a maximum of 200
+
+2. Limit the number of words on a (ignoring images, tables and code fragments) to a maximum of 2500
+
+Most pages will be much shorter than this.
+
+There are some other rules:
+
+1. A new Chapter must always start on a its own Wiki page (it must not occur partway down a page)
+
+2. If splitting a chapter do so at a new Section (rather than at a new Division)
+a new page can start with a new Division, but only when absolutely necessary
+
+3. Never start a new Wiki page with an inline heading (see section xxx)
+
+4. Never start a new Wiki page in the middle of body text (it must always be at a Chapter, Section or Division break)
+
+To give some indication, the PAL Software Wiki page (https://github.com/practicalseries/PS2001-pal-software/wiki) has the whole of Chapter 1 (Introducing the PAL) on a single Wiki page (the Home page).
+
+The second PAL Software Wiki page has the start of Chapter 2 (The Controller software and structure) all the way down to Division 2.1.4 (Block numbering and quantities).
+
+The third page starts at Section 2.2 (Execution of Controller software) and contains the remaining sections of Chapter 2.
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 92.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!--H3-->Subfolder names for Wiki pages
+
+Each PS Wiki page is stored in its own subfolder. The subfolder is simply a number in the format:
+	```Cc-SsDd```
+
+Where ```Cc``` is the Chapter number, ```Ss``` is the Section number and ```Dd``` is the Division number (all with leading zeros where required).
+
+Thus, a Wiki page subfolder is made up of the Chapter, Section and Division number of the first heading on the page. If it is a new chapter, then Ss and Dd will be zero, i.e.:
+
+&emsp;&emsp;&emsp;```Cc-0000```
+
+This can be seen with the second page of PAL Software Wiki, it starts at Chapter 2, and is in subfolder:
+
+&emsp;&emsp;&emsp;```02-0000```
+
+The third page of the PAL Software Wiki starts at Chapter 2, Section 2 and is in subfolder:
+
+&emsp;&emsp;&emsp;```02-0200```
+
+If a page were to start at a Division, say Chapter 11, Section 12, Division 15; it would be stored in subfolder
+
+&emsp;&emsp;&emsp;```11-1215```
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 92.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!--H3-->Subfolder names for Wiki pages
 
 
 
