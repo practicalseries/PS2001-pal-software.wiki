@@ -24,6 +24,7 @@ In the case of the PAL Software Wiki, it is in:
 &emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki
 
 Entering the above link in a web browser will take you to the Home page of the PAL Software Wiki:
+
 <br>
 <table align="center">
 <tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1513" alt="The PAL Software Wiki home page"></td></tr>
@@ -59,7 +60,70 @@ If all the Wiki pages were built using GitHub and if that Wiki repository were c
 
 Managing the repository locally gives much more flexibility to the structure of the repository. 
 
+**[:arrow_up: Top](#idtop)**
+<br><br>
 ## 92.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;A practical Wiki folder structure
+
+The default arrangement may be enough for small Wikis, but it is not sufficient for more complex Wikis like the PracticalSeries (PS) Wiki repositories, these contain quite comprehensive sets of documentation and need a little more sophistication. This sophistication is achieved by storing each Wiki page in its own subfolder.
+
+The mechanism described here is the one used throughout the PracticalSeries Wiki pages *(the ones you are looking at now)*.
+
+There are two principal reasons for using a folder structure within a Wiki:
+
+1. It allows each page to have its own, individual sidebar and footer
+
+2. It allows the pages to be better organised, each page subfolder has its own folders for images and data
+
+The PAL Software Wiki only has the Home page, a common logo image and the home page sidebar and footer in the root directory of the Wiki repository:
+
+* ```Home.md```
+
+* ```pal-logo-github-wiki.svg```
+
+* ```_Sidebar.md```
+
+* ```_Footer.md```
+
+All the other pages (including this one) are in their own subfolder. This page (```92 Imposing a folder structure on a Wiki.md```), for example, is in the folder ```92-0000 ```, it can be seen here in VS Code:
+
+[//]: # (This is a comment.)
+[//]: # (This is a comment on a new line.)
+
+<br>
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 92.2 &mdash; The default GitHub arrangement for a Wiki</em></p></td></tr>
+</table>
+<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <hr>
 
