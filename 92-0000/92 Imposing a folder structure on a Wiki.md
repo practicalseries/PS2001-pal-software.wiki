@@ -62,7 +62,7 @@ Managing the repository locally gives much more flexibility to the structure of 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br><!-- No blank line below -->                               <!-- LINK TO TOP END -->
-## 92.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;A practical Wiki folder structure
+## 92.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--H2-->A practical Wiki folder structure
 
 The default arrangement may be enough for small Wikis, but it is not sufficient for more complex Wikis like the PracticalSeries (PS) Wiki repositories, these contain quite comprehensive sets of documentation and need a little more sophistication. This sophistication is achieved by storing each Wiki page in its own subfolder.
 
@@ -95,7 +95,7 @@ All the other pages (including this one) are in their own subfolder. This page (
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;Page Numbering in the Wiki structure
+### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!--H3-->Page Numbering in the Wiki structure
 
 All pages within the PAL Software Wiki are given chapter, section and division numbers (with the exception of the Home page, the CaseNotes page and the Licence page — all of which are covered in section xxx), the following diagram shows the folder and file structure for the first two chapters of the PAL Software Wiki:
 
@@ -114,7 +114,7 @@ Thus, ```2.1.3  Built-in system blocks``` is **Division 3**, of **Section 1** in
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 92.2.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;Rules for page numbering
+### 92.2.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!--H3-->Rules for page numbering
 
 The rules for how Chapters, Sections and Divisions are split into Wiki pages is fairly arbitrary and generally depends on the resultant length of the Wiki page.
 
@@ -170,12 +170,98 @@ If a page were to start at a Division, say Chapter 11, Section 12, Division 15; 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 92.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!--H3-->Subfolder names for Wiki pages
+### 90.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!--H3-->Page names for Wiki pages
+
+There are two things of importance when naming pages, the first is that GitHub always displays the page filename name at the top of the Wiki page:
+
+<br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-05.png?bxno=1513" alt="Page name displayed at top of a Wiki page"></td></tr>
+<tr><td><p align="center"><em>Figure 92.5 &mdash; Page name displayed at top of a Wiki page</em></p></td></tr>
+</table>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
+
+The second point is that the page filename is also listed in the GitHub generated Pages section (effectively a contents list).
+
+The first point isn’t particularly serious, but the name should match the first heading on the page (in this case Execution of Controller software).
+
+The second point is slightly more problematic, the order of the pages in the Pages area is determined by GitHub and it lists the pages in alphanumeric order (based on the ASCII table https://www.ascii-code.com/ order of characters). This was covered briefly in [Section 91.2](91-Basic-components-of-a-Wiki#912contents-area), but is explained more fully here:
+
+If pages were numbered directly with Chapter, Section and Division then the following pages:
+
+&emsp;&emsp;&emsp;```5.5 The fifth section in chapter five```
+
+And
+
+&emsp;&emsp;&emsp;```5.10 The tenth section in chapter five```
+
+Would appear in the Pages area as:
+
+<br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.3 &mdash; Pages listed in the wrong order</em></p></td></tr>
+</table>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
+
+I.e. the *5.10* Section appears before the *5.5* Section. GitHub puts them in the wrong order.
+
+It’s even worse if there are no section numbers and the pages are just given a title, under these circumstances the pages will appear in alphabetical order and this is probably not the order that is required.
+
+To get round this problem Chapter, Section and Division number must always be two digits and leading zeros must be used where necessary. This can be seen in the following example
+
+
+<br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-04.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.4 &mdash; Pages listed in the right order</em></p></td></tr>
+</table>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
+
+The key is to always use leading zeros. This arrangement always works.
+
+To summarise, the rules for this naming convention are:
+
+Pages that start with a new Chapter should be named:
+
+&emsp;&emsp;&emsp;```Cc Chapter title text.md```
+
+Pages that start with a new Section should be named:
+
+&emsp;&emsp;&emsp;```Cc.Ss Section title text.md```
+
+And pages that start with a new Division should be named:
+
+&emsp;&emsp;&emsp;```Cc.Ss.Dd Division title text.md```
+
+The rules are thus:
+
+1. ```Cc```, ```Ss``` and ```Dd``` must always be two numerical digits, leading spaces must be used where necessary
+
+2. ```Ss``` and ```Dd``` must be preceded by a full stop character ```.```, i.e. ```.Ss``` and ```.Dd``
+
+3. The title text must be separated from the last numerical digit with a space character
+
+4. The title text (the ```.md``` filename) must be correctly capitalised (this is how GitHub will generate the title).
+
+For the example shown in Figure 92.7, the repository would have the following files:
+
+
+<br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-05.png?bxno=1513" alt="Page name displayed at top of a Wiki page"></td></tr>
+<tr><td><p align="center"><em>Figure 92.5 &mdash; Page name displayed at top of a Wiki page</em></p></td></tr>
+</table>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
 
 
 
 
+
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
 
 

@@ -91,15 +91,15 @@ To summarise, the rules for this naming convention are:
 
 Pages that start with a new Chapter should be named:
 
-```Cc Chapter title text.md```
+&emsp;&emsp;&emsp;```Cc Chapter title text.md```
 
 Pages that start with a new Section should be named:
 
-```Cc.Ss Section title text.md```
+&emsp;&emsp;&emsp;```Cc.Ss Section title text.md```
 
 And pages that start with a new Division should be named:
 
-```Cc.Ss.Dd Division title text.md```
+&emsp;&emsp;&emsp;```Cc.Ss.Dd Division title text.md```
 
 The rules are thus:
 
