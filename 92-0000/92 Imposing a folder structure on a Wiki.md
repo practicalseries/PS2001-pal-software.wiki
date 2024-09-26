@@ -88,6 +88,7 @@ All the other pages (including this one) are in their own subfolder. This page (
 
 [//]: # (This is a comment.)
 [//]: # (This is a comment on a new line.)
+<!-- Comment line -->
 
 <br>
 <table align="center">
