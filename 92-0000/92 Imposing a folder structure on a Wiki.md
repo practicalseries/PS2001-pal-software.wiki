@@ -17,7 +17,7 @@ The big advantage to using a folder structure is that it allows different sideba
 
 By default, any page created by GitHub in a Wiki will be in the repository folder:
 
-&emsp;&emsp;&emsp;h<span>ttps://github.com/<em>[user]</em>/<em>[repositoryName]</em>/wiki</span>
+&emsp;&emsp;&emsp;h<span>ttps://github.com/<em><strong>[user]</strong></em>/<em><strong>[repositoryName]</strong></em>/wiki</span>
 
 In the case of the PAL Software Wiki, it is in:
 
@@ -57,6 +57,9 @@ If all the Wiki pages were built using GitHub and if that Wiki repository were c
 </table>
 <br>
 
+Managing the repository locally gives much more flexibility to the structure of the repository. 
+
+## 92.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;A practical Wiki folder structure
 
 <hr>
 
