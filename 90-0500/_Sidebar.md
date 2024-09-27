@@ -77,7 +77,7 @@
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki-page">91.&nbsp;&thinsp;Basic components of a Wiki page</a></summary>
 
 &emsp;&emsp;&thinsp;[90.5. &emsp;&hairsp;&hairsp;Basic components of a Wiki page](90.05-Basic-components-of-a-Wiki#905basic-components-of-a-wiki-page)<br>
-&emsp;&emsp;&thinsp;[90.5.1 &ensp;&thinsp;Title bar and revision](90.05-Basic-components-of-a-Wiki#9051title-bar-and-revision)<br>
+&emsp;&emsp;&thinsp;[90.5.1 &ensp;&thinsp;BTitle bar and revision](90.05-Basic-components-of-a-Wiki#9051title-bar-and-revision)<br>
 &emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;Contents area](90.05-Basic-components-of-a-Wiki#912contents-area)<br>
 &emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Listing pages in the order you want](90.05-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
 &emsp;&emsp;&thinsp;[91.3. &emsp;&hairsp;&hairsp;Sidebars and footers](90.05-Basic-components-of-a-Wiki#913sidebars-and-footers)<br>
