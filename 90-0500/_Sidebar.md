@@ -76,15 +76,25 @@
 <details open>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki-page">91.&nbsp;&thinsp;Basic components of a Wiki page</a></summary>
 
-&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;Title bar and revision](91-Basic-components-of-a-Wiki#911title-bar-and-revision)<br>
-&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;Contents area](91-Basic-components-of-a-Wiki#912contents-area)<br>
-&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Listing pages in the order you want](91-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
-&emsp;&emsp;&thinsp;[91.3. &emsp;&hairsp;&hairsp;Sidebars and footers](91-Basic-components-of-a-Wiki#913sidebars-and-footers)<br>
-&emsp;&emsp;&thinsp;[91.3.1 &ensp;&thinsp;What are sidebars and footers?](91-Basic-components-of-a-Wiki#9131what-are-sidebars-and-footers)<br>
-&emsp;&emsp;&thinsp;[91.3.2 &ensp;&thinsp;Create a sidebar or footer in GitHub](91-Basic-components-of-a-Wiki#9132create-a-sidebar-or-footer-in-github)<br>
-&emsp;&emsp;&thinsp;[91.3.3 &ensp;&thinsp;Create a sidebar or footer locally](91-Basic-components-of-a-Wiki##9133create-a-sidebar-or-footer-locally)<br>
+&emsp;&emsp;&thinsp;[90.5. &emsp;&hairsp;&hairsp;Basic components of a Wiki page](90.05-Basic-components-of-a-Wiki#905basic-components-of-a-wiki-page)<br>
+&emsp;&emsp;&thinsp;[90.5.1 &ensp;&thinsp;Title bar and revision](90.05-Basic-components-of-a-Wiki#9051title-bar-and-revision)<br>
+&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;Contents area](90.05-Basic-components-of-a-Wiki#912contents-area)<br>
+&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Listing pages in the order you want](90.05-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
+&emsp;&emsp;&thinsp;[91.3. &emsp;&hairsp;&hairsp;Sidebars and footers](90.05-Basic-components-of-a-Wiki#913sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[91.3.1 &ensp;&thinsp;What are sidebars and footers?](90.05-Basic-components-of-a-Wiki#9131what-are-sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[91.3.2 &ensp;&thinsp;Create a sidebar or footer in GitHub](90.05-Basic-components-of-a-Wiki#9132create-a-sidebar-or-footer-in-github)<br>
+&emsp;&emsp;&thinsp;[91.3.3 &ensp;&thinsp;Create a sidebar or footer locally](90.05-Basic-components-of-a-Wiki##9133create-a-sidebar-or-footer-locally)<br>
 </details>
 
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template">99.&nbsp;&thinsp;Template</a></summary>
 </details>
+
+- [90.5.       Basic components of a Wiki page](#905basic-components-of-a-wiki-page)
+  - [90.5.1       Title bar and revision](#9051title-bar-and-revision)
+  - [90.5.2       Contents area](#9052contents-area)
+  - [90.5.3       Listing pages in the order you want](#9053listing-pages-in-the-order-you-want)
+- [90.6.       Sidebars and footers](#906sidebars-and-footers)
+  - [90.6.1       What are sidebars and footers?](#9061what-are-sidebars-and-footers)
+  - [90.6.2       Create a sidebar or footer in GitHub](#9062create-a-sidebar-or-footer-in-github)
+  - [90.6.3       Create a sidebar or footer locally](#9063create-a-sidebar-or-footer-locally)
