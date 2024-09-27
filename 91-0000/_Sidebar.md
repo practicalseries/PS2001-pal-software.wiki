@@ -1,7 +1,7 @@
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-9200-808080.svg"></p>
+### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-9100-808080.svg"></p>
 <table><tr>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90.05-Basic-components-of-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">
@@ -79,6 +79,18 @@
 &emsp;&emsp;&thinsp;[90.6.1 &ensp;&thinsp;What are sidebars and footers?](90.05-Basic-components-of-a-Wiki#9061what-are-sidebars-and-footers)<br>
 &emsp;&emsp;&thinsp;[90.6.2 &ensp;&thinsp;Create a sidebar or footer in GitHub](90.05-Basic-components-of-a-Wiki#9062create-a-sidebar-or-footer-in-github)<br>
 &emsp;&emsp;&thinsp;[90.6.3 &ensp;&thinsp;Create a sidebar or footer locally](90.05-Basic-components-of-a-Wiki#9063create-a-sidebar-or-footer-locally)<br>
+</details>
+
+<details open>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a></summary>
+
+&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;The default arrangement](91-imposing-a-folder-structure-on-a-wiki#911the-default-arrangement)<br>
+&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;A practical Wiki folder structure](91-imposing-a-folder-structure-on-a-wiki#912a-practical-wiki-folder-structure)<br>
+&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Page Numbering in the Wiki structure](91-imposing-a-folder-structure-on-a-wiki#9121page-numbering-in-the-wiki-structure)<br>
+&emsp;&emsp;&thinsp;[91.2.2 &ensp;&thinsp;Rules for page numbering](91-imposing-a-folder-structure-on-a-wiki#9122rules-for-page-numbering)<br>
+&emsp;&emsp;&thinsp;[91.2.2 &ensp;&thinsp;Subfolder names for Wiki pages](91-imposing-a-folder-structure-on-a-wiki#9123subfolder-names-for-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[91.2.3 &ensp;&thinsp;Page names for Wiki pages](91-imposing-a-folder-structure-on-a-wiki#9124page-names-for-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[91.2.4 &ensp;&thinsp;Storing images and other data](91-imposing-a-folder-structure-on-a-wiki#9125storing-images-and-other-data)<br>
 </details>
 
 <details>

@@ -2,7 +2,7 @@
 
 <!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9200--diy-blue.svg"></p>
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9100--diy-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
 # 91.&emsp;&emsp;&nbsp;&thinsp;&hairsp;<!--H1-->Imposing a folder structure on a Wiki
@@ -86,7 +86,7 @@ The PAL Software Wiki only has the Home page, a common logo image and the home p
 
 * ```_Footer.md```
 
-All the other pages (including this one) are in their own subfolder. This page (```92 Imposing a folder structure on a Wiki.md```), for example, is in the folder ```91-0000 ```, it can be seen here in VS Code:
+All the other pages (including this one) are in their own subfolder. This page (```91 Imposing a folder structure on a Wiki.md```), for example, is in the folder ```91-0000 ```, it can be seen here in VS Code:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
@@ -172,7 +172,7 @@ If a page were to start at a Division, say Chapter 11, Section 12, Division 15; 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 90.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!--H3-->Page names for Wiki pages
+### 91.2.4&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!--H3-->Page names for Wiki pages
 
 There are two things of importance when naming pages, the first is that GitHub always displays the page filename name at the top of the Wiki page:
 
@@ -271,14 +271,14 @@ Again the page files are shown in orange, the individual subfolders in white and
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 92.2.5&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!--H3-->Storing images and other data
+### 91.2.5&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!--H3-->Storing images and other data
 
 Images and data for a particular page are stored in two separate folders within the subfolder for a particular page, this can be seen here:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-09.png?bxno=1513" alt="PAL Software Wiki folder structure"></td></tr>
-<tr><td><p align="center"><em>Figure 91.9 &mdash; PAL Software Wiki folder structure</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-10.png?bxno=1513" alt="Storing images and data"></td></tr>
+<tr><td><p align="center"><em>Figure 91.10 &mdash; Storing images and data</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -296,3 +296,27 @@ It can be seen in Figure 90.22 that there are three ```.png``` images stored for
 The ```04-data``` folder is to store any other type of file that may be linked to a particular page *(say a pdf file that is not stored anywhere else)*.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br><!-- No blank line below -->                               <!-- LINK TO TOP END -->
+## 91.3.&emsp;&emsp;&ensp;&ensp;&puncsp;<!--H2-->Different sidebars and footers for Wiki pages
+
+It was mentioned earlier (section 91.2) that the PS Wiki pages require the ability for each Wiki page to have its own sidebar and footer (rather than using the default sidebar and footer created using GitHub). It turns out that it is remarkably easy, the only problem being that it has to be done on a local machine and then pushed to GitHub. It can’t be done via the GitHub directly.
+
+To make a sidebar and footer unique to a page, or to a group of pages, simply put the page in a subfolder and then create the files ```_Sidebar.md``` and ```_Footer.md``` within that same subfolder and the these will be used in place of the default sidebar and footer files in the root directory.
+
+It can be seen here:
+
+<br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
+<table align="center">
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-11.png?bxno=1513" alt="Individual sidebars and footers for different pages"></td></tr>
+<tr><td><p align="center"><em>Figure 91.11 &mdash; Individual sidebars and footers for different pages</em></p></td></tr>
+</table>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
+
+GitHub Wikis always use the ```_Sidebar.md``` and ```_Footer.md``` files in the current directory as the page being displayed in preference to those in the root folder. 
+
+In the image above, both the ```CaseNotes md``` and ```Licence.md``` pages have the same sidebar and footer, this is because they are both in the same subfolder ```00-0000```.
+
+It really is that simple.
+
+> [!NOTE]  
+> If there is no ```_Sidebar.md``` or ```_Footer.md``` files in the current subdirectory, GitHub will use the default ```_Sidebar.md``` or ```_Footer.md``` file in the root directory (containing the ```Home.md file```) instead.<br>
