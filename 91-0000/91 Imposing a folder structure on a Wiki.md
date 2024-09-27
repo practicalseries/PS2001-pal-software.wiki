@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9200--diy-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# 92.&emsp;&emsp;&puncsp;&thinsp;Imposing a folder structure on a Wiki
+# 91.&emsp;&emsp;&nbsp;&thinsp;&hairsp;<!--H1-->Imposing a folder structure on a Wiki
 
 It is perfectly possible to impose a folder structure on a GitHub Wiki, but it is not possible to do so within GitHub itself. It must be done in a local repository (I use VS Code as my editor) and the folders then pushed back to GitHub.
 
@@ -15,7 +15,7 @@ The big advantage to using a folder structure is that it allows different sideba
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br><!-- No blank line below -->                               <!-- LINK TO TOP END -->
-## 92.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;The default arrangement
+## 91.1.&emsp;&emsp;&ensp;&ensp;&puncsp;<!--H2-->The default arrangement
 
 By default, any page created by GitHub in a Wiki will be in the repository folder:
 
@@ -29,8 +29,8 @@ Entering the above link in a web browser will take you to the Home page of the P
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1513" alt="The PAL Software Wiki home page"></td></tr>
-<tr><td><p align="center"><em>Figure 92.1 &mdash; The PAL Software Wiki home page</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-01.png?bxno=1513" alt="The PAL Software Wiki home page"></td></tr>
+<tr><td><p align="center"><em>Figure 91.1 &mdash; The PAL Software Wiki home page</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -55,8 +55,8 @@ If all the Wiki pages were built using GitHub and if that Wiki repository were c
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 92.2 &mdash; The default GitHub arrangement for a Wiki</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
+<tr><td><p align="center"><em>Figure 91.2 &mdash; The default GitHub arrangement for a Wiki</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -64,7 +64,7 @@ Managing the repository locally gives much more flexibility to the structure of 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br><!-- No blank line below -->                               <!-- LINK TO TOP END -->
-## 92.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;<!--H2-->A practical Wiki folder structure
+## 91.2.&emsp;&emsp;&ensp;&ensp;&puncsp;<!--H2-->A practical Wiki folder structure
 
 The default arrangement may be enough for small Wikis, but it is not sufficient for more complex Wikis like the PracticalSeries (PS) Wiki repositories, these contain quite comprehensive sets of documentation and need a little more sophistication. This sophistication is achieved by storing each Wiki page in its own subfolder.
 
@@ -86,25 +86,25 @@ The PAL Software Wiki only has the Home page, a common logo image and the home p
 
 * ```_Footer.md```
 
-All the other pages (including this one) are in their own subfolder. This page (```92 Imposing a folder structure on a Wiki.md```), for example, is in the folder ```92-0000 ```, it can be seen here in VS Code:
+All the other pages (including this one) are in their own subfolder. This page (```92 Imposing a folder structure on a Wiki.md```), for example, is in the folder ```91-0000 ```, it can be seen here in VS Code:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-03.png?bxno=1513" alt="Wiki page subdirectory"></td></tr>
-<tr><td><p align="center"><em>Figure 92.3 &mdash; Wiki page subdirectory</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Wiki page subdirectory"></td></tr>
+<tr><td><p align="center"><em>Figure 91.3 &mdash; Wiki page subdirectory</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!--H3-->Page Numbering in the Wiki structure
+### 91.2.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!--H3-->Page Numbering in the Wiki structure
 
 All pages within the PAL Software Wiki are given chapter, section and division numbers (with the exception of the Home page, the CaseNotes page and the Licence page — all of which are covered in section xxx), the following diagram shows the folder and file structure for the first two chapters of the PAL Software Wiki:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-04.png?bxno=1513" alt="Chapter, section and division numbering"></td></tr>
-<tr><td><p align="center"><em>Figure 92.4 &mdash; Chapter, section and division numbering</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-04.png?bxno=1513" alt="Chapter, section and division numbering"></td></tr>
+<tr><td><p align="center"><em>Figure 91.4 &mdash; Chapter, section and division numbering</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -116,7 +116,7 @@ Thus, ```2.1.3  Built-in system blocks``` is **Division 3**, of **Section 1** in
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 92.2.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!--H3-->Rules for page numbering
+### 91.2.2&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!--H3-->Rules for page numbering
 
 The rules for how Chapters, Sections and Divisions are split into Wiki pages is fairly arbitrary and generally depends on the resultant length of the Wiki page.
 
@@ -147,7 +147,7 @@ The third page starts at Section 2.2 (Execution of Controller software) and cont
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 92.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!--H3-->Subfolder names for Wiki pages
+### 91.2.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!--H3-->Subfolder names for Wiki pages
 
 Each PS Wiki page is stored in its own subfolder. The subfolder is simply a number in the format:
 	```Cc-SsDd```
@@ -178,8 +178,8 @@ There are two things of importance when naming pages, the first is that GitHub a
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-05.png?bxno=1513" alt="Page name displayed at top of a Wiki page"></td></tr>
-<tr><td><p align="center"><em>Figure 92.5 &mdash; Page name displayed at top of a Wiki page</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-05.png?bxno=1513" alt="Page name displayed at top of a Wiki page"></td></tr>
+<tr><td><p align="center"><em>Figure 91.5 &mdash; Page name displayed at top of a Wiki page</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -246,13 +246,13 @@ The rules are thus:
 
 4. The title text (the ```.md``` filename) must be correctly capitalised (this is how GitHub will generate the title).
 
-For the example shown in Figure 92.7, the repository would have the following files:
+For the example shown in Figure 91.7, the repository would have the following files:
 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-08.png?bxno=1513" alt="Page naming conventions in a folder structure"></td></tr>
-<tr><td><p align="center"><em>Figure 92.8 &mdash; Page naming conventions in a folder structure</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-08.png?bxno=1513" alt="Page naming conventions in a folder structure"></td></tr>
+<tr><td><p align="center"><em>Figure 91.8 &mdash; Page naming conventions in a folder structure</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -262,8 +262,8 @@ The folder structures and files for the PAL Software Wiki are shown below (as of
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-09.png?bxno=1513" alt="PAL Software Wiki folder structure"></td></tr>
-<tr><td><p align="center"><em>Figure 92.9 &mdash; PAL Software Wiki folder structure</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-09.png?bxno=1513" alt="PAL Software Wiki folder structure"></td></tr>
+<tr><td><p align="center"><em>Figure 91.9 &mdash; PAL Software Wiki folder structure</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -277,8 +277,8 @@ Images and data for a particular page are stored in two separate folders within 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-09.png?bxno=1513" alt="PAL Software Wiki folder structure"></td></tr>
-<tr><td><p align="center"><em>Figure 92.9 &mdash; PAL Software Wiki folder structure</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-09.png?bxno=1513" alt="PAL Software Wiki folder structure"></td></tr>
+<tr><td><p align="center"><em>Figure 91.9 &mdash; PAL Software Wiki folder structure</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
