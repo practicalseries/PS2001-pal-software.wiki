@@ -9,10 +9,10 @@
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Imposing-a-folder-structure-on-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90.05-Basic-components-of-a-Wik">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table>
 

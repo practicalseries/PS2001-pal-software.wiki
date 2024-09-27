@@ -77,18 +77,16 @@
 &emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](90-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
 &emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
 &emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
+&emsp;&emsp;&thinsp;[90.5. &emsp;&hairsp;&hairsp;Basic components of a Wiki page](90.05-Basic-components-of-a-Wiki#905basic-components-of-a-wiki-page)<br>
+&emsp;&emsp;&thinsp;[90.5.1 &ensp;&thinsp;Title bar and revision](90.05-Basic-components-of-a-Wiki#9051title-bar-and-revision)<br>
+&emsp;&emsp;&thinsp;[90.5.2 &ensp;&thinsp;Contents area](90.05-Basic-components-of-a-Wiki#9052contents-area)<br>
+&emsp;&emsp;&thinsp;[90.5.3 &ensp;&thinsp;Listing pages in the order you want](90.05-Basic-components-of-a-Wiki#9053listing-pages-in-the-order-you-want)<br>
+&emsp;&emsp;&thinsp;[90.6. &emsp;&hairsp;&hairsp;Sidebars and footers](90.05-Basic-components-of-a-Wiki#906sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[90.6.1 &ensp;&thinsp;What are sidebars and footers?](90.05-Basic-components-of-a-Wiki#9061what-are-sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[90.6.2 &ensp;&thinsp;Create a sidebar or footer in GitHub](90.05-Basic-components-of-a-Wiki#9062create-a-sidebar-or-footer-in-github)<br>
+&emsp;&emsp;&thinsp;[90.6.3 &ensp;&thinsp;Create a sidebar or footer locally](90.05-Basic-components-of-a-Wiki#9063create-a-sidebar-or-footer-locally)<br>
 </details>
 
-<details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki-page">91.&nbsp;&thinsp;Basic components of a Wiki page</a></summary>
-
-&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;Title bar and revision](91-Basic-components-of-a-Wiki#911title-bar-and-revision)<br>
-&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;Contents area](91-Basic-components-of-a-Wiki#912contents-area)<br>
-&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Listing pages in the order you want](91-Basic-components-of-a-Wiki#9121listing-pages-in-the-order-you-want)<br>
-&emsp;&emsp;&thinsp;[91.3. &emsp;&hairsp;&hairsp;Sidebars and footers](91-Basic-components-of-a-Wiki#913sidebars-and-footers)<br>
-&emsp;&emsp;&thinsp;[91.3.1 &ensp;&thinsp;What are sidebars and footers?](91-Basic-components-of-a-Wiki#9131what-are-sidebars-and-footers)<br>
-&emsp;&emsp;&thinsp;[91.3.2 &ensp;&thinsp;Create a sidebar or footer in GitHub](91-Basic-components-of-a-Wiki#9132create-a-sidebar-or-footer-in-github)<br>
-&emsp;&emsp;&thinsp;[91.3.3 &ensp;&thinsp;Create a sidebar or footer locally](91-Basic-components-of-a-Wiki##9133create-a-sidebar-or-footer-locally)<br>
 </details>
 
 <details open>
