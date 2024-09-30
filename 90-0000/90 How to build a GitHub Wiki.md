@@ -15,6 +15,12 @@ The GitHub documentation
 
 Select **Get started** and then **Writing on GitHub**.
 
+
+There is also a style guide for GitHub documents (this is GitHub’s own style guide for its own documentation), and it has some useful tips and conventions:
+
+&emsp;&emsp;&emsp;https://docs.github.com/en/contributing
+
+
 The explanations don’t always cover everything (or at least the explanations can be hard to find).
 
 The upshot of all this is that what started as a simple template page has become a bit of a tutorial for producing GitHub Wiki files. I hope you find it useful.
