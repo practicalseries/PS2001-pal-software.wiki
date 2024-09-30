@@ -5,10 +5,6 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9100--diy-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# 90.&emsp;&emsp;&puncsp;&thinsp;<!--H1-->Markdown, HTML and text formatting
-
-
-
 
 ### 92.1.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!--H3-->How Markdown works
 
@@ -16,7 +12,7 @@ Markdown is written in plain text file with the extension ```.md```. Markdown fi
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-91-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1514" alt="The default GitHub arrangement for a Wiki"></td></tr>
 <tr><td><p align="center"><em>Figure 91.2 &mdash; The default GitHub arrangement for a Wiki</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -25,13 +21,13 @@ Markdown files are not *“what you see is what you get” (WYSIWIG)* files like
 
 So what happens once you have written a Markdown file; well, in the case of GitHub Wikis, GitHub uses a Markdown process or (sometimes called a parser) which converts the plain text in the ```.md``` into HTML. This HTML is then made available via the GitHub website to any web browser, as shown:
 
-
 ```mermaid
 flowchart LR
 A(<br>Markdown text<br>in a **.md** file<br><br>) --> B((Markdown processor))
 B --> C{<br>HTML<br><br>}
 C --> D[<br>Rendered output<br>in a browser<br><br>]
 ```
+
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
