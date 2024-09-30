@@ -3,7 +3,8 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dij-blue.svg"></p>
 
 
-Example text <img src="https://github.com/practicalseries/PS2001-pal-software/wiki/99-0000/02-images/test02.svg?bxno=1007
+Example text <img src="https://github.com/practicalseries/PS2001-pal-software/wiki/99-0000/02-images/test01
+.svg?bxno=1007
 " alt="Click to see the source">
 
 
