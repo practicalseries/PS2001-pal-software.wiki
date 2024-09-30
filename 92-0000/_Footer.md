@@ -1,0 +1,22 @@
+01-Page-01 folder footer
+<table><tr>
+        <td align="center">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <img height="30px" src="https://psop.uk/wi-l"><br>Prev Sec</a></td>
+        <td align="center">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <img height="30px" src="https://psop.uk/wi-u"><br>Prev Chap</a></td>
+        <td align="center">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <img height="30px" src="https://psop.uk/wi-h"><br>Home</a></td>
+        <td align="center">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <img height="30px" src="https://psop.uk/wi-d"><br>Next Chap</a></td>
+        <td align="center">
+                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <img height="30px" src="https://psop.uk/wi-r"><br>Next Sec</a></td>
+</tr></table>
+
+
+**The PracticalSeries of Publications** (Published in the United Kingdom)  
+Copyright &copy; 2021 Michael Gledhill &emsp;<a href="mailto:mg@practicalseries.com">mg@practicalseries.com</a> &emsp; |  &emsp;[PracticalSeries of Publications](https://practicalseries.com) &emsp;  |  &emsp;[PAL website](https://practicalseries.com/2001-pal/) 

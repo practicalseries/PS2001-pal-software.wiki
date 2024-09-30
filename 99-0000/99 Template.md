@@ -387,6 +387,15 @@ You can add an image or a code block, too.
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
+
+```mermaid
+flowchart LR
+A(<br>Markdown text<br>in a **.md** file<br><br>) --> B((Markdown processor))
+B --> C{<br>HTML<br><br>}
+C --> D[<br>Rendered output<br>in a browser<br><br>]
+```
+
+
 # A complicated Mermaid diagram
 
 ```mermaid
