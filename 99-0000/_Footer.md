@@ -14,6 +14,14 @@
                 <img height="30px" src="https://psop.uk/wi-b"></td>
 </tr></table>
 
+Sidebar body text
+
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+###### Heading 6
 
 **The PracticalSeries of Publications** (Published in the United Kingdom)  
 Copyright &copy; 2021 Michael Gledhill &emsp;<a href="mailto:mg@practicalseries.com">mg@practicalseries.com</a> &emsp; |  &emsp;[PracticalSeries of Publications](https://practicalseries.com) &emsp;  |  &emsp;[PAL website](https://practicalseries.com/2001-pal/)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;<img height="15px" src="https://img.shields.io/badge/loc-9900-808080.svg"> 

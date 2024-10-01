@@ -23,6 +23,16 @@
                 <img height="30px" src="https://psop.uk/wi-b"></td>
 </tr></table>
 
+
+Sidebar body text
+
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+###### Heading 6
+
 &emsp;&emsp;&ensp;&thinsp;&hairsp;[Casenotes](CaseNotes)<br>
 
 <details>
