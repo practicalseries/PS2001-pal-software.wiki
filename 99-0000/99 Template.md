@@ -363,6 +363,14 @@ You can add an image or a code block, too.
 
 </details>
 
+#Button links
+
+Link to Practical Series <a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home"><img height="50%" src="https://img.shields.io/badge/just%20the%20message-8A2BE2"></a>
+
+
+
+
+
 
 
 
