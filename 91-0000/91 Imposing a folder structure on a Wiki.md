@@ -23,7 +23,7 @@ By default, any page created by GitHub in a Wiki will be in the repository folde
 
 In the case of the PAL Software Wiki, it is in:
 
-&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki
+&emsp;&emsp;&emsp;<!--- Enter URL-->https://github.com/practicalseries/PS2001-pal-software/wiki
 
 Entering the above link in a web browser will take you to the Home page of the PAL Software Wiki:
 

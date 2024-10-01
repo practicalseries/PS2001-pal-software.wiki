@@ -13,6 +13,8 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz
 
 
+<p align="right">Align text to the right</p>
+
 
 # Page contents (99-Template)
 <table>
@@ -193,14 +195,14 @@ These are the actual headings with the correct formatting (note the use of emoji
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-# 0.&emsp;&emsp;&emsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█ and 2,3,5,6,8,9
-# 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 4.&emsp;&emsp;&ensp;&nbsp;&thinsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 7.&emsp;&emsp;&ensp;&nbsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 90.&emsp;&emsp;&puncsp;&thinsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 91.&emsp;&emsp;&nbsp;&thinsp;&hairsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 94.&emsp;&ensp;&nbsp;&thinsp;&thinsp;&puncsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 97.&emsp;&ensp;&nbsp;&puncsp;&puncsp;&thinsp;Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+# 0.&emsp;&emsp;&emsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█ and 2,3,5,6,8,9
+# 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+# 4.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+# 7.&emsp;&emsp;&ensp;&nbsp;&puncsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+# 90.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+# 91.&emsp;&emsp;&nbsp;&thinsp;&hairsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+# 94.&emsp;&ensp;&nbsp;&thinsp;&thinsp;&puncsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+# 97.&emsp;&ensp;&nbsp;&puncsp;&puncsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
 
 
 
@@ -211,61 +213,61 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus l
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-## 0.0.&ensp;&emsp;&emsp;&emsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 0.1.&ensp;&emsp;&emsp;&ensp;&ensp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 0.4.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 0.7.&ensp;&emsp;&emsp;&ensp;&nbsp;&puncsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 1.1.&ensp;&emsp;&emsp;&emsp;&thinsp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 1.4.&ensp;&emsp;&emsp;&emsp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 1.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&puncsp;&thinsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 4.4.&ensp;&emsp;&ensp;&nbsp;&thinsp;&ensp;&nbsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 4.7.&ensp;&emsp;&emsp;&emsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 7.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&nbsp;&puncsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 10.1.&emsp;&emsp;&ensp;&ensp;&puncsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 10.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 10.4.&emsp;&emsp;&nbsp;&thinsp;&thinsp;&nbsp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 10.7.&emsp;&emsp;&nbsp;&ensp;&thinsp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 11.1.&emsp;&emsp;&nbsp;&ensp;&ensp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 11.4.&emsp;&emsp;&ensp;&puncsp;&nbsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 11.7.&emsp;&emsp;&ensp;&ensp;&nbsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 14.4.&emsp;&emsp;&ensp;&nbsp;&nbsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 14.7.&emsp;&emsp;&ensp;&nbsp;&thinsp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 17.7.&emsp;&emsp;&ensp;&ensp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 20.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 20.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 20.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 20.7.&emsp;&emsp;&puncsp;&ensp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 21.1.&emsp;&emsp;&ensp;&ensp;&puncsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 21.4.&emsp;&emsp;&nbsp;&nbsp;&hairsp;&thinsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 21.7.&emsp;&emsp;&nbsp;&ensp;&thinsp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 24.4.&emsp;&emsp;&ensp;&nbsp;&hairsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 24.7.&emsp;&emsp;&nbsp;&nbsp;&thinsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 27.7.&emsp;&emsp;&ensp;&nbsp;&thinsp;Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 0.0.&ensp;&emsp;&emsp;&emsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 0.1.&ensp;&emsp;&emsp;&ensp;&ensp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 0.4.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 0.7.&ensp;&emsp;&emsp;&ensp;&nbsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 1.1.&ensp;&emsp;&emsp;&emsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 1.4.&ensp;&emsp;&emsp;&emsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 1.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 4.4.&ensp;&emsp;&ensp;&nbsp;&thinsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 4.7.&ensp;&emsp;&emsp;&emsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 7.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&nbsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 10.1.&emsp;&emsp;&ensp;&ensp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 10.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 10.4.&emsp;&emsp;&nbsp;&thinsp;&thinsp;&nbsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 10.7.&emsp;&emsp;&nbsp;&ensp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 11.1.&emsp;&emsp;&nbsp;&ensp;&ensp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 11.4.&emsp;&emsp;&ensp;&puncsp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 11.7.&emsp;&emsp;&ensp;&ensp;&nbsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 14.4.&emsp;&emsp;&ensp;&nbsp;&nbsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 14.7.&emsp;&emsp;&ensp;&nbsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 17.7.&emsp;&emsp;&ensp;&ensp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 20.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 20.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 20.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 20.7.&emsp;&emsp;&puncsp;&ensp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 21.1.&emsp;&emsp;&ensp;&ensp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 21.4.&emsp;&emsp;&nbsp;&nbsp;&hairsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 21.7.&emsp;&emsp;&nbsp;&ensp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 24.4.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 24.7.&emsp;&emsp;&nbsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 27.7.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 90.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 90.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 91.2.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 91.2.4&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
+### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
+### 90.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
+### 90.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
+### 91.2.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
+### 91.2.4&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-#### Heading 4 (Inline normal)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+#### <!-- H4 -->Heading 4 (Inline normal)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-#### &emsp;&emsp;&emsp;&emsp;&emsp;Heading 4 (Inline indented)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+#### &emsp;&emsp;&emsp;&emsp;&emsp;<!-- H4 -->Heading 4 (Inline indented)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
