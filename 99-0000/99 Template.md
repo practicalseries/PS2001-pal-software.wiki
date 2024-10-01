@@ -368,7 +368,7 @@ You can add an image or a code block, too.
 Click the button below to download the PracticalSeries PAL Software library:
 
 
-<a href="https://www.practicalseries.com/1001-webdevelopment/11-resources/04-data/web-template.zip" download><img height="100%" src="https://img.shields.io/badge/Download_the_PAL_software-1F883D"></a>
+<a href="https://www.practicalseries.com/1001-webdevelopment/11-resources/04-data/web-template.zip" download><img height="30" src="https://img.shields.io/badge/Download_the_PAL_software-1F883D"></a>
 
 <a href="#" class="button icon search">Search</a>
 
