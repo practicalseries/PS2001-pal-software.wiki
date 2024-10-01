@@ -370,13 +370,17 @@ Click the button below to download the PracticalSeries PAL Software library:
 
 <p align="center"><a href="https://www.practicalseries.com/1001-webdevelopment/11-resources/04-data/web-template.zip" download><img height="30" src="https://img.shields.io/badge/Download_the_PAL_software-1F883D"></a></p>
 
-<a href="#" class="button icon search">Search</a>
-
-[![ Get it on SERVICE](https://gist.github.com/cxmeel/0dbc95191f239b631c3874f4ccf114e2/raw/SERVICE.svg)](https://example.com/...)
+<hr>
 
 
 
-<a href="#" class="button big">Create Project</a>
+
+
+
+
+
+
+
 
 &emsp;&emsp;&ensp;&thinsp;[Casenotes](https://github.com/practicalseries/PS2001-pal-software/wiki/CaseNotes)
 
