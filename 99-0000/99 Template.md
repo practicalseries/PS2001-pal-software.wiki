@@ -363,12 +363,12 @@ You can add an image or a code block, too.
 
 </details>
 
-#Button links
+# Button links
 
 Click the button below to download the PracticalSeries PAL Software library:
 
 
-<a href="https://www.practicalseries.com/1001-webdevelopment/11-resources/04-data/web-template.zip" download><img height="30" src="https://img.shields.io/badge/Download_the_PAL_software-1F883D"></a>
+<p align="center"><a href="https://www.practicalseries.com/1001-webdevelopment/11-resources/04-data/web-template.zip" download><img height="30" src="https://img.shields.io/badge/Download_the_PAL_software-1F883D"></a></p>
 
 <a href="#" class="button icon search">Search</a>
 
