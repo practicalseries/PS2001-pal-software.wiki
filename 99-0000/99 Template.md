@@ -364,6 +364,7 @@ You can add an image or a code block, too.
 </details>
 
 # Button links
+## Addtional buttons
 
 Click the button below to download the PracticalSeries PAL Software library:
 
@@ -373,7 +374,7 @@ Click the button below to download the PracticalSeries PAL Software library:
 <hr>
 
 
-
+<a href="https://www.practicalseries.com/1001-webdevelopment/11-resources/04-data/web-template.zip" download><img src="https://img.shields.io/github/created-at/practicalseries/PS2001-pal-software?logo=appveyor&label=PS2001-pal-software"></a>
 
 
 
