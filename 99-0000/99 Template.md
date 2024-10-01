@@ -365,11 +365,14 @@ You can add an image or a code block, too.
 
 #Button links
 
-Link to Practical Series <a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home"><img height="50%" src="https://img.shields.io/badge/just%20the%20message-8A2BE2"></a>
+Click the button below to download the PracticalSeries PAL Software library:
 
 
+<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home"><img height="50%" src="https://img.shields.io/badge/Download_the_PAL_software-1F883D"></a>
 
+<a href="#" class="button icon search">Search</a>
 
+[![ Get it on SERVICE](https://gist.github.com/cxmeel/0dbc95191f239b631c3874f4ccf114e2/raw/SERVICE.svg)](https://example.com/...)
 
 
 
