@@ -378,6 +378,47 @@ Click the button below to download the PracticalSeries PAL Software library:
 
 
 
+<table>
+  <thead>
+    <tr>
+      <th>Markdown</th>
+      <th>HTML</th>
+      <th>GitHub Output</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code># Heading level 1</code></td>
+      <td><code>&lt;h1&gt;Heading level 1&lt;/h1&gt;</code></td>
+      <td><h1>Heading level 1</h1></td>
+    </tr>
+    <tr>
+      <td><code>## Heading level 2</code></td>
+      <td><code>&lt;h2&gt;Heading level 2&lt;/h2&gt;</code></td>
+      <td><h2>Heading level 2</h2></td>
+    </tr>
+    <tr>
+      <td><code>### Heading level 3</code></td>
+      <td><code>&lt;h3&gt;Heading level 3&lt;/h3&gt;</code></td>
+      <td><h3>Heading level 3</h3></td>
+    </tr>
+    <tr>
+      <td><code>#### Heading level 4</code></td>
+      <td><code>&lt;h4&gt;Heading level  4&lt;/h4&gt;</code></td>
+      <td><h4 class="no-anchor">Heading level 4</h4></td>
+    </tr>
+    <tr>
+      <td><code>##### Heading level 5</code></td>
+      <td><code>&lt;h5&gt;Heading level 5&lt;/h5&gt;</code></td>
+      <td><h5 class="no-anchor">Heading level 5</h5></td>
+    </tr>
+    <tr>
+      <td><code>###### Heading level 6</code></td>
+      <td><code>&lt;h6&gt;Heading level 6&lt;/h6&gt;</code></td>
+      <td><h6 class="no-anchor">Heading level 6</h6></td>
+    </tr>
+  </tbody>
+</table>
 
 
 
