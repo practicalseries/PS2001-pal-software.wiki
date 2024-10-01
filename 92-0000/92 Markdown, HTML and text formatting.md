@@ -32,3 +32,24 @@ C --> D[<br>Rendered output<br>in a browser<br><br>]
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
 
+<table>
+2 <thead>
+3 <tr class="header">
+4 <th style="text-align: left;">Syntax</th>
+5 <th style="text-align: center;">Description</th>
+6 <th style="text-align: right;">Test Text</th>
+7 </tr>
+8 </thead>
+9 <tbody>
+10 <tr class="odd">
+11 <td style="text-align: left;">Header</td>
+12 <td style="text-align: center;">Title<br>line 2</td>
+13 <td style="vertical-align: bottom;">Here’s this</td>
+14 </tr>
+15 <tr class="even">
+16 <td style="text-align: left;">Paragraph</td>
+17 <td style="text-align: center;">Text</td>
+18 <td style="text-align: right;">And more</td>
+19 </tr>
+20 </tbody>
+21 </table>
