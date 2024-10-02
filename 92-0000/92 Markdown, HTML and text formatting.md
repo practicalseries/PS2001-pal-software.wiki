@@ -141,10 +141,8 @@ The following sections give an explanation of each.
 
 I haven’t invented my own Mardown *“flavour”*, but I have discovered various workarounds and techniques that give consistency and a visual style to the PracticalSeries Wiki pages, things like the link to the top of the page that appears at the end of each section:
 
-<center>
-
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-</center><br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
 It explains things like the collapsable content tables in the sidebar, badges and buttons, navigation bars a consistent approach to images, tables and captions &c.
 
