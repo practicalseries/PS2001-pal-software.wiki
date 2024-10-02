@@ -11,7 +11,7 @@ This section covers the standard markdown and GitHub Flavoured Markdown (GFM) fo
 
 HTML can be used within Wiki pages to a limited extent (GitHub restricts the range of HTML tags and commands that can be used on its pages), but even this restricted use of HTML within Wiki pages is very useful and generally leads to better formatting on a Wiki page.
 
-#### &emsp;&emsp;&emsp;&emsp;&emsp;<!-- H4 -->A note by the Author
+#### <!-- H4 -->A note by the Author
 
 I’ll say right from the start that I’m not the biggest fan of Markdown. I understand the idea, it’s designed to be an easy way to format of plain text and make it into a more readable document. It’s easier to understand than the HTML and CSS (cascading style sheets) used to create web pages, but has roughly the same purpose.
 
@@ -34,7 +34,7 @@ Michael Gledhill
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### &emsp;&emsp;&emsp;&emsp;&emsp;<!-- H4 -->Some useful Markdown sites
+#### <!-- H4 -->Some useful Markdown sites
 
 The following are some useful sites that cover both the basics and the more esoteric aspects of Markdown.
 
@@ -67,7 +67,33 @@ I haven’t used this yet, I don’t know enough about the SVG content language,
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
+## 20.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->An overview of Markdown
 
+Markdown is a lightweight Markup language<sup>2</sup> (It’s a bit stupid I know, Markdown, Markup… I blame the Linux people.).
+
+Markup languages are things like HTML, they use a lot of tags and a complex arrangement of styles and elements to provide a very flexible arrangement for formatting text on web pages.
+
+Markdown is a simpler version of Markup, it uses plain text with certain specific characters that in some way format the text (i.e. make headings, tables, bold, italic &c.). Markdown is not as flexible as markup; comparing it with HTML, it does not provide the intricate styling available to HTML, but it is much easier to read, understand and use.
+
+Markdown is not a programming language (in the sense that HTML is) and it does not require the same level of understanding (Markup languages like HTML, due to their complex syntax and tags, require more time and effort to understand and to write and modify the content of a page or document).
+
+Markdown is designed to be easy to learn and accessible for beginners, but is also limited in what can be achieved. It is not a replacement for Word processors or HTML.
+
+Markdown was created by [John Gruber](https://en.wikipedia.org/wiki/John_Gruber) in 2004 and is the default mechanism for documenting repositories in GitHub (any file on GitHub that ends with the ```.md``` extension is a Markdown file). The following sections explain in some detail how Markdown and the GitHub version of Markdown (GitHub Flavoured Markdown, GFM) work.
+
+Markdown is not generally application specific; it is designed to be platform independent. In our case though, we are using Markdown because that is what GitHub requires us to do for its Wiki pages (yes, there are other languages: AcsiiDoc, Creole, MediaWiki &c. but they are not widely used. Everybody uses Markdown).
+
+> [!NOTE]  
+> <sup>2</sup>&emsp;This is my best understanding:
+> 
+> Markdown is a simpler version of Markup, it uses plain text with certain specific characters that in someway format the text (i.e. make headings, tables, bold, italic &c.). Markdown is not as flexible as markup, but is much easier to read (comparing it with HTML, it does not provide the intricate styling available to HTML, but it is much easier to read, understand and use.
+> 
+> Markdown is not a programming language (in the sense that HTML is) and it does not require the same level of understanding (Markup languages like HTML, due to their complex syntax and tags, require more time and effort to write and modify the content of a page or document).
+> 
+> Markdown is designed to be easy to learn and accessible for beginners, but is also limited in what can be achieved with it. It is not a replacement for Word processors or HTML.
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
 ### 92.1.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!--H3-->How Markdown works
 
@@ -75,8 +101,8 @@ Markdown is written in plain text file with the extension ```.md```. Markdown fi
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1514" alt="The default GitHub arrangement for a Wiki"></td></tr>
-<tr><td><p align="center"><em>Figure 91.2 &mdash; The default GitHub arrangement for a Wiki</em></p></td></tr>
+<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1514" alt="A Markdown file"></td></tr>
+<tr><td><p align="center"><em>Figure 92.1 &mdash; A Markdown file</em></p></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -90,7 +116,43 @@ A(<br>Markdown text<br>in a **.md** file<br><br>) --> B((Markdown processor))
 B --> C{<br>HTML<br><br>}
 C --> D[<br>Rendered output<br>in a browser<br><br>]
 ```
+<table align="center">
+<tr><td><p align="center"><em>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Figure 92.2 &mdash; A A visual representation of the Markdown process&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</em></p></td></tr>
+</table>
+<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
+
+For the purposes of producing a GitHub Wiki, all that is needed is the first part — it is necessary to write the Wiki content. GitHub does the rest.
+
+GitHub helps the writing process (on its website), by allowing the written ```.md``` file to be previewed, within VS Code, the extension: Markdown Preview Enhanced does the same thing.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
+### 92.1.2&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown flavours
+
+Virtually every implementation of Markdown uses a slightly different version, each with its own features and variations. These are referred to as *“flavours”* of Markdown *(I know, the terminology is awful)*.
+
+In the case of GitHub, the only thing we need to know about is GitHub Flavoured Markdown.
+
+#### <!-- H4 -->GitHub Flavoured Markdown (GFM)
+
+There is a common set of rules for basic Markdown, these include adding headings, images, links, emphasis &c. These are called the **basic Markdown syntax**.
+
+GitHub needed a bit more than this, they want to include tables, code fragments, flow charts, task lists and links to GitHub elements. These additions are referred to as **GitHub Flavoured Markdown**. 
+
+Finally, there is the **extended Markdown syntax**, this allows the use of certain HTML tags directly within the Markdown file.
+
+The following sections give an explanation of each.
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 92.1.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->PracticalSeries Markdown
+
+I haven’t invented my own Mardown *“flavour”*, but I have discovered various workarounds and techniques that give consistency and a visual style to the PracticalSeries Wiki pages, things like the link to the top of the page that appears at the end of each section:
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+
+It explains things like the collapsable content tables in the sidebar, badges and buttons, navigation bars a consistent approach to images, tables and captions &c.
+
+I cover all of these *“conventions”* in section xxx.
