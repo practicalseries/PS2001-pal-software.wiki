@@ -103,7 +103,7 @@ So what happens once you have written a Markdown file; well, in the case of GitH
 
 ```mermaid
 flowchart LR
-A(<br>Markdown text<br>in a **.md** file<br><br>) --> B((Markdown<br>processor))
+A(<br>Markdown text<br>in a **.md** file<br><br>) --> B((<br>Markdown<br>processor<br>))
 B --> C{<br>HTML<br><br>}
 C --> D[<br>Rendered output<br>in a browser<br><br>]
 ```
