@@ -98,7 +98,6 @@
 
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-HTML-and-text-formatting#a-note-by-the-author)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Some useful Markdown sites](92-Markdown,-HTML-and-text-formatting#some-useful-markdown-sites)<br>
-
 &emsp;&emsp;&thinsp;[92.1. &emsp;&hairsp;&hairsp;An overview of Markdown](92-Markdown,-HTML-and-text-formatting#921an-overview-of-markdown)<br>
 &emsp;&emsp;&thinsp;[92.1.1 &ensp;&thinsp;How Markdown works](92-Markdown,-HTML-and-text-formatting#9211how-markdown-works)<br>
 &emsp;&emsp;&thinsp;[92.1.2 &ensp;&thinsp;Markdown flavours](92-Markdown,-HTML-and-text-formatting#9212markdown-flavours)<br>
