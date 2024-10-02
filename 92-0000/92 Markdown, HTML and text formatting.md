@@ -147,6 +147,3 @@ I haven’t invented my own Mardown *“flavour”*, but I have discovered vario
 It explains things like the collapsable content tables in the sidebar, badges and buttons, navigation bars a consistent approach to images, tables and captions &c.
 
 I cover all of these *“conventions”* in section xxx.
-
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
