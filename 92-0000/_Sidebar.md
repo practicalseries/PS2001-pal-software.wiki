@@ -96,9 +96,7 @@
 <details open>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-HTML-and-text-formatting">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a></summary>
 
-&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;The default arrangement](92-Markdown,-HTML-and-text-formatting#a-note-by-the-author)<br>
-
-
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-HTML-and-text-formatting#a-note-by-the-author)<br>
 
 
 &emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;A practical Wiki folder structure](91-imposing-a-folder-structure-on-a-wiki#912a-practical-wiki-folder-structure)<br>
