@@ -150,4 +150,3 @@ I cover all of these *“conventions”* in section xxx.
 
 <br>
 <hr>
-<br>
