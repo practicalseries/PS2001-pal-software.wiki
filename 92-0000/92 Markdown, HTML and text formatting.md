@@ -5,9 +5,9 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9200--diy-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# 90.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Markdown, HTML and text formatting
+# 92.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Markdown, HTML and text formatting
 
-This section covers the standard markdown and GitHub Flavoured Markdown (GFM) formatting techniques available within Wiki pages. It also covers the use of Hypertext Markup Language (HTML) within Wiki pages. 
+This section and those following cover the standard markdown and GitHub Flavoured Markdown (GFM) formatting techniques available within Wiki pages. It also covers the use of Hypertext Markup Language (HTML) within Wiki pages. 
 
 HTML can be used within Wiki pages to a limited extent (GitHub restricts the range of HTML tags and commands that can be used on its pages), but even this restricted use of HTML within Wiki pages is very useful and generally leads to better formatting on a Wiki page.
 
