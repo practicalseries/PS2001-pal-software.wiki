@@ -14,7 +14,7 @@
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
-</tr></table><img height="15px" src="https://img.shields.io/badge/loc-9200-808080.svg">
+</tr></table>
 
 
 <p align="center"><strong>The PracticalSeries of Publications</strong> (Published in the United Kingdom)&nbsp;&mdash;&nbsp;<strong>Copyright &copy; 2021 Michael Gledhill&emsp;&ensp;</strong></p>
