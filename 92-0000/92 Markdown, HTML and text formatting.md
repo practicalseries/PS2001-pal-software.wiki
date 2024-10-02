@@ -142,6 +142,7 @@ The following sections give an explanation of each.
 I haven’t invented my own Mardown *“flavour”*, but I have discovered various workarounds and techniques that give consistency and a visual style to the PracticalSeries Wiki pages, things like the link to the top of the page that appears at the end of each section:
 
 <center>
+
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 </center><br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
