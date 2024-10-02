@@ -88,7 +88,7 @@ Markdown is not generally application specific; it is designed to be platform in
 
 ### 92.1.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!--H3-->How Markdown works
 
-Markdown is written in plain text file with the extension ```.md```. Markdown files are normally created in a text editor (in my case this is Microsoft’s Visual Studio Code or more commonly just VS Code). The following is an extract of the Markdown file for this page:
+Markdown is written in a plain text file with the extension ```.md```. Markdown files are normally created in a text editor (in my case this is Microsoft’s Visual Studio Code or more commonly just VS Code). The following is an extract of the Markdown file for this page:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
@@ -99,11 +99,11 @@ Markdown is written in plain text file with the extension ```.md```. Markdown fi
 
 Markdown files are not *“what you see is what you get” (WYSIWIG)* files like Word files, it is encoded plain text.
 
-So what happens once you have written a Markdown file; well, in the case of GitHub Wikis, GitHub uses a Markdown process or (sometimes called a parser) which converts the plain text in the ```.md``` into HTML. This HTML is then made available via the GitHub website to any web browser, as shown:
+So what happens once you have written a Markdown file; well, in the case of GitHub Wikis, GitHub uses a Markdown processor (sometimes called a parser) which converts the plain text in the ```.md``` into HTML. This HTML is then made available via the GitHub website to any web browser, as shown:
 
 ```mermaid
 flowchart LR
-A(<br>Markdown text<br>in a **.md** file<br><br>) --> B((Markdown processor))
+A(<br>Markdown text<br>in a **.md** file<br><br>) --> B((Markdown<br>processor))
 B --> C{<br>HTML<br><br>}
 C --> D[<br>Rendered output<br>in a browser<br><br>]
 ```
