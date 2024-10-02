@@ -147,3 +147,7 @@ I haven’t invented my own Mardown *“flavour”*, but I have discovered vario
 It explains things like the collapsable content tables in the sidebar, badges and buttons, navigation bars a consistent approach to images, tables and captions &c.
 
 I cover all of these *“conventions”* in section xxx.
+
+<br>
+<hr>
+<br>
