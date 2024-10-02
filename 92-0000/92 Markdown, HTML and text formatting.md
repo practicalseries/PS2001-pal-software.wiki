@@ -23,9 +23,9 @@ The problem is that Markdown (which ironically is a Mark-up language — *I’m 
 
 The whole thing is a bit of a mess and is actually quite badly documented. It’s pretty difficult to find out which HTML tags are allowed or not allowed by GitHub. You will spend a lot of time doing Google searches, looking around on the Stack Overflow https://stackoverflow.com/ website and coming across phrases like *“syntactic sugar”*<sup>1</sup>.
 
-To overcome some of these problems, I’ve put together descriptions of the things that I’ve found out and the various work arounds, I’ve also listed some of the more useful sites that I’ve found *(clearly, I’m not the only one who found the lack of documentation frustrating)*.
+To overcome some of these problems, I’ve put together descriptions of the things that I’ve discovered and the various work arounds, I’ve also listed some of the more useful sites that I’ve found *(clearly, I’m not the only one who found the lack of documentation frustrating)*.
 
-In later section I’ve put together a series of conventions that I use on the PracticalSeries Wikis that you may find useful.
+In a later section I’ve put together a series of conventions that I use on the PracticalSeries Wikis that you may find useful.
 
 Michael Gledhill
 
@@ -38,7 +38,7 @@ Michael Gledhill
 
 The following are some useful sites that cover both the basics and the more esoteric aspects of Markdown.
 
-Firstly (for what it is worth), the official GitHub specification for GitHub flavoured markdown:
+Firstly *(for what it is worth)*, the official GitHub specification for GitHub flavoured markdown:
 
 &emsp;&emsp;&emsp;<!--- Enter URL-->https://github.github.com/gfm/
 
