@@ -42,7 +42,7 @@ Firstly *(for what it is worth)*, the official GitHub specification for GitHub f
 
 &emsp;&emsp;&emsp;<!--- Enter URL-->https://github.github.com/gfm/
 
-This is the official specification for what is supported by GFM, it is to a large extent impenetrable and is difficult to understand. Section 4.6 for example, discusses the use of the HTML tag ```<style>``` tag (example 114) and seems to imply it is supported by GFM. Similarly the ```<script>``` is used in example 140; both however, are not supported by GFM. Again, the document is confusing &mdash' I may be missing something.
+This is the official specification for what is supported by GFM, it is to a large extent impenetrable and is difficult to understand. Section 4.6 for example, discusses the use of the HTML tag ```<style>``` tag (example 114) and seems to imply it is supported by GFM. Similarly the ```<script>``` is used in example 140; both however, are not supported by GFM. Again, the document is confusing &mdash; I may be missing something.
 
 Next is a much more useful site:
 
