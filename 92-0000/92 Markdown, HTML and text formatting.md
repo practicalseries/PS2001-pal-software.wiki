@@ -50,7 +50,7 @@ Next is a much more useful site:
 
 This site is developed by Matt Cone and is a comprehensive list of what Markdown can do. The only slight problem is that is covers various different types of Markdown alternatives (GitHub Flavoured Markdown is only one of many) and the different variations all support different levels of complexity and function, they are all effectively different version of Markdown.
 
-This site was my goto reference for Markdown and the use of HTML within GitHub flavoured markdown
+This site was my goto reference for Markdown and the use of HTML within GitHub flavoured markdown.
 
 The following covers the features of Markdown in a concise form, it was written by [John Gruber](https://en.wikipedia.org/wiki/John_Gruber) who, it so happens, invented Markdown:
 
@@ -60,7 +60,7 @@ There is one other site listed here that is a bit of an oddball, but I think it 
 
 &emsp;&emsp;&emsp;<!--- Enter URL-->https://pragmaticpineapple.com/adding-custom-html-and-css-to-github-readme/
 
-GitHub Flavoured Markdown supports the use of SVG images. Now it turns out that you can do quite a lot with the SVG format (SVG is really just a container for code that usually renders a graphical image in a vector format). SVG supports the use of a ```ForeignObject``` element and this element can contain HTML and also inline CSS, it is a way around the HTML restrictions imposed by GitHub (given their obsession with security, I’m surprised they allow it).
+GitHub Flavoured Markdown supports the use of SVG images. Now it turns out that you can do quite a lot with the SVG format (SVG is really just a container for code that usually renders a graphical image in a vector format). SVG supports the use of a ```ForeignObject``` element and this element can contain HTML and also inline CSS, it is a way around the HTML restrictions imposed by GitHub *(given their obsession with security, I’m surprised they allow it)*.
 
 I haven’t used this yet, I don’t know enough about the SVG content language, but it is intriguing.
 
@@ -69,7 +69,7 @@ I haven’t used this yet, I don’t know enough about the SVG content language,
 
 ## 20.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->An overview of Markdown
 
-Markdown is a lightweight Markup language<sup>2</sup> (It’s a bit stupid I know, Markdown, Markup… I blame the Linux people.).
+Markdown is a lightweight Markup language< *(It’s a bit stupid I know, Markdown, Markup… I blame the Linux people.)*.
 
 Markup languages are things like HTML, they use a lot of tags and a complex arrangement of styles and elements to provide a very flexible arrangement for formatting text on web pages.
 
@@ -82,15 +82,6 @@ Markdown is designed to be easy to learn and accessible for beginners, but is al
 Markdown was created by [John Gruber](https://en.wikipedia.org/wiki/John_Gruber) in 2004 and is the default mechanism for documenting repositories in GitHub (any file on GitHub that ends with the ```.md``` extension is a Markdown file). The following sections explain in some detail how Markdown and the GitHub version of Markdown (GitHub Flavoured Markdown, GFM) work.
 
 Markdown is not generally application specific; it is designed to be platform independent. In our case though, we are using Markdown because that is what GitHub requires us to do for its Wiki pages (yes, there are other languages: AcsiiDoc, Creole, MediaWiki &c. but they are not widely used. Everybody uses Markdown).
-
-> [!NOTE]  
-> <sup>2</sup>&emsp;This is my best understanding:
-> 
-> Markdown is a simpler version of Markup, it uses plain text with certain specific characters that in someway format the text (i.e. make headings, tables, bold, italic &c.). Markdown is not as flexible as markup, but is much easier to read (comparing it with HTML, it does not provide the intricate styling available to HTML, but it is much easier to read, understand and use.
-> 
-> Markdown is not a programming language (in the sense that HTML is) and it does not require the same level of understanding (Markup languages like HTML, due to their complex syntax and tags, require more time and effort to write and modify the content of a page or document).
-> 
-> Markdown is designed to be easy to learn and accessible for beginners, but is also limited in what can be achieved with it. It is not a replacement for Word processors or HTML.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
