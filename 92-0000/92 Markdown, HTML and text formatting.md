@@ -13,16 +13,16 @@ HTML can be used within Wiki pages to a limited extent (GitHub restricts the ran
 
 #### <!-- H4 -->A note by the Author
 
-I’ll say right from the start that I’m not the biggest fan of Markdown. I understand the idea, it’s designed to be an easy way to format of plain text and make it into a more readable document. It’s easier to understand than the HTML and CSS (cascading style sheets) used to create web pages, but has roughly the same purpose.
+I’ll say right from the start that I’m not the biggest fan of Markdown. I understand the idea, it’s designed to be an easy way to format plain text and make it into a more readable document. It’s easier to understand than the HTML and CSS (cascading style sheets) used to create web pages, but has roughly the same purpose.
 
 The reason I’m not the biggest fan is that Markdown itself isn’t good enough for today’s documentation requirements, we’re all used to responsive websites with distinct fonts and clever images and animations. Markdown feels a bit like turn of the century websites and is very restrictive in terms of what you can do.
 
 This may be done on purpose, GitHub in particular *(I think)* wants repository documentation to conform to certain styles and have a common appearance (and I have some sympathy for this approach, after all it’s their website and they can impose whatever restrictions they want).
 
-The problem is that Markdown (which ironically is a Mark-up language — I’m not sure I know what the difference is) doesn’t support all the things that are needed to format a document and so things get added and we have GitHub Flavoured Markdown which supports things such as code fragments, task lists &c.. This in itself is also not sufficient and now GitHub Markdown supports certain HTML tags to allow better formatting.
+The problem is that Markdown (which ironically is a Mark-up language — *I’m not sure I know what the difference is)* doesn’t support all the things that are needed to format a document and so things get added and we have GitHub Flavoured Markdown which supports things such as code fragments, task lists &c. This in itself is also not sufficient and now GitHub Markdown supports certain HTML tags to allow better formatting.
 
-The whole thing is a bit of a mess and is actually quite badly documented. It’s pretty difficult to find out which HTML tags are allowed or not allowed by GitHub. You will spend a lot of time doing Google searches, looking around on the Stack Overflow https://stackoverflow.com/ website and coming across phrases like *“syntactic sugar”*<sup>1</sup>
- 
+The whole thing is a bit of a mess and is actually quite badly documented. It’s pretty difficult to find out which HTML tags are allowed or not allowed by GitHub. You will spend a lot of time doing Google searches, looking around on the Stack Overflow https://stackoverflow.com/ website and coming across phrases like *“syntactic sugar”*<sup>1</sup>.
+
 To overcome some of these problems, I’ve put together descriptions of the things that I’ve found out and the various work arounds, I’ve also listed some of the more useful sites that I’ve found *(clearly, I’m not the only one who found the lack of documentation frustrating)*.
 
 In later section I’ve put together a series of conventions that I use on the PracticalSeries Wikis that you may find useful.
