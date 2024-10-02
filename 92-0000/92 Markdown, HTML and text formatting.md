@@ -2,7 +2,7 @@
 
 <!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9200--diy-blue.svg"></p>
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9200--djb-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
 # 92.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Markdown, HTML and text formatting
