@@ -121,7 +121,7 @@ Some system blocks have their own system data structures (referred to as system 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
-### 2.1.4&emsp;&emsp;&nbsp;Block numbering and quantities
+### 2.1.4&emsp;&emsp;&emsp;&ensp;&puncsp;&puncsp;&hairsp;<!-- H3 -->Block numbering and quantities
 
 The number of blocks that can be used in a Controller program is entirely dependent on the processor running that programme. The pertinent values are shown here:
 
@@ -207,7 +207,7 @@ The number of blocks that can be used in a Controller program is entirely depend
         <td align="center">1-59999</td>
 </tr>
 <tr>
-<td colspan="7" align="center"><em>Block number and quantities for the S7-1500 series of processors</em></td>
+<td colspan="7" align="center"><em>Table 2.1 &mdash; Block number and quantities for the S7-1500 series of processors</em></td>
 </tr></table>
 
 
@@ -284,9 +284,8 @@ The number of blocks that can be used in a Controller program is entirely depend
         <td align="center">1-59999</td>
 </tr>
 <tr>
-<td colspan="6" align="center"><em>Block number and quantities for the S7-1200 series of processors</em></td>
-</tr>
-</table>
+<td colspan="6" align="center"><em>Table 2.2 &mdash; Block number and quantities for the S7-1200 series of processors</em></td>
+</tr></table>
 
 All S7-1500 CPUs support at least two thousand blocks and this is more than sufficient for virtually any application.
 
@@ -323,9 +322,8 @@ The PAL will use this capability to assign meaningful number ranges across all C
         <td align="center">1-122</td>
 </tr>
 <tr>
-<td colspan="3" align="center"><em>Block number ranges</em></td>
-</tr>
-</table>
+<td colspan="3" align="center"><em>Table 2.3 &mdash; Block number ranges</em></td>
+</tr></table>
 
 Organisation blocks typically have predefined (default) numbers, depending on function, in the range 1 122. It is possible to re-allocate these numbers anywhere in the range 123-32767; however, the PAL will only use the default (automatically assigned) numbers.
 
@@ -384,9 +382,8 @@ These number ranges have been split further to allocate different number ranges 
 </tr>
 
 <tr>
-<td colspan="4" align="center"><em>Block and number allocations for the PAL</em></td>
-</tr>
-</table>
-<br>
-
-**[:arrow_up: Top](#colorwhitetop)**
+<td colspan="4" align="center"><em>Table 2.4 &mdash; Block and number allocations for the PAL</em></td>
+</tr></table>
+<br><br><!--END OF PAGE PADDING -->
+<hr><!-- BOTTOM LINE (END OF PAGE) -->
+<a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
