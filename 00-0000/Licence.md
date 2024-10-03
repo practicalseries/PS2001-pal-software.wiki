@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-0000--djc-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# The <!-- H1 -->licences and other details
+# The <!-- H1 -->Licences and other details
 
 I've made this repository and all it contains available under the MIT licence, this is fairly common for GitHub repositories. The licence itself is reproduced below (it is also available in the ```licence.md``` file of the main repository), to complement the licence, I've also added some notes about why I chose this licence and what alternatives were available — it may be of interest to those of a pedantic persuasion.
 

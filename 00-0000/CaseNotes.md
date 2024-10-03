@@ -5,9 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-0000--djc-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-
-
-
+# The <!-- H1 -->Engineer's Casenotes
 
 These case notes are intended as a brief points list of current and upcoming items within the _PAL software development_. In short: notes to myself, a sort of _aide-memoire_ of things I need to do (or at least think about).
 
