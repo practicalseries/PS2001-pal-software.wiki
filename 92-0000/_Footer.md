@@ -29,7 +29,11 @@ Licence
 99-Template
 -->
 
-<!--- COLOPHON -->TEXT
+<!--- COLOPHON -->
+
+TEXT
+
+
 <p align="center"><strong>&thinsp;The PracticalSeries of Publications&nbsp;&mdash;&nbsp;Copyright &copy; 2021 Michael Gledhill&emsp;&ensp;</strong></p>
 
 <table align="center"><tr><!-- END OF PAGE --><td>
