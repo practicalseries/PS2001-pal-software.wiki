@@ -121,7 +121,7 @@ Oh, yes, the final point: __don’t sue me if it all goes tits up__.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## <!-- H2 -->WA note on spelling: licence or license
+## <!-- H2 -->A note on spelling: licence or license
 
 Licence or license? I’m English so I think licen**ce** is a noun and licen**se** is a verb: James Bond is licen**se**d to kill, so he has a killing licen**ce**. Americans, use license as both the noun and the verb *(of course they do)*. 
 
