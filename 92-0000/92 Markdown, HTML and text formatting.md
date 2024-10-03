@@ -149,6 +149,6 @@ It explains things like the collapsable content tables in the sidebar, badges an
 I cover all of these *“conventions”* in section xxx.
 
 <br>
-<img height="100%" src="https://www.practicalseries.com/1001-webdevelopment/11-resources/01-css/01-css-images/end-mark.svg" alt="End of page marker">
+<img height="25%" src="https://www.practicalseries.com/1001-webdevelopment/11-resources/01-css/01-css-images/end-mark.svg" alt="End of page marker">
 <hr>
 <a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
