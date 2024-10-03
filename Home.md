@@ -204,7 +204,7 @@ Each of the points in the above list will generally have an *application* block 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 1.1.2&emsp;&emsp; The standard modules
+### 1.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;<!-- H3 -->The standard modules
 
 The standard modules cover the following aspects of the control system:
 
@@ -266,8 +266,8 @@ Similarly, an instrument read module would do the following:
 
 * Generate out-of-range fault signals if the instrument is outside its normal calibrated range by more than a specified amount
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### 1.1.3&emsp;&emsp; The user interface
 
 Although supervisory systems such as SCADA and HMI systems are outside the scope of this Project, the interface between these systems and the PAL software modules is not; and this must be clearly defined in order to provide the necessary signals to display and interact with the any supervisory system.
