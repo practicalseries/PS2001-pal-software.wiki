@@ -33,6 +33,7 @@
 
 <details open>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a></summary>
+<!-- INCLUDE BLANK LINE -->
 &emsp;&emsp;&thinsp;[1.1. &emsp;&hairsp; &hairsp; The approach taken](home#11the-approach-taken)<br>
 &emsp;&emsp;&thinsp;[1.1.1 &ensp;&nbsp;&nbsp;&puncsp;The structure of the software](home#111-the-structure-of-the-software)<br>
 &emsp;&emsp;&thinsp;[1.1.2 &ensp;&nbsp;&nbsp;&puncsp;The standard modules](home#112-the-standard-modules)<br>
