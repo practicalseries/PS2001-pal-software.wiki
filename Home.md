@@ -333,6 +333,6 @@ The Practical Series Automation Library of software modules will be developed as
 The software will be written to interface with such system in a common manner, but the SCADA and HMI system will not be developed as part of this Project (though it is envisaged that this development will take place in a future project).
 
 The PAL software will be validated to the GxP requirements that are applicable to the United Kingdom at the time of writing.
-<br>
+<br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
 <a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
