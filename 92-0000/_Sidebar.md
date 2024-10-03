@@ -1,6 +1,6 @@
 ### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-9200-808080.svg"></p>
 
-<table align="center"><tr>
+<table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Imposing-a-folder-structure-on-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
@@ -16,7 +16,7 @@
         <td align="center"><!-- NEXT PAGE -->
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-template">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
-</tr></table>
+</tr></table><!-- END OF NAVIGATION BAR -->
 
 <!-- PAGE REFERENCES FOR LINKS
 https://github.com/practicalseries/PS2001-pal-software/wiki/
