@@ -1,11 +1,11 @@
-###### $${\color{white}Top}$$
+<a id="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+
+<!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dij-blue.svg"></p>
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-0200--djc-blue.svg"></p>
+<!-- PAL LOGO AND WEB ID END-->
 
-# 2.&emsp;&nbsp;&nbsp;&puncsp;The controller software and structure
-
-
-
+# 2.&emsp;&emsp;&emsp;<!-- H1 -->The controller software and structure
 
 The PAL software is intended to run within the S7-1500 and S7-1200 ranges of Siemens Simatic Controllers, as such the PAL software must be compatible with the internal structures present within these Controllers.
 
@@ -19,21 +19,19 @@ The following sections explains the pertinent points of the Controller software,
 
 All the software developed as part of the PAL is developed using the Siemens Simatic programming environment: TIA Portal Professional, Version 16 or later.
 
-
-> [!NOTE]
+> [!NOTE]<!-- NOTE ALERT -->
 > <sup>1</sup>&emsp;STL or statement list is a text-based programming language similar to assembler language.<br>
 > <sup>2</sup>&emsp;Ladder logic is a graphical programming language widely used to programme Controllers and PLCs.
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-## 2.1.&emsp;&emsp;Internal structure of the Controllers
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## 2.1.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Internal structure of the Controllers
 
 All software within a Siemens controller is written in *blocks* (effectively each block is a software module of some description). These blocks are split into *program blocks* (that hold executable software code) and *data storage blocks* (that hold information: numbers, strings, arrays &c.). Examining each in turn:
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-### 2.1.1&emsp;&emsp;&nbsp;Programmable blocks
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 2.1.1&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Programmable blocks
 
 The Simatic controllers are programmed using blocks of different types, there are three programmable (blocks that contain software instructions) block types:
 
@@ -47,20 +45,18 @@ A subroutine (with or without parameters) used to structure the software or hand
 Similar to an FC but with an allocated retentive data area
 
 All these blocks are user blocks; i.e. they are *blocks* that the user can programme, configure and edit. These blocks are used to subdivide the controller programme into smaller, self-contained modules that perform specific aspects of the programme (e.g. controlling emergency stops, handling communications, operating a valve &c.).
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-#### Organisation blocks (OBs)
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### <!-- H4 -->Organisation blocks (OBs)
 
 Organisation blocks (OBs) serve as the interface between the Controller operating system and the user programme; OB 1, for example, the main organisation block is called at the start of every Controller cycle and is the only user block that the Controller will execute automatically (all other user blocks must be called by elements within the user programme).
 
 Other OBs are called in response to certain events: hardware interrupts, timed interrupts, Controller faults &c. and are given specific numbers, these are discussed in detail in § xxx.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
-#### Functions (FCs)
+#### <!-- H4 -->Functions (FCs)
 
 Functions (FCs) are used to subdivide a programme into meaningful sections or are used to handle frequently recurring or complex functions; a typical example would be to have a FC that control a specific device (a valve for example) and then repeatedly call this FC for each such device in the system.
 
@@ -69,20 +65,18 @@ Using FCs to divide a programme into meaningful sections is common practice and 
 This subdivision of the Controller programme will be widely applied within the PAL and will have the prescribed structure detailed in Section xxx.
 
 FCs will form the vast majority of blocks within the PAL.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
-#### Function blocks (FBs)
+#### <!-- H4 -->Function blocks (FBs)
 
 Function blocks are a special version of functions that are automatically assigned a data block within which they can store function block specific data. 
 
 In practice, FBs are not used in the PAL. However, where third-party software is required (to interface to specific equipment) these are often provided as FBs and their use is permitted. 
 
 The PAL does not restrict the use of FBs in any way, it simply does not require any itself for the library modules within it.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
 ### 2.1.2&emsp;&emsp;&nbsp;Data storage blocks
 The Simatic controllers use data blocks (DBs) to store data for the user programme.
@@ -90,16 +84,14 @@ The Simatic controllers use data blocks (DBs) to store data for the user program
 Data blocks support all the standard data types available to the controller: Booleans, integers, bytes, floating point numbers, strings &c. In addition, DBs can be configured using user created data structures, these data structures are referred to as User Data Types (UDTs).
 
 Both DBs and UDTs are discussed in the following sections:
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
 #### Data blocks (DBs)
 
 DBs are configurable by the user, but do not contain programming instructions (unlike the programmable blocks of the previous section), they hold data specified by the users (variables, constants, working values &c). The data stored in a DB can be anything and of any supported type (Booleans, integers, byte, floating point numbers, strings &c.). The structure and configuration of a DB is entirely at the discretion of the user; DBs are a very flexible and convenient mechanism for storing user information.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
 #### Instance data blocks (iDBs)
 
@@ -113,9 +105,8 @@ The PAL will rely heavily on the use of data structures to pass information betw
 These terms are interchangeable, all meaning a data structure (a collection of named variables made up of standard data types, grouped together in a named structure). The original name (predating TIA Portal) was User Defined Data Type (UDT), with the advent of TIA Portal this became either a User Data Type (again UDT) or PLC Data Type (PDT). They all mean the same thing (a data structure).
 
 For clarity, the term UDT (User Data Type) is used to specify a user defined data structure (or any of the other names it uses) throughout this and other project documentation.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
 ### 2.1.3&emsp;&emsp;&nbsp;Built-in system blocks
 
@@ -126,9 +117,8 @@ These built-in system blocks are pre-configured functions (FCs) and function blo
 Where system function blocks are used, these, like all FBs, require an instance DB; these function blocks will generally be contained (called from) within a standard module, and this standard module will always be a function FC, this standard module can be considered a wrapper for the system function block. To accommodate the need for an instance DB required by the contained system function block, the instance DB to be used will be passed as a parameter to the standard function.
 
 Some system blocks have their own system data structures (referred to as system data types), these are similar to UDTs but are predefined within the TIA Portal programming environment, where such system data types are required, they will be installed and issued as part of the PAL software.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
 ### 2.1.4&emsp;&emsp;&nbsp;Block numbering and quantities
 
