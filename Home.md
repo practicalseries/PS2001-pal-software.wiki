@@ -336,18 +336,6 @@ The PAL software will be validated to the GxP requirements that are applicable t
 <br>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-
-<br>
-<hr>
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+<hr><!-- BOTTOM LINE (END OF PAGE) -->
 <a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
-
-- [1.1.      The approach taken](#11the-approach-taken)
-  - [1.1.1        The structure of the software](#111the-structure-of-the-software)
-  - [1.1.2       The standard modules](#112the-standard-modules)
-  - [1.1.3       The user interface](#113the-user-interface)
-  - [1.1.4       Templates and documentation](#114templates-and-documentation)
-    - [Template modules](#template-modules)
-    - [Documentation modules](#documentation-modules)
-- [1.2.  Background to the Project](#12background-to-the-project)
-- [1.3.       Regulations and standards](#13regulations-and-standards)
-- [1.4.     Assumptions and limitations](#14assumptions-and-limitations)
