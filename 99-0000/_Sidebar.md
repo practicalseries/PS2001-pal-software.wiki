@@ -6,7 +6,7 @@
 
 ### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&puncsp;&hairsp;<img height="15px" src="https://img.shields.io/badge/loc-000000-808080.svg"></p>
 
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&ensp;&hairsp;<img height="15px" src="https://img.shields.io/badge/loc-/-808080.svg"></p>
+### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&ensp;&thinsp;<img height="15px" src="https://img.shields.io/badge/loc-/-808080.svg"></p>
 
 ### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;&hairsp;<img height="15px" src="https://img.shields.io/badge/loc-CN-808080.svg"></p>
 
