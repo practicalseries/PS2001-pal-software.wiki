@@ -1,8 +1,9 @@
-###### $${\color{white}Top}$$
-<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dij-blue.svg"></p>
+<a id="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
-# PAL &mdash; Case Notes <img height="25px" src="https://img.shields.io/badge/CASENOTES.md-2024--05--08-4F81BD.svg">
+<!-- PAL LOGO AND WEB ID START-->
+<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-0000--djc-blue.svg"></p>
+<!-- PAL LOGO AND WEB ID END-->
 
 
 
@@ -64,9 +65,9 @@ _It leads to some problems though:_
 >*Note:&emsp;Orignally, the out of range was calculated as a function of the RAW range (RAW_MAX-RAW_MIN), the problem with this is that the our of range limits would be different for bipolar/unipolar ranges. Better to calculate the out of range value from the scaled range, this will return the same results irrespective of the raw input type.*
 >
 >*My other thought on this is that if the OOR is set too high, it may be beyond the range of the actual RAW input (i.e. outside the numerical range of the analog input itself), I'm not sure how to check this, it depends on the uni/bipolar range of the card itself.*
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr />
 <br>
 
@@ -80,9 +81,9 @@ _It leads to some problems though:_
 - [ ] Update Google analytics
 - [ ] Add Google programmable search engine to site (all pages in nav bar)
 - [ ] Put together landing pages for base website, add links to project documentation and install sitemap and analytic file for Google.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr />
 <br>
 
@@ -111,23 +112,21 @@ _It leads to some problems though:_
 - [ ] Write FC18002 AQ Scale SMDS
 
 
-
-<br />
-
 ### Outstanding items
 - [ ] FC18002 (Analog output write) create and build
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr />
 <br>
 
 ## 0002 &mdash; ENGINEER'S LOG &emsp;&emsp; &emsp;&emsp; <img height="25px" src="https://img.shields.io/badge/Date-2024--06--02-00B050.svg">
 
 1. Add enumerated "STATUS" variable (reflecting opened, closing, starting &c.) to all device types to allow GraphicIO objects to interact better
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr />
 <br>
 
@@ -145,7 +144,6 @@ _It leads to some problems though:_
 - [x] Write/test runtime AI parameterisation using DB00801 and update SMDS with example code
 - [x] UT/DB00851 (SCALE_VALUE) structure to be developed, common values to be added
 - [x] Update FC02001 (analog instrument read/scale) with DB00801/DB20801 interface
-<br>
-
-**[:arrow_up: Top](#colorwhitetop)**
-<hr />
+<br><br><!--END OF PAGE PADDING -->
+<hr><!-- BOTTOM LINE (END OF PAGE) -->
+<a id="idend"></a><!-- END OF PAGE IDENTIFIER -->

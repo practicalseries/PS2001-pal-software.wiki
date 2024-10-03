@@ -51,7 +51,7 @@ For example, if a project were to control five valves, there would be an *applic
 
 The *standard* modules within the PAL will be fixed modules, the software within these modules will be written, tested and validated as part of this Project and at only that point will the modules be released for use. Once released, the modules must not be modified or changed in any unauthorised way, to do so would invalidate the software.
 
-> [!NOTE]
+> [!NOTE]<!-- NOTE ALERT -->
 ><sup>1</sup>&emsp; The Siemens Simatic S7-1500 and S7-1200 range of Controllers are, what would be generally understood to be, program logic controllers (PLCs); Controller is simply the common term used within Siemens literature for this type of device. For clarity, where a Siemens Controller is being referred to, the word Controller is capitalised (to indicate it is a Siemens Controller, rather than some non-specific controlling device). 
 
 The further modification of any of these *standard* modules (or indeed the addition of further *standard* modules) will only take place under the Project change control put in place by the [Quality Plan](https://psop.uk/pal-qp-p) or under the control of subsequent future projects.
@@ -325,7 +325,7 @@ The GxP requirements are encapsulated in the International Society for Pharmaceu
 
 This Project, the Practical Series Automation Library, will be written to the standards specified in [(GAMP 5)](https://ispe.org/initiatives/regulatory/what-gamp#:~:text=The%20ISPE%20GAMP%C2%AE%205,reliable%2C%20and%20of%20high%20quality.), it will be a validated and fully compliant GMP Project. The precise details of the validation process are specified in the Validation Plan [VP](https://psop.uk/pal-vp-p)  document.
 
-> [!NOTE]
+> [!NOTE]<!-- NOTE ALERT -->
 ><sup>2</sup>&emsp;GxP is a general term for good *[something…]* practice, where the x stands for various things, manufacturing, distribution, laboratory, clinical, engineering, &c.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->

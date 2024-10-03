@@ -29,7 +29,7 @@ In a later section I’ve put together a series of conventions that I use on the
 
 Michael Gledhill
 
-> [!NOTE]  
+> [!NOTE]<!-- NOTE ALERT -->
 > <sup>1</sup>&emsp;Syntactic sugar: a horrible expression. It refers to features of a programming language that make the code easier to read. I suppose along the lines of *“It sweetens the deal”*.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->

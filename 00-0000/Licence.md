@@ -1,14 +1,16 @@
-###### $${\color{white}Top}$$
-<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dij-blue.svg"></p>
+<a id="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
-# The licences and other details
+<!-- PAL LOGO AND WEB ID START-->
+<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-0000--djc-blue.svg"></p>
+<!-- PAL LOGO AND WEB ID END-->
+
+# The <!-- H1 -->licences and other details
 
 I've made this repository and all it contains available under the MIT licence, this is fairly common for GitHub repositories. The licence itself is reproduced below (it is also available in the ```licence.md``` file of the main repository), to complement the licence, I've also added some notes about why I chose this licence and what alternatives were available — it may be of interest to those of a pedantic persuasion.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ## The Licence
 
 The software and all its associated documentation is made available under the MIT licence given in full below:
@@ -27,9 +29,9 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 
 ---
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-## Why did I choose the MIT Licence?
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## <!-- H2 -->Why did I choose the MIT Licence?
 
 Well, it turns out I’m not an expert on software licences. 
 
@@ -56,18 +58,16 @@ These licences broadly fall into two categories, “permissive” licences and �
 MIT, Apache and BSD licences are all of the permissive variety; GPL and LGPL are of the copyleft variety.
 
 *So what does this all mean?* Well let’s have a look:
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-### Permissive licences
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### <!-- H3 -->Permissive licences
 
 Permissive licences are what most people think of when they think about open source software. These licences are easy to comply with; essentially, a person or organisation simply has to reproduce the licence and copyright notice whenever they use the code. If they’ve done this, they may do as they wish with the code, including selling it.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-### Copyleft licence
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### <!-- H3 -->Copyleft licence
 
 *Copyleft* (as opposed to copyright), this is a made up word; these licences are sometimes called reciprocal licences. Broadly these licences provide an arrangement where software may be used, modified and distributed freely (just like permissive licences); but only on the condition that anything that uses the software or is derived from it is bound by the same conditions (unlike permissive licences).
 
@@ -78,11 +78,10 @@ This is a bit of a problem for me, let me give you an example, let say I produce
 It’s even worse, if you already have an existing software project (it could be absolutely massive) and you use any of my “U-Can’t-Bend-It” software (perhaps to provide a particular interface), then, under the terms of the GPL licence, your whole programme is considered a derivative work and it must be released under the same GPL licence.
 
 The LGPL (lesser GPL) has been introduce to address this particular problem (although bizarrely, the FSF website seems to discourage its use, see [here](https://www.gnu.org/licenses/why-not-lgpl.en.html)); the LPGL allows the use of library software in proprietary programmes (programmes for which you can charge).
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-### Limiting liabilities
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### <!-- H3 -->Limiting liabilities
 
 The other thing for me to consider, is the question of liability. I do not want to be liable for any problem you may encounter when using this software.
 
@@ -93,11 +92,10 @@ Both the permissive licences and the copyleft licences have terms within them th
 >THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 All the above licences provide this type of protection against liability.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-## Which licence to use?
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## <!-- H2 -->Which licence to use?
 
 Ok, let’s start with the ones I’m not going to use and why.
 
@@ -120,15 +118,14 @@ So now it’s just the MIT licence and that is the one I’m using. You can see 
 Basically, you can do what you like with the code, if, and only if, you reproduce the MIT licence somewhere within your application and give credit to me (the copyright bit) as the author.
 
 Oh, yes, the final point: __don’t sue me if it all goes tits up__.
-<br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-## A note on spelling: licence or license
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## <!-- H2 -->WA note on spelling: licence or license
 
 Licence or license? I’m English so I think licen**ce** is a noun and licen**se** is a verb: James Bond is licen**se**d to kill, so he has a killing licen**ce**. Americans, use license as both the noun and the verb *(of course they do)*. 
 
 Generally, I use the proper English spelling throughout the documentation in this project; I differ only when I’m using a literal explanation of something on a screen, or something being installed &c. and it’s important to clearly show exactly what the user will see.
-<br>
-
-**[:arrow_up: Top](#colorwhitetop)**
+<br><br><!--END OF PAGE PADDING -->
+<hr><!-- BOTTOM LINE (END OF PAGE) -->
+<a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
