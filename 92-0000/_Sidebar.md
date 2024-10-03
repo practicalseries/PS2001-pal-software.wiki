@@ -132,7 +132,7 @@ Licence
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template">99.&nbsp;&thinsp;Template</a>
 </summary>
 </details>
-<table align="center"><tr>
-        <td align="center"><!-- PREVIOUS PAGE -->
-<p align="center"><a href="#idend"><strong>⬇️ End of page</strong></a></p></td>
+
+<table align="center"><tr><!-- END OF PAGE -->
+        <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
 </tr></table>
