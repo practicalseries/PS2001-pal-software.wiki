@@ -133,5 +133,7 @@ Licence
 </summary>
 </details>
 
-**[:arrow_down: End](#idend)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+**[:arrow_down: End of page](#idend)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br> 
+
+<p align="center"><a href="#idend">⬇️ End of page</a></p>
