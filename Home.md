@@ -116,7 +116,7 @@ structure of the software.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 1.1.1&emsp;&emsp; The structure of the software
+### 1.1.1&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&hairsp;<!-- H3 -->The structure of the software
 
 The software within a Controller is generally structured in a logical order; that order is determined by the sequence used by the Controller is to process the information available to it and to then act on that information. 
 
@@ -202,8 +202,8 @@ For example, if a programme did not require *interlocks* or *safety*, but had *i
 Each of the points in the above list will generally have an *application* block and, usually, at least one *standard* module associated with it; (there are some points, *command execution* being one, that do not have any associated *standard* modules).
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### 1.1.2&emsp;&emsp; The standard modules
 
 The standard modules cover the following aspects of the control system:
