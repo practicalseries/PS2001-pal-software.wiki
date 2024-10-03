@@ -149,4 +149,4 @@ It explains things like the collapsable content tables in the sidebar, badges an
 I cover all of these *“conventions”* in section xxx.
 
 <br>
-<hr>
+Text<hr>
