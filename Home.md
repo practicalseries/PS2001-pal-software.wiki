@@ -334,8 +334,5 @@ The software will be written to interface with such system in a common manner, b
 
 The PAL software will be validated to the GxP requirements that are applicable to the United Kingdom at the time of writing.
 <br>
-
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
 <a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
