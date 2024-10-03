@@ -268,7 +268,7 @@ Similarly, an instrument read module would do the following:
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 1.1.3&emsp;&emsp; The user interface
+### 1.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;<!-- H3 -->The user interface
 
 Although supervisory systems such as SCADA and HMI systems are outside the scope of this Project, the interface between these systems and the PAL software modules is not; and this must be clearly defined in order to provide the necessary signals to display and interact with the any supervisory system.
 
@@ -277,27 +277,27 @@ The interface between a supervisory system and the PAL software modules will be 
 The interface will be different for different types of equipment (the interface to an instrument will for example be completely different to that of a valve); however, a commonality of approach (and where possible, signals) will be adopted to give consistency to this interface.
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-### 1.1.4&emsp;&emsp; Templates and documentation
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 1.1.4&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;<!-- H3 -->Templates and documentation
 
 A series of template and documentation modules will be provided to give worked examples of how the PAL software modules should be used in a control system project.
 <br><br>
 
-#### Template modules
+#### <!-- H4 -->Template modules
 
 The *template* modules explain how to use and deploy the various *standard* and *application* modules and also the many organisation blocks (OBs) that may be required in various circumstances. The *template* modules provide detailed example usage for the *standard/application* modules and demonstrate different operating modes and configurations.
 
 The *template* modules will be fully commented and will apply all the correct formatting and styling required by the PAL.
 <br><br>
 
-#### Documentation modules
+#### <!-- H4 -->Documentation modules
 
 The *documentation* modules contain summaries of the various styles and comment formats that can be copied and used within the software modules. These are essentially quick reference *(proforma)* guides that can be used as the outline for *application* modules &c.
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ## 1.2.&emsp;&emsp;Background to the Project
 
 The Practical Series of Publications has, for some time, had a partially developed set of standard library modules that have been used on various projects in the past. 
@@ -307,9 +307,9 @@ Over recent years, there has been an increasing amount of such projects and it h
 There has been an increasing amount of pharmaceutical work in recent years and the necessity to reduce testing time and costs within these projects has been recognised; to this end the Practical Series Automation Library software module will be fully tested and validated, removing the need for the extensive design and docu-mentation stages and the formal testing stages This will already have been done (and written) as part of this Project and will be issued in verifiable form by this Project.
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-## 1.3.&emsp;&emsp;Regulations and standards
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## 1.3.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Regulations and standards
 
 The environments within which the PAL software can be used include pharmaceutical applications; as such the software must be written to the standards necessary for *Good Manufacturing Practice* (GMP), generally referred to as GxP<sup>2</sup>.
 
@@ -324,9 +324,9 @@ This Project, the Practical Series Automation Library, will be written to the st
 > [!NOTE]
 ><sup>2</sup>&emsp;GxP is a general term for good *[something…]* practice, where the x stands for various things, manufacturing, distribution, laboratory, clinical, engineering, &c.
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-## 1.4.&emsp;&emsp;Assumptions and limitations
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## 1.4.&ensp;&emsp;&emsp;&emsp;&hairsp;<!-- H2 -->Assumptions and limitations
 
 The Practical Series Automation Library of software modules will be developed as part of this Project. The scope of this development will be limited in this Project to just the Controller software, it will not include a library of supervisory control and data acquisition system (SCADA) or human machine interface (HMI) graphical objects.
 
@@ -335,4 +335,8 @@ The software will be written to interface with such system in a common manner, b
 The PAL software will be validated to the GxP requirements that are applicable to the United Kingdom at the time of writing.
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+
+<br>
+<hr>
+<a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
