@@ -1,25 +1,40 @@
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-0000-808080.svg"></p>
-<table align="center"><tr>
-        <td align="center">
+### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;&nbsp;&hairsp;<img height="15px" src="https://img.shields.io/badge/loc-HM-808080.svg"></p>
+
+<table align="center"><tr><!-- NAVIGATION BAR -->
+        <td align="center"><!-- PREVIOUS PAGE -->
                 <img height="30px" src="https://psop.uk/wi-b"></td>
-        <td align="center">
+        <td align="center"><!-- PREVIOUS CHAPTER -->
                 <img height="30px" src="https://psop.uk/wi-b"></td>
-        <td align="center">
+        <td align="center"><!-- HOME -->
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
-        <td align="center">
+        <td align="center"><!-- NEXT CHAPTER -->
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure" alt="Next chapter" title="Next chapter">
                 <img height="30px" src="https://psop.uk/wi-d"></a></td>
-        <td align="center">
+        <td align="center"><!-- NEXT PAGE -->
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure" alt="Next page" title="Next page">
                 <img height="30px" src="https://psop.uk/wi-r"></a></td>
-</tr></table>
+</tr></table><!-- END OF NAVIGATION BAR -->
 
-&emsp;&emsp;&ensp;&thinsp;&hairsp;[Casenotes](CaseNotes)<br>
+<!-- PAGE REFERENCES FOR LINKS
+https://github.com/practicalseries/PS2001-pal-software/wiki/
+Home
+CaseNotes
+Licence
+02-Controller-software-and-structure
+02.02-Execution-of-Controller-software
+90-How-to-build-a-GitHub-Wiki
+91-Imposing-a-folder-structure-on-a-Wiki
+92-Markdown,-HTML-and-text-formatting
+99-Template
+-->
 
-<details>
+<!-- CASENOTES -->
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/CaseNotes">Casenotes</a>
+
+<details><!-- LICENCE -->
 <summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/licence">The licences and other details</a>
-</summary> <!--- BLANK LINE BELOW -->
+</summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [The Licence](licence#the-licence)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Why did I choose the MIT Licence?](licence#why-did-i-choose-the-mit-licence)<br>
@@ -30,8 +45,9 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [A note on spelling](licence#a-note-on-spelling-licence-or-license)<br>
 </details>
 
-<details open>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a></summary>
+<details open><!-- SECTION 01 -->
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a>
+</summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[1.1. &emsp;&hairsp; &hairsp; The approach taken](home#11the-approach-taken)<br>
 &emsp;&emsp;&thinsp;[1.1.1 &ensp;&nbsp;&nbsp;&puncsp;The structure of the software](home#111-the-structure-of-the-software)<br>
@@ -45,8 +61,9 @@
 &emsp;&emsp;&thinsp;[1.4. &emsp;&hairsp; &hairsp; Assumptions and limitations](home#14assumptions-and-limitations)<br>
 </details>
 
-<details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">2.&emsp;The controller software and structure</a></summary>
+<details><!-- SECTION 02 -->
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">2.&emsp;The controller software and structure</a>
+</summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[2.1. &emsp;&hairsp; &hairsp; Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
 &emsp;&emsp;&thinsp;[2.1.1 &ensp;&nbsp;&nbsp;&puncsp;Programmable blocks](02-controller-software-and-structure#211programmable-blocks)<br>
@@ -63,8 +80,9 @@
 &emsp;&emsp;&thinsp;[2.2.1 &ensp;&nbsp;&nbsp;&puncsp;Cyclic programme execution](02.02-execution-of-controller-software#221cyclic-programme-execution)<br>
 </details>
 
-<details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a></summary>
+<details><!-- SECTION 90 -->
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a>
+</summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](90-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
 &emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](90-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
@@ -80,8 +98,9 @@
 &emsp;&emsp;&thinsp;[90.6.3 &ensp;&thinsp;Create a sidebar or footer locally](90.05-Basic-components-of-a-Wiki#9063create-a-sidebar-or-footer-locally)<br>
 </details>
 
-<details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a></summary>
+<details><!-- SECTION 91 -->
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a>
+</summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;The default arrangement](91-imposing-a-folder-structure-on-a-wiki#911the-default-arrangement)<br>
 &emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;A practical Wiki folder structure](91-imposing-a-folder-structure-on-a-wiki#912a-practical-wiki-folder-structure)<br>
@@ -92,8 +111,9 @@
 &emsp;&emsp;&thinsp;[91.2.4 &ensp;&thinsp;Storing images and other data](91-imposing-a-folder-structure-on-a-wiki#9125storing-images-and-other-data)<br>
 </details>
 
-<details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-HTML-and-text-formatting">92.&nbsp;&thinsp;Markdown, HTML and text formatting</a></summary>
+<details><!-- SECTION 92 -->
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-HTML-and-text-formatting">92.&nbsp;&thinsp;Markdown, HTML and text formatting</a>
+</summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-HTML-and-text-formatting#a-note-by-the-author)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Some useful Markdown sites](92-Markdown,-HTML-and-text-formatting#some-useful-markdown-sites)<br>
@@ -104,6 +124,11 @@
 &emsp;&emsp;&thinsp;[92.1.3 &ensp;&thinsp;PracticalSeries Markdown](92-Markdown,-HTML-and-text-formatting#9213practicalseries-markdown)<br>
 </details>
 
-<details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template">99.&nbsp;&thinsp;Template</a></summary>
+<details><!-- SECTION 99 -->
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template">99.&nbsp;&thinsp;Template</a>
+</summary>
 </details>
+
+<table align="center"><tr><!-- END OF PAGE -->
+        <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
+</tr></table>
