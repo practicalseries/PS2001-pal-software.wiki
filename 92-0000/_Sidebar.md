@@ -31,10 +31,8 @@ Licence
 99-Template
 -->
 
-<details><!-- CASENOTES -->
-<summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/CaseNotes">Casenotes</a>
-</summary>
-</details>
+<!-- CASENOTES -->
+&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/CaseNotes">Casenotes</a>
 
 <details><!-- LICENCE -->
 <summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/licence">The licences and other details</a>
