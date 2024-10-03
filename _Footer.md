@@ -1,4 +1,4 @@
-<table><tr>
+<table align="center"><tr>
         <td align="center">
                 <img height="30px" src="https://psop.uk/wi-b"></td>
         <td align="center">
