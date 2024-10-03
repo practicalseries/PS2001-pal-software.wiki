@@ -15,7 +15,7 @@ I've made this repository and all it contains available under the MIT licence, t
 
 The software and all its associated documentation is made available under the MIT licence given in full below:
 
-<hr><!-- HORIZONTAL LINE -->
+---
 
 **MIT Licence**
 
