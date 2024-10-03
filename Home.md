@@ -1,9 +1,12 @@
-###### $${\color{white}Top}$$
+<a id="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+
+<!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dij-blue.svg"></p>
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-Home--djb-blue.svg"></p>
+<!-- PAL LOGO AND WEB ID END-->
 
 
-# 1.&emsp;&nbsp;&nbsp;&puncsp;Introducing the PAL
+1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H1 -->Introducing the PAL
 
 The Practical Series Automation Library (PAL) is a library of software modules and templates that have been developed for the Siemens Simatic S7-1500 range of controllers (and to a lesser extent the S7-1200 range).
 
@@ -91,9 +94,9 @@ Certain modules within the PAL library, will have operator interfaces; typically
 
 >Although the interfaces for display and control are defined as part of this Project, the supervisory systems themselves (SCADA, HMI &c.) will not be developed as part of this Project, the interfaces (and to some extent the expected appearance of the graphical symbols that would be used in such systems) will be developed in their entirety.
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
-## 1.1.&emsp;&emsp;The approach taken
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## 1.1.&ensp;&emsp;&emsp;&emsp;&thinsp;&hairsp;<!-- H2 -->The approach taken
 
 The requirements for this Project specified in the User Requirements Specification [URS](https://psop.uk/pal-urs-p), are to build a library of Siemens Simatic Controller software modules that will be applicable to virtually all industrial applications that can generally be controlled by such a Controller.
 
@@ -111,8 +114,8 @@ A brief overview *(a summary or abstract)* of each of these points is given in t
 structure of the software.
 <br>
 
-**[:arrow_up: Top](#colorwhitetop)**
-<br><br>
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### 1.1.1&emsp;&emsp; The structure of the software
 
 The software within a Controller is generally structured in a logical order; that order is determined by the sequence used by the Controller is to process the information available to it and to then act on that information. 
