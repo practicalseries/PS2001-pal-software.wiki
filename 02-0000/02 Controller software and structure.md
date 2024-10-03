@@ -78,7 +78,8 @@ The PAL does not restrict the use of FBs in any way, it simply does not require 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
-### 2.1.2&emsp;&emsp;&nbsp;Data storage blocks
+### 2.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&puncsp;&hairsp;<!-- H3 -->Data storage blocks
+
 The Simatic controllers use data blocks (DBs) to store data for the user programme.
 
 Data blocks support all the standard data types available to the controller: Booleans, integers, bytes, floating point numbers, strings &c. In addition, DBs can be configured using user created data structures, these data structures are referred to as User Data Types (UDTs).
@@ -87,18 +88,18 @@ Both DBs and UDTs are discussed in the following sections:
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
-#### Data blocks (DBs)
+#### <!-- H4 -->Data blocks (DBs)
 
 DBs are configurable by the user, but do not contain programming instructions (unlike the programmable blocks of the previous section), they hold data specified by the users (variables, constants, working values &c). The data stored in a DB can be anything and of any supported type (Booleans, integers, byte, floating point numbers, strings &c.). The structure and configuration of a DB is entirely at the discretion of the user; DBs are a very flexible and convenient mechanism for storing user information.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
-#### Instance data blocks (iDBs)
+#### <!-- H4 -->Instance data blocks (iDBs)
 
 Instance data blocks are a used by function blocks (FBs) as retentive data storage areas. These preserve data between successive calls of the block and are a requirement when using function blocks. Each call of a function block requires its own iDB.
 <br><br>
 
-#### User data types (UDTs)
+#### <!-- H4 -->User data types (UDTs)
 
 The PAL will rely heavily on the use of data structures to pass information between modules. UDTs are used to define the internal structure of DBs and can be passed as parameters into functions (FCs) and function blocks (FBs). Within the Siemens Controller these data structures are variously called *User Defined Data Types* or *User Data Types* or *PLC Data Types*. 
 
@@ -108,7 +109,7 @@ For clarity, the term UDT (User Data Type) is used to specify a user defined dat
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>
-### 2.1.3&emsp;&emsp;&nbsp;Built-in system blocks
+### 2.1.3&emsp;&emsp;&emsp;&ensp;&nbsp;&puncsp;&hairsp;<!-- H3 -->Built-in system blocks
 
 The Simatic Controllers and the TIA Portal programming environment have built-in system blocks that perform specific functions (for example, a PID control loop,), these blocks will always be used in preference to developing a new block with similar functionality.
 
