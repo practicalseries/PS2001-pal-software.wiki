@@ -1,3 +1,4 @@
+<hr>
 <table align="center"><tr>
         <td align="center">
                 <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Imposing-a-folder-structure-on-a-Wiki">
