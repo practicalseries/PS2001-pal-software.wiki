@@ -192,7 +192,11 @@ Communications : to Controller and any other form of communication
 Communications : required by the system e.g. point-to-point serial communications,
 Communications : ProfiBus field messaging etc.
 ```
-<br>
+<table align="center"><!-- IMAGE CAPTION -->
+<tr><td><p align="center"><em>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Figure 1.1 &mdash; PAL software execution chart&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</em></p></td></tr>
+</table>
+<br><!-- Leave blank line below -->        <!-- IMAGE CAPTION END-->
+
 <br>
 
 The above list is the complete PAL programme structure, not all Controller programmes will have all these steps (it depends on the application in question). However, where a step is used, it must follow the execution order shown in the above list.

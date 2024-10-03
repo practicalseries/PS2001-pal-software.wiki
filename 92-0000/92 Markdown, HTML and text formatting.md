@@ -107,10 +107,10 @@ A(<br>Markdown text<br>in a **.md** file<br><br>) --> B((<br>&emsp;Markdown&emsp
 B --> C{<br>HTML<br><br>}
 C --> D[<br>Rendered output<br>in a browser<br><br>]
 ```
-<table align="center">
-<tr><td><p align="center"><em>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Figure 92.2 &mdash; A A visual representation of the Markdown process&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</em></p></td></tr>
+<table align="center"><!-- IMAGE CAPTION -->
+<tr><td><p align="center"><em>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Figure 92.2 &mdash; A visual representation of the Markdown process&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</em></p></td></tr>
 </table>
-<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
+<br><!-- Leave blank line below -->        <!-- IMAGE CAPTION END-->
 
 For the purposes of producing a GitHub Wiki, all that is needed is the first part — it is necessary to write the Wiki content. GitHub does the rest.
 
