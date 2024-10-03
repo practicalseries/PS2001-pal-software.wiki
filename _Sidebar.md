@@ -64,7 +64,7 @@
 &emsp;&emsp;&thinsp;[2.2.1 &ensp;&nbsp;&nbsp;&puncsp;Cyclic programme execution](02.02-execution-of-controller-software#221cyclic-programme-execution)<br>
 </details>
 
-<details open>
+<details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a></summary>
 
 &emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](90-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
@@ -79,6 +79,30 @@
 &emsp;&emsp;&thinsp;[90.6.1 &ensp;&thinsp;What are sidebars and footers?](90.05-Basic-components-of-a-Wiki#9061what-are-sidebars-and-footers)<br>
 &emsp;&emsp;&thinsp;[90.6.2 &ensp;&thinsp;Create a sidebar or footer in GitHub](90.05-Basic-components-of-a-Wiki#9062create-a-sidebar-or-footer-in-github)<br>
 &emsp;&emsp;&thinsp;[90.6.3 &ensp;&thinsp;Create a sidebar or footer locally](90.05-Basic-components-of-a-Wiki#9063create-a-sidebar-or-footer-locally)<br>
+</details>
+
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a></summary>
+
+&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;The default arrangement](91-imposing-a-folder-structure-on-a-wiki#911the-default-arrangement)<br>
+&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;A practical Wiki folder structure](91-imposing-a-folder-structure-on-a-wiki#912a-practical-wiki-folder-structure)<br>
+&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Page Numbering in the Wiki](91-imposing-a-folder-structure-on-a-wiki#9121page-numbering-in-the-wiki-structure)<br>
+&emsp;&emsp;&thinsp;[91.2.2 &ensp;&thinsp;Rules for page numbering](91-imposing-a-folder-structure-on-a-wiki#9122rules-for-page-numbering)<br>
+&emsp;&emsp;&thinsp;[91.2.2 &ensp;&thinsp;Subfolder names for Wiki pages](91-imposing-a-folder-structure-on-a-wiki#9123subfolder-names-for-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[91.2.3 &ensp;&thinsp;Page names for Wiki pages](91-imposing-a-folder-structure-on-a-wiki#9124page-names-for-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[91.2.4 &ensp;&thinsp;Storing images and other data](91-imposing-a-folder-structure-on-a-wiki#9125storing-images-and-other-data)<br>
+</details>
+
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-HTML-and-text-formatting">92.&nbsp;&thinsp;Markdown, HTML and text formatting</a></summary>
+
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-HTML-and-text-formatting#a-note-by-the-author)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Some useful Markdown sites](92-Markdown,-HTML-and-text-formatting#some-useful-markdown-sites)<br>
+&emsp;&emsp;&thinsp;[92.1. &emsp;&hairsp;&hairsp;An overview of Markdown](92-Markdown,-HTML-and-text-formatting#921an-overview-of-markdown)<br>
+&emsp;&emsp;&thinsp;[92.1.1 &ensp;&thinsp;How Markdown works](92-Markdown,-HTML-and-text-formatting#9211how-markdown-works)<br>
+&emsp;&emsp;&thinsp;[92.1.2 &ensp;&thinsp;Markdown flavours](92-Markdown,-HTML-and-text-formatting#9212markdown-flavours)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GitHub Flavoured Markdown (GFM)](92-Markdown,-HTML-and-text-formatting#github-flavoured-markdown-gfm)<br>
+&emsp;&emsp;&thinsp;[92.1.3 &ensp;&thinsp;PracticalSeries Markdown](92-Markdown,-HTML-and-text-formatting#9213practicalseries-markdown)<br>
 </details>
 
 <details>
