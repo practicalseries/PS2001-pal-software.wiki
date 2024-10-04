@@ -29,7 +29,7 @@ Lorem<sup>1</sup> ipsum dolor sit amet, consectetur adipiscing elit. In consecte
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1514" alt="A Markdown file"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1514" alt="A Markdown file"></td></tr>
 <tr><td align="center"><em>Figure 92.1 &mdash; A Markdown file</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->

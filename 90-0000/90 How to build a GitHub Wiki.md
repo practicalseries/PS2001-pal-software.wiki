@@ -46,7 +46,7 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-01.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-01.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -57,7 +57,7 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png?bxno=0944" alt="Disabling a Wiki">
+<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-02.png?bxno=0944" alt="Disabling a Wiki">
 <tr><td align="center"><em>Figure 90.2 &mdash; Disabling a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -92,7 +92,7 @@ This bit is easy, in the main repository, click the Wiki link at the top:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-03.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-03.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 90.3 &mdash; Creating a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -101,7 +101,7 @@ This opens the create first page screen:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-04.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-04.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 90.4 &mdash; Create the first page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -112,7 +112,7 @@ This creates the main page of the Wiki; this page is always called ```Home``` (i
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-05.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-05.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 90.5 &mdash; Home page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -136,7 +136,7 @@ To create the page, click **Save page** and that’s it, clicking the Wiki link 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-06.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-06.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 90.6 &mdash; The newly created Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -162,7 +162,7 @@ To make a local copy of this repository using VS Code:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-07.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-07.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 90.7 &mdash; Clone a local copy of a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -171,7 +171,7 @@ To make a local copy of this repository using VS Code:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-08.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/90-0000/02-images/fig-90-08.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 90.8 &mdash; A local copy of the Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
