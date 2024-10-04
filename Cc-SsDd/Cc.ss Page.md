@@ -64,7 +64,7 @@ Lorem<sup>1</sup> ipsum dolor sit amet, consectetur adipiscing elit. In consecte
         <td align="center">Document modules</td>
         <td align="center">Doc</td>
         <td align="center">N/A</td>
-</td></tr>
+</tr><tr>
 <td colspan="4" align="center"><em>Table 2.4 &mdash; Block and number allocations for the PAL</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
