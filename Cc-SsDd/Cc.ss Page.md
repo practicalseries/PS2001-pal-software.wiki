@@ -70,6 +70,10 @@ Lorem<sup>1</sup> ipsum dolor sit amet, consectetur adipiscing elit. In consecte
 
 &emsp;&emsp;&emsp;<!--- Enter URL -->https://www.markdownguide.org/
 
+&emsp;&emsp;&emsp;<!--- Fragment -->```<p align="right">Align text to the right</p>```
+
+
+
 > [!NOTE]<!-- NOTE ALERT -->
 > <sup>1</sup>&emsp;Note text.
 
