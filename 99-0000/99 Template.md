@@ -6,12 +6,6 @@
 Example text <img src="https://github.com/practicalseries/PS2001-pal-software/wiki/99-0000/02-images/test09.svg?bxno=1009
 " alt="Click to see the source">
 
-a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z
-
-In principle, liquid rocket engines are simple, far simpler than the internal combustion engine. Liquid fuel is pumped into a combustion chamber in the presence of liquid oxygen and a flame. It burns. That’s all there is to it. There are no crankshafts to turn, no pistons to drive. The burning fuel produces energy in the form of gases that exit through the rocket’s nozzle. The force the gases produce against the top of the engine is called thrust. The thrust is transmitted through the rocket’s structure and, if it is greater than the weight of the rocket, the rocket lifts off. Put in its most basic terms, for any rocket to work there are two things that must be done extremely well: The propellants must be brought together, and then they must burn smoothly. In the F-l, just pumping the propellants to the combustion chamber raised unprecedented demands. The F-l used liquid oxygen (LOX) and R.P.-1, a form of kerosene. The pumps, one for the fuel and one for the LOX, had to deliver the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute, and the LOX at the rate of 24,811 gallons per minute. Driven by a 55,000-horsepower turbine, the pumps had to operate at drastically different temperatures: 60 degrees Fahrenheit for the fuel, –300 degrees for the LOX, while the turbine itself ran at 1,200 degrees. To complicate matters, the whole assembly had to be light and compact enough to fit on board the rocket and nonetheless sturdy enough to resist the pressures, vibrations, and other stresses of launch and flight. Developing the pumps was still not as hard as solving the second basic problem of rocket engines: making the propellants burn smoothly once they had reached the combustion chamber. The pumps brought the kerosene and the LOX to a circular metal slab three feet in diameter and about four inches thick, weighing 1,000 pounds, called the injector plate. The injector plate was pocked with 6,300 holes less than a quarter of an inch in diameter through which the kerosene and LOX entered the combustion chamber. Most of the propellant streams were arranged in groups of five. Two of the five, both kerosene, impinged on each other at a carefully defined distance below the top of the plate, forming a fan-shaped spray. The other three in each five-hole group were of LOX. These also impinged on one another, forming another fan. The two fans intersected. There, given the presence of a flame, they would combust. In the F-l, the combustion chamber was a barrel about thirty-six inches wide and thirty inches long, closed at one end by the injection plate and opening into a nozzle at the other end. A few seconds before ignition, four small pre-burners in the combustion chamber — pilot lights, in effect — were lit, providing a flame at the point of impingement. As the pumps screamed up to speed, valves snapped open and more than a ton of kerosene and two tons of liquid oxygen burst into the combustion chamber. Per second. The gases produced by their ignition roared out through the throat, the open bottom of the barrel, into the cone of the nozzle below. In the course of the few seconds from ignition to full power (mainstage), the interior of the combustion chamber went from ambient temperature to 5,000 degrees Fahrenheit. At the face of the injector plate, pressure went from zero to 1,150 pounds per square inch. Given that combination of propellants, pressures, and nozzle design, the force generated totalled 1.5 million pounds. In the first stage of a Saturn V, five F-l s were to ignite simultaneously and sustain mainstage combustion for 150 seconds.
-
-abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz
-
 
 <p align="right">Align text to the right</p>
 
@@ -195,14 +189,14 @@ These are the actual headings with the correct formatting (note the use of emoji
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-# 0.&emsp;&emsp;&emsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█ and 2,3,5,6,8,9
-# 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 4.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 7.&emsp;&emsp;&ensp;&nbsp;&puncsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 90.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 91.&emsp;&emsp;&nbsp;&thinsp;&hairsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 94.&emsp;&ensp;&nbsp;&thinsp;&thinsp;&puncsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-# 97.&emsp;&ensp;&nbsp;&puncsp;&puncsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+# 0.&emsp;&emsp;&emsp;<!-- H1 -->Heading 1 (Chapter)█and 2,3,5,6,8,9
+# 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█
+# 4.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█
+# 7.&emsp;&emsp;&ensp;&nbsp;&puncsp;<!-- H1 -->Heading 1 (Chapter)█
+# 90.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█
+# 91.&emsp;&emsp;&nbsp;&thinsp;&hairsp;<!-- H1 -->Heading 1 (Chapter)█
+# 94.&emsp;&ensp;&nbsp;&thinsp;&thinsp;&puncsp;<!-- H1 -->Heading 1 (Chapter)█
+# 97.&emsp;&ensp;&nbsp;&puncsp;&puncsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█
 
 
 
@@ -213,66 +207,66 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus l
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-## 0.0.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 0.1.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 0.4.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 0.7.&ensp;&emsp;&emsp;&ensp;&nbsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 1.1.&ensp;&emsp;&emsp;&emsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 1.4.&ensp;&emsp;&emsp;&emsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 1.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 4.4.&ensp;&emsp;&ensp;&nbsp;&thinsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 4.7.&ensp;&emsp;&emsp;&emsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 7.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&nbsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 10.1.&emsp;&emsp;&ensp;&ensp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 10.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 10.4.&emsp;&emsp;&nbsp;&thinsp;&thinsp;&nbsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 10.7.&emsp;&emsp;&nbsp;&ensp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 11.1.&emsp;&emsp;&nbsp;&ensp;&ensp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 11.4.&emsp;&emsp;&ensp;&puncsp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 11.7.&emsp;&emsp;&ensp;&ensp;&nbsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 14.4.&emsp;&emsp;&ensp;&nbsp;&nbsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 14.7.&emsp;&emsp;&ensp;&nbsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 17.7.&emsp;&emsp;&ensp;&ensp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 20.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 20.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 20.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 20.7.&emsp;&emsp;&puncsp;&ensp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 21.1.&emsp;&emsp;&ensp;&ensp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 21.4.&emsp;&emsp;&nbsp;&nbsp;&hairsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 21.7.&emsp;&emsp;&nbsp;&ensp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 24.4.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 24.7.&emsp;&emsp;&nbsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
-## 27.7.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+## 0.0.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 0.1.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 0.4.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 0.7.&ensp;&emsp;&emsp;&ensp;&nbsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█
+## 1.1.&ensp;&emsp;&emsp;&emsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 1.4.&ensp;&emsp;&emsp;&emsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 1.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 4.4.&ensp;&emsp;&ensp;&nbsp;&thinsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 4.7.&ensp;&emsp;&emsp;&emsp;<!-- H2 -->Heading 1.1 (Section)█
+## 7.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&nbsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█
+## 10.1.&emsp;&emsp;&ensp;&ensp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█
+## 10.2.&emsp;&emsp;&nbsp;&nbsp;&nbsp;&nbsp;<!-- H2 -->Heading 1.1 (Section)█
+## 10.4.&emsp;&emsp;&nbsp;&thinsp;&thinsp;&nbsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 10.7.&emsp;&emsp;&nbsp;&ensp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 11.1.&emsp;&emsp;&nbsp;&ensp;&ensp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 11.4.&emsp;&emsp;&ensp;&puncsp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 11.7.&emsp;&emsp;&ensp;&ensp;&nbsp;<!-- H2 -->Heading 1.1 (Section)█
+## 14.4.&emsp;&emsp;&ensp;&nbsp;&nbsp;<!-- H2 -->Heading 1.1 (Section)█
+## 14.7.&emsp;&emsp;&ensp;&nbsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 17.7.&emsp;&emsp;&ensp;&ensp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 20.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█
+## 20.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 20.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 20.7.&emsp;&emsp;&puncsp;&ensp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 21.1.&emsp;&emsp;&ensp;&ensp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█
+## 21.4.&emsp;&emsp;&nbsp;&nbsp;&hairsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 21.7.&emsp;&emsp;&nbsp;&ensp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 24.4.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 24.7.&emsp;&emsp;&nbsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## 27.7.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-### 1.1.1&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 1.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 1.1.4&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 2.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&puncsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 2.1.4&emsp;&emsp;&emsp;&ensp;&puncsp;&puncsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 90.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 90.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 91.2.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
-### 91.2.4&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;
+### 1.1.1&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 1.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 1.1.4&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 2.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&puncsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 2.1.4&emsp;&emsp;&emsp;&ensp;&puncsp;&puncsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 90.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 90.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 91.2.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 91.2.4&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-#### <!-- H4 -->Heading 4 (Inline normal)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+#### <!-- H4 -->Heading 4 (Inline normal)█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-#### &emsp;&emsp;&emsp;&emsp;&emsp;<!-- H4 -->Heading 4 (Inline indented)█&hairsp;█&thinsp;█&puncsp;█&nbsp;█&ensp;█&emsp;█
+#### &emsp;&emsp;&emsp;&emsp;&emsp;<!-- H4 -->Heading 4 (Inline indented)█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
@@ -815,3 +809,12 @@ H~2~O
 ### Superscript
 
 X^2^
+
+
+
+a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z
+
+In principle, liquid rocket engines are simple, far simpler than the internal combustion engine. Liquid fuel is pumped into a combustion chamber in the presence of liquid oxygen and a flame. It burns. That’s all there is to it. There are no crankshafts to turn, no pistons to drive. The burning fuel produces energy in the form of gases that exit through the rocket’s nozzle. The force the gases produce against the top of the engine is called thrust. The thrust is transmitted through the rocket’s structure and, if it is greater than the weight of the rocket, the rocket lifts off. Put in its most basic terms, for any rocket to work there are two things that must be done extremely well: The propellants must be brought together, and then they must burn smoothly. In the F-l, just pumping the propellants to the combustion chamber raised unprecedented demands. The F-l used liquid oxygen (LOX) and R.P.-1, a form of kerosene. The pumps, one for the fuel and one for the LOX, had to deliver the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute, and the LOX at the rate of 24,811 gallons per minute. Driven by a 55,000-horsepower turbine, the pumps had to operate at drastically different temperatures: 60 degrees Fahrenheit for the fuel, –300 degrees for the LOX, while the turbine itself ran at 1,200 degrees. To complicate matters, the whole assembly had to be light and compact enough to fit on board the rocket and nonetheless sturdy enough to resist the pressures, vibrations, and other stresses of launch and flight. Developing the pumps was still not as hard as solving the second basic problem of rocket engines: making the propellants burn smoothly once they had reached the combustion chamber. The pumps brought the kerosene and the LOX to a circular metal slab three feet in diameter and about four inches thick, weighing 1,000 pounds, called the injector plate. The injector plate was pocked with 6,300 holes less than a quarter of an inch in diameter through which the kerosene and LOX entered the combustion chamber. Most of the propellant streams were arranged in groups of five. Two of the five, both kerosene, impinged on each other at a carefully defined distance below the top of the plate, forming a fan-shaped spray. The other three in each five-hole group were of LOX. These also impinged on one another, forming another fan. The two fans intersected. There, given the presence of a flame, they would combust. In the F-l, the combustion chamber was a barrel about thirty-six inches wide and thirty inches long, closed at one end by the injection plate and opening into a nozzle at the other end. A few seconds before ignition, four small pre-burners in the combustion chamber — pilot lights, in effect — were lit, providing a flame at the point of impingement. As the pumps screamed up to speed, valves snapped open and more than a ton of kerosene and two tons of liquid oxygen burst into the combustion chamber. Per second. The gases produced by their ignition roared out through the throat, the open bottom of the barrel, into the cone of the nozzle below. In the course of the few seconds from ignition to full power (mainstage), the interior of the combustion chamber went from ambient temperature to 5,000 degrees Fahrenheit. At the face of the injector plate, pressure went from zero to 1,150 pounds per square inch. Given that combination of propellants, pressures, and nozzle design, the force generated totalled 1.5 million pounds. In the first stage of a Saturn V, five F-l s were to ignite simultaneously and sustain mainstage combustion for 150 seconds.
+
+abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz
+
