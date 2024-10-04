@@ -49,12 +49,12 @@ Lorem<sup>1</sup> ipsum dolor sit amet, consectetur adipiscing elit. In consecte
         <td align="center">Application modules</td>
         <td align="center">App</td>
         <td align="center">Dynamic data storage</td>
-</tr></tr>
+</tr><tr>
         <td align="center">40001-59999</td>
         <td align="center">Template modules (application)</td>
         <td align="center">Temp</td>
         <td align="center">N/A</td>
-</tr></tr>
+</tr><tr>
         <td align="center">60001-60999</td>
         <td align="center">Template modules (interrupts)</td>
         <td align="center">Temp</td>
