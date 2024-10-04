@@ -40,13 +40,13 @@ The following are some useful sites that cover both the basics and the more esot
 
 Firstly *(for what it is worth)*, the official GitHub specification for GitHub flavoured markdown:
 
-&emsp;&emsp;&emsp;<!--- Enter URL-->https://github.github.com/gfm/
+&emsp;&emsp;&emsp;<!--- Enter URL -->https://github.github.com/gfm/
 
 This is the official specification for what is supported by GFM, it is to a large extent impenetrable and is difficult to understand. Section 4.6 for example, discusses the use of the HTML tag ```<style>``` tag (example 114) and seems to imply it is supported by GFM. Similarly the ```<script>``` is used in example 140; both however, are not supported by GFM. Again, the document is confusing &mdash; I may be missing something.
 
 Next is a much more useful site:
 
-&emsp;&emsp;&emsp;<!--- Enter URL-->https://www.markdownguide.org/
+&emsp;&emsp;&emsp;<!--- Enter URL -->https://www.markdownguide.org/
 
 This site is developed by Matt Cone and is a comprehensive list of what Markdown can do. The only slight problem is that is covers various different types of Markdown alternatives (GitHub Flavoured Markdown is only one of many) and the different variations all support different levels of complexity and function, they are all effectively different version of Markdown.
 
@@ -54,11 +54,11 @@ This site was my goto reference for Markdown and the use of HTML within GitHub f
 
 The following covers the features of Markdown in a concise form, it was written by [John Gruber](https://en.wikipedia.org/wiki/John_Gruber) who, it so happens, invented Markdown:
 
-&emsp;&emsp;&emsp;<!--- Enter URL-->https://daringfireball.net/projects/markdown/basics
+&emsp;&emsp;&emsp;<!--- Enter URL -->https://daringfireball.net/projects/markdown/basics
 
 There is one other site listed here that is a bit of an oddball, but I think it may turnout to be quite useful, it’s certainly clever:
 
-&emsp;&emsp;&emsp;<!--- Enter URL-->https://pragmaticpineapple.com/adding-custom-html-and-css-to-github-readme/
+&emsp;&emsp;&emsp;<!--- Enter URL -->https://pragmaticpineapple.com/adding-custom-html-and-css-to-github-readme/
 
 GitHub Flavoured Markdown supports the use of SVG images. Now it turns out that you can do quite a lot with the SVG format (SVG is really just a container for code that usually renders a graphical image in a vector format). SVG supports the use of a ```ForeignObject``` element and this element can contain HTML and also inline CSS, it is a way around the HTML restrictions imposed by GitHub *(given their obsession with security, I’m surprised they allow it)*.
 
