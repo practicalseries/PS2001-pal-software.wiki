@@ -193,7 +193,7 @@ Communications : required by the system e.g. point-to-point serial communication
 Communications : ProfiBus field messaging etc.
 ```
 <table align="center"><!-- IMAGE CAPTION -->
-<tr><td><p align="center"><em>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Figure 1.1 &mdash; PAL software execution chart&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</em></p></td></tr>
+<tr><td align="center"><em>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Figure 1.1 &mdash; PAL software execution chart&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE CAPTION END-->
 
