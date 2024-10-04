@@ -189,7 +189,7 @@ These are the actual headings with the correct formatting (note the use of emoji
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
-# 0.&emsp;&emsp;&emsp;<!-- H1 -->Heading 1 (Chapter)█and 2,3,5,6,8,9
+# 0.&emsp;&emsp;&emsp;<!-- H1 -->Heading 1 (Chapter)█ and 2,3,5,6,8,9
 # 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█
 # 4.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█
 # 7.&emsp;&emsp;&ensp;&nbsp;&puncsp;<!-- H1 -->Heading 1 (Chapter)█
