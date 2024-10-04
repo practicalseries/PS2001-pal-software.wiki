@@ -1,6 +1,6 @@
 ###### $${\color{white}Top}$$
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1439" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-dij-blue.svg"></p>
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9900-djd--blue.svg"></p>
 
 
 Example text <img src="https://github.com/practicalseries/PS2001-pal-software/wiki/99-0000/02-images/test09.svg?bxno=1009
