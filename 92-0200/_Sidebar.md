@@ -114,7 +114,7 @@ Licence
 &emsp;&emsp;&thinsp;[91.2.4 &ensp;&thinsp;Storing images and other data](91-imposing-a-folder-structure-on-a-wiki#9125storing-images-and-other-data)<br>
 </details>
 
-<details><!-- SECTION 92 -->
+<details open><!-- SECTION 92 -->
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-HTML-and-text-formatting">92.&nbsp;&thinsp;Markdown, HTML and text formatting</a>
 </summary><!-- BLANK LINE BELOW -->
 
