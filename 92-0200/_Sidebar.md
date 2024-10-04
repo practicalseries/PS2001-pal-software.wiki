@@ -125,6 +125,13 @@ Licence
 &emsp;&emsp;&thinsp;[92.1.2 &ensp;&thinsp;Markdown flavours](92-Markdown,-HTML-and-text-formatting#9212markdown-flavours)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GitHub Flavoured Markdown (GFM)](92-Markdown,-HTML-and-text-formatting#github-flavoured-markdown-gfm)<br>
 &emsp;&emsp;&thinsp;[92.1.3 &ensp;&thinsp;PracticalSeries Markdown](92-Markdown,-HTML-and-text-formatting#9213practicalseries-markdown)<br>
+&emsp;&emsp;&thinsp;[92.2. &emsp;&hairsp;&hairsp;Basic Markdown and syntax](92.02-Basic-Markdown-and-syntax#922basic-markdown-and-syntax)<br>
+&emsp;&emsp;&thinsp;[92.2.1 &ensp;&thinsp;Body text and fonts](92.02-Basic-Markdown-and-syntax#9221body-text-and-fonts)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Body text responsive design](92.02-Basic-Markdown-and-syntax#body-text-responsive-design)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Body text in sidebars and footers](92.02-Basic-Markdown-and-syntax#body-text-in-sidebars-and-footers)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Body text examples](92.02-Basic-Markdown-and-syntax#body-text-examples)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Alignment of Body text](92.02-Basic-Markdown-and-syntax#alignment-of-body-text)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Body text properties](92.02-Basic-Markdown-and-syntax#body-text-properties)<br>
 </details>
 
 <details><!-- SECTION 99 -->
