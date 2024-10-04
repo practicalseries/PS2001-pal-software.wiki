@@ -98,7 +98,7 @@ Licence
 
 &emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](90-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
 &emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](90-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
-&emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-github-repository)<br>
+&emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-repository)<br>
 &emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
 &emsp;&emsp;&thinsp;[90.5. &emsp;&hairsp;&hairsp;Basic components of a Wiki](90.05-Basic-components-of-a-Wiki#905basic-components-of-a-wiki-page)<br>
 &emsp;&emsp;&thinsp;[90.5.1 &ensp;&thinsp;Title bar and revision](90.05-Basic-components-of-a-Wiki#9051title-bar-and-revision)<br>
