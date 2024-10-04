@@ -132,6 +132,11 @@ Licence
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Body text examples](92.02-Basic-Markdown-and-syntax#body-text-examples)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Alignment of Body text](92.02-Basic-Markdown-and-syntax#alignment-of-body-text)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Body text properties](92.02-Basic-Markdown-and-syntax#body-text-properties)<br>
+&emsp;&emsp;&thinsp;[92.2.2 &ensp;&thinsp;Headings](92.02-Basic-Markdown-and-syntax#9222headings)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Heading Markdown rules](92.02-Basic-Markdown-and-syntax#heading-markdown-rules)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Heading examples](92.02-Basic-Markdown-and-syntax#heading-examples)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Heading properties](92.02-Basic-Markdown-and-syntax#heading-properties)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Heading alternatives](92.02-Basic-Markdown-and-syntax#heading-alternatives)<br>
 </details>
 
 <details><!-- SECTION 99 -->
