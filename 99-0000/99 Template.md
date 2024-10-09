@@ -16,7 +16,9 @@ Example text <img src="https://github.com/practicalseries/PS2001-pal-software/wi
 
 <table><tr>
 <td>Line 1<br>Line 2<br>Line 3</td>
-<td valign="top">Text 1</td>
+<td valign="top">valign top</td>
+<td valign="middle">valign middle</td>
+<td valign="bottom">valign bottom</td>
 </tr></table>
 
 
