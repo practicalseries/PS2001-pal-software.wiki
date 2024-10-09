@@ -11,6 +11,21 @@ Example text <img src="https://github.com/practicalseries/PS2001-pal-software/wi
 
 
 # Page contents (99-Template)
+
+## valign attribute
+
+<table><tr>
+<td>Line 1<br>Line 2<br>Line 3</td>
+<td valign="top">Text 1</td>
+</tr></table>
+
+
+
+
+
+
+
+
 <table>
     <tr>
         <td  align="left">
