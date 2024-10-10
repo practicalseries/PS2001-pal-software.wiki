@@ -21,7 +21,7 @@ Example text <img src="https://github.com/practicalseries/PS2001-pal-software/wi
 <td valign="bottom">valign bottom</td>
 </tr></table>
 
-O
+
 
 
 

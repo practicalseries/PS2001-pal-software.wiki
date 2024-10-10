@@ -9,7 +9,7 @@
 
 This section and those following cover the standard markdown and GitHub Flavoured Markdown (GFM) formatting techniques available within Wiki pages. It also covers the use of Hypertext Markup Language (HTML) within Wiki pages. 
 
-HTML can be used within Wiki pages to a limited extent (GitHub restricts the range of HTML tags and commands that can be used on its pages), but even this restricted use of HTML within Wiki pages is very useful and generally leads to better formatting on a Wiki page.
+HTML can be used within Wiki pages to a limited extent (GitHub restricts the range of HTML tags and commands that can be used on its pages), but even this restricted form of HTML within Wiki pages is very useful and generally leads to better formatting on a Wiki page.
 
 #### <!-- H4 -->A note by the Author
 
@@ -86,7 +86,7 @@ Markdown is not generally application specific; it is designed to be platform in
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
-### 92.1.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!--H3-->How Markdown works
+## 92.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->How Markdown works
 
 Markdown is written in a plain text file with the extension ```.md```. Markdown files are normally created in a text editor (in my case this is Microsoft’s Visual Studio Code or more commonly just VS Code). The following is an extract of the Markdown file for this page:
 
@@ -118,13 +118,13 @@ GitHub helps the writing process (on its website), by allowing the written ```.m
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 92.1.2&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown flavours
+## 92.3.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Markdown flavours
 
 Virtually every implementation of Markdown uses a slightly different version, each with its own features and variations. These are referred to as *“flavours”* of Markdown *(I know, the terminology is awful)*.
 
 In the case of GitHub, the only thing we need to know about is GitHub Flavoured Markdown.
 
-#### <!-- H4 -->GitHub Flavoured Markdown (GFM)
+### 92.3.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->GitHub Flavoured Markdown (GFM)
 
 There is a common set of rules for basic Markdown, these include adding headings, images, links, emphasis &c. These are called the **basic Markdown syntax**.
 
@@ -136,7 +136,41 @@ The following sections give an explanation of each.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 92.1.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->PracticalSeries Markdown
+## 92.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->HTML and Markdown
+
+The fact the Markdown is rendered into HTML, and the fact that Markdown by itself is lacking in certain areas, probably explains why most Markdown processors allow *certain* elements of HTML to be used directly in the Markdown text.
+
+GitHub is no exception and it supports a wide range of HTML tags and attributes. In most cases, everything that can be done with Markdown can be replicated using HTML tags and attributes.
+
+This guide is not intended to be an instruction manual for HTML *(although I do have one here: https://www.practicalseries.com/1001-webdevelopment/index.html)*, but wherever I give an example of how to do something with Markdown, I also include the HTML equivalent.
+
+In many cases (tables for example), HTML is much easier and more flexible than Markdown.
+
+
+
+
+
+
+HTML with GitHub Markdown
+
+GitHub tolerates HTML in its Wiki pages *(I think reluctantly)*. It is however, quite strict about what it will allow. It does not, for example (and much to many people’s annoyance), allow the ```<style>``` tag, it thinks it is dangerous: *“not allowed for security reasons”*. It’s annoying because the style tag give access to a lot of useful things like text alignment. It also means it’s practically impossible to change font colour.
+
+> Although GitHub doesn’t allow the style tag or the use of CSS on its Wiki pages, it does allow the use of SVG images. I hadn’t realised before I started this that SVG files can actually contain HTML and CSS code that is executed when the image is loaded. This gives a workaround (albeit a very awkward one) to having CSS on a Wiki page. It is also a glaring hole in GitHub’s security. There are several articles on the subject, this is one: https://pragmaticpineapple.com/adding-custom-html-and-css-to-github-readme/
+
+When GitHub detects HTML tags in a Markdown page, it *“sanitises”* the HTML by stripping out anything it doesn’t like. Effectively there is a white list for tags that GitHub will allow. Similarly, it also removes certain attributes it doesn’t like if it finds them attached to a tag.
+
+In addition, there are some tags and attributes which, while not officially whitelisted by GitHub, work perfectly well. There is a useful page (https://github.com/bryanbraun/github-wiki-html-test/wiki) that runs through all the main HTML tags and tries them on a GitHub wiki page.
+
+
+
+
+
+
+
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## 92.5.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->PracticalSeries Markdown
 
 I haven’t invented my own Mardown *“flavour”*, but I have discovered various workarounds and techniques that give consistency and a visual style to the PracticalSeries Wiki pages, things like the link to the top of the page that appears at the end of each section:
 
