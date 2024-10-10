@@ -422,7 +422,7 @@ There is no direct support for underlining text in Markdown (nothing with asteri
         <td align="left">The next word is &lt;u&gt;underlined&lt;/u&gt;</td>
         <td align="left"><p>The next word is <u>underlined</u></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.1 &mdash; underlined text</em></td>
+<td  colspan="2" align="center"><em>Figure 93.1 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Bold can carry over between lines:
@@ -431,40 +431,24 @@ Bold can carry over between lines:
         <th align="center">MARKDOWN &emsp;&emsp;</th>
         <th align="center">GITHUB OUTPUT</th>
 </tr><tr>
-        <td align="left">This is not in bold **the rest of the line is in bold<br><br>And so is this.**</td>
-        <td align="left"><p>This is not in bold <strong>the rest of the line is in bold<br><br>And so is this.</strong></p></td>
+        <td align="left">This is not underlined &lt;u&gt;the rest of the line is&lt;/u&gt;<br><br>&lt;u&gt;And so is this.&lt;/u&gt;</td>
+        <td align="left"><p>This is not underlined <u>the rest of the line is in bold</u><br><br><u>And so is this.</u></p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.15 &mdash; Bold text</em></td><td  align="center"><em>Figure 92.16 &mdash; Result on GitHub</em></td>
+<td  colspan="2" align="center"><em>Figure 92.2 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
-
-A double underscore can be used in exactly the same way
-
-<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
-</tr><tr>
-        <td align="left">The next word is in __bold__</td>
-        <td align="left"><p>The next word is in <strong>bold</strong></p></td>
-</tr><tr>
-<td  align="center"><em>Figure 92.13 &mdash; Bold text</em></td><td  align="center"><em>Figure 92.14 &mdash; Result on GitHub</em></td>
-</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
-
-> [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
-> **DO NOT USE THIS METHOD.**
-
-The use of two underscore characters for bold in the middle of a word is misinterpreted by some Markdown applications, don’t use underscores, always use asterisks.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.3.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for bold
+### 93.5.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for underlining
 
-1. Surround the text that is to be in bold with two asterisks (**) before and after
-2. Do not use double underscores (always use asterisks)
-3. Bold text can span lines 
+1. The first rule is don’t underline things. <u>Ever!</u> Underlined text can be confused as a link, plus it just looks bad
+2. Use a ```<u>``` before the text that is to be underlined and a ```</u>``` at the end
+3. Underlining does not span blank lines
+
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.3.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Bold text examples
+### 93.5.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->underlined text examples
 
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
@@ -472,15 +456,11 @@ The use of two underscore characters for bold in the middle of a word is misinte
         <th align="center">HTML</th>
         <th align="center">GITHUB OUTPUT</th>
 </tr><tr>
-        <td align="left">Lorem **ipsum** dolor sit</td>
-        <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;ipsum&lt;/strong&gt; dolor sit&lt;/p&gt;</td>
-        <td align="left">Lorem <strong>ipsum</strong> dolor sit</td>
+        <td align="left">Not available</td>
+        <td align="left">&lt;p&gt;Lorem.&lt;u&gt;ipsum&lt;/u&gt; dolor sit&lt;/p&gt;</td>
+        <td align="left">Lorem <u>ipsum</u> dolor sit</td>
 </tr><tr>
-        <td align="left"><p>Lorem **ipsum dolor sit </p><p> Consectetur** elit.</p></td>
-        <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;ipsum dolor sit&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;<br>&lt;strong&gt;Consectetur&lt;/strong&gt; elit.&lt;/p&gt;</td>
-        <td align="left"><p>Lorem <strong>ipsum dolor sit </strong></p><p><strong> Consectetur</strong> elit.</p></td>
-</tr><tr>
-<td colspan="3" align="center"><em>Table 92.6 &mdash; Bold text examples</em></td>
+<td colspan="3" align="center"><em>Table 92.1 &mdash; Underlined text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
