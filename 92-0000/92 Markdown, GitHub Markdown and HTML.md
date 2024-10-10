@@ -213,7 +213,7 @@ The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
 
 Tags that are not in either the blacklist or the whitelist are a greya area. Things like ```<section>``` work, things like ```<option>``` don't.
 
-A rough rule of thumb is that harmless or informative static tags like ```<section> and <figure>``` work, tags that have some form of live data or have an interaction like ```<time></time> and <option></option>``` do not work.
+A rough rule of thumb is that harmless or informative static tags like ```<section>``` and ```<figure>``` work, tags that have some form of live data or have an interaction like ```<time>``` and ```<option>``` do not work.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
