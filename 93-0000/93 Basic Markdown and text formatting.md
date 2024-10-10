@@ -594,16 +594,11 @@ Unlike bold and italics, strikethrough cannot carry over between lines. Each lin
 <td colspan="3" align="center"><em>Table 93.10 &mdash; Strikethrough text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
-
-
-test---
-text
+---
 
 ---
 
-text
-
-
+---
 
 
 
