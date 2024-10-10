@@ -752,8 +752,8 @@ This is what it looks like on a Wiki page (below):
                             <td align="center">&amp;ge;</td>
                             <td align="center">&amp;#8805;</td>
                         </tr>
-<!-- Header row -->     <tr>
-                            <th colspan="2">html reserved</th>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>html reserved</th>
                             <th>html</th>
                             <th>code</th>
                             <th colspan="2">html reserved</th>
