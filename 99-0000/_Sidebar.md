@@ -124,7 +124,7 @@ Licence
 </details>
 
 <details><!-- SECTION 92 -->
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-GitHub-Markdown-and-HTML">92.&nbsp;&thinsp;Markdown, HTML and text formatting</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-GitHub-Markdown-and-HTML">92.&nbsp;&thinsp;Markdown, GitHub Markdown and HTML</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-GitHub-Markdown-and-HTML)<br>

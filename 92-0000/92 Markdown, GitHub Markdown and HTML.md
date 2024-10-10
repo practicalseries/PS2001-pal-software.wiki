@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9200--djb-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# 92.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Markdown, HTML and text formatting
+# 92.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Markdown, GitHub Markdown and HTML
 
 This section and those following cover the standard markdown and GitHub Flavoured Markdown (GFM) formatting techniques available within Wiki pages. It also covers the use of Hypertext Markup Language (HTML) within Wiki pages. 
 
