@@ -188,11 +188,10 @@ The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 </tr></table>
 
 
-<template>
-  <h2>Flower</h2>
-  <p>Example template text</p>
-</template>
-
+<article>
+<h2>Google Chrome</h2>
+<p>Google Chrome is a web browser developed by Google, released in 2008. Chrome is the world's most popular web browser today!</p>
+</article>
 
 
 
