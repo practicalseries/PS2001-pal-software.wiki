@@ -81,7 +81,7 @@ While it may be too high, we are however, stuck with it. GitHub determines these
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-93.1.2&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text in sidebars and footers
+### 93.1.2&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text in sidebars and footers
 
 Both sidebars and footers can have body text within them. Body text in sidebars and footers is smaller than that in the main window. 
 
@@ -91,7 +91,7 @@ There is no difference between body text in sidebars and in footers they are exa
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-93.1.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text Markdown rules</u>
+### 93.1.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text Markdown rules</u>
 
 1. GitHub will ignore multiple consecutive spaces (it will treat them as a single space)
 2. Always leave a blank line between paragraphs (see below)
