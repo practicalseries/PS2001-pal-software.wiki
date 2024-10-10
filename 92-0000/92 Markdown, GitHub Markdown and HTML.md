@@ -162,29 +162,29 @@ In addition, there are some tags and attributes which, while not officially whit
 
 The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 
-<table><tr>
-<td>
-&lt;audio&gt;<br>
-&lt;font&gt;<br>
-&lt;form&gt;<br>
-&lt;iframe&gt;<br>
-</td><td>
-&lt;input&gt;<br>
-&lt;noembed&gt;<br>
-&lt;noframes&gt;<br>
-&lt;output&gt;<br>
-</td><td>
-&lt;plaintext&gt;<br>
-&lt;script&gt;<br>
-&lt;select&gt;<br>
-&lt;style&gt;<br>
-</td><td>
-&lt;textarea&gt;<br>
-&lt;title&gt;<br>
-&lt;video&gt;<br>
-&lt;xmp&gt;<br>
+<table align="center"><tr>
+<td valign="top">
+    &lt;audio&gt;<br>
+    &lt;font&gt;<br>
+    &lt;form&gt;<br>
+    &lt;iframe&gt;<br>
+</td><td valign="top">
+    &lt;input&gt;<br>
+    &lt;noembed&gt;<br>
+    &lt;noframes&gt;<br>
+    &lt;output&gt;<br>
+</td><td valign="top">
+    &lt;plaintext&gt;<br>
+    &lt;script&gt;<br>
+    &lt;select&gt;<br>
+    &lt;style&gt;<br>
+</td><td valign="top">
+    &lt;textarea&gt;<br>
+    &lt;title&gt;<br>
+    &lt;video&gt;<br>
+    &lt;xmp&gt;<br>
 </td>
-<tr><td colspan="4" align="center"><em>Table 92.1 &mdash; GitHub Markdown &mdash; BLACKLISTED HTML tags</em></td></tr>
+<tr><td colspan="4" align="center"><em>Table 92.1 &mdash; GitHub Markdown <strong>BLACKLISTED</strong> HTML tags</em></td></tr>
 </tr></table>
 
 
