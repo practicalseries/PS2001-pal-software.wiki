@@ -653,10 +653,7 @@ This is what it looks like on a Wiki page (below):
 <hr>
 
 
-&#9658;
-&#767;
-&#2400;
-
+&larr;<br>&#8592;
 
 
 
