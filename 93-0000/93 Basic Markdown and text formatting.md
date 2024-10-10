@@ -202,15 +202,6 @@ To force a line break, use ```<br>``` at the end of the line where the break is 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### 93.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Paragraph and line break Markdown rules
-
-1. Always leave a single blank line between paragraphs (multiple blank lines have no effect)
-2. Do not indent paragraphs at all (tabs will be ignored, multiple spaces will be treated as single space)
-3. Always use ```<br>``` to force a line break
-4. Do not use trailing spaces to force a line break
-
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### 93.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Trailing space line break
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
@@ -231,6 +222,15 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
 </tr><tr>
 <td colspan="2" align="right">∘&emsp;<em>indicates a space</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Paragraph and line break Markdown rules
+
+1. Always leave a single blank line between paragraphs (multiple blank lines have no effect)
+2. Do not indent paragraphs at all (tabs will be ignored, multiple spaces will be treated as single space)
+3. Always use ```<br>``` to force a line break
+4. Do not use trailing spaces to force a line break
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
