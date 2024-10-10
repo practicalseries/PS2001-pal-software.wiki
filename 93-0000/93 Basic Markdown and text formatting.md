@@ -594,22 +594,39 @@ Unlike bold and italics, strikethrough cannot carry over between lines. Each lin
 <td colspan="3" align="center"><em>Table 93.10 &mdash; Strikethrough text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
----
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
----
+<hr>
 
----
+## 93.8.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Horizontal rules
 
+Horizontal rules are thick, grey lines that span a Markdown page indicating some form of break.
 
-
-
-
-
-
+Horizontal rules are created using three or more asterisks (***), dashes (---) or underscores (___). That said, the best way to create a horizontal rule is to use the ```<hr>``` tag, this has become the default standard.
 
 
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">The next word is &lt;u&gt;underlined&lt;/u&gt;</td>
+        <td align="left"><hr>></td>
+</tr><tr>
+<td  colspan="2" align="center"><em>Figure 93.16 &mdash; Underlined text</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
+Unlike bold and italics, underlining cannot carry over between lines. Each line must be underlined individually
 
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">This is not underlined &lt;u&gt;the rest of the line is&lt;/u&gt;<br><br>&lt;u&gt;And so is this.&lt;/u&gt;</td>
+        <td align="left"><p>This is not underlined <u>the rest of the line is</u><br><br><u>And so is this.</u></p></td>
+</tr><tr>
+<td  colspan="2" align="center"><em>Figure 93.17 &mdash; Underlined text</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 
 
