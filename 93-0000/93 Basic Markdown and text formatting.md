@@ -116,7 +116,7 @@ There is no difference between body text in sidebars and in footers they are exa
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-93.1.5&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Alignment of Body text
+### 93.1.5&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Alignment of Body text
 
 Markup does not allow for the alignment of body text (it is always left justified), it does however support HTML alignments:
 
@@ -130,7 +130,7 @@ Markup does not allow for the alignment of body text (it is always left justifie
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-93.1.6&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text properties
+### 93.1.6&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text properties
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
         <th align="center"> </th>
