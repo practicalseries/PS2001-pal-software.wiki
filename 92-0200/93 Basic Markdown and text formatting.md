@@ -7,13 +7,15 @@
 
 # 93.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Basic Markdown and text formatting
 
-This section lists all the Basic Markdown syntax that is supported by (virtually) every Markdown processor. It’s fairly comprehensive.
+This section lists all the Basic Markdown syntax for formatting text. This stuff is supported by (virtually) every Markdown processor.
 
-It lists the Markdown syntax, the equivalent HTML (where possible) and shows the resultant output as rendered on GitHub. In some cases there are alternative syntax options. I list the alternatives where they exist, but the main syntax (not the alternative options) is generally the preferred option.
+It lists the Markdown syntax, the equivalent HTML (where possible) and shows the resultant output as rendered on GitHub. 
+
+In some cases there are alternative syntax options. I list these alternatives where they exist, but the main syntax (not the alternative options) is generally the preferred option.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 92.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text and fonts
+## 93.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->Body text and fonts
 
 Body text in Markdown is whatever text is on a line that is not formatted by some other instruction. This paragraph is body text and is rendered in the main GitHub Wiki window as shown below:
 
@@ -23,7 +25,6 @@ Body text in Markdown is whatever text is on a line that is not formatted by som
 <tr><td align="center"><em>Figure 92.3 &mdash; Body text on a GitHub Wiki page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
-
 
 The GitHub site is responsive in terms of screen width and sidebar (the sidebar drops to the bottom of the page at lower resolutions), the text narrows and line-wraps as the screen narrows. It does not however, change point size.
 
@@ -40,7 +41,7 @@ The font colour is a dark grey colour (not black), it is in fact the RGB colour 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Body text responsive design</u>
+### 93.1.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!-- H3 -->Body text responsive design
 
 GitHub displays the body text in a responsive manner, at browser screen widths of 1280px or more, the main area of the screen is shown at a full width that never exceeds 896px (this is as wide as it gets). At this width, the body text displays on average 21.2 words per line (this is based on the following extract):
 
@@ -80,7 +81,7 @@ While it may be too high, we are however, stuck with it. GitHub determines these
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Body text in sidebars and footers</u>
+93.1.2&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text in sidebars and footers
 
 Both sidebars and footers can have body text within them. Body text in sidebars and footers is smaller than that in the main window. 
 
@@ -90,7 +91,7 @@ There is no difference between body text in sidebars and in footers they are exa
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Body text Markdown rules</u>
+93.1.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text Markdown rules</u>
 
 1. GitHub will ignore multiple consecutive spaces (it will treat them as a single space)
 2. Always leave a blank line between paragraphs (see below)
@@ -99,7 +100,7 @@ There is no difference between body text in sidebars and in footers they are exa
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Body text examples</u>
+### 93.1.4&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!-- H3 -->Body text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
         <th align="center">MARKDOWN</th>
@@ -115,7 +116,7 @@ There is no difference between body text in sidebars and in footers they are exa
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Alignment of Body text
+93.1.5&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Alignment of Body text
 
 Markup does not allow for the alignment of body text (it is always left justified), it does however support HTML alignments:
 
@@ -129,7 +130,7 @@ Markup does not allow for the alignment of body text (it is always left justifie
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Body text properties</u>
+93.1.6&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text properties
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
         <th align="center"> </th>
@@ -147,11 +148,11 @@ Markup does not allow for the alignment of body text (it is always left justifie
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr>
 
-### 92.2.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Paragraphs and line breaks
+## 93.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Paragraphs and line breaks
 
 Paragraphs and line breaks can be a bit hit and miss in Markdown; the following explains both:
 
-#### <!-- H4 --><u>Paragraphs</u>
+### 93.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Paragraphs
 
 Within Markdown, paragraphs have to be separated by a blank line, the following (on the left) will form two separate paragraphs (shown on the right):
 
@@ -184,7 +185,7 @@ In the second example, GitHub effectively ignores the physical line break after 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Trailing space line break</u>
+### 93.2.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Trailing space line break
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
 > **DO NOT USE THIS METHOD.**
@@ -207,7 +208,7 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Forced line break</u>
+### 93.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Forced line break
 
 This is the correct mechanism for forcing a line break in Markdown.
 To force a line break, use ```<br>``` at the end of the line where the break is to occur, the ```<br>``` can also be used within lines:  
@@ -224,7 +225,7 @@ To force a line break, use ```<br>``` at the end of the line where the break is 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Paragraph and line break Markdown rules
+#### 93.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Paragraph and line break Markdown rules
 
 1. Always leave a single blank line between paragraphs (multiple blank lines have no effect)
 2. Do not indent paragraphs at all (tabs will be ignored, multiple spaces will be treated as single space)
@@ -233,7 +234,7 @@ To force a line break, use ```<br>``` at the end of the line where the break is 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Paragraph and line break examples</u>
+### 93.2.5&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Paragraph and line break examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
         <th align="center">MARKDOWN</th>
@@ -258,7 +259,7 @@ To force a line break, use ```<br>``` at the end of the line where the break is 
 
 <hr>
 
-### 92.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Emphasis with bold
+## 93.3.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Emphasis with bold
 
 Any text can be made bold by surrounding it with two asterisks (\*\*) i.e.
 
@@ -303,7 +304,7 @@ The use of two underscore characters for bold in the middle of a word is misinte
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Markdown rules for bold</u>
+### 93.3.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for bold
 
 1. Surround the text that is to be in bold with two asterisks (**) before and after
 2. Do not use double underscores (always use asterisks)
@@ -311,7 +312,7 @@ The use of two underscore characters for bold in the middle of a word is misinte
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Bold text examples</u>
+### 93.3.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Bold text examples
 
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
@@ -335,7 +336,7 @@ The use of two underscore characters for bold in the middle of a word is misinte
 
 <hr>
 
-### 92.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Emphasis with italics
+## 93.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->Emphasis with italics
 
 Any text can be made italic by surrounding it with a single asterisk (\*) i.e.
 
@@ -380,7 +381,7 @@ The use of underscore characters for italics in the middle of a word is misinter
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Markdown rules for italics</u>
+### 93.4.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!-- H3 -->Markdown rules for italics
 
 1. Surround the text that is to be in italics with an asterisk (*) before and after
 2. Do not use underscores (always use asterisks)
@@ -388,8 +389,7 @@ The use of underscore characters for italics in the middle of a word is misinter
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 --><u>Italic text examples</u>
-
+### 93.4.2&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Italic text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
         <th align="center">MARKDOWN</th>
@@ -407,28 +407,114 @@ The use of underscore characters for italics in the middle of a word is misinter
 <td colspan="3" align="center"><em>Table 92.6 &mdash; Bold text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr>
+
+## 93.5.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Emphasis with underlining
+
+There is no direct support for underlining text in Markdown (nothing with asterisks or underscores), but it can be achieved with the use of the HTML tag ```<u>…</u>```.
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">The next word is <code><u>underlined</u></code></td>
+        <td align="left"><p>The next word is <u>underlined</u></p></td>
+</tr><tr>
+<td  colspan="2" align="center"><em>Figure 93.1 &mdash; underlined text</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+Bold can carry over between lines:
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">This is not in bold **the rest of the line is in bold<br><br>And so is this.**</td>
+        <td align="left"><p>This is not in bold <strong>the rest of the line is in bold<br><br>And so is this.</strong></p></td>
+</tr><tr>
+<td  align="center"><em>Figure 92.15 &mdash; Bold text</em></td><td  align="center"><em>Figure 92.16 &mdash; Result on GitHub</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+A double underscore can be used in exactly the same way
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">The next word is in __bold__</td>
+        <td align="left"><p>The next word is in <strong>bold</strong></p></td>
+</tr><tr>
+<td  align="center"><em>Figure 92.13 &mdash; Bold text</em></td><td  align="center"><em>Figure 92.14 &mdash; Result on GitHub</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+> [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
+> **DO NOT USE THIS METHOD.**
+
+The use of two underscore characters for bold in the middle of a word is misinterpreted by some Markdown applications, don’t use underscores, always use asterisks.
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.3.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for bold
+
+1. Surround the text that is to be in bold with two asterisks (**) before and after
+2. Do not use double underscores (always use asterisks)
+3. Bold text can span lines 
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.3.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Bold text examples
+
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
+        <th align="center">MARKDOWN</th>
+        <th align="center">HTML</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">Lorem **ipsum** dolor sit</td>
+        <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;ipsum&lt;/strong&gt; dolor sit&lt;/p&gt;</td>
+        <td align="left">Lorem <strong>ipsum</strong> dolor sit</td>
+</tr><tr>
+        <td align="left"><p>Lorem **ipsum dolor sit </p><p> Consectetur** elit.</p></td>
+        <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;ipsum dolor sit&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;<br>&lt;strong&gt;Consectetur&lt;/strong&gt; elit.&lt;/p&gt;</td>
+        <td align="left"><p>Lorem <strong>ipsum dolor sit </strong></p><p><strong> Consectetur</strong> elit.</p></td>
+</tr><tr>
+<td colspan="3" align="center"><em>Table 92.6 &mdash; Bold text examples</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+
+<hr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### 92.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Headings
 
