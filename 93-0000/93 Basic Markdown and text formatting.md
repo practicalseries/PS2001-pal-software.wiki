@@ -185,7 +185,33 @@ In the second example, GitHub effectively ignores the physical line break after 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.2.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Trailing space line break
+### 93.2.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Forced line break
+
+This is the correct mechanism for forcing a line break in Markdown.
+To force a line break, use ```<br>``` at the end of the line where the break is to occur, the ```<br>``` can also be used within lines:  
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN (with line numbers)&emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1&lt;br&gt;<br>2&nbsp;&nbsp;&nbsp;Paragraph 2<br>3<br>4&nbsp;&nbsp;&nbsp;Paragraph 3&lt;br&gt;Paragraph 4</td>
+        <td align="left"><p>Paragraph 1<br>Paragraph 2<br><br>Paragraph 3<br>Paragraph 4</p></td>
+</tr><tr>
+<td colspan="2" align="center"><em>Figure 93.5 &mdash; Forced line breaks</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### 93.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Paragraph and line break Markdown rules
+
+1. Always leave a single blank line between paragraphs (multiple blank lines have no effect)
+2. Do not indent paragraphs at all (tabs will be ignored, multiple spaces will be treated as single space)
+3. Always use ```<br>``` to force a line break
+4. Do not use trailing spaces to force a line break
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Trailing space line break
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
 > **DO NOT USE THIS METHOD.**
@@ -201,36 +227,10 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1∘∘<br>2&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1<br>Paragraph 2</p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.5 &mdash; Trailing space line breaks</em></td>
+<td colspan="2" align="center"><em>Figure 93.6 &mdash; Trailing space line breaks</em></td>
 </tr><tr>
 <td colspan="2" align="right">∘&emsp;<em>indicates a space</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
-
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.2.3&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Forced line break
-
-This is the correct mechanism for forcing a line break in Markdown.
-To force a line break, use ```<br>``` at the end of the line where the break is to occur, the ```<br>``` can also be used within lines:  
-
-<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN (with line numbers)&emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
-</tr><tr>
-        <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1&lt;br&gt;<br>2&nbsp;&nbsp;&nbsp;Paragraph 2<br>3<br>4&nbsp;&nbsp;&nbsp;Paragraph 3&lt;br&gt;Paragraph 4</td>
-        <td align="left"><p>Paragraph 1<br>Paragraph 2<br><br>Paragraph 3<br>Paragraph 4</p></td>
-</tr><tr>
-<td colspan="2" align="center"><em>Figure 93.6 &mdash; Forced line breaks</em></td>
-</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
-
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### 93.2.4&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Paragraph and line break Markdown rules
-
-1. Always leave a single blank line between paragraphs (multiple blank lines have no effect)
-2. Do not indent paragraphs at all (tabs will be ignored, multiple spaces will be treated as single space)
-3. Always use ```<br>``` to force a line break
-4. Do not use trailing spaces to force a line break
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
