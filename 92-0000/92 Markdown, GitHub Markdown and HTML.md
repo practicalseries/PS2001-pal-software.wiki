@@ -211,9 +211,96 @@ The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 #### <!-- H4 -->GFM  HTML tags &mdah; the grey area
 
-Tags that are not in either the blacklist or the whitelist are a greya area. Most work (things linke ```<section>``` work, things like ```<option>``` don't)
+Tags that are not in either the blacklist or the whitelist are a greya area. Things like ```<section>``` work, things like ```<option>``` don't.
 
-A rough rule of thumb is that harmless or informative static tags like ```<section>, <figure>``` work, tags that have some form of live data or have an interaction like ```option``` do not work.
+A rough rule of thumb is that harmless or informative static tags like ```<section> and <figure>``` work, tags that have some form of live data or have an interaction like ```<time></time> and <option></option>``` do not work.
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### <!-- H4 -->GFM whitelisted HTML attributes
+
+In terms of HTML attributes, the following are **WHITELISTED**:
+
+<table align="center"><tr>
+<td valign="top">
+abbr<br>
+accept<br>
+accept-charset<br>
+accesskey<br>
+action<br>
+align<br>
+alt<br>
+axis<br>
+border<br>
+cellpadding<br>
+cellspacing<br>
+char<br>
+charoff<br>
+charset<br>
+checked<br>
+cite<br>
+clear<br>
+cols<br>
+</td><td valign="top">
+colspan<br>
+color<br>
+compact<br>
+coords<br>
+datetime<br>
+dir<br>
+disabled<br>
+enctype<br>
+for<br>
+frame<br>
+headers<br>
+height<br>
+href<br>
+hreflang<br>
+hspace<br><br>
+ismap<br>
+itemprop<br>
+itemscope<br>
+</td><td valign="top">
+itemtype<br>
+label<br>
+lang<br>
+longdesc<br>
+maxlength<br>
+media<br>
+method<br>
+multiple<br>
+name<br>
+nohref<br>
+noshade<br>
+nowrap<br>
+prompt<br>
+readonly<br>
+rel<br>
+rev<br>
+rows<br>
+rowspan<br>
+</td><td valign="top">
+rules<br>
+scope<br>
+selected<br>
+shape<br>
+size<br>
+span<br>
+src<br>
+start<br>
+summary<br>
+tabindex<br>
+target<br>
+title<br>
+type<br>
+usemap<br>
+valign<br>
+value<br>
+vspace<br>
+width<br>
+</td>
+<tr><td colspan="4" align="center"><em>Table 92.3 &mdash; GitHub Markdown <strong>WHITELISTED</strong> HTML attributes</em></td></tr>
+</tr></table>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
