@@ -610,7 +610,7 @@ Horizontal rules are created using three or more asterisks (***), dashes (---) o
 The following are all horizontal rules
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">MARKDOWN</th>
         <th align="center">GITHUB OUTPUT</th>
 </tr><tr>
         <td align="center">
