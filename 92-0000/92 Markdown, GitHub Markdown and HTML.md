@@ -197,15 +197,15 @@ The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
 
 <table align="center"><tr>
 <td valign="top">
-Anchor: &lt;a&gt;
-Breaks: &lt;br&gt;, &lt;hr&gt;
-Headings: &lt;h1&gt;, &lt;h2&gt;, &lt;h3&gt;, &lt;h4&gt;, &lt;h5&gt;, &lt;h6&gt;
-Images: &lt;img&gt;
-&lt;/td&gt;&lt;td valign="top"&gt;
-Lists: &lt;ol&gt;, &lt;ul&gt;, &lt;li&gt;, &lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;
-Tables: table, &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;
-Text (block): &lt;p&gt;, &lt;div&gt;, &lt;blockquote&gt;, &lt;details&gt;, &lt;summary&gt;, &lt;pre&gt;
-Text (inline): &lt;b&gt;, &lt;i&gt;, &lt;strong&gt;, &lt;em&gt;, &lt;code&gt;, &lt;ins&gt;, &lt;u&gt;, &lt;del&gt;, &lt;s&gt;, &lt;sup&gt;, &lt;sub&gt;, &lt;samp&gt;, &lt;q&gt;, &lt;var&gt;
+Anchor: &lt;a&gt;<br>
+Breaks: &lt;br&gt;, &lt;hr&gt;<br>
+Headings: &lt;h1&gt;, &lt;h2&gt;, &lt;h3&gt;, &lt;h4&gt;, &lt;h5&gt;, &lt;h6&gt;<br>
+Images: &lt;img&gt;<br>
+</td><td valign="top">
+Lists: &lt;ol&gt;, &lt;ul&gt;, &lt;li&gt;, &lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;<br>
+Tables: table, &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;<br>
+Text (block): &lt;p&gt;, &lt;div&gt;, &lt;blockquote&gt;, &lt;details&gt;, &lt;summary&gt;, &lt;pre&gt;<br>
+Text (inline): &lt;b&gt;, &lt;i&gt;, &lt;strong&gt;, &lt;em&gt;, &lt;code&gt;, &lt;ins&gt;, &lt;u&gt;, &lt;del&gt;, &lt;s&gt;, &lt;sup&gt;, &lt;sub&gt;, &lt;samp&gt;, &lt;q&gt;, &lt;var&gt;<br>
 </td>
 <tr><td colspan="2" align="center"><em>Table 92.2 &mdash; GitHub Markdown <strong>WHITELISTED</strong> HTML tags</em></td></tr>
 </tr></table>
