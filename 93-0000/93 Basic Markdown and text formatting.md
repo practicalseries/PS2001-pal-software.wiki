@@ -653,7 +653,788 @@ This is what it looks like on a Wiki page (below):
 <hr>
 
 
-&larr;<br>&#8592;
+<table>
+<!-- Header row -->     <tr>
+                            <th class="leading" style="height: 3rem"></th>
+                            <th class="table-cent" style="width: 3.2%"></th>
+                            <th class="table-cent" style="width: 26%">mathematical</th>
+                            <th class="table-cent" style="width: 10.4%">html</th>
+                            <th class="table-cent" style="width: 10.4%">code</th>
+                            <th class="table-cent" style="width: 3.2%"></th>
+                            <th class="table-cent" style="width: 26%">mathematical</th>
+                            <th class="table-cent" style="width: 10.4%">html</th>
+                            <th class="table-cent" style="width: 10.4%">code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading"></td>
+                            <td class="table-cent">&#0215;</td>
+                            <td class="table-left">Multiplication sign</td>
+                            <td class="table-cent"><span class="code">&amp;times;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0215;</span></td>
+                            <td class="table-cent">&#8745;</td>
+                            <td class="table-left">Intersection</td>
+                            <td class="table-cent"><span class="code">&amp;cap;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8745;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading"></td>
+                            <td class="table-cent">&#0247;</td>
+                            <td class="table-left">Division sign</td>
+                            <td class="table-cent"><span class="code">&amp;divide;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0247;</span></td>
+                            <td class="table-cent">&#8747;</td>
+                            <td class="table-left">Integral</td>
+                            <td class="table-cent"><span class="code">&amp;int;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8747;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8722;</td>
+                            <td class="table-left">Minus sign</td>
+                            <td class="table-cent"><span class="code">&amp;minus;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8722;</span></td>
+                            <td class="table-cent">&#8776;</td>
+                            <td class="table-left">Almost equal to</td>
+                            <td class="table-cent"><span class="code">&amp;asymp;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8776;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0177;</td>
+                            <td class="table-left">Plus/minus sign</td>
+                            <td class="table-cent"><span class="code">&amp;plusmn;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0177;</span></td>
+                            <td class="table-cent">&#8800;</td>
+                            <td class="table-left">Not equal to</td>
+                            <td class="table-cent"><span class="code">&amp;ne;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8800;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8260;</td>
+                            <td class="table-left">Fraction slash</td>
+                            <td class="table-cent"><span class="code">&amp;frasl;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8260;</span></td>
+                            <td class="table-cent">&#8801;</td>
+                            <td class="table-left">Identical to</td>
+                            <td class="table-cent"><span class="code">&amp;equiv;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8801;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8719;</td>
+                            <td class="table-left">N-array product</td>
+                            <td class="table-cent"><span class="code">&amp;prod;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8719;</span></td>
+                            <td class="table-cent">&#0060;</td>
+                            <td class="table-left">Less than </td>
+                            <td class="table-cent"><span class="code">&amp;lt;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0060;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8721;</td>
+                            <td class="table-left">N-array summation</td>
+                            <td class="table-cent"><span class="code">&amp;sum;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8721;</span></td>
+                            <td class="table-cent">&#0062;</td>
+                            <td class="table-left">Greater than</td>
+                            <td class="table-cent"><span class="code">&amp;gt;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0062;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8730;</td>
+                            <td class="table-left">Square root</td>
+                            <td class="table-cent"><span class="code">&amp;radic;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8730;</span></td>
+                            <td class="table-cent">&#8804;</td>
+                            <td class="table-left">Less than or equal to</td>
+                            <td class="table-cent"><span class="code">&amp;le;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8804;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8734;</td>
+                            <td class="table-left">Infinity</td>
+                            <td class="table-cent"><span class="code">&amp;infin;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8734;</span></td>
+                            <td class="table-cent">&#8805;</td>
+                            <td class="table-left">Greater than or equal to</td>
+                            <td class="table-cent"><span class="code">&amp;ge;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8805;</span></td>
+                        </tr>
+
+<!-- Header row -->     <tr style="vertical-align: bottom">
+                            <th class="leading" style="height: 3rem"></th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">html reserved</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">html reserved</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0060;</td>
+                            <td class="table-left">Less than </td>
+                            <td class="table-cent"><span class="code">&amp;lt;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0060;</span></td>
+                            <td class="table-cent">&#0034;</td>
+                            <td class="table-left">Quotation mark</td>
+                            <td class="table-cent"><span class="code">&amp;quot;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0034;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0062;</td>
+                            <td class="table-left">Greater than</td>
+                            <td class="table-cent"><span class="code">&amp;gt;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0062;</span></td>
+                            <td class="table-cent">&#0039;</td>
+                            <td class="table-left">Single quote</td>
+                            <td class="table-cent"><span class="code">&amp;apos;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0039;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0038;</td>
+                            <td class="table-left">Ampersand</td>
+                            <td class="table-cent"><span class="code">&amp;amp;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0038;</span></td>
+                            <td class="table-cent"></td>
+                            <td class="table-left"></td>
+                            <td class="table-cent"><span class="code"></span></td>
+                            <td class="table-cent"><span class="code"></span></td>
+                        </tr>
+
+<!-- Header row -->     <tr style="vertical-align: bottom">
+                            <th class="leading" style="height: 3rem"></th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">miscellaneous</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">miscellaneous</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8592;</td>
+                            <td class="table-left">Leftwards arrow</td>
+                            <td class="table-cent"><span class="code">&amp;larr;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8592;</span></td>
+                            <td class="table-cent">&#0166;</td>
+                            <td class="table-left">Broken vertical bar</td>
+                            <td class="table-cent"><span class="code">&amp;brvbar;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0166;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8593;</td>
+                            <td class="table-left">Upwards arrow</td>
+                            <td class="table-cent"><span class="code">&amp;uarr;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8593;</span></td>
+                            <td class="table-cent">&#0176;</td>
+                            <td class="table-left">Degree sign</td>
+                            <td class="table-cent"><span class="code">&amp;deg;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0176;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8594;</td>
+                            <td class="table-left">Rightwards arrow</td>
+                            <td class="table-cent"><span class="code">&amp;rarr;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8594;</span></td>
+                            <td class="table-cent">&#0183;</td>
+                            <td class="table-left">Middle dot</td>
+                            <td class="table-cent"><span class="code">&amp;middot;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0183;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8595;</td>
+                            <td class="table-left">Downwards arrow</td>
+                            <td class="table-cent"><span class="code">&amp;darr;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8595;</span></td>
+                            <td class="table-cent">&#8226;</td>
+                            <td class="table-left">Bullet</td>
+                            <td class="table-cent"><span class="code">&amp;bull;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8226;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8596;</td>
+                            <td class="table-left">Left right arrow</td>
+                            <td class="table-cent"><span class="code">&amp;harr;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8596;</span></td>
+                            <td class="table-cent"></td>
+                            <td class="table-left"></td>
+                            <td class="table-cent"><span class="code"></span></td>
+                            <td class="table-cent"><span class="code"></span></td>
+                        </tr>
+
+<!-- Header row -->     <tr style="vertical-align: bottom">
+                            <th class="leading" style="height: 3rem"></th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">spacing</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">currency</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8194;</td>
+                            <td class="table-left">En space</td>
+                            <td class="table-cent"><span class="code">&amp;ensp;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8194;</span></td>
+                            <td class="table-cent">&#0162;</td>
+                            <td class="table-left">Cent sign</td>
+                            <td class="table-cent"><span class="code">&amp;cent;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0162;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8195;</td>
+                            <td class="table-left">Em space</td>
+                            <td class="table-cent"><span class="code">&amp;emsp;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8195;</span></td>
+                            <td class="table-cent">&#0163;</td>
+                            <td class="table-left">Pound sign</td>
+                            <td class="table-cent"><span class="code">&amp;pound;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0163;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0160;</td>
+                            <td class="table-left">Non-breaking space </td>
+                            <td class="table-cent"><span class="code">&amp;nbsp;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0160;</span></td>
+                            <td class="table-cent">&euro;</td>
+                            <td class="table-left">Euro sign</td>
+                            <td class="table-cent"><span class="code">&amp;euro;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0128;</span></td>
+                        </tr>
+
+<!-- Header row -->     <tr style="vertical-align: bottom">
+                            <th class="leading" style="height: 3rem"></th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">numbers</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">numbers</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0185;</td>
+                            <td class="table-left">Superscript one</td>
+                            <td class="table-cent"><span class="code">&amp;sup1;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0185;</span></td>
+                            <td class="table-cent">&#0189;</td>
+                            <td class="table-left">Fraction one half</td>
+                            <td class="table-cent"><span class="code">&amp;frac12;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0189;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0178;</td>
+                            <td class="table-left">Superscript two</td>
+                            <td class="table-cent"><span class="code">&amp;sup2;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0178;</span></td>
+                            <td class="table-cent">&#0188;</td>
+                            <td class="table-left">Fraction one quarter</td>
+                            <td class="table-cent"><span class="code">&amp;frac14</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0188;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0179;</td>
+                            <td class="table-left">Superscript three</td>
+                            <td class="table-cent"><span class="code">&amp;sup3;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0179;</span></td>
+                            <td class="table-cent">&#0190;</td>
+                            <td class="table-left">Fraction three quarters</td>
+                            <td class="table-cent"><span class="code">&amp;frac34</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0190;</span></td>
+                        </tr>
+
+<!-- Header row -->     <tr style="vertical-align: bottom">
+                            <th class="leading" style="height: 3rem"></th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">punctuation</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">punctuation</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0161;</td>
+                            <td class="table-left">Inverted exclamation mark</td>
+                            <td class="table-cent"><span class="code">&amp;iexcl;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0161;</span></td>
+                            <td class="table-cent">&#8230;</td>
+                            <td class="table-left">Horizontal ellipsis</td>
+                            <td class="table-cent"><span class="code">&amp;hellip;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8230;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0191;</td>
+                            <td class="table-left">Inverted question mark</td>
+                            <td class="table-cent"><span class="code">&amp;iquest;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0191;</span></td>
+                            <td class="table-cent">&#8254;</td>
+                            <td class="table-left">Overline</td>
+                            <td class="table-cent"><span class="code">&amp;oline;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8254;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8220;</td>
+                            <td class="table-left">Left double quote</td>
+                            <td class="table-cent"><span class="code">&amp;ldquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8220;</span></td>
+                            <td class="table-cent">&#0167;</td>
+                            <td class="table-left">Section sign</td>
+                            <td class="table-cent"><span class="code">&amp;sect;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0167;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8221;</td>
+                            <td class="table-left">Right double quote</td>
+                            <td class="table-cent"><span class="code">&amp;rdquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8221;</span></td>
+                            <td class="table-cent">&#0182;</td>
+                            <td class="table-left">Paragraph sign</td>
+                            <td class="table-cent"><span class="code">&amp;para;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0182;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8222;</td>
+                            <td class="table-left">Double low-9 quote</td>
+                            <td class="table-cent"><span class="code">&amp;bdquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8222;</span></td>
+                            <td class="table-cent">&#0169;</td>
+                            <td class="table-left">Copyright sign</td>
+                            <td class="table-cent"><span class="code">&amp;copy;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0169;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8216;</td>
+                            <td class="table-left">Left single quote</td>
+                            <td class="table-cent"><span class="code">&amp;lsquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8216;</span></td>
+                            <td class="table-cent">&#0174;</td>
+                            <td class="table-left">Registered trademark sign</td>
+                            <td class="table-cent"><span class="code">&amp;reg;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0174;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8217;</td>
+                            <td class="table-left">Right single quote</td>
+                            <td class="table-cent"><span class="code">&amp; rsquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8217;</span></td>
+                            <td class="table-cent">&#8482;</td>
+                            <td class="table-left">Trademark sign</td>
+                            <td class="table-cent"><span class="code">&amp;trade;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8482;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8218;</td>
+                            <td class="table-left">Single low-9 quote</td>
+                            <td class="table-cent"><span class="code">&amp;sbquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8218;</span></td>
+                            <td class="table-cent">&#0172;</td>
+                            <td class="table-left">Not sign</td>
+                            <td class="table-cent"><span class="code">&amp;not;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0172;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#9674;</td>
+                            <td class="table-left">Lozenge</td>
+                            <td class="table-cent"><span class="code">&amp;loz;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#9674;</span></td>
+                            <td class="table-cent">&#0181;</td>
+                            <td class="table-left">Micro sign</td>
+                            <td class="table-cent"><span class="code">&amp;micro;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0181;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0171;</td>
+                            <td class="table-left">Left double angle quote</td>
+                            <td class="table-cent"><span class="code">&amp;laquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0171;</span></td>
+                            <td class="table-cent">&#8240;</td>
+                            <td class="table-left">Per mille sign</td>
+                            <td class="table-cent"><span class="code">&amp;permil;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8240;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0187;</td>
+                            <td class="table-left">Right double angle quote</td>
+                            <td class="table-cent"><span class="code">&amp;raquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0187;</span></td>
+                            <td class="table-cent">&#8242;</td>
+                            <td class="table-left">Prime (straight quote)</td>
+                            <td class="table-cent"><span class="code">&amp;prime;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8242;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8249;</td>
+                            <td class="table-left">Single left angle quote</td>
+                            <td class="table-cent"><span class="code">&amp;lsaquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8249;</span></td>
+                            <td class="table-cent">&#8243;</td>
+                            <td class="table-left">Double prime (straight quote)</td>
+                            <td class="table-cent"><span class="code">&amp;Prime;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8243;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8250;</td>
+                            <td class="table-left">Single right angle quote</td>
+                            <td class="table-cent"><span class="code">&amp;rsaquo;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8250;</span></td>
+                            <td class="table-cent">&#8224;</td>
+                            <td class="table-left">Dagger</td>
+                            <td class="table-cent"><span class="code">&amp;dagger;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8224;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8211;</td>
+                            <td class="table-left">En dash</td>
+                            <td class="table-cent"><span class="code">&amp;ndash;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8211;</span></td>
+                            <td class="table-cent">&#8225;</td>
+                            <td class="table-left">Double dagger</td>
+                            <td class="table-cent"><span class="code">&amp;Dagger;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8225;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#8212;</td>
+                            <td class="table-left">Em dash</td>
+                            <td class="table-cent"><span class="code">&amp;mdash;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#8212;</span></td>
+                            <td class="table-cent"></td>
+                            <td class="table-left"></td>
+                            <td class="table-cent"><span class="code"></span></td>
+                            <td class="table-cent"><span class="code"></span></td>
+                        </tr>
+
+<!-- Header row -->     <tr style="vertical-align: bottom">
+                            <th class="leading" style="height: 3rem"></th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">greek small letters</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                            <th class="table-cent"></th>
+                            <th class="table-cent">greek capital letters</th>
+                            <th class="table-cent">html</th>
+                            <th class="table-cent">code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0945;</td>
+                            <td class="table-left">Alpha</td>
+                            <td class="table-cent"><span class="code">&amp;alpha</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0945;</span></td>
+                            <td class="table-cent">&#0913;</td>
+                            <td class="table-left">Alpha</td>
+                            <td class="table-cent"><span class="code">&amp;Alpha</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0913;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0946;</td>
+                            <td class="table-left">Beta</td>
+                            <td class="table-cent"><span class="code">&amp;beta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0946;</span></td>
+                            <td class="table-cent">&#0914;</td>
+                            <td class="table-left">Beta</td>
+                            <td class="table-cent"><span class="code">&amp;Beta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0914;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0947;</td>
+                            <td class="table-left">Gamma</td>
+                            <td class="table-cent"><span class="code">&amp;gamma;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0947;</span></td>
+                            <td class="table-cent">&#0915;</td>
+                            <td class="table-left">Gamma</td>
+                            <td class="table-cent"><span class="code">&amp;Gamma;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0915;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0948;</td>
+                            <td class="table-left">Delta</td>
+                            <td class="table-cent"><span class="code">&amp;delta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0948;</span></td>
+                            <td class="table-cent">&#0916;</td>
+                            <td class="table-left">Delta</td>
+                            <td class="table-cent"><span class="code">&amp;Delta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0916;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0949;</td>
+                            <td class="table-left">Epsilon</td>
+                            <td class="table-cent"><span class="code">&amp;epsilon;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0949;</span></td>
+                            <td class="table-cent">&#0917;</td>
+                            <td class="table-left">Epsilon</td>
+                            <td class="table-cent"><span class="code">&amp;Epsilon;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0917;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0950;</td>
+                            <td class="table-left">Zeta</td>
+                            <td class="table-cent"><span class="code">&amp;zeta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0950;</span></td>
+                            <td class="table-cent">&#0918;</td>
+                            <td class="table-left">Zeta</td>
+                            <td class="table-cent"><span class="code">&amp;Zeta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0918;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0951;</td>
+                            <td class="table-left">Eta</td>
+                            <td class="table-cent"><span class="code">&amp;eta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0951;</span></td>
+                            <td class="table-cent">&#0919;</td>
+                            <td class="table-left">Eta</td>
+                            <td class="table-cent"><span class="code">&amp;Eta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0919;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0952;</td>
+                            <td class="table-left">Theta</td>
+                            <td class="table-cent"><span class="code">&amp;theta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0952;</span></td>
+                            <td class="table-cent">&#0920;</td>
+                            <td class="table-left">Theta</td>
+                            <td class="table-cent"><span class="code">&amp;Theta;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0920;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0953;</td>
+                            <td class="table-left">Iota</td>
+                            <td class="table-cent"><span class="code">&amp;iota;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0953;</span></td>
+                            <td class="table-cent">&#0921;</td>
+                            <td class="table-left">Iota</td>
+                            <td class="table-cent"><span class="code">&amp;Iota;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0921;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0954;</td>
+                            <td class="table-left">Kappa</td>
+                            <td class="table-cent"><span class="code">&amp;kappa;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0954;</span></td>
+                            <td class="table-cent">&#0922;</td>
+                            <td class="table-left">Kappa</td>
+                            <td class="table-cent"><span class="code">&amp;Kappa;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0922;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0955;</td>
+                            <td class="table-left">Lambda</td>
+                            <td class="table-cent"><span class="code">&amp;lambda;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0955;</span></td>
+                            <td class="table-cent">&#0923;</td>
+                            <td class="table-left">Lambda</td>
+                            <td class="table-cent"><span class="code">&amp;Lambda;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0923;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0956;</td>
+                            <td class="table-left">Mu</td>
+                            <td class="table-cent"><span class="code">&amp;mu;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0956;</span></td>
+                            <td class="table-cent">&#0924;</td>
+                            <td class="table-left">Mu</td>
+                            <td class="table-cent"><span class="code">&amp;Mu;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0924;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0957;</td>
+                            <td class="table-left">Nu</td>
+                            <td class="table-cent"><span class="code">&amp;nu;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0957;</span></td>
+                            <td class="table-cent">&#0925;</td>
+                            <td class="table-left">Nu</td>
+                            <td class="table-cent"><span class="code">&amp;Nu;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0925;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0958;</td>
+                            <td class="table-left">Xi</td>
+                            <td class="table-cent"><span class="code">&amp;xi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0958;</span></td>
+                            <td class="table-cent">&#0926;</td>
+                            <td class="table-left">Xi</td>
+                            <td class="table-cent"><span class="code">&amp;Xi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0926;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0959;</td>
+                            <td class="table-left">Omicron</td>
+                            <td class="table-cent"><span class="code">&amp;omicron;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0959;</span></td>
+                            <td class="table-cent">&#0927;</td>
+                            <td class="table-left">Omicron</td>
+                            <td class="table-cent"><span class="code">&amp;Omicron;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0927;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0960;</td>
+                            <td class="table-left">Pi</td>
+                            <td class="table-cent"><span class="code">&amp;pi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0960;</span></td>
+                            <td class="table-cent">&#0928;</td>
+                            <td class="table-left">Pi</td>
+                            <td class="table-cent"><span class="code">&amp;Pi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0928;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0961;</td>
+                            <td class="table-left">Rho</td>
+                            <td class="table-cent"><span class="code">&amp;rho;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0961;</span></td>
+                            <td class="table-cent">&#0929;</td>
+                            <td class="table-left">Rho</td>
+                            <td class="table-cent"><span class="code">&amp;Rho;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0929;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0962;</td>
+                            <td class="table-left">Sigma 1</td>
+                            <td class="table-cent"><span class="code">&amp;sigmaf;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0962;</span></td>
+                            <td class="table-cent">&#0931;</td>
+                            <td class="table-left">Sigma</td>
+                            <td class="table-cent"><span class="code">&amp;Sigma;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0931;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0963;</td>
+                            <td class="table-left">Sigma 2</td>
+                            <td class="table-cent"><span class="code">&amp;sigma;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0963;</span></td>
+                            <td class="table-cent"></td>
+                            <td class="table-left"></td>
+                            <td class="table-cent"><span class="code"></span></td>
+                            <td class="table-cent"><span class="code"></span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0964;</td>
+                            <td class="table-left">Tau</td>
+                            <td class="table-cent"><span class="code">&amp;tau;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0964;</span></td>
+                            <td class="table-cent">&#0932;</td>
+                            <td class="table-left">Tau</td>
+                            <td class="table-cent"><span class="code">&amp;Tau;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0932;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0965;</td>
+                            <td class="table-left">Upsilon</td>
+                            <td class="table-cent"><span class="code">&amp;upsilon;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0965;</span></td>
+                            <td class="table-cent">&#0933;</td>
+                            <td class="table-left">Upsilon</td>
+                            <td class="table-cent"><span class="code">&amp;Upsilon;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0933;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0966;</td>
+                            <td class="table-left">Phi</td>
+                            <td class="table-cent"><span class="code">&amp;phi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0966;</span></td>
+                            <td class="table-cent">&#0934;</td>
+                            <td class="table-left">Phi</td>
+                            <td class="table-cent"><span class="code">&amp;Phi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0934;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0967;</td>
+                            <td class="table-left">Chi</td>
+                            <td class="table-cent"><span class="code">&amp;chi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0967;</span></td>
+                            <td class="table-cent">&#0935;</td>
+                            <td class="table-left">Chi</td>
+                            <td class="table-cent"><span class="code">&amp;Chi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0935;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0968;</td>
+                            <td class="table-left">Psi</td>
+                            <td class="table-cent"><span class="code">&amp;psi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0968;</span></td>
+                            <td class="table-cent">&#0936;</td>
+                            <td class="table-left">Psi</td>
+                            <td class="table-cent"><span class="code">&amp;Psi;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0936;</span></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td class="leading" style=""></td>
+                            <td class="table-cent">&#0969;</td>
+                            <td class="table-left">Omega</td>
+                            <td class="table-cent"><span class="code">&amp;omega;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0969;</span></td>
+                            <td class="table-cent">&#0937;</td>
+                            <td class="table-left">Omega</td>
+                            <td class="table-cent"><span class="code">&amp;Omega;</span></td>
+                            <td class="table-cent"><span class="code">&amp;#0937;</span></td>
+                        </tr>
+<!-- Caption -->        <tr>
+                            <td class="leading"></td>
+                            <td colspan="8" class="table-caption">Table 6.4 &emsp; HTML character codes</td>
+                        </tr>
+</table>
 
 
 
