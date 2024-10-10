@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9202--djd-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-## 92.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Basic Markdown and syntax
+# 93.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Basic Markdown and text formatting
 
 This section lists all the Basic Markdown syntax that is supported by (virtually) every Markdown processor. It’s fairly comprehensive.
 

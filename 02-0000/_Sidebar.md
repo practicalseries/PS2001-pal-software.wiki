@@ -120,10 +120,17 @@ Licence
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-GitHub-Markdown-and-HTML)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Some useful Markdown sites](92-Markdown,-GitHub-Markdown-and-HTML#some-useful-markdown-sites)<br>
 &emsp;&emsp;&thinsp;[92.1. &emsp;&hairsp;&hairsp;An overview of Markdown](92-Markdown,-GitHub-Markdown-and-HTML#921an-overview-of-markdown)<br>
-&emsp;&emsp;&thinsp;[92.1.1 &ensp;&thinsp;How Markdown works](92-Markdown,-GitHub-Markdown-and-HTML#9211how-markdown-works)<br>
-&emsp;&emsp;&thinsp;[92.1.2 &ensp;&thinsp;Markdown flavours](92-Markdown,-GitHub-Markdown-and-HTML#9212markdown-flavours)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GitHub Flavoured Markdown (GFM)](92-Markdown,-GitHub-Markdown-and-HTML#github-flavoured-markdown-gfm)<br>
-&emsp;&emsp;&thinsp;[92.1.3 &ensp;&thinsp;PracticalSeries Markdown](92-Markdown,-GitHub-Markdown-and-HTML#9213practicalseries-markdown)<br>
+&emsp;&emsp;&thinsp;[92.2. &emsp;&hairsp;&hairsp;How Markdown works](92-Markdown,-GitHub-Markdown-and-HTML#922how-markdown-works)<br>
+&emsp;&emsp;&thinsp;[92.3. &emsp;&hairsp;&hairsp;Markdown flavours](92-Markdown,-GitHub-Markdown-and-HTML#923markdown-flavours)<br>
+&emsp;&emsp;&thinsp;[92.3.1 &ensp;&thinsp;GitHub Flavoured Markdown (GFM)](92-Markdown,-GitHub-Markdown-and-HTML#9231github-flavoured-markdown-gfm)<br>
+&emsp;&emsp;&thinsp;[92.4. &emsp;&hairsp;&hairsp;HTML and Markdown](92-Markdown,-GitHub-Markdown-and-HTML#924html-and-markdown)<br>
+&emsp;&emsp;&thinsp;[92.4.1 &ensp;&thinsp;HTML with GitHub Markdown](92-Markdown,-GitHub-Markdown-and-HTML#9241html-with-github-markdown)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GFM Blacklisted HTML tags](92-Markdown,-GitHub-Markdown-and-HTML#gfm-blacklisted-html-tags)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GFM Whitelisted HTML tags](92-Markdown,-GitHub-Markdown-and-HTML##gfm-whitelisted-html-tags)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GFM  HTML tags — the grey area](92-Markdown,-GitHub-Markdown-and-HTML#gfm--html-tags--the-grey-area)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GFM whitelisted HTML attributes](92-Markdown,-GitHub-Markdown-and-HTML#gfm-whitelisted-html-attributes)<br>
+
+&emsp;&emsp;&thinsp;[92.5. &emsp;&hairsp;&hairsp;PracticalSeries Markdown](92-Markdown,-GitHub-Markdown-and-HTML#925practicalseries-markdown)<br>
 </details>
 
 <details><!-- SECTION 99 -->
