@@ -223,7 +223,7 @@ In terms of HTML attributes, the following are **WHITELISTED**:
 
 <table align="center"><tr>
 <td valign="top">
-abbr&emsp;&emsp;&emsp;&emsp;<br>
+abbr&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
 accept<br>
 accept-charset<br>
 accesskey<br>
@@ -254,7 +254,7 @@ for<br>
 frame<br>
 headers<br>
 height<br>
-href&emsp;&emsp;&emsp;&emsp;<br>
+href&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
 hreflang<br>
 hspace<br>
 ismap<br>
@@ -263,7 +263,7 @@ itemscope<br>
 </td><td valign="top">
 itemtype<br>
 label<br>
-lang&emsp;&emsp;&emsp;&emsp;<br>
+lang&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
 longdesc<br>
 maxlength<br>
 media<br>
@@ -284,7 +284,7 @@ rules<br>
 scope<br>
 selected<br>
 shape<br>
-size&emsp;&emsp;&emsp;&emsp;<br>
+size&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
 span<br>
 src<br>
 start<br>
