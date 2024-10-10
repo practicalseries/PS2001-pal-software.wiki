@@ -22,7 +22,7 @@ Body text in Markdown is whatever text is on a line that is not formatted by som
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
 <tr><td>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.</td></tr>
-<tr><td align="center"><em>Figure 92.3 &mdash; Body text on a GitHub Wiki page</em></td></tr>
+<tr><td align="center"><em>Figure 92.1 &mdash; Body text on a GitHub Wiki page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -35,7 +35,7 @@ The font colour is a dark grey colour (not black), it is in fact the RGB colour 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
 <tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0200/02-images/fig-92-04.png?bxno=1202" alt="A Markdown file"></td></tr>
-<tr><td align="center"><em>Figure 92.4 &mdash; Body text font colour</em></td></tr>
+<tr><td align="center"><em>Figure 92.2 &mdash; Body text font colour</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -163,7 +163,7 @@ Within Markdown, paragraphs have to be separated by a blank line, the following 
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1<br>2<br>3&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1</p><p>Paragraph 2</p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.5 &mdash; Separate paragraphs</em></td><td  align="center"><em>Figure 92.6 &mdash; Result on GitHub</em></td>
+<td colspan="2" align="center"><em>Figure 92.3 &mdash; Separate paragraphs</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- DOUBLE FIGURE TABLE END-->
 
 Leaving out the blank line between paragraphs, causes the paragraphs to merge together:
