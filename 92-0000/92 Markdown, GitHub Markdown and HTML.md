@@ -209,7 +209,7 @@ The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-#### <!-- H4 -->GFM  HTML tags &mdah; the grey area
+#### <!-- H4 -->GFM  HTML tags &mdash; the grey area
 
 Tags that are not in either the blacklist or the whitelist are a greya area. Things like ```<section>``` work, things like ```<option>``` don't.
 
