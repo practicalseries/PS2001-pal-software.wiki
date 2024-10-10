@@ -211,8 +211,10 @@ The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 #### <!-- H4 -->GFM  HTML tags &mdah; the grey area
 
-Tags that are not in either the blacklist or the whitelist are a greya area. Most work (things linke ```<section>``` work, things like ```<datetime>``` don't)
+Tags that are not in either the blacklist or the whitelist are a greya area. Most work (things linke ```<section>``` work, things like ```<option>``` don't)
 
+
+<hr>
 
 
 <label for="cars">Choose a car:</label>
@@ -224,7 +226,7 @@ Tags that are not in either the blacklist or the whitelist are a greya area. Mos
   <option value="audi">Audi</option>
 </select>
 
-
+<hr>
 
 
 
