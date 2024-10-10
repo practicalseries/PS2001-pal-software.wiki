@@ -146,12 +146,9 @@ This guide is not intended to be an instruction manual for HTML *(although I do 
 
 In many cases (tables for example), HTML is much easier and more flexible than Markdown.
 
-
-
-
-
-
-HTML with GitHub Markdown
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 92.4.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!-- H3 -->HTML with GitHub Markdown
 
 GitHub tolerates HTML in its Wiki pages *(I think reluctantly)*. It is however, quite strict about what it will allow. It does not, for example (and much to many people’s annoyance), allow the ```<style>``` tag, it thinks it is dangerous: *“not allowed for security reasons”*. It’s annoying because the style tag give access to a lot of useful things like text alignment. It also means it’s practically impossible to change font colour.
 
@@ -161,7 +158,32 @@ When GitHub detects HTML tags in a Markdown page, it *“sanitises”* the HTML 
 
 In addition, there are some tags and attributes which, while not officially whitelisted by GitHub, work perfectly well. There is a useful page (https://github.com/bryanbraun/github-wiki-html-test/wiki) that runs through all the main HTML tags and tries them on a GitHub wiki page.
 
+#### <!-- H4 -->GFM Blacklisted HTML tags
 
+The tags that GitHub specifically does not allow (**BLACKLIST**) are:
+
+<table><tr>
+<td>
+&lt;audio&gt;
+&lt;font&gt;
+&lt;form&gt;
+&lt;iframe&gt;
+&lt;input&gt;
+&lt;noembed&gt;
+</td><td>
+&lt;noframes&gt;
+&lt;output&gt;
+&lt;plaintext&gt;
+&lt;script&gt;
+&lt;select&gt;
+&lt;style&gt;
+</td><td>
+&lt;textarea&gt;
+&lt;title&gt;
+&lt;video&gt;
+&lt;xmp&gt;
+</td>
+</tr></table>
 
 
 
