@@ -166,12 +166,12 @@ The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 
 <table align="center"><tr>
 <td valign="top">
-    &lt;audio&gt;<br>
+    &lt;audio&gt;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
     &lt;font&gt;<br>
     &lt;form&gt;<br>
     &lt;iframe&gt;<br>
 </td><td valign="top">
-    &lt;input&gt;<br>
+    &lt;input&gt;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
     &lt;noembed&gt;<br>
     &lt;noframes&gt;<br>
     &lt;output&gt;<br>
@@ -179,11 +179,11 @@ The tags that GitHub specifically does not allow (**BLACKLIST**) are:
     &lt;plaintext&gt;<br>
     &lt;script&gt;<br>
     &lt;select&gt;<br>
-    &lt;style&gt;<br>
+    &lt;style&gt;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
 </td><td valign="top">
     &lt;textarea&gt;<br>
     &lt;title&gt;<br>
-    &lt;video&gt;<br>
+    &lt;video&gt;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
     &lt;xmp&gt;<br>
 </td>
 <tr><td colspan="4" align="center"><em>Table 92.1 &mdash; GitHub Markdown <strong>BLACKLISTED</strong> HTML tags</em></td></tr>
