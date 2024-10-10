@@ -35,7 +35,7 @@ The font colour is a dark grey colour (not black), it is in fact the RGB colour 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
 <tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/93-0000/02-images/fig-92-04.png?bxno=1202" alt="A Markdown file"></td></tr>
-<tr><td align="center"><em>Figure 93.15 &mdash; Body text font colour</em></td></tr>
+<tr><td align="center"><em>Figure 93.2 &mdash; Body text font colour</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -175,7 +175,7 @@ Leaving out the blank line between paragraphs, causes the paragraphs to merge to
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1<br>2&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1Paragraph 2</p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.17 &mdash; Not separate paragraphs</em></td>/td>
+<td colspan="2" align="center"><em>Figure 93.3 &mdash; Not separate paragraphs</em></td>/td>
 </tr></table><!-- Leave blank line below -->        <!-- DOUBLE FIGURE TABLE END-->
 
 In the second example, GitHub effectively ignores the physical line break after Paragraph 1 (the actual line break cause by hitting the enter key). 
@@ -220,7 +220,7 @@ To force a line break, use ```<br>``` at the end of the line where the break is 
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1&lt;br&gt;<br>2&nbsp;&nbsp;&nbsp;Paragraph 2<br>3<br>4&nbsp;&nbsp;&nbsp;Paragraph 3&lt;br&gt;Paragraph 4</td>
         <td align="left"><p>Paragraph 1<br>Paragraph 2<br><br>Paragraph 3<br>Paragraph 4</p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.18 &mdash; Forced line breaks</em></td>
+<td colspan="2" align="center"><em>Figure 93.4 &mdash; Forced line breaks</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -270,7 +270,7 @@ Any text can be made bold by surrounding it with two asterisks (\*\*) i.e.
         <td align="left">The next word is in **bold**</td>
         <td align="left"><p>The next word is in <strong>bold</strong></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.19 &mdash; Bold text</em></td>
+<td colspan="2" align="center"><em>Figure 93.5 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Bold can carry over between lines:
@@ -282,7 +282,7 @@ Bold can carry over between lines:
         <td align="left">This is not in bold **the rest of the line is in bold<br><br>And so is this.**</td>
         <td align="left"><p>This is not in bold <strong>the rest of the line is in bold<br><br>And so is this.</strong></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.20 &mdash; Bold text</em></td>
+<td colspan="2" align="center"><em>Figure 93.6 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 A double underscore can be used in exactly the same way
@@ -294,7 +294,7 @@ A double underscore can be used in exactly the same way
         <td align="left">The next word is in __bold__</td>
         <td align="left"><p>The next word is in <strong>bold</strong></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.21 &mdash; Bold text</em></td>
+<td colspan="2" align="center"><em>Figure 93.7 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
@@ -347,7 +347,7 @@ Any text can be made italic by surrounding it with a single asterisk (\*) i.e.
         <td align="left">The next word is in *italics*</td>
         <td align="left"><p>The next word is in <em>italics</em></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.22 &mdash; italic text</em></td>
+<td colspan="2" align="center"><em>Figure 93.8 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Italics can carry over between lines:
@@ -359,7 +359,7 @@ Italics can carry over between lines:
         <td align="left">This is not in italics *the rest of the line is in italics<br><br>And so is this.*</td>
         <td align="left"><p>This is not in italics <em>the rest of the line is in italics<br><br>And so is this.</em></p></td>
 </tr><tr>
-<td  colspan="2" lign="center"><em>Figure 93.23 &mdash; italic text</em></td>
+<td  colspan="2" lign="center"><em>Figure 93.9 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 A single underscore can be used in exactly the same way
@@ -371,7 +371,7 @@ A single underscore can be used in exactly the same way
         <td align="left">The next word is in _italics_</td>
         <td align="left"><p>The next word is in <em>italics</em></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.24 &mdash; italic text</em></td>
+<td colspan="2" align="center"><em>Figure 93.10 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
@@ -422,7 +422,7 @@ There is no direct support for underlining text in Markdown (nothing with asteri
         <td align="left">The next word is &lt;u&gt;underlined&lt;/u&gt;</td>
         <td align="left"><p>The next word is <u>underlined</u></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.25 &mdash; Underlined text</em></td>
+<td  colspan="2" align="center"><em>Figure 93.11 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Unlike bold and italics, underlining cannot carry over between lines. Each line must be underlined individually
@@ -434,7 +434,7 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
         <td align="left">This is not underlined &lt;u&gt;the rest of the line is&lt;/u&gt;<br><br>&lt;u&gt;And so is this.&lt;/u&gt;</td>
         <td align="left"><p>This is not underlined <u>the rest of the line is</u><br><br><u>And so is this.</u></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.26 &mdash; Underlined text</em></td>
+<td  colspan="2" align="center"><em>Figure 93.12 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
