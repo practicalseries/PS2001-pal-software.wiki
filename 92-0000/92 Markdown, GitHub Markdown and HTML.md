@@ -188,6 +188,10 @@ The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 </tr></table>
 
 
+<template>
+  <h2>Flower</h2>
+  <<p>Example template text</p>
+</template>
 
 
 
