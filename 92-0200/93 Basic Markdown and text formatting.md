@@ -419,7 +419,7 @@ There is no direct support for underlining text in Markdown (nothing with asteri
         <th align="center">MARKDOWN &emsp;&emsp;</th>
         <th align="center">GITHUB OUTPUT</th>
 </tr><tr>
-        <td align="left">The next word is <code><u>underlined</u></code></td>
+        <td align="left">The next word is &lt;u&gt;underlined&lt;/u&gt;</td>
         <td align="left"><p>The next word is <u>underlined</u></p></td>
 </tr><tr>
 <td  colspan="2" align="center"><em>Figure 93.1 &mdash; underlined text</em></td>
