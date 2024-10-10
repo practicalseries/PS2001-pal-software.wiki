@@ -215,13 +215,13 @@ Text (inline): &lt;b&gt;, &lt;i&gt;, &lt;strong&gt;, &lt;em&gt;, &lt;code&gt;, &
 
 <table align="center">
 <tr><td valign="top">Anchor:</td><td valign="top">&lt;a&gt;</td></tr>
-<tr><td valign="top">Breaks:</td><td valign="top">&lt;br&gt;, &lt;hr&gt;</td></tr>
-<tr><td valign="top">Headings:</td><td valign="top">&lt;h1&gt;, &lt;h2&gt;, &lt;h3&gt;, &lt;h4&gt;, &lt;h5&gt;, &lt;h6&gt;</td></tr>
+<tr><td valign="top">Breaks:</td><td valign="top">&lt;br&gt;&ensp; &lt;hr&gt;</td></tr>
+<tr><td valign="top">Headings:</td><td valign="top">&lt;h1&gt;&ensp; &lt;h2&gt;&ensp; &lt;h3&gt;&ensp; &lt;h4&gt;&ensp; &lt;h5&gt;&ensp; &lt;h6&gt;</td></tr>
 <tr><td valign="top">Images:</td><td valign="top">&lt;img&gt;</td></tr>
-<tr><td valign="top">Lists:</td><td valign="top">&lt;ol&gt;, &lt;ul&gt;, &lt;li&gt;, &lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;</td></tr>
-<tr><td valign="top">Tables:</td><td valign="top">&lt;table&gt;, &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;</td></tr>
-<tr><td valign="top">Text (block):</td><td valign="top">&lt;p&gt;, &lt;div&gt;, &lt;blockquote&gt;, &lt;details&gt;, &lt;summary&gt;, &lt;pre&gt;</td></tr>
-<tr><td valign="top">Text (inline):</td><td valign="top">&lt;b&gt;, &lt;i&gt;, &lt;strong&gt;, &lt;em&gt;, &lt;code&gt;, &lt;ins&gt;, &lt;u&gt;, &lt;del&gt;, &lt;s&gt;, &lt;sup&gt;, &lt;sub&gt;, &lt;samp&gt;, &lt;q&gt;, &lt;var&gt;</td></tr>
+<tr><td valign="top">Lists:</td><td valign="top">&lt;ol&gt;&ensp; &lt;ul&gt;&ensp; &lt;li&gt;&ensp; &lt;dl&gt;&ensp; &lt;dt&gt;&ensp; &lt;dd&gt;</td></tr>
+<tr><td valign="top">Tables:</td><td valign="top">&lt;table&gt;&ensp; &lt;thead&gt;&ensp; &lt;tbody&gt;&ensp; &lt;tfoot&gt;&ensp; &lt;tr&gt;&ensp; &lt;td&gt;&ensp; &lt;th&gt;</td></tr>
+<tr><td valign="top">Text (block):</td><td valign="top">&lt;p&gt;&ensp; &lt;div&gt;&ensp; &lt;blockquote&gt;&ensp; &lt;details&gt;&ensp; &lt;summary&gt;&ensp; &lt;pre&gt;</td></tr>
+<tr><td valign="top">Text (inline):</td><td valign="top">&lt;b&gt;&ensp; &lt;i&gt;&ensp; &lt;strong&gt;&ensp; &lt;em&gt;&ensp; &lt;code&gt;&ensp; &lt;ins&gt;&ensp; &lt;u&gt;&ensp; &lt;del&gt;&ensp; &lt;s&gt;&ensp; &lt;sup&gt;&ensp; &lt;sub&gt;&ensp; &lt;samp&gt;&ensp; &lt;q&gt;&ensp; &lt;var&gt;</td></tr>
 <tr><td colspan="2" align="center"><em>Table 92.2 &mdash; GitHub Markdown <strong>WHITELISTED</strong> HTML tags</em></td></tr>
 </tr></table>
 
