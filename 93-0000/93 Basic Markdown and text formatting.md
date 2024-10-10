@@ -359,7 +359,7 @@ Italics can carry over between lines:
         <td align="left">This is not in italics *the rest of the line is in italics<br><br>And so is this.*</td>
         <td align="left"><p>This is not in italics <em>the rest of the line is in italics<br><br>And so is this.</em></p></td>
 </tr><tr>
-<td  colspan="2" lign="center"><em>Figure 93.11 &mdash; italic text</em></td>
+<td  colspan="2" align="center"><em>Figure 93.11 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 A single underscore can be used in exactly the same way
