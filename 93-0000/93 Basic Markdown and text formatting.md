@@ -620,6 +620,10 @@ The following are all horizontal rules
 <td  colspan="2" align="center"><em>Figure 93.20 &mdash; Horizontal rule</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
+This is what it looks like on a Wiki page (below):
+
+<hr>
+
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### 93.6.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for horizontal lines
