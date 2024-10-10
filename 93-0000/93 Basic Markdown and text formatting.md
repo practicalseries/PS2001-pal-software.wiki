@@ -655,12 +655,9 @@ This is what it looks like on a Wiki page (below):
 
 <table>
 <!-- Header row -->     <tr>
-                            <th></th>
-                            <th></th>
                             <th>mathematical</th>
                             <th>html</th>
                             <th>code</th>
-                            <th></th>
                             <th>mathematical</th>
                             <th>html</th>
                             <th>code</th>
@@ -796,7 +793,6 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span></span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th></th>
                             <th align="center"></th>
                             <th align="center">miscellaneous</th>
                             <th align="center">html</th>
@@ -857,7 +853,6 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span></span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th></th>
                             <th align="center"></th>
                             <th align="center">spacing</th>
                             <th align="center">html</th>
@@ -898,7 +893,6 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span>&amp;#0128;</span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th></th>
                             <th align="center"></th>
                             <th align="center">numbers</th>
                             <th align="center">html</th>
@@ -939,7 +933,6 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span>&amp;#0190;</span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th></th>
                             <th align="center"></th>
                             <th align="center">punctuation</th>
                             <th align="center">html</th>
@@ -1100,7 +1093,6 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span></span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th></th>
                             <th align="center"></th>
                             <th align="center">greek small letters</th>
                             <th align="center">html</th>
