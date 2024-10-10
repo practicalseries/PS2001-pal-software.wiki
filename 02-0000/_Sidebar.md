@@ -117,7 +117,7 @@ Licence
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-GitHub-Markdown-and-HTML">92.&nbsp;&thinsp;Markdown, GitHub Markdown and HTML</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-GitHub-Markdown-and-HTML)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-GitHub-Markdown-and-HTML#a-note-by-the-author)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Some useful Markdown sites](92-Markdown,-GitHub-Markdown-and-HTML#some-useful-markdown-sites)<br>
 &emsp;&emsp;&thinsp;[92.1. &emsp;&hairsp;&hairsp;An overview of Markdown](92-Markdown,-GitHub-Markdown-and-HTML#921an-overview-of-markdown)<br>
 &emsp;&emsp;&thinsp;[92.2. &emsp;&hairsp;&hairsp;How Markdown works](92-Markdown,-GitHub-Markdown-and-HTML#922how-markdown-works)<br>
@@ -126,10 +126,9 @@ Licence
 &emsp;&emsp;&thinsp;[92.4. &emsp;&hairsp;&hairsp;HTML and Markdown](92-Markdown,-GitHub-Markdown-and-HTML#924html-and-markdown)<br>
 &emsp;&emsp;&thinsp;[92.4.1 &ensp;&thinsp;HTML with GitHub Markdown](92-Markdown,-GitHub-Markdown-and-HTML#9241html-with-github-markdown)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GFM Blacklisted HTML tags](92-Markdown,-GitHub-Markdown-and-HTML#gfm-blacklisted-html-tags)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GFM Whitelisted HTML tags](92-Markdown,-GitHub-Markdown-and-HTML##gfm-whitelisted-html-tags)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GFM Whitelisted HTML tags](92-Markdown,-GitHub-Markdown-and-HTML#gfm-whitelisted-html-tags)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GFM  HTML tags — the grey area](92-Markdown,-GitHub-Markdown-and-HTML#gfm--html-tags--the-grey-area)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GFM whitelisted HTML attributes](92-Markdown,-GitHub-Markdown-and-HTML#gfm-whitelisted-html-attributes)<br>
-
 &emsp;&emsp;&thinsp;[92.5. &emsp;&hairsp;&hairsp;PracticalSeries Markdown](92-Markdown,-GitHub-Markdown-and-HTML#925practicalseries-markdown)<br>
 </details>
 
