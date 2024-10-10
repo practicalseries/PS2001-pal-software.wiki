@@ -1,4 +1,4 @@
-<a id="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
 <!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
@@ -179,7 +179,7 @@ To make a local copy of this repository using VS Code:
 This is now a cloned copy of the Wiki on a local machine.
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
+<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
 - [90.    How to build a GitHub Wiki](#90how-to-build-a-github-wiki)
   - [90.1.       What are GitHub Wiki pages?](#901what-are-github-wiki-pages)
   - [90.2.       Understanding the Wiki pages](#902understanding-the-wiki-pages)

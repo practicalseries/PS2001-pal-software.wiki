@@ -1,4 +1,4 @@
-<a id="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
 <!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
@@ -83,4 +83,4 @@ Lorem<sup>1</sup> ipsum dolor sit amet, consectetur adipiscing elit. In consecte
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
+<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->

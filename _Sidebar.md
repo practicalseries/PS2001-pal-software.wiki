@@ -25,7 +25,7 @@ Licence
 02.02-Execution-of-Controller-software
 90-How-to-build-a-GitHub-Wiki
 91-Imposing-a-folder-structure-on-a-Wiki
-92-Markdown,-HTML-and-text-formatting
+92-Markdown,-GitHub-Markdown-and-HTML
 99-Template
 -->
 
@@ -112,16 +112,16 @@ Licence
 </details>
 
 <details><!-- SECTION 92 -->
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-HTML-and-text-formatting">92.&nbsp;&thinsp;Markdown, HTML and text formatting</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-GitHub-Markdown-and-HTML">92.&nbsp;&thinsp;Markdown, HTML and text formatting</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-HTML-and-text-formatting#a-note-by-the-author)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Some useful Markdown sites](92-Markdown,-HTML-and-text-formatting#some-useful-markdown-sites)<br>
-&emsp;&emsp;&thinsp;[92.1. &emsp;&hairsp;&hairsp;An overview of Markdown](92-Markdown,-HTML-and-text-formatting#921an-overview-of-markdown)<br>
-&emsp;&emsp;&thinsp;[92.1.1 &ensp;&thinsp;How Markdown works](92-Markdown,-HTML-and-text-formatting#9211how-markdown-works)<br>
-&emsp;&emsp;&thinsp;[92.1.2 &ensp;&thinsp;Markdown flavours](92-Markdown,-HTML-and-text-formatting#9212markdown-flavours)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GitHub Flavoured Markdown (GFM)](92-Markdown,-HTML-and-text-formatting#github-flavoured-markdown-gfm)<br>
-&emsp;&emsp;&thinsp;[92.1.3 &ensp;&thinsp;PracticalSeries Markdown](92-Markdown,-HTML-and-text-formatting#9213practicalseries-markdown)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-GitHub-Markdown-and-HTML)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Some useful Markdown sites](92-Markdown,-GitHub-Markdown-and-HTML#some-useful-markdown-sites)<br>
+&emsp;&emsp;&thinsp;[92.1. &emsp;&hairsp;&hairsp;An overview of Markdown](92-Markdown,-GitHub-Markdown-and-HTML#921an-overview-of-markdown)<br>
+&emsp;&emsp;&thinsp;[92.1.1 &ensp;&thinsp;How Markdown works](92-Markdown,-GitHub-Markdown-and-HTML#9211how-markdown-works)<br>
+&emsp;&emsp;&thinsp;[92.1.2 &ensp;&thinsp;Markdown flavours](92-Markdown,-GitHub-Markdown-and-HTML#9212markdown-flavours)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GitHub Flavoured Markdown (GFM)](92-Markdown,-GitHub-Markdown-and-HTML#github-flavoured-markdown-gfm)<br>
+&emsp;&emsp;&thinsp;[92.1.3 &ensp;&thinsp;PracticalSeries Markdown](92-Markdown,-GitHub-Markdown-and-HTML#9213practicalseries-markdown)<br>
 </details>
 
 <details><!-- SECTION 99 -->

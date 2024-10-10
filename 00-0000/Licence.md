@@ -1,4 +1,4 @@
-<a id="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
 <!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
@@ -128,4 +128,4 @@ Licence or license? I’m English so I think licen**ce** is a noun and licen**se
 Generally, I use the proper English spelling throughout the documentation in this project; I differ only when I’m using a literal explanation of something on a screen, or something being installed &c. and it’s important to clearly show exactly what the user will see.
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
+<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->

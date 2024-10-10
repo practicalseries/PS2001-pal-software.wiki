@@ -1,4 +1,4 @@
-<a id="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
 <!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
@@ -339,4 +339,4 @@ The software will be written to interface with such system in a common manner, b
 The PAL software will be validated to the GxP requirements that are applicable to the United Kingdom at the time of writing.
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a id="idend"></a><!-- END OF PAGE IDENTIFIER -->
+<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
