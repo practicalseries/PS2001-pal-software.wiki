@@ -49,12 +49,14 @@ GitHub displays the body text in a responsive manner, at browser screen widths o
 
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine. Liquid fuel is pumped into a combustion chamber in the presence of liquid oxygen and a flame. It burns. That’s all there is to it. There are no crankshafts to turn, no pistons to drive. The burning fuel produces energy in the form of gases that exit through the rocket’s nozzle. The force the gases produce against the top of the engine is called thrust. The thrust is transmitted through the rocket’s structure and, if it is greater than the weight of the rocket, the rocket lifts off. Put in its most basic terms, for any rocket to work there are two things that must be done extremely well: The propellants must be brought together, and then they must burn smoothly. In the F-l, just pumping the propellants to the combustion chamber raised unprecedented demands. The F-l used liquid oxygen (LOX) and R.P.-1, a form of kerosene. The pumps, one for the fuel and one for the LOX, had to deliver the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute, and the LOX at the rate of 24,811 gallons per minute. Driven by a 55,000-horsepower turbine, the pumps had to operate at drastically different temperatures: 60 degrees Fahrenheit for the fuel, –300 degrees for the LOX, while the turbine itself ran at 1,200 degrees. To complicate matters, the whole assembly had to be light and compact enough to fit on board the rocket and nonetheless sturdy enough to resist the pressures, vibrations, and other stresses of launch and flight. Developing the pumps was still not as hard as solving the second basic problem of rocket engines: making the propellants burn smoothly once they had reached the combustion chamber. The pumps brought the kerosene and the LOX to a circular metal slab three feet in diameter and about four inches thick, weighing 1,000 pounds, called the injector plate. The injector plate was pocked with 6,300 holes less than a quarter of an inch in diameter through which the kerosene and LOX entered the combustion chamber. Most of the propellant streams were arranged in groups of five. Two of the five, both kerosene, impinged on each other at a carefully defined distance below the top of the plate, forming a fan-shaped spray. The other three in each five-hole group were of LOX. These also impinged on one another, forming another fan. The two fans intersected. There, given the presence of a flame, they would combust. In the F-l, the combustion chamber was a barrel about thirty-six inches wide and thirty inches long, closed at one end by the injection plate and opening into a nozzle at the other end. A few seconds before ignition, four small pre-burners in the combustion chamber — pilot lights, in effect — were lit, providing a flame at the point of impingement. As the pumps screamed up to speed, valves snapped open and more than a ton of kerosene and two tons of liquid oxygen burst into the combustion chamber. Per second. The gases produced by their ignition roared out through the throat, the open bottom of the barrel, into the cone of the nozzle below. In the course of the few seconds from ignition to full power (mainstage), the interior of the combustion chamber went from ambient temperature to 5,000 degrees Fahrenheit. At the face of the injector plate, pressure went from zero to 1,150 pounds per square inch. Given that combination of propellants, pressures, and nozzle design, the force generated totalled 1.5 million pounds. In the first stage of a Saturn V, five F-l s were to ignite simultaneously and sustain mainstage combustion for 150 seconds.<br>
 
+> This is an extract  from “Race to the Moon”: Cox, Catherine Bly & Charles Murray (1989). Published by Simon and Schuster. There is a Kindle version by the same authors, but just called *Apollo*.
+>
+> Below is a series of lowercase alphabets, also used for page metrics:
+
 <hr><!-- HORIZONTAL LINE - BLANK LINE ABOVE AND BELOW -->
 <u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz
 
 <hr><!-- HORIZONTAL LINE - BLANK LINE ABOVE AND BELOW -->
-
-> This is an extract  from “Race to the Moon”: Cox, Catherine Bly & Charles Murray (1989). Published by Simon and Schuster. There is a Kindle version by the same authors, but just called *Apollo*.
 
 In calculating the metrics for GitHub, a browser screen width in excess of 1280 pixels is assumed (i.e. the main window is at its full width).
 
@@ -306,7 +308,7 @@ The use of two underscore characters for bold in the middle of a word is misinte
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### 93.3.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for bold
 
-1. Surround the text that is to be in bold with two asterisks (**) before and after
+1. Surround the text that is to be in bold with two asterisks (\*\*) before and after
 2. Do not use double underscores (always use asterisks)
 3. Bold text can span lines 
 
@@ -383,7 +385,7 @@ The use of underscore characters for italics in the middle of a word is misinter
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### 93.4.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!-- H3 -->Markdown rules for italics
 
-1. Surround the text that is to be in italics with an asterisk (*) before and after
+1. Surround the text that is to be in italics with an asterisk (\*) before and after
 2. Do not use underscores (always use asterisks)
 3. Italic text can span lines 
 
@@ -409,9 +411,87 @@ The use of underscore characters for italics in the middle of a word is misinter
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+
 <hr>
 
-## 93.5.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Emphasis with underlining
+## 93.5.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Emphasis with bold and italics
+
+Any text can be made both bold and italic by surrounding it with three asterisks (\*\*\*) i.e.
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">This is both ***bold and italic***</td>
+        <td align="left"><p>This is both <strong><em>bold and italci</em></strong></p></td>
+</tr><tr>
+<td colspan="2" align="center"><em>Figure 93.13 &mdash; Bold and italic text</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+Bold and Italic text can carry over between lines:
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">This is normal ***the rest of the line is in bold and italics<br><br>And so is this.***</td>
+        <td align="left"><p>This is normal <strong><em>the rest of the line is in bold and italics</em><br><br>And so is this.</strong></p></td>
+</tr><tr>
+<td colspan="2" align="center"><em>Figure 93.14 &mdash; Bold and italic text</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+Three underscores can be used in exactly the same way
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">This is both ___bold and italic__</td>
+        <td align="left"><p>This is both <strong>bold and italic</strong></p></td>
+</tr><tr>
+<td colspan="2" align="center"><em>Figure 93.15 &mdash; Bold text</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+> [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
+> **DO NOT USE THIS METHOD.**
+
+The use of underscore characters in the middle of a word is misinterpreted by some Markdown applications, don’t use underscores, always use asterisks.
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.5.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for bold and italics
+
+1. Surround the text that is to be in bold with three asterisks (\*\*\*) before and after
+2. Do not use underscores (always use asterisks)
+3. Bold and italic text can span lines 
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.5.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Bold and italic text examples
+
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
+        <th align="center">MARKDOWN</th>
+        <th align="center">HTML</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">Lorem ***ipsum*** dolor sit</td>
+        <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;&lt;em&gt;ipsum&lt;/em&gt;&lt;/strong&gt; dolor sit&lt;/p&gt;</td>
+        <td align="left">Lorem <strong><em>ipsum</em></strong> dolor sit</td>
+</tr><tr>
+        <td align="left"><p>Lorem ***ipsum dolor sit </p><p> Consectetur*** elit.</p></td>
+        <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;&lt;em&gt;ipsum dolor sit&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;<br>&lt;strong&gt;&lt;em&gt;Consectetur&lt;/em&gt;&lt;/strong&gt; elit.&lt;/p&gt;</td>
+        <td align="left"><p>Lorem <strong>ipsum dolor sit </strong></p><p><strong> Consectetur</strong> elit.</p></td>
+</tr><tr>
+<td colspan="3" align="center"><em>Table 93.8 &mdash; Bold and italic text examples</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+
+<hr>
+
+## 93.6.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Emphasis with underlining
 
 There is no direct support for underlining text in Markdown (nothing with asterisks or underscores), but it can be achieved with the use of the HTML tag ```<u>…</u>```.
 
@@ -422,7 +502,7 @@ There is no direct support for underlining text in Markdown (nothing with asteri
         <td align="left">The next word is &lt;u&gt;underlined&lt;/u&gt;</td>
         <td align="left"><p>The next word is <u>underlined</u></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.13 &mdash; Underlined text</em></td>
+<td  colspan="2" align="center"><em>Figure 93.16 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Unlike bold and italics, underlining cannot carry over between lines. Each line must be underlined individually
@@ -434,12 +514,12 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
         <td align="left">This is not underlined &lt;u&gt;the rest of the line is&lt;/u&gt;<br><br>&lt;u&gt;And so is this.&lt;/u&gt;</td>
         <td align="left"><p>This is not underlined <u>the rest of the line is</u><br><br><u>And so is this.</u></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.14 &mdash; Underlined text</em></td>
+<td  colspan="2" align="center"><em>Figure 93.17 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.5.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for underlining
+### 93.6.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for underlining
 
 1. The first rule is don’t underline things. <u>Ever!</u> Underlined text can be confused as a link, plus it just looks bad
 2. Use a ```<u>``` before the text that is to be underlined and a ```</u>``` at the end
@@ -447,7 +527,7 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.5.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Underlined text examples
+### 93.6.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Underlined text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
         <th align="center">MARKDOWN</th>
@@ -458,14 +538,14 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
         <td align="left">&lt;p&gt;Lorem.&lt;u&gt;ipsum&lt;/u&gt; dolor sit&lt;/p&gt;</td>
         <td align="left">Lorem <u>ipsum</u> dolor sit</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.8 &mdash; Underlined text examples</em></td>
+<td colspan="3" align="center"><em>Table 93.9 &mdash; Underlined text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr>
 
-## 93.6.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Strikethrough text
+## 93.7.&emsp;&emsp;&puncsp;&ensp;&thinsp;<!-- H2 -->Strikethrough text
 
 Any text can be struck through by surrounding it with a double tilde (\~\~) i.e.
 
@@ -493,14 +573,14 @@ Unlike bold and italics, strikethrough cannot carry over between lines. Each lin
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.6.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for strikethrough
+### 93.7.1&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;&thinsp;<!-- H3 -->Markdown rules for strikethrough
 
 1. Surround the text that is to be in struck through with two tildes (\~\~) before and after
 2. Strikethrough text cannot span lines 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.6.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Strikethrough text examples
+### 93.7.2&emsp;&emsp;&ensp;&puncsp;&nbsp;&thinsp;&thinsp;<!-- H3 -->Strikethrough text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
         <th align="center">MARKDOWN</th>
