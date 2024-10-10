@@ -445,11 +445,9 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
 2. Use a ```<u>``` before the text that is to be underlined and a ```</u>``` at the end
 3. Underlining does not span blank lines
 
-
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.5.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->underlined text examples
-
+### 93.5.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Underlined text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
         <th align="center">MARKDOWN</th>
@@ -462,6 +460,87 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
 </tr><tr>
 <td colspan="3" align="center"><em>Table 93.8 &mdash; Underlined text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+## 93.6.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Strikethrough text
+
+Any text can be struck through by surrounding it with a double tilde (\~\~) i.e.
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">The next word has been ~~struck through~~</td>
+        <td align="left"><p>The next word is <s>struck through</s></p></td>
+</tr><tr>
+<td  colspan="2" align="center"><em>Figure 93.15 &mdash; Strikethrough</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+Unlike bold and italics, strikethrough cannot carry over between lines. Each line must be struck through individually
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
+        <th align="center">MARKDOWN &emsp;&emsp;</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">This is not struck through ~~the rest of the line is~~;<br><br>~~And so is this.~~</td>
+        <td align="left"><p>This is not struck through <s>the rest of the line is</s><br><br><s>And so is this.</s></p></td>
+</tr><tr>
+<td  colspan="2" align="center"><em>Figure 93.16 &mdash; Strikethrough</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.6.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown rules for strikethrough
+
+1. Surround the text that is to be in struck through with two tildes (\~\~) before and after
+2. Strikethrough text cannot span lines 
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.6.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Strikethrough text examples
+
+<table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
+        <th align="center">MARKDOWN</th>
+        <th align="center">HTML</th>
+        <th align="center">GITHUB OUTPUT</th>
+</tr><tr>
+        <td align="left">Lorem ~~ipsum~~ dolor sit</td>
+        <td align="left">&lt;p&gt;Lorem.&lt;s&gt;ipsum&lt;/s&gt; dolor sit&lt;/p&gt;</td>
+        <td align="left">Lorem <s>ipsum</s> dolor sit</td>
+</tr><tr>
+<td colspan="3" align="center"><em>Table 93.9 &mdash; Strikethrough text examples</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
