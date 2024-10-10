@@ -187,13 +187,9 @@ The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 <tr><td colspan="4" align="center"><em>Table 92.1 &mdash; GitHub Markdown <strong>BLACKLISTED</strong> HTML tags</em></td></tr>
 </tr></table>
 
+<p>Open from <time>10:00</time> to <time>21:00</time> every weekday.</p>
 
-<article>
-<h2>Google Chrome</h2>
-<p>Google Chrome is a web browser developed by Google, released in 2008. Chrome is the world's most popular web browser today!</p>
-</article>
-
-
+<p>I have a date on <time datetime="2008-02-14 20:00">Valentines day</time>.</p>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
