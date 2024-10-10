@@ -158,6 +158,8 @@ When GitHub detects HTML tags in a Markdown page, it *“sanitises”* the HTML 
 
 In addition, there are some tags and attributes which, while not officially whitelisted by GitHub, work perfectly well. There is a useful page (https://github.com/bryanbraun/github-wiki-html-test/wiki) that runs through all the main HTML tags and tries them on a GitHub wiki page.
 
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 #### <!-- H4 -->GFM Blacklisted HTML tags
 
 The tags that GitHub specifically does not allow (**BLACKLIST**) are:
@@ -187,9 +189,33 @@ The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 <tr><td colspan="4" align="center"><em>Table 92.1 &mdash; GitHub Markdown <strong>BLACKLISTED</strong> HTML tags</em></td></tr>
 </tr></table>
 
-<p>Open from <time>10:00</time> to <time>21:00</time> every weekday.</p>
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### <!-- H4 -->GFM Whitelisted HTML tags
 
-<p>I have a date on <time datetime="2008-02-14 20:00">Valentines day</time>.</p>
+The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
+
+<table align="center"><tr>
+<td valign="top">
+Anchor: &lt;a&gt;
+Breaks: &lt;br&gt;, &lt;hr&gt;
+Headings: &lt;h1&gt;, &lt;h2&gt;, &lt;h3&gt;, &lt;h4&gt;, &lt;h5&gt;, &lt;h6&gt;
+Images: &lt;img&gt;
+&lt;/td&gt;&lt;td valign="top"&gt;
+Lists: &lt;ol&gt;, &lt;ul&gt;, &lt;li&gt;, &lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;
+Tables: table, &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;
+Text (block): &lt;p&gt;, &lt;div&gt;, &lt;blockquote&gt;, &lt;details&gt;, &lt;summary&gt;, &lt;pre&gt;
+Text (inline): &lt;b&gt;, &lt;i&gt;, &lt;strong&gt;, &lt;em&gt;, &lt;code&gt;, &lt;ins&gt;, &lt;u&gt;, &lt;del&gt;, &lt;s&gt;, &lt;sup&gt;, &lt;sub&gt;, &lt;samp&gt;, &lt;q&gt;, &lt;var&gt;
+</td>
+<tr><td colspan="2" align="center"><em>Table 92.2 &mdash; GitHub Markdown <strong>WHITELISTED</strong> HTML tags</em></td></tr>
+</tr></table>
+
+
+
+
+
+
+
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
