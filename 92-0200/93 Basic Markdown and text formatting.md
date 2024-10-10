@@ -432,7 +432,7 @@ Bold can carry over between lines:
         <th align="center">GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">This is not underlined &lt;u&gt;the rest of the line is&lt;/u&gt;<br><br>&lt;u&gt;And so is this.&lt;/u&gt;</td>
-        <td align="left"><p>This is not underlined <u>the rest of the line is in bold</u><br><br><u>And so is this.</u></p></td>
+        <td align="left"><p>This is not underlined <u>the rest of the line is</u><br><br><u>And so is this.</u></p></td>
 </tr><tr>
 <td  colspan="2" align="center"><em>Figure 92.2 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
