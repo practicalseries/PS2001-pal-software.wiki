@@ -614,8 +614,8 @@ The following are all horizontal rules
         <th align="center">GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">
-***<br><br>---<br><br>___<br><br>&lt;hr&gt;</td>
-        <td align="left" valign="top"><hr></td>
+***<br><br>---<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>___<br><br>&lt;hr&gt;</td>
+        <td align="left" valign="top"><hr><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
 </tr><tr>
 <td  colspan="2" align="center"><em>Figure 93.20 &mdash; Horizontal rule</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
@@ -637,9 +637,9 @@ The following are all horizontal rules
         <th align="center">HTML</th>
         <th align="center">GITHUB OUTPUT</th>
 </tr><tr>
-        <td align="left">***<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>---<br><br>___<br><br>&lt;hr&gt;</td>
-        <td align="left" valign="top">&lt;hr&gt;<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
-        <td align="left" valign="top"><hr><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
+        <td align="left">***<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>---<br><br>___<br><br>&lt;hr&gt;</td>
+        <td align="left" valign="top">&lt;hr&gt;<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
+        <td align="left" valign="top"><hr><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
 </tr><tr>
 <td colspan="3" align="center"><em>Table 93.11 &mdash; Horizontal rule examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
