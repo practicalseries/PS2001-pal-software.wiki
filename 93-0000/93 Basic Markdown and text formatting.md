@@ -175,7 +175,7 @@ Leaving out the blank line between paragraphs, causes the paragraphs to merge to
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1<br>2&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1Paragraph 2</p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.4 &mdash; Not separate paragraphs</em></td>/td>
+<td colspan="2" align="center"><em>Figure 93.4 &mdash; Not separate paragraphs</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- DOUBLE FIGURE TABLE END-->
 
 In the second example, GitHub effectively ignores the physical line break after Paragraph 1 (the actual line break cause by hitting the enter key). 
