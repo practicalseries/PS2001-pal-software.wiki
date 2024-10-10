@@ -655,10 +655,10 @@ This is what it looks like on a Wiki page (below):
 
 <table>
 <!-- Header row -->     <tr>
-                            <th>mathematical</th>
+                            <th colspan="2">mathematical</th>
                             <th>html</th>
                             <th>code</th>
-                            <th>mathematical</th>
+                            <th colspan="2">mathematical</th>
                             <th>html</th>
                             <th>code</th>
                         </tr>
