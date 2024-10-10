@@ -105,9 +105,9 @@ There is no difference between body text in sidebars and in footers they are exa
 ### 93.1.4&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!-- H3 -->Body text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center">MARKDOWN</th>
-        <th align="center">HTML</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN</th>
+        <th>HTML</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</td>
         <td align="left">&lt;p&gt;In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.&lt;/p&gt;</td>
@@ -135,9 +135,9 @@ Markup does not allow for the alignment of body text (it is always left justifie
 ### 93.1.6&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Body text properties
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center"> </th>
-        <th align="center">MAIN WINDOW PROPERTIES</th>
-        <th align="center">SIDEBAR AND FOOTER VARIATIONS</th>
+        <th> </th>
+        <th>MAIN WINDOW PROPERTIES</th>
+        <th>SIDEBAR AND FOOTER VARIATIONS</th>
 </tr><tr>
         <td align="left">Body text<br><br><br><br><br></td>
         <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br>Font size: 16px<br>Line spacing: 24px (150%)<br>Underlined: No</td>
@@ -159,8 +159,8 @@ Paragraphs and line breaks can be a bit hit and miss in Markdown; the following 
 Within Markdown, paragraphs have to be separated by a blank line, the following (on the left) will form two separate paragraphs (shown on the right):
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN (with line numbers)&emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN (with line numbers)&emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1<br>2<br>3&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1</p><p>Paragraph 2</p></td>
@@ -171,8 +171,8 @@ Within Markdown, paragraphs have to be separated by a blank line, the following 
 Leaving out the blank line between paragraphs, causes the paragraphs to merge together:
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN (with line numbers)&emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN (with line numbers)&emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1<br>2&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1Paragraph 2</p></td>
@@ -193,8 +193,8 @@ This is the correct mechanism for forcing a line break in Markdown.
 To force a line break, use ```<br>``` at the end of the line where the break is to occur, the ```<br>``` can also be used within lines:  
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN (with line numbers)&emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN (with line numbers)&emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1&lt;br&gt;<br>2&nbsp;&nbsp;&nbsp;Paragraph 2<br>3<br>4&nbsp;&nbsp;&nbsp;Paragraph 3&lt;br&gt;Paragraph 4</td>
         <td align="left"><p>Paragraph 1<br>Paragraph 2<br><br>Paragraph 3<br>Paragraph 4</p></td>
@@ -214,8 +214,8 @@ It is a feature of Markdown that two trailing spaces at the end of a line will f
 It is hard to see two spaces at the end of a line (they don’t show up in most editors), The following shows how it works
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN (with line numbers)&emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN (with line numbers)&emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1∘∘<br>2&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1<br>Paragraph 2</p></td>
@@ -239,9 +239,9 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
 ### 93.2.5&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Paragraph and line break examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center">MARKDOWN</th>
-        <th align="center">HTML</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN</th>
+        <th>HTML</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">Lorem ipsum.<br><br>Consectetur elit.</td>
         <td align="left">&lt;p&gt;Lorem.&lt;/p&gt;&lt;p&gt;Consectetur elit.&lt;/p&gt;</td>
@@ -266,8 +266,8 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
 Any text can be made bold by surrounding it with two asterisks (\*\*) i.e.
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">The next word is in **bold**</td>
         <td align="left"><p>The next word is in <strong>bold</strong></p></td>
@@ -278,8 +278,8 @@ Any text can be made bold by surrounding it with two asterisks (\*\*) i.e.
 Bold can carry over between lines:
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">This is not in bold **the rest of the line is in bold<br><br>And so is this.**</td>
         <td align="left"><p>This is not in bold <strong>the rest of the line is in bold<br><br>And so is this.</strong></p></td>
@@ -290,8 +290,8 @@ Bold can carry over between lines:
 A double underscore can be used in exactly the same way
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">The next word is in __bold__</td>
         <td align="left"><p>The next word is in <strong>bold</strong></p></td>
@@ -318,9 +318,9 @@ The use of two underscore characters for bold in the middle of a word is misinte
 
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center">MARKDOWN</th>
-        <th align="center">HTML</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN</th>
+        <th>HTML</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">Lorem **ipsum** dolor sit</td>
         <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;ipsum&lt;/strong&gt; dolor sit&lt;/p&gt;</td>
@@ -343,8 +343,8 @@ The use of two underscore characters for bold in the middle of a word is misinte
 Any text can be made italic by surrounding it with a single asterisk (\*) i.e.
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">The next word is in *italics*</td>
         <td align="left"><p>The next word is in <em>italics</em></p></td>
@@ -355,8 +355,8 @@ Any text can be made italic by surrounding it with a single asterisk (\*) i.e.
 Italics can carry over between lines:
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">This is not in italics *the rest of the line is in italics<br><br>And so is this.*</td>
         <td align="left"><p>This is not in italics <em>the rest of the line is in italics<br><br>And so is this.</em></p></td>
@@ -367,8 +367,8 @@ Italics can carry over between lines:
 A single underscore can be used in exactly the same way
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">The next word is in _italics_</td>
         <td align="left"><p>The next word is in <em>italics</em></p></td>
@@ -394,9 +394,9 @@ The use of underscore characters for italics in the middle of a word is misinter
 ### 93.4.2&emsp;&emsp;&ensp;&puncsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Italic text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center">MARKDOWN</th>
-        <th align="center">HTML</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN</th>
+        <th>HTML</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">Lorem *ipsum* dolor sit</td>
         <td align="left">&lt;p&gt;Lorem.&lt;em&gt;ipsum&lt;/strong&gt; dolor sit&lt;/p&gt;</td>
@@ -419,8 +419,8 @@ The use of underscore characters for italics in the middle of a word is misinter
 Any text can be made both bold and italic by surrounding it with three asterisks (\*\*\*) i.e.
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">This is both ***bold and italic***</td>
         <td align="left"><p>This is both <strong><em>bold and italci</em></strong></p></td>
@@ -431,8 +431,8 @@ Any text can be made both bold and italic by surrounding it with three asterisks
 Bold and Italic text can carry over between lines:
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">This is normal ***the rest of the line is in bold and italics<br><br>And so is this.***</td>
         <td align="left"><p>This is normal <strong><em>the rest of the line is in bold and italics</em><br><br>And so is this.</strong></p></td>
@@ -443,8 +443,8 @@ Bold and Italic text can carry over between lines:
 Three underscores can be used in exactly the same way
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">This is both ___bold and italic__</td>
         <td align="left"><p>This is both <strong>bold and italic</strong></p></td>
@@ -471,9 +471,9 @@ The use of underscore characters in the middle of a word is misinterpreted by so
 
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center">MARKDOWN</th>
-        <th align="center">HTML</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN</th>
+        <th>HTML</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">Lorem ***ipsum*** dolor sit</td>
         <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;&lt;em&gt;ipsum&lt;/em&gt;&lt;/strong&gt; dolor sit&lt;/p&gt;</td>
@@ -496,8 +496,8 @@ The use of underscore characters in the middle of a word is misinterpreted by so
 There is no direct support for underlining text in Markdown (nothing with asterisks or underscores), but it can be achieved with the use of the HTML tag ```<u>…</u>```.
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">The next word is &lt;u&gt;underlined&lt;/u&gt;</td>
         <td align="left"><p>The next word is <u>underlined</u></p></td>
@@ -508,8 +508,8 @@ There is no direct support for underlining text in Markdown (nothing with asteri
 Unlike bold and italics, underlining cannot carry over between lines. Each line must be underlined individually
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">This is not underlined &lt;u&gt;the rest of the line is&lt;/u&gt;<br><br>&lt;u&gt;And so is this.&lt;/u&gt;</td>
         <td align="left"><p>This is not underlined <u>the rest of the line is</u><br><br><u>And so is this.</u></p></td>
@@ -530,9 +530,9 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
 ### 93.6.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Underlined text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center">MARKDOWN</th>
-        <th align="center">HTML</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN</th>
+        <th>HTML</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">Not available</td>
         <td align="left">&lt;p&gt;Lorem.&lt;u&gt;ipsum&lt;/u&gt; dolor sit&lt;/p&gt;</td>
@@ -550,8 +550,8 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
 Any text can be struck through by surrounding it with a double tilde (\~\~) i.e.
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">The next word has been ~~struck through~~</td>
         <td align="left"><p>The next word is <s>struck through</s></p></td>
@@ -562,8 +562,8 @@ Any text can be struck through by surrounding it with a double tilde (\~\~) i.e.
 Unlike bold and italics, strikethrough cannot carry over between lines. Each line must be struck through individually
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN &emsp;&emsp;</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN &emsp;&emsp;</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">This is not struck through ~~the rest of the line is~~;<br><br>~~And so is this.~~</td>
         <td align="left"><p>This is not struck through <s>the rest of the line is</s><br><br><s>And so is this.</s></p></td>
@@ -583,9 +583,9 @@ Unlike bold and italics, strikethrough cannot carry over between lines. Each lin
 ### 93.7.2&emsp;&emsp;&ensp;&puncsp;&nbsp;&thinsp;&thinsp;<!-- H3 -->Strikethrough text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center">MARKDOWN</th>
-        <th align="center">HTML</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN</th>
+        <th>HTML</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="left">Lorem ~~ipsum~~ dolor sit</td>
         <td align="left">&lt;p&gt;Lorem.&lt;s&gt;ipsum&lt;/s&gt; dolor sit&lt;/p&gt;</td>
@@ -610,8 +610,8 @@ Horizontal rules are created using three or more asterisks (***), dashes (---) o
 The following are all horizontal rules
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
-        <th align="center">MARKDOWN</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="center">
 ***<br><br>---<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>___<br><br>&lt;hr&gt;</td>
@@ -637,9 +637,9 @@ This is what it looks like on a Wiki page (below):
 ### 93.6.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Underlined text examples
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center">MARKDOWN</th>
-        <th align="center">HTML</th>
-        <th align="center">GITHUB OUTPUT</th>
+        <th>MARKDOWN</th>
+        <th>HTML</th>
+        <th>GITHUB OUTPUT</th>
 </tr><tr>
         <td align="center">***<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>---<br><br>___<br><br>&lt;hr&gt;</td>
         <td align="center" valign="top">&lt;hr&gt;<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
@@ -753,14 +753,12 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span>&amp;#8805;</span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th align="center"></th>
-                            <th align="center">html reserved</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
-                            <th align="center"></th>
-                            <th align="center">html reserved</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
+                            <th colspan="2">html reserved</th>
+                            <th>html</th>
+                            <th>code</th>
+                            <th colspan="2">html reserved</th>
+                            <th>html</th>
+                            <th>code</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center">&#0060;</td>
@@ -793,14 +791,12 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span></span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th align="center"></th>
-                            <th align="center">miscellaneous</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
-                            <th align="center"></th>
-                            <th align="center">miscellaneous</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
+                            <th colspan="2">miscellaneous</th>
+                            <th>html</th>
+                            <th>code</th>
+                            <th colspan="2">miscellaneous</th>
+                            <th>html</th>
+                            <th>code</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center">&#8592;</td>
@@ -853,14 +849,12 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span></span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th align="center"></th>
-                            <th align="center">spacing</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
-                            <th align="center"></th>
-                            <th align="center">currency</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
+                            <th colspan="2">spacing</th>
+                            <th>html</th>
+                            <th>code</th>
+                            <th colspan="2">currency</th>
+                            <th>html</th>
+                            <th>code</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center">&#8194;</td>
@@ -893,14 +887,12 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span>&amp;#0128;</span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th align="center"></th>
-                            <th align="center">numbers</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
-                            <th align="center"></th>
-                            <th align="center">numbers</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
+                            <th colspan="2">numbers</th>
+                            <th>html</th>
+                            <th>code</th>
+                            <th colspan="2">numbers</th>
+                            <th>html</th>
+                            <th>code</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center">&#0185;</td>
@@ -933,14 +925,12 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span>&amp;#0190;</span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th align="center"></th>
-                            <th align="center">punctuation</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
-                            <th align="center"></th>
-                            <th align="center">punctuation</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
+                            <th colspan="2">punctuation</th>
+                            <th>html</th>
+                            <th>code</th>
+                            <th colspan="2">punctuation</th>
+                            <th>html</th>
+                            <th>code</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center">&#0161;</td>
@@ -1093,14 +1083,12 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"><span></span></td>
                         </tr>
 <!-- Header row -->     <tr>
-                            <th align="center"></th>
-                            <th align="center">greek small letters</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
-                            <th align="center"></th>
-                            <th align="center">greek capital letters</th>
-                            <th align="center">html</th>
-                            <th align="center">code</th>
+                            <th colspan="2">greek small letters</th>
+                            <th>html</th>
+                            <th>code</th>
+                            <th colspan="2">greek capital letters</th>
+                            <th>html</th>
+                            <th>code</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center">&#0945;</td>
