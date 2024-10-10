@@ -790,8 +790,8 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"></td>
                             <td align="center"></td>
                         </tr>
-<!-- Header row -->     <tr>
-                            <th colspan="2">miscellaneous</th>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>miscellaneous</th>
                             <th>html</th>
                             <th>code</th>
                             <th colspan="2">miscellaneous</th>
@@ -848,8 +848,8 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"></td>
                             <td align="center"></td>
                         </tr>
-<!-- Header row -->     <tr>
-                            <th colspan="2">spacing</th>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>spacing</th>
                             <th>html</th>
                             <th>code</th>
                             <th colspan="2">currency</th>
@@ -886,8 +886,8 @@ This is what it looks like on a Wiki page (below):
                             <td align="center">&amp;euro;</td>
                             <td align="center">&amp;#0128;</td>
                         </tr>
-<!-- Header row -->     <tr>
-                            <th colspan="2">numbers</th>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>numbers</th>
                             <th>html</th>
                             <th>code</th>
                             <th colspan="2">numbers</th>
@@ -924,8 +924,8 @@ This is what it looks like on a Wiki page (below):
                             <td align="center">&amp;frac34</td>
                             <td align="center">&amp;#0190;</td>
                         </tr>
-<!-- Header row -->     <tr>
-                            <th colspan="2">punctuation</th>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>punctuation</th>
                             <th>html</th>
                             <th>code</th>
                             <th colspan="2">punctuation</th>
@@ -1082,8 +1082,8 @@ This is what it looks like on a Wiki page (below):
                             <td align="center"></td>
                             <td align="center"></td>
                         </tr>
-<!-- Header row -->     <tr>
-                            <th colspan="2">Greek small letters</th>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>Greek small letters</th>
                             <th>html</th>
                             <th>code</th>
                             <th colspan="2">Greek capital letters</th>
