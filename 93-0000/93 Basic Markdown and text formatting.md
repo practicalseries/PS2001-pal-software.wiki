@@ -556,7 +556,7 @@ Any text can be struck through by surrounding it with a double tilde (\~\~) i.e.
         <td align="left">The next word has been ~~struck through~~</td>
         <td align="left"><p>The next word is <s>struck through</s></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.15 &mdash; Strikethrough</em></td>
+<td  colspan="2" align="center"><em>Figure 93.18 &mdash; Strikethrough</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Unlike bold and italics, strikethrough cannot carry over between lines. Each line must be struck through individually
@@ -568,7 +568,7 @@ Unlike bold and italics, strikethrough cannot carry over between lines. Each lin
         <td align="left">This is not struck through ~~the rest of the line is~~;<br><br>~~And so is this.~~</td>
         <td align="left"><p>This is not struck through <s>the rest of the line is</s><br><br><s>And so is this.</s></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.16 &mdash; Strikethrough</em></td>
+<td  colspan="2" align="center"><em>Figure 93.19 &mdash; Strikethrough</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -591,12 +591,17 @@ Unlike bold and italics, strikethrough cannot carry over between lines. Each lin
         <td align="left">&lt;p&gt;Lorem.&lt;s&gt;ipsum&lt;/s&gt; dolor sit&lt;/p&gt;</td>
         <td align="left">Lorem <s>ipsum</s> dolor sit</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.9 &mdash; Strikethrough text examples</em></td>
+<td colspan="3" align="center"><em>Table 93.10 &mdash; Strikethrough text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 
 
+test---
+text
 
+---
+
+text
 
 
 
