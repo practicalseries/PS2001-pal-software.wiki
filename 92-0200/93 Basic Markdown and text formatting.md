@@ -22,7 +22,7 @@ Body text in Markdown is whatever text is on a line that is not formatted by som
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
 <tr><td>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.</td></tr>
-<tr><td align="center"><em>Figure 92.1 &mdash; Body text on a GitHub Wiki page</em></td></tr>
+<tr><td align="center"><em>Figure 93.1 &mdash; Body text on a GitHub Wiki page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -35,7 +35,7 @@ The font colour is a dark grey colour (not black), it is in fact the RGB colour 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
 <tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0200/02-images/fig-92-04.png?bxno=1202" alt="A Markdown file"></td></tr>
-<tr><td align="center"><em>Figure 92.2 &mdash; Body text font colour</em></td></tr>
+<tr><td align="center"><em>Figure 93.15 &mdash; Body text font colour</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -70,7 +70,7 @@ Taking the first 29 lines of the above extract (these are complete lines and end
         <td align="left">Lowercase alphabets: </td>
         <td align="left">5.4</td>
 </tr><tr>
-<td colspan="2" align="center"><em>Table 92.1 &mdash; GitHub body text metrics</em></td>
+<td colspan="2" align="center"><em>Table 93.1 &mdash; GitHub body text metrics</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 By most publishing standards, these figures are way too high, the lines are too long for comfortable reading.
@@ -111,7 +111,7 @@ There is no difference between body text in sidebars and in footers they are exa
         <td align="left">&lt;p&gt;In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.&lt;/p&gt;</td>
         <td align="left">In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 92.2 &mdash; Body text example</em></td>
+<td colspan="3" align="center"><em>Table 93.2 &mdash; Body text example</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -141,7 +141,7 @@ Markup does not allow for the alignment of body text (it is always left justifie
         <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br>Font size: 16px<br>Line spacing: 24px (150%)<br>Underlined: No</td>
         <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br><strong>Font size: 12px<br>Line spacing: 18px (150%)</strong><br>Underlined: No</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 92.3 &mdash; Body text properties</em></td>
+<td colspan="3" align="center"><em>Table 93.3 &mdash; Body text properties</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -163,7 +163,7 @@ Within Markdown, paragraphs have to be separated by a blank line, the following 
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1<br>2<br>3&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1</p><p>Paragraph 2</p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 92.3 &mdash; Separate paragraphs</em></td>
+<td colspan="2" align="center"><em>Figure 93.16 &mdash; Separate paragraphs</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- DOUBLE FIGURE TABLE END-->
 
 Leaving out the blank line between paragraphs, causes the paragraphs to merge together:
@@ -175,7 +175,7 @@ Leaving out the blank line between paragraphs, causes the paragraphs to merge to
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1<br>2&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1Paragraph 2</p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.7 &mdash; Not separate paragraphs</em></td><td  align="center"><em>Figure 92.8 &mdash; Result on GitHub</em></td>
+<td colspan="2" align="center"><em>Figure 93.17 &mdash; Not separate paragraphs</em></td>/td>
 </tr></table><!-- Leave blank line below -->        <!-- DOUBLE FIGURE TABLE END-->
 
 In the second example, GitHub effectively ignores the physical line break after Paragraph 1 (the actual line break cause by hitting the enter key). 
@@ -201,7 +201,7 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1∘∘<br>2&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1<br>Paragraph 2</p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.9 &mdash; Trailing space line breaks</em></td><td  align="center"><em>Figure 92.10 &mdash; Result on GitHub</em></td>
+<td colspan="2" align="center"><em>Figure 93.5 &mdash; Trailing space line breaks</em></td>
 </tr><tr>
 <td colspan="2" align="right">∘&emsp;<em>indicates a space</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
@@ -220,7 +220,7 @@ To force a line break, use ```<br>``` at the end of the line where the break is 
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1&lt;br&gt;<br>2&nbsp;&nbsp;&nbsp;Paragraph 2<br>3<br>4&nbsp;&nbsp;&nbsp;Paragraph 3&lt;br&gt;Paragraph 4</td>
         <td align="left"><p>Paragraph 1<br>Paragraph 2<br><br>Paragraph 3<br>Paragraph 4</p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.11 &mdash; Forced line breaks</em></td><td  align="center"><em>Figure 92.12 &mdash; Result on GitHub</em></td>
+<td colspan="2" align="center"><em>Figure 93.18 &mdash; Forced line breaks</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -245,13 +245,13 @@ To force a line break, use ```<br>``` at the end of the line where the break is 
         <td align="left">&lt;p&gt;Lorem.&lt;/p&gt;&lt;p&gt;Consectetur elit.&lt;/p&gt;</td>
         <td align="left">Lorem ipsum.<br><br>Consectetur elit.</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 92.4 &mdash; Paragraph examples</em></td>
+<td colspan="3" align="center"><em>Table 93.4 &mdash; Paragraph examples</em></td>
 </tr><tr>
         <td align="left">Lorem ipsum.&lt;br&gt;Consectetur elit.</td>
         <td align="left">&lt;p&gt;Lorem ipsum.&lt;br&gt;Consectetur<br> elit.&lt;/p&gt;</td>
         <td align="left">Lorem ipsum.<br>Consectetur elit.</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 92.5 &mdash; Line break examples</em></td>
+<td colspan="3" align="center"><em>Table 93.5 &mdash; Line break examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -270,7 +270,7 @@ Any text can be made bold by surrounding it with two asterisks (\*\*) i.e.
         <td align="left">The next word is in **bold**</td>
         <td align="left"><p>The next word is in <strong>bold</strong></p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.13 &mdash; Bold text</em></td><td  align="center"><em>Figure 92.14 &mdash; Result on GitHub</em></td>
+<td colspan="2" align="center"><em>Figure 93.19 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Bold can carry over between lines:
@@ -282,7 +282,7 @@ Bold can carry over between lines:
         <td align="left">This is not in bold **the rest of the line is in bold<br><br>And so is this.**</td>
         <td align="left"><p>This is not in bold <strong>the rest of the line is in bold<br><br>And so is this.</strong></p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.15 &mdash; Bold text</em></td><td  align="center"><em>Figure 92.16 &mdash; Result on GitHub</em></td>
+<td colspan="2" align="center"><em>Figure 93.20 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 A double underscore can be used in exactly the same way
@@ -294,7 +294,7 @@ A double underscore can be used in exactly the same way
         <td align="left">The next word is in __bold__</td>
         <td align="left"><p>The next word is in <strong>bold</strong></p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.13 &mdash; Bold text</em></td><td  align="center"><em>Figure 92.14 &mdash; Result on GitHub</em></td>
+<td colspan="2" align="center"><em>Figure 93.21 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
@@ -328,7 +328,7 @@ The use of two underscore characters for bold in the middle of a word is misinte
         <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;ipsum dolor sit&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;<br>&lt;strong&gt;Consectetur&lt;/strong&gt; elit.&lt;/p&gt;</td>
         <td align="left"><p>Lorem <strong>ipsum dolor sit </strong></p><p><strong> Consectetur</strong> elit.</p></td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 92.6 &mdash; Bold text examples</em></td>
+<td colspan="3" align="center"><em>Table 93.6 &mdash; Bold text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -347,7 +347,7 @@ Any text can be made italic by surrounding it with a single asterisk (\*) i.e.
         <td align="left">The next word is in *italics*</td>
         <td align="left"><p>The next word is in <em>italics</em></p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.19 &mdash; italic text</em></td><td  align="center"><em>Figure 92.20 &mdash; Result on GitHub</em></td>
+<td colspan="2" align="center"><em>Figure 93.22 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Italics can carry over between lines:
@@ -359,7 +359,7 @@ Italics can carry over between lines:
         <td align="left">This is not in italics *the rest of the line is in italics<br><br>And so is this.*</td>
         <td align="left"><p>This is not in italics <em>the rest of the line is in italics<br><br>And so is this.</em></p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.21 &mdash; italic text</em></td><td  align="center"><em>Figure 92.22 &mdash; Result on GitHub</em></td>
+<td  colspan="2" lign="center"><em>Figure 93.23 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 A single underscore can be used in exactly the same way
@@ -371,7 +371,7 @@ A single underscore can be used in exactly the same way
         <td align="left">The next word is in _italics_</td>
         <td align="left"><p>The next word is in <em>italics</em></p></td>
 </tr><tr>
-<td  align="center"><em>Figure 92.23 &mdash; italic text</em></td><td  align="center"><em>Figure 92.24 &mdash; Result on GitHub</em></td>
+<td colspan="2" align="center"><em>Figure 93.24 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
@@ -404,7 +404,7 @@ The use of underscore characters for italics in the middle of a word is misinter
         <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;ipsum dolor sit&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;<br>&lt;strong&gt;Consectetur&lt;/strong&gt; elit.&lt;/p&gt;</td>
         <td align="left"><p>Lorem <strong>ipsum dolor sit </strong></p><p><strong> Consectetur</strong> elit.</p></td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 92.6 &mdash; Bold text examples</em></td>
+<td colspan="3" align="center"><em>Table 93.7 &mdash; Bold text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -422,7 +422,7 @@ There is no direct support for underlining text in Markdown (nothing with asteri
         <td align="left">The next word is &lt;u&gt;underlined&lt;/u&gt;</td>
         <td align="left"><p>The next word is <u>underlined</u></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.1 &mdash; Underlined text</em></td>
+<td  colspan="2" align="center"><em>Figure 93.25 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Unlike bold and italics, underlining cannot carry over between lines. Each line must be underlined individually
@@ -434,7 +434,7 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
         <td align="left">This is not underlined &lt;u&gt;the rest of the line is&lt;/u&gt;<br><br>&lt;u&gt;And so is this.&lt;/u&gt;</td>
         <td align="left"><p>This is not underlined <u>the rest of the line is</u><br><br><u>And so is this.</u></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 92.2 &mdash; Underlined text</em></td>
+<td  colspan="2" align="center"><em>Figure 93.26 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -460,7 +460,7 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
         <td align="left">&lt;p&gt;Lorem.&lt;u&gt;ipsum&lt;/u&gt; dolor sit&lt;/p&gt;</td>
         <td align="left">Lorem <u>ipsum</u> dolor sit</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 92.1 &mdash; Underlined text examples</em></td>
+<td colspan="3" align="center"><em>Table 93.8 &mdash; Underlined text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
