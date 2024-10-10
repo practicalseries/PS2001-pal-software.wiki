@@ -1346,8 +1346,7 @@ This is what it looks like on a Wiki page (below):
 </table>
 
 
-
-
+&times;	&#0215;
 
 
 
