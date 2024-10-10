@@ -425,7 +425,7 @@ There is no direct support for underlining text in Markdown (nothing with asteri
 <td  colspan="2" align="center"><em>Figure 93.1 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
-Bold can carry over between lines:
+Unlike bold and italics, underlining cannot carry over between lines. Each line must be underlined individually
 
 <table align="center"><tr><!-- Leave blank line above -->        <!-- DOUBLE FIGURE TABLE -->
         <th align="center">MARKDOWN &emsp;&emsp;</th>
