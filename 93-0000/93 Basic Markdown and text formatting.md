@@ -463,6 +463,8 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+<hr>
+
 ## 93.6.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Strikethrough text
 
 Any text can be struck through by surrounding it with a double tilde (\~\~) i.e.
