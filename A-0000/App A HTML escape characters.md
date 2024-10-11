@@ -545,10 +545,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>9830</td><td>♦</td><td>&amp;diams;</td><td>&amp;#9830;</td><td>Diamond</td></tr>
 </tbody></table>
 
-&swarr; swarr &searr; searr &nwarr; nwarr &nearr; nearr
-
-
-&urarr; urarr &ularr; ularr
+I'm not sure why the north west and south east arrows are in blue &mdash; GitHub
 
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
