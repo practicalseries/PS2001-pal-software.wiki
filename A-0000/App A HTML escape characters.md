@@ -491,8 +491,8 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>8597</td><td>&#8597;</td><td>&amp;varr;</td><td>&amp;#8597;</td><td>Up & down arrow</td></tr>
 <tr><td>8598</td><td>&#8598;</td><td>&amp;nwarr;</td><td>&amp;#8598;</td><td>NW pointing arrow</td></tr>
 <tr><td>8599</td><td>&#8599;</td><td>&amp;nearr;</td><td>&amp;#8599;</td><td>NE pointing arrow</td></tr>
-<tr><td>8600</td><td>&#8600;</td><td>&amp;drarr;</td><td>&amp;#8600;</td><td>Downward right arrow</td></tr>
-<tr><td>8601</td><td>&#8601;</td><td>&amp;dlarr;</td><td>&amp;#8601;</td><td>Downward left arrow</td></tr>
+<tr><td>8600</td><td>&#8600;</td><td>&amp;searr;</td><td>&amp;#8600;</td><td>SE pointing arrow</td></tr>
+<tr><td>8601</td><td>&#8601;</td><td>&amp;swarr;</td><td>&amp;#8601;</td><td>SW pointing arrow</td></tr>
 <tr><td>8602</td><td>&#8602;</td><td>&amp;nlarr;</td><td>&amp;#8602;</td><td>Not left arrow</td></tr>
 <tr><td>8603</td><td>&#8603;</td><td>&amp;nrarr;</td><td>&amp;#8603;</td><td>Not right arrow</td></tr>
 <tr><td>8629</td><td>↵</td><td>&amp;crarr;</td><td>&amp;#8629;</td><td>Carriage return arrow</td></tr>
