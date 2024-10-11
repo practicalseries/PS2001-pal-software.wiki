@@ -462,11 +462,39 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>8476</td><td>&#8476;</td><td>&amp;real;</td><td>&amp;#8476;</td><td>Re - real</td></tr>
 <tr><td>8478</td><td>&#8478;</td><td>&amp;rx;</td><td>&amp;#8478;</td><td>pharmaceutical prescription (Rx)</td></tr>
 <tr><td>8482</td><td>™</td><td>&amp;trade;</td><td>&amp;#8482;</td><td>Trademark</td></tr>
+<tr><td>8486</td><td>&#8486;</td><td>&amp;ohm;</td><td>&amp;#8486;</td><td>Ohm sign</td></tr>
+<tr><td>8491</td><td>&#8491;</td><td>&amp;angst;</td><td>&amp;#8491;</td><td>Angstrom</td></tr>
+<tr><td>8492</td><td>&#8492;</td><td>&amp;bernou;</td><td>&amp;#8492;</td><td>Script capital B</td></tr>
+<tr><td>8499</td><td>&#8499;</td><td>&amp;phmmat;</td><td>&amp;#8499;</td><td>Script capital M</td></tr>
+<tr><td>8500</td><td>&#8500;</td><td>&amp;order;</td><td>&amp;#8500;</td><td>Script small o</td></tr>
+<tr><td>8501</td><td>&#8501;</td><td>&amp;aleph;</td><td>&amp;#8501;</td><td>Aleph, Hebrew</td></tr>
+<tr><td>8502</td><td>&#8502;</td><td>&amp;beth;</td><td>&amp;#8502;</td><td>Beth, Hebrew</td></tr>
+<tr><td>8503</td><td>&#8503;</td><td>&amp;gimel;</td><td>&amp;#8503;</td><td>Gimel, Hebrew</td></tr>
+<tr><td>8504</td><td>&#8504;</td><td>&amp;daleth;</td><td>&amp;#8504;</td><td>Daleth, Hebrew</td></tr>
+<tr><td>8531</td><td>&#8531;</td><td>&amp;frac13;</td><td>&amp;#8531;</td><td>Fraction one-third</td></tr>
+<tr><td>8532</td><td>&#8532;</td><td>&amp;frac23;</td><td>&amp;#8532;</td><td>Fraction two-thirds</td></tr>
+<tr><td>8533</td><td>&#8533;</td><td>&amp;frac15;</td><td>&amp;#8533;</td><td>Fraction one-fifth</td></tr>
+<tr><td>8534</td><td>&#8534;</td><td>&amp;frac25;</td><td>&amp;#8534;</td><td>Fraction two-fifths</td></tr>
+<tr><td>8535</td><td>&#8535;</td><td>&amp;frac35;</td><td>&amp;#8535;</td><td>Fraction three-fifths</td></tr>
+<tr><td>8536</td><td>&#8536;</td><td>&amp;frac45;</td><td>&amp;#8536;</td><td>Fraction four-fifths</td></tr>
+<tr><td>8537</td><td>&#8537;</td><td>&amp;frac16;</td><td>&amp;#8537;</td><td>Fraction one-sixth</td></tr>
+<tr><td>8538</td><td>&#8538;</td><td>&amp;frac56;</td><td>&amp;#8538;</td><td>Fraction five-sixths</td></tr>
+<tr><td>8539</td><td>&#8539;</td><td>&amp;frac18;</td><td>&amp;#8539;</td><td>Fraction one-eighth</td></tr>
+<tr><td>8540</td><td>&#8540;</td><td>&amp;frac38;</td><td>&amp;#8540;</td><td>Fraction three-eighths</td></tr>
+<tr><td>8541</td><td>&#8541;</td><td>&amp;frac58;</td><td>&amp;#8541;</td><td>Fraction five-eighths</td></tr>
+<tr><td>8542</td><td>&#8542;</td><td>&amp;frac78;</td><td>&amp;#8542;</td><td>Fraction seven-eighths</td></tr>
 <tr><td>8592</td><td>←</td><td>&amp;larr;</td><td>&amp;#8592;</td><td>Left arrow</td></tr>
 <tr><td>8593</td><td>↑</td><td>&amp;uarr;</td><td>&amp;#8593;</td><td>Up arrow</td></tr>
 <tr><td>8594</td><td>→</td><td>&amp;rarr;</td><td>&amp;#8594;</td><td>Right arrow</td></tr>
 <tr><td>8595</td><td>↓</td><td>&amp;darr;</td><td>&amp;#8595;</td><td>Down arrow</td></tr>
 <tr><td>8596</td><td>↔</td><td>&amp;harr;</td><td>&amp;#8596;</td><td>Left right arrow</td></tr>
+<tr><td>8597</td><td>&#8597;</td><td>&amp;varr;</td><td>&amp;#8597;</td><td>Up & down arrow</td></tr>
+<tr><td>8598</td><td>&#8598;</td><td>&amp;nwarr;</td><td>&amp;#8598;</td><td>NW pointing arrow</td></tr>
+<tr><td>8599</td><td>&#8599;</td><td>&amp;nearr;</td><td>&amp;#8599;</td><td>NE pointing arrow</td></tr>
+<tr><td>8600</td><td>&#8600;</td><td>&amp;drarr;</td><td>&amp;#8600;</td><td>Downward right arrow</td></tr>
+<tr><td>8601</td><td>&#8601;</td><td>&amp;dlarr;</td><td>&amp;#8601;</td><td>Downward left arrow</td></tr>
+<tr><td>8602</td><td>&#8602;</td><td>&amp;nlarr;</td><td>&amp;#8602;</td><td>Not left arrow</td></tr>
+<tr><td>8603</td><td>&#8603;</td><td>&amp;nrarr;</td><td>&amp;#8603;</td><td>Not right arrow</td></tr>
 <tr><td>8629</td><td>↵</td><td>&amp;crarr;</td><td>&amp;#8629;</td><td>Carriage return arrow</td></tr>
 <tr><td>8704</td><td>∀</td><td>&amp;forall;</td><td>&amp;#8704;</td><td>For all</td></tr>
 <tr><td>8706</td><td>∂</td><td>&amp;part;</td><td>&amp;#8706;</td><td>Part</td></tr>
