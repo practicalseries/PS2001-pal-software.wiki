@@ -5,18 +5,14 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-A-00--djd-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# 93.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Basic Markdown and text formatting
+# A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Unicode and HTML escape characters
 
-# A
+The following is a list of common Unicode characters *(to a point, there are 155 thousand of them)* and all the HTML escape sequences. I think it is a full list of HTML escape sequences.
 
-
-
-
-
-
+All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown files and WIki pages.
 
 <table><tbody><tr valign="bottom">
-<td><strong>Unicode<br>(decimal)</strong></td><td><strong>Symbol</strong></td><td><strong>HTML Name</strong></td><td align="center"><strong>Escape&nbsp;Code<br>(decimal)</strong></td><td><strong>Description</strong></td></tr>
+<td><strong>Unicode<br>(decimal)</strong></td><td><strong>Symbol</strong></td><td><strong>HTML&nbsp;escape<br>sequence</strong></td><td><strong>Escape&nbsp;Code<br>(decimal)</strong></td><td><strong>Description</strong></td></tr>
 <tr><td>9</td><td>Tab</td><td>&amp;Tab;</td><td>&amp;#0009;</td><td>Tab</td></tr>
 <tr><td>10</td><td>New Line</td><td>&amp;NewLine;</td><td>&amp;#0010;</td><td>New Line</td></tr>
 <tr><td>32</td><td>Space</td><td>&amp;nbsp;</td><td>&amp;#0032;</td><td>Space</td></tr>

@@ -211,6 +211,7 @@ These are the actual headings with the correct formatting (note the use of emoji
 # 91.&emsp;&emsp;&nbsp;&thinsp;&hairsp;<!-- H1 -->Heading 1 (Chapter)█
 # 94.&emsp;&ensp;&nbsp;&thinsp;&thinsp;&puncsp;<!-- H1 -->Heading 1 (Chapter)█
 # 97.&emsp;&ensp;&nbsp;&puncsp;&puncsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█
+# A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Heading 1 (Chapter)█ and 2,3,5,6,8,9
 
 
 
