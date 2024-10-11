@@ -15,7 +15,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <td><strong>Unicode<br>(decimal)</strong></td><td><strong>Symbol</strong></td><td><strong>HTML&nbsp;escape<br>sequence</strong></td><td><strong>Escape&nbsp;Code<br>(decimal)</strong></td><td><strong>Description</strong></td></tr>
 <tr><td>9</td><td>Tab</td><td>&amp;Tab;</td><td>&amp;#0009;</td><td>Tab</td></tr>
 <tr><td>10</td><td>New Line</td><td>&amp;NewLine;</td><td>&amp;#0010;</td><td>New Line</td></tr>
-<tr><td>32</td><td>&#9608; &#9608;</td><td>&amp;nbsp;</td><td>&amp;#0032;</td><td>Space (between blocks)</td></tr>
+<tr><td>32</td><td>&#9608; &#9608;</td><td></td><td>&amp;#0032;</td><td>Space (between blocks)</td></tr>
 <tr><td>33</td><td>!</td><td></td><td>&amp;#0033;</td><td>Exclamation mark</td></tr>
 <tr><td>34</td><td>&#8220;</td><td>&amp;quot;</td><td>&amp;#0034;</td><td>Quotation mark</td></tr>
 <tr><td>35</td><td>#</td><td></td><td>&amp;#0035;</td><td>Number sign</td></tr>
@@ -137,7 +137,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>156</td><td>œ</td><td></td><td>&amp;#0156;</td><td>Lowercase ligature OE</td></tr>
 <tr><td>158</td><td>ž</td><td></td><td>&amp;#0158;</td><td>Latin small letter z with caron</td></tr>
 <tr><td>159</td><td>Ÿ</td><td></td><td>&amp;#0159;</td><td>Latin capital letter y with diaeresis</td></tr>
-<tr><td>160</td><td>Non-breaking space</td><td>&amp;nbsp;</td><td>&amp;#0160;</td><td>Non-breaking space</td></tr>
+<tr><td>160</td><td>&#9608;&#0160;&#9608;</td><td>&amp;nbsp;</td><td>&amp;#0160;</td><td>Non-breaking space (between blocks)</td></tr>
 <tr><td>161</td><td>¡</td><td>&amp;iexcl;</td><td>&amp;#0161;</td><td>Inverted exclamation mark</td></tr>
 <tr><td>162</td><td>¢</td><td>&amp;cent;</td><td>&amp;#0162;</td><td>Cent</td></tr>
 <tr><td>163</td><td>£</td><td>&amp;pound;</td><td>&amp;#0163;</td><td>Pound</td></tr>
