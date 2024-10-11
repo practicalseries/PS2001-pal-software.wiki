@@ -15,7 +15,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <td><strong>Unicode<br>(decimal)</strong></td><td><strong>Symbol</strong></td><td><strong>HTML&nbsp;escape<br>sequence</strong></td><td><strong>Escape&nbsp;Code<br>(decimal)</strong></td><td><strong>Description</strong></td></tr>
 <tr><td>9</td><td>Tab</td><td>&amp;Tab;</td><td>&amp;#0009;</td><td>Tab</td></tr>
 <tr><td>10</td><td>New Line</td><td>&amp;NewLine;</td><td>&amp;#0010;</td><td>New Line</td></tr>
-<tr><td>32</td><td>&#9608; &#9608;</td><td>&amp;nbsp;</td><td>&amp;#0032;</td><td>Space</td></tr>
+<tr><td>32</td><td>&#9608; &#9608;</td><td>&amp;nbsp;</td><td>&amp;#0032;</td><td>Space (between blocks)</td></tr>
 <tr><td>33</td><td>!</td><td></td><td>&amp;#0033;</td><td>Exclamation mark</td></tr>
 <tr><td>34</td><td>&#8220;</td><td>&amp;quot;</td><td>&amp;#0034;</td><td>Quotation mark</td></tr>
 <tr><td>35</td><td>#</td><td></td><td>&amp;#0035;</td><td>Number sign</td></tr>
@@ -409,14 +409,14 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>977</td><td>ϑ</td><td>&amp;thetasym;</td><td>&amp;#0977;</td><td>Theta symbol</td></tr>
 <tr><td>978</td><td>ϒ</td><td>&amp;upsih;</td><td>&amp;#0978;</td><td>Upsilon symbol</td></tr>
 <tr><td>982</td><td>ϖ</td><td>&amp;piv;</td><td>&amp;#0982;</td><td>Pi symbol</td></tr>
-<tr><td>8194</td><td>En space</td><td>&amp;ensp;</td><td>&amp;#8194;</td><td>En space</td></tr>
-<tr><td>8195</td><td>Em space</td><td>&amp;emsp;</td><td>&amp;#8195;</td><td>Em space</td></tr>
-<tr><td>8196</td><td>1/3 em space</td><td>&amp;emsp13;</td><td>&amp;#8196;</td><td>1/3 of an em space</td></tr>
-<tr><td>8196</td><td>1/4 em space</td><td>&amp;emsp14;</td><td>&amp;#8197;</td><td>1/4 of an em space</td></tr>
-<tr><td>8199</td><td>Number space</td><td>&amp;numsp;</td><td>&amp;#8199;</td><td>Number space</td></tr>
-<tr><td>8200</td><td>Punctuation space</td><td>&amp;hairsp;</td><td>&amp;#8200;</td><td>Punctuation space</td></tr>
-<tr><td>8201</td><td>Thin space</td><td>&amp;thinsp;</td><td>&amp;#8201;</td><td>Thin space</td></tr>
-<tr><td>8202</td><td>Hair space</td><td>&amp;hairsp;</td><td>&amp;#8202;</td><td>Hair space</td></tr>
+<tr><td>8194</td><td>&#9608;&ensp;&#9608;</td><td>&amp;ensp;</td><td>&amp;#8194;</td><td>En space (between blocks)</td></tr>
+<tr><td>8195</td><td>&#9608;&emsp;&#9608;</td><td>&amp;emsp;</td><td>&amp;#8195;</td><td>Em space (between blocks)</td></tr>
+<tr><td>8196</td><td>&#9608;&emsp13;&#9608;</td><td>&amp;emsp13;</td><td>&amp;#8196;</td><td>1/3 of an em space (between blocks)</td></tr>
+<tr><td>8197</td><td>&#9608;&emsp14;&#9608;</td><td>&amp;emsp14;</td><td>&amp;#8197;</td><td>1/4 of an em space (between blocks)</td></tr>
+<tr><td>8199</td><td>&#9608;&numsp;&#9608;</td><td>&amp;numsp;</td><td>&amp;#8199;</td><td>Number space (between blocks)</td></tr>
+<tr><td>8200</td><td>&#9608;&puncsp;&#9608;</td><td>&amp;hairsp;</td><td>&amp;#8200;</td><td>Punctuation space (between blocks)</td></tr>
+<tr><td>8201</td><td>&#9608;&thinsp;&#9608;</td><td>&amp;thinsp;</td><td>&amp;#8201;</td><td>Thin space (between blocks)</td></tr>
+<tr><td>8202</td><td>&#9608;&hairsp;&#9608;</td><td>&amp;hairsp;</td><td>&amp;#8202;</td><td>Hair space (between blocks)</td></tr>
 <tr><td>8204</td><td>Zero width non-joiner</td><td>&amp;zwnj;</td><td>&amp;#8204;</td><td>Zero width non-joiner</td></tr>
 <tr><td>8205</td><td>Zero width joiner</td><td>&amp;zwj;</td><td>&amp;#8205;</td><td>Zero width joiner</td></tr>
 <tr><td>8206</td><td>Left-to-right mark</td><td>&amp;lrm;</td><td>&amp;#8206;</td><td>Left-to-right mark</td></tr>
