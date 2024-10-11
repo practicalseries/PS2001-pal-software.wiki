@@ -655,6 +655,64 @@ This is what it looks like on a Wiki page (below):
 
 <table>
 <!-- Header row -->     <tr>
+                            <th colspan="4" align="center">html reserved characters</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td colspan="4" align="left"><p>The following have special meaning in HTML:</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Less than 	</p></td>
+                            <td align="left"><p>&lt;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p>&amp;lt;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Greater than </p></td>
+                            <td align="left"><p>&gt;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p>&amp;gt;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Ampersand </p></td>
+                            <td align="left"><p>&amp;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p>&amp;amp;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Double quotation mark</p></td>
+                            <td align="left"><p>&quot;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p>&amp;quot;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Single quotation mark</p></td>
+                            <td align="left"><p>&apos;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p>&amp;apos;</p></td>
+                        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table>
+<!-- Header row -->     <tr>
                             <th colspan="2">mathematical</th>
                             <th>html</th>
                             <th>code</th>
