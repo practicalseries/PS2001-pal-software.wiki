@@ -653,12 +653,12 @@ This is what it looks like on a Wiki page (below):
 <hr>
 
 
-<table>
+<table align="center">
 <!-- Header row -->     <tr>
                             <th colspan="4" align="center">html reserved characters</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td colspan="4" align="left"><p>The following have special meaning in HTML:</p></td>
+                            <td colspan="4" align="center"><p>The following have special meaning in HTML:</p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>Less than 	</p></td>
@@ -690,13 +690,15 @@ This is what it looks like on a Wiki page (below):
                             <td align="left"><p>Replacement code:</p></td>
                             <td align="left"><p>&amp;apos;</p></td>
                         </tr>
-</table>
+<tr>
+<td colspan="4" align="center"><em>Table 93.11 &mdash; HTML reserved characters</em></td>
+</tr></table>
 
 
 
 
 
-
+Test             Test
 
 
 
