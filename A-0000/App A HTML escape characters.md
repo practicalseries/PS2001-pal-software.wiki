@@ -424,6 +424,8 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>8208</td><td>&#8208;</td><td>&amp;dash;</td><td>&amp;#8208;</td><td>Hyphen (true graphic)</td></tr>
 <tr><td>8211</td><td>–</td><td>&amp;ndash;</td><td>&amp;#8211;</td><td>En dash</td></tr>
 <tr><td>8212</td><td>—</td><td>&amp;mdash;</td><td>&amp;#8212;</td><td>Em dash</td></tr>
+<tr><td>8213</td><td>&#8213;</td><td>&amp;horbar;</td><td>&amp;#8213;</td><td>Horizontal bar</td></tr>
+<tr><td>8214</td><td>&#8214;</td><td>&amp;verbar;</td><td>&amp;#8214;</td><td>Double vertical bar</td></tr>
 <tr><td>8216</td><td>‘</td><td>&amp;lsquo;</td><td>&amp;#8216;</td><td>Left single quotation mark</td></tr>
 <tr><td>8217</td><td>’</td><td>&amp;rsquo;</td><td>&amp;#8217;</td><td>Right single quotation mark</td></tr>
 <tr><td>8218</td><td>‚</td><td>&amp;sbquo;</td><td>&amp;#8218;</td><td>Single low-9 quotation mark</td></tr>
