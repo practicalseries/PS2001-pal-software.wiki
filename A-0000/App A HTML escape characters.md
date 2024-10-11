@@ -411,12 +411,12 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>982</td><td>ϖ</td><td>&amp;piv;</td><td>&amp;#0982;</td><td>Pi symbol</td></tr>
 <tr><td>8194</td><td>&#9608;&ensp;&#9608;</td><td>&amp;ensp;</td><td>&amp;#8194;</td><td>En space (between blocks)</td></tr>
 <tr><td>8195</td><td>&#9608;&emsp;&#9608;</td><td>&amp;emsp;</td><td>&amp;#8195;</td><td>Em space (between blocks)</td></tr>
-<tr><td>8196</td><td>&#9608;&emsp13;&#9608;</td><td>&amp;emsp13;</td><td>&amp;#8196;</td><td>1/3 of an em space (between blocks)</td></tr>
-<tr><td>8197</td><td>&#9608;&emsp14;&#9608;</td><td>&amp;emsp14;</td><td>&amp;#8197;</td><td>1/4 of an em space (between blocks)</td></tr>
-<tr><td>8199</td><td>&#9608;&numsp;&#9608;</td><td>&amp;numsp;</td><td>&amp;#8199;</td><td>Number space (between blocks)</td></tr>
+<tr><td>8196</td><td>&#9608;&#8196;&#9608;</td><td>&amp;emsp13;</td><td>&amp;#8196;</td><td>1/3 of an em space (between blocks)</td></tr>
+<tr><td>8197</td><td>&#9608;&#8197;&#9608;</td><td>&amp;emsp14;</td><td>&amp;#8197;</td><td>1/4 of an em space (between blocks)</td></tr>
+<tr><td>8199</td><td>&#9608;&#8199;&#9608;</td><td>&amp;numsp;</td><td>&amp;#8199;</td><td>Number space (between blocks)</td></tr>
 <tr><td>8200</td><td>&#9608;&#8200;&#9608;</td><td>&amp;puncsp;</td><td>&amp;#8200;</td><td>Punctuation space (between blocks)</td></tr>
-<tr><td>8201</td><td>&#9608;&thinsp;&#9608;</td><td>&amp;thinsp;</td><td>&amp;#8201;</td><td>Thin space (between blocks)</td></tr>
-<tr><td>8202</td><td>&#9608;&hairsp;&#9608;</td><td>&amp;hairsp;</td><td>&amp;#8202;</td><td>Hair space (between blocks)</td></tr>
+<tr><td>8201</td><td>&#9608;&#8201;&#9608;</td><td>&amp;thinsp;</td><td>&amp;#8201;</td><td>Thin space (between blocks)</td></tr>
+<tr><td>8202</td><td>&#9608;&#8202;&#9608;</td><td>&amp;hairsp;</td><td>&amp;#8202;</td><td>Hair space (between blocks)</td></tr>
 <tr><td>8204</td><td>Zero width non-joiner</td><td>&amp;zwnj;</td><td>&amp;#8204;</td><td>Zero width non-joiner</td></tr>
 <tr><td>8205</td><td>Zero width joiner</td><td>&amp;zwj;</td><td>&amp;#8205;</td><td>Zero width joiner</td></tr>
 <tr><td>8206</td><td>Left-to-right mark</td><td>&amp;lrm;</td><td>&amp;#8206;</td><td>Left-to-right mark</td></tr>
