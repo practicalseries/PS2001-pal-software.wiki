@@ -347,16 +347,15 @@ Thats it, all the commits are now removed.
 
 
 
-█&emsp;&emsp;&emsp;&emsp;█ Em<br>
-█&numsp;&numsp;&numsp;&numsp;█ Num<br>
-█&ensp;&ensp;&ensp;&ensp;█ En<br>
-█&emsp13;&emsp13;&emsp13;&emsp13;█ Em/3<br>
-█&nbsp;&nbsp;&nbsp;&nbsp;█ Nb<br>
-█&nbsp; &nbsp; █ Space<br>
-█&emsp14;&emsp14;&emsp14;&emsp14;█ Em/4<br>
-█&puncsp;&puncsp;&puncsp;&puncsp;█ Punc<br>
-█&thinsp;&thinsp;&thinsp;&thinsp;█ Thin<br>
-█&hairsp;&hairsp;&hairsp;&hairsp;█ Hair<br>🚧 Wiki construction — initial development
+█&emsp;&emsp;&emsp;&emsp;█ 4xEm<br>
+█&numsp;&numsp;&numsp;&numsp;█ 4xNum<br>
+█&ensp;&ensp;&ensp;&ensp;█ 4xEn<br>
+█&emsp13;&emsp13;&emsp13;&emsp13;█ 4xEm/3<br>
+█&nbsp;&nbsp;&nbsp;&nbsp;█ 4xNb/space<br>
+█&emsp14;&emsp14;&emsp14;&emsp14;█ 4xEm/4<br>
+█&puncsp;&puncsp;&puncsp;&puncsp;█ 4xPunc<br>
+█&thinsp;&thinsp;&thinsp;&thinsp;█ 4xThin<br>
+█&hairsp;&hairsp;&hairsp;&hairsp;█ 4xHair<br>
 
 
 
