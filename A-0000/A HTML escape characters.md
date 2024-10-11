@@ -1,3 +1,20 @@
+<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+
+<!-- PAL LOGO AND WEB ID START-->
+<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-A-00--djd-blue.svg"></p>
+<!-- PAL LOGO AND WEB ID END-->
+
+# 93.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Basic Markdown and text formatting
+
+# A
+
+
+
+
+
+
+
 <table><tbody><tr valign="bottom">
 <td><strong>Unicode<br>(decimal)</strong></td><td><strong>Symbol</strong></td><td><strong>HTML Name</strong></td><td align="center"><strong>Escape&nbsp;Code<br>(decimal)</strong></td><td><strong>Description</strong></td></tr>
 <tr><td>9</td><td>Tab</td><td>&amp;Tab;</td><td>&amp;#0009;</td><td>Tab</td></tr>
