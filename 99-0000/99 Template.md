@@ -3,10 +3,6 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9900-djd--blue.svg"></p>
 
 
-Example text <img src="https://github.com/practicalseries/PS2001-pal-software/wiki/99-0000/02-images/test09.svg?bxno=1009
-" alt="Click to see the source">
-
-
 <p align="right">Align text to the right</p>
 
 
