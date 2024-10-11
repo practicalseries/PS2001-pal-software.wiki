@@ -334,16 +334,17 @@ Thats it, all the commits are now removed.
 <br><br>
 ## Normal text spacing
 ██<br>
-█&hairsp;█ Hair space 1px<br>
-█&thinsp;█ Thin space 2px<br>
-█&numsp;█ Num space 2px<br>
-█&puncsp;█ Punc space 3px<br>
-█ █ Space 4px<br>
-█&nbsp;█ Space<br>
-█&ensp;█ En space 8px<br>
 █&emsp;█ Em space 16px<br>
+█&numsp;█ Num space 2px<br>
+█&ensp;█ En space 8px<br>
 █&emsp13;█ Em/3 space 16px<br>
+█&nbsp;█ Space<br>
+█ █ Space 4px<br>
 █&emsp14;█ Em/4 space 16px<br>
+█&puncsp;█ Punc space 3px<br>
+█&thinsp;█ Thin space 2px<br>
+█&hairsp;█ Hair space 1px<br>
+
 ████████<br>
 █&nbsp;&nbsp;&nbsp;█ Space<br>
 █0█<br>
