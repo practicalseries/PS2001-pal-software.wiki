@@ -2,12 +2,12 @@
 
 <!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/pal-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-A-00--djd-blue.svg"></p>
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-A--00--djd-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
 # A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Unicode and HTML escape characters
 
-The following is a list of common Unicode characters *(to a point, there are 155 thousand of them)* and all the HTML escape sequences. I think it is a full list of HTML escape sequences.
+The following is a list of common Unicode characters *(to a point, there are 155 thousand of them)* and all the HTML escape sequences. I think this is a complete list of HTML escape sequences.
 
 All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown files and WIki pages.
 
@@ -490,3 +490,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>9829</td><td>♥</td><td>&amp;hearts;</td><td>&amp;#9829;</td><td>Heart</td></tr>
 <tr><td>9830</td><td>♦</td><td>&amp;diams;</td><td>&amp;#9830;</td><td>Diamond</td></tr>
 </tbody></table>
+
+<br><br><!--END OF PAGE PADDING -->
+<hr><!-- BOTTOM LINE (END OF PAGE) -->
+<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
