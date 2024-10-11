@@ -419,8 +419,8 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>8202</td><td>&#9608;&#8202;&#9608;</td><td>&amp;hairsp;</td><td>&amp;#8202;</td><td>Hair space (between blocks)</td></tr>
 <tr><td>8204</td><td>Zero width non-joiner</td><td>&amp;zwnj;</td><td>&amp;#8204;</td><td>Zero width non-joiner</td></tr>
 <tr><td>8205</td><td>Zero width joiner</td><td>&amp;zwj;</td><td>&amp;#8205;</td><td>Zero width joiner</td></tr>
-<tr><td>8206</td><td>&#8206;</td><td>&amp;lrm;</td><td>&amp;#8206;</td><td>Left-to-right mark</td></tr>
-<tr><td>8207</td><td>&#8207;</td><td>&amp;rlm;</td><td>&amp;#8207;</td><td>Right-to-left mark</td></tr>
+<tr><td>8206</td><td>Left-to-right mark</td><td>&amp;lrm;</td><td>&amp;#8206;</td><td>Left-to-right mark</td></tr>
+<tr><td>8207</td><td>Right-to-left mark</td><td>&amp;rlm;</td><td>&amp;#8207;</td><td>Right-to-left mark</td></tr>
 <tr><td>8208</td><td>&#8208;</td><td>&amp;dash;</td><td>&amp;#8208;</td><td>Hyphen (true graphic)</td></tr>
 <tr><td>8211</td><td>–</td><td>&amp;ndash;</td><td>&amp;#8211;</td><td>En dash</td></tr>
 <tr><td>8212</td><td>—</td><td>&amp;mdash;</td><td>&amp;#8212;</td><td>Em dash</td></tr>
@@ -435,6 +435,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>8224</td><td>†</td><td>&amp;dagger;</td><td>&amp;#8224;</td><td>Dagger</td></tr>
 <tr><td>8225</td><td>‡</td><td>&amp;Dagger;</td><td>&amp;#8225;</td><td>Double dagger</td></tr>
 <tr><td>8226</td><td>•</td><td>&amp;bull;</td><td>&amp;#8226;</td><td>Bullet</td></tr>
+<tr><td>8229</td><td>&#8229;</td><td>&amp;nldr;</td><td>&amp;#8229;</td><td>Double baseline dot</td></tr>
 <tr><td>8230</td><td>…</td><td>&amp;hellip;</td><td>&amp;#8230;</td><td>Horizontal ellipsis</td></tr>
 <tr><td>8240</td><td>‰</td><td>&amp;permil;</td><td>&amp;#8240;</td><td>Per mille</td></tr>
 <tr><td>8242</td><td>′</td><td>&amp;prime;</td><td>&amp;#8242;</td><td>Minutes (Degrees)</td></tr>
