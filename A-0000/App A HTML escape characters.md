@@ -497,6 +497,9 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>9830</td><td>♦</td><td>&amp;diams;</td><td>&amp;#9830;</td><td>Diamond</td></tr>
 </tbody></table>
 
+&dash; text
+
+
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
 <a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
