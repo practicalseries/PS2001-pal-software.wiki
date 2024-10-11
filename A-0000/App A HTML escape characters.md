@@ -548,6 +548,8 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 &swarr; swarr &searr; searr &nwarr; nwarr &nearr; nearr
 
 
+&urarr; urarr &ularr; ularr
+
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
 <a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
