@@ -1,5 +1,5 @@
 <table><tbody><tr valign="bottom">
-<td align="center"><strong>Character<br>code</strong></td><td align="center"><strong>Symbol</strong></td><td align="center"><strong>HTML Name</strong></td><td align="center"><strong>Code<br>(decimal)</strong></td><td><strong>Description</strong></td></tr>
+<td><strong>Character&nbsp;code</strong></td><td><strong>Symbol</strong></td><td><strong>HTML Name</strong></td><td align="center"><strong>Code<br>(decimal)</strong></td><td><strong>Description</strong></td></tr>
 <tr><td>9</td><td>Tab</td><td>&amp;Tab;</td><td>&amp;#0009;</td><td>Tab</td></tr>
 <tr><td>10</td><td>New Line</td><td>&amp;NewLine;</td><td>&amp;#0010;</td><td>New Line</td></tr>
 <tr><td>32</td><td>Space</td><td>&amp;nbsp;</td><td>&amp;#0032;</td><td>Space</td></tr>
@@ -477,5 +477,3 @@
 <tr><td>9829</td><td>♥</td><td>&amp;hearts;</td><td>&amp;#9829;</td><td>Heart</td></tr>
 <tr><td>9830</td><td>♦</td><td>&amp;diams;</td><td>&amp;#9830;</td><td>Diamond</td></tr>
 </tbody></table>
-
-&#0064;
