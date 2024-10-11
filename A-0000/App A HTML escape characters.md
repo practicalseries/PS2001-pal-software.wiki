@@ -545,7 +545,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>9830</td><td>♦</td><td>&amp;diams;</td><td>&amp;#9830;</td><td>Diamond</td></tr>
 </tbody></table>
 
-&dash; text
+&swarr; text
 
 
 <br><br><!--END OF PAGE PADDING -->
