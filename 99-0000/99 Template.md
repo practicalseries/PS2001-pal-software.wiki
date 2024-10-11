@@ -345,6 +345,22 @@ Thats it, all the commits are now removed.
 █&thinsp;█ Thin space 2px<br>
 █&hairsp;█ Hair space 1px<br>
 
+
+
+█&emsp;&emsp;&emsp;&emsp;█ Em
+█&numsp;&numsp;&numsp;&numsp;█ Num
+█&ensp;&ensp;&ensp;&ensp;█ En
+█&emsp13;&emsp13;&emsp13;&emsp13;█ Em/3
+█&nbsp;&nbsp;&nbsp;&nbsp;█ Nb
+█&nbsp; &nbsp; █ Space
+█&emsp14;&emsp14;&emsp14;&emsp14;█ Em/4
+█&puncsp;&puncsp;&puncsp;&puncsp;█ Punc
+█&thinsp;&thinsp;&thinsp;&thinsp;█ Thin
+█&hairsp;&hairsp;&hairsp;&hairsp;█ Hair
+
+
+
+
 ████████<br>
 █&nbsp;&nbsp;&nbsp;█ Space<br>
 █0█<br>
