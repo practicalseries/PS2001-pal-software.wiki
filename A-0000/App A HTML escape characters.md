@@ -439,7 +439,9 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>8230</td><td>…</td><td>&amp;hellip;</td><td>&amp;#8230;</td><td>Horizontal ellipsis</td></tr>
 <tr><td>8240</td><td>‰</td><td>&amp;permil;</td><td>&amp;#8240;</td><td>Per mille</td></tr>
 <tr><td>8242</td><td>′</td><td>&amp;prime;</td><td>&amp;#8242;</td><td>Minutes (Degrees)</td></tr>
-<tr><td>8243</td><td>″</td><td>&amp;Prime;</td><td>&amp;#8243;</td><td>Seconds (Degrees)</td></tr>
+<tr><td>8243</td><td>&#8243;</td><td>&amp;Prime;</td><td>&amp;#8243;</td><td>Triple prime</td></tr>
+<tr><td>8244</td><td>&#8244;</td><td>&amp;Prime;</td><td>&amp;#8244;</td><td>Backprime</td></tr>
+<tr><td>8245</td><td>″</td><td>&amp;Prime;</td><td>&amp;#8244;</td><td>Seconds (Degrees)</td></tr>
 <tr><td>8249</td><td>‹</td><td>&amp;lsaquo;</td><td>&amp;#8249;</td><td>Single left angle quotation</td></tr>
 <tr><td>8250</td><td>›</td><td>&amp;rsaquo;</td><td>&amp;#8250;</td><td>Single right angle quotation</td></tr>
 <tr><td>8254</td><td>‾</td><td>&amp;oline;</td><td>&amp;#8254;</td><td>Overline</td></tr>
