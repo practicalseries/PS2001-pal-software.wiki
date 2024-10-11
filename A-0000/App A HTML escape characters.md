@@ -448,6 +448,19 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 <tr><td>8257</td><td>&#8257;</td><td>&amp;caret;</td><td>&amp;#8257;</td><td>Caret (insertion mark)</td></tr>
 <tr><td>8259</td><td>&#8259;</td><td>&amp;hybull;</td><td>&amp;#8259;</td><td>Filled rectangle</td></tr>
 <tr><td>8364</td><td>€</td><td>&amp;euro;</td><td>&amp;#8364;</td><td>Euro</td></tr>
+<tr><td>8411</td><td>&#8411;</td><td>&amp;tdot;</td><td>&amp;#8411;</td><td>Three dots above</td></tr>
+<tr><td>8412</td><td>&#8412;</td><td>&amp;DotDot;</td><td>&amp;#8412;</td><td>Four dots above</td></tr>
+<tr><td>8453</td><td>&#8453;</td><td>&amp;incare;</td><td>&amp;#8453;</td><td>In-care-of symbol</td></tr>
+<tr><td>8459</td><td>&#8459;</td><td>&amp;hamilt;</td><td>&amp;#8459;</td><td>Script capital H</td></tr>
+<tr><td>8463</td><td>&#8463;</td><td>&amp;planck;</td><td>&amp;#8463;</td><td>Planck's over 2pi</td></tr>
+<tr><td>8465</td><td>&#8465;</td><td>&amp;image;</td><td>&amp;#8465;</td><td>Imaginary</td></tr>
+<tr><td>8466</td><td>&#8466;</td><td>&amp;lagran;</td><td>&amp;#8466;</td><td>Script capital L</td></tr>
+<tr><td>8467</td><td>&#8467;</td><td>&amp;ell;</td><td>&amp;#8467;</td><td>Cursive small l</td></tr>
+<tr><td>8470</td><td>&#8470;</td><td>&amp;numero;</td><td>&amp;#8470;</td><td>Numero sign</td></tr>
+<tr><td>8471</td><td>&#8471;</td><td>&amp;copysr;</td><td>&amp;#8471;</td><td>Sound recording copyright</td></tr>
+<tr><td>8472</td><td>&#8472;</td><td>&amp;weierp;</td><td>&amp;#8472;</td><td>Weierstrass p</td></tr>
+<tr><td>8476</td><td>&#8476;</td><td>&amp;real;</td><td>&amp;#8476;</td><td>Re - real</td></tr>
+<tr><td>8478</td><td>&#8478;</td><td>&amp;rx;</td><td>&amp;#8478;</td><td>pharmaceutical prescription (Rx)</td></tr>
 <tr><td>8482</td><td>™</td><td>&amp;trade;</td><td>&amp;#8482;</td><td>Trademark</td></tr>
 <tr><td>8592</td><td>←</td><td>&amp;larr;</td><td>&amp;#8592;</td><td>Left arrow</td></tr>
 <tr><td>8593</td><td>↑</td><td>&amp;uarr;</td><td>&amp;#8593;</td><td>Up arrow</td></tr>
