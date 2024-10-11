@@ -336,11 +336,14 @@ Thats it, all the commits are now removed.
 ██<br>
 █&hairsp;█ Hair space 1px<br>
 █&thinsp;█ Thin space 2px<br>
+█&numsp;█ Num space 2px<br>
 █&puncsp;█ Punc space 3px<br>
 █ █ Space 4px<br>
 █&nbsp;█ Space<br>
 █&ensp;█ En space 8px<br>
 █&emsp;█ Em space 16px<br>
+█&emsp13;█ Em/3 space 16px<br>
+█&emsp14;█ Em/4 space 16px<br>
 ████████<br>
 █&nbsp;&nbsp;&nbsp;█ Space<br>
 █0█<br>
