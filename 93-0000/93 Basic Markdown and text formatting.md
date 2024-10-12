@@ -811,11 +811,11 @@ Whenever the browser comes across the sequence of characters ```&lt;```, it will
 
 So whenever you want to put any of the five characters above HTML tag but want the text to be displayed, use the &code that is given as a substitute.
 
-Escape sequences always start with the ampersand character (&) and end with a semicolon (;).
+Escape sequences always start with the ampersand character (&) and end with a semicolon (;&zwj;).
 
 The second mechanism is to use the Unicode value of the character as an “escape code” (as opposed to an escape sequence).
 
-Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8[<sup>1</sup>](#fn001)). For example, the letter “A” has a Unicode value of 65, “B” 66 &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters.
+Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8[<sup>&#10035;1</sup>](#fn001)). For example, the letter “A” has a Unicode value of 65, “B” 66 &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters.
 
 In HTML, any character can be entered by using its Unicode value as an escape code. HTML escape codes are preceded by the ampersand and hash characters (&#) and finished with a semicolon (;&zwj;).
 
@@ -1581,7 +1581,8 @@ The following table gives a list of common escape sequence and escape codes:
 
 This table just contains the most common escape sequences and codes, [Appendix A](App-A-HTML-escape-characters) has a complete list of all HTML escape sequences (they all work in GitHub Markdown).
 
-> <sup>1</sup><a name="fn001"></a>&emsp;UTF-8 is a Unicode character set that is backwards compatible with the old 7-bit ASCII char-acters that those of us of a certain age will remember. The 8 means it uses 8-bit blocks (bytes to most people, but octets in the Unicode standard) to represent characters, it can have up to 4 bytes and can represent all Unicode characters (there is a lot of them — ‘bout a million).
+> &#10035;<sup>1</sup><a name="fn001"></a>
+> &emsp;UTF-8 is a Unicode character set that is backwards compatible with the old 7-bit ASCII char-acters that those of us of a certain age will remember. The 8 means it uses 8-bit blocks (bytes to most people, but octets in the Unicode standard) to represent characters, it can have up to 4 bytes and can represent all Unicode characters (there is a lot of them — ‘bout a million).
 
 > UTF-8 is the standard character set for web pages and E-mail.
 
