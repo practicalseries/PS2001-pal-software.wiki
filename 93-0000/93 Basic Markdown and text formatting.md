@@ -917,7 +917,17 @@ Test             Test
                             <th>code</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center">█&#8195;█</td>
+                            <td align="center">&emsp;&emsp;&emsp;</td>
+                            <td align="left"> </td>
+                            <td align="center"> </td>
+                            <td align="center"> </td>
+                            <td align="center">&emsp;&emsp;&emsp;</td>
+                            <td align="left"> </td>
+                            <td align="center"> </td>
+                            <td align="center"> </td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&emsp;&emsp;&emsp;</td>
                             <td align="left">Em space</td>
                             <td align="center">&amp;emsp;</td>
                             <td align="center">&amp;#8195;</td>
