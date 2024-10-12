@@ -937,7 +937,7 @@ Test             Test
                             <td align="center">&amp;#8197;</td>
                         </tr>
 <!-- Data row -->       <tr>                            
-                            <td align="center">&#0162;</td>
+                            <td align="center">&#8194;</td>
                             <td align="left">En space</td>
                             <td align="center">&amp;ensp;</td>
                             <td align="center">&amp;#8194;</td>
