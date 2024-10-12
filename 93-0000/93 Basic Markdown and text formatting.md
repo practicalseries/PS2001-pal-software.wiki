@@ -823,7 +823,7 @@ Continuing the previous example Unicode value for the letter “A” is 65 (deci
 &emsp;&emsp;&emsp;```&#65;```
 
 
-> <sup>1</sup><a name="fn001"></a> UTF-8 is a Unicode character set that is backwards compatible with the old 7-bit ASCII char-acters that those of us of a certain age will remember. The 8 means it uses 8-bit blocks (bytes to most people, but octets in the Unicode standard) to represent characters, it can have up to 4 bytes and can represent all Unicode characters (there is a lot of them — ‘bout a million).
+> <sup>1</sup><a name="fn001"></a>&emsp;UTF-8 is a Unicode character set that is backwards compatible with the old 7-bit ASCII char-acters that those of us of a certain age will remember. The 8 means it uses 8-bit blocks (bytes to most people, but octets in the Unicode standard) to represent characters, it can have up to 4 bytes and can represent all Unicode characters (there is a lot of them — ‘bout a million).
 
 > UTF-8 is the standard character set for web pages and E-mail.
 
