@@ -927,7 +927,7 @@ Test             Test
                             <td align="center"> </td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center">█&emsp█</td>
+                            <td align="center">█&emsp;█</td>
                             <td align="left">Em space</td>
                             <td align="center">&amp;emsp;</td>
                             <td align="center">&amp;#8195;</td>
