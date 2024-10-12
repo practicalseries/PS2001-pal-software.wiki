@@ -1,6 +1,7 @@
 🚧 Wiki construction — initial development
 
 Emoji site: https://gist.github.com/rxaviers/7360908
+https://github.com/Fantantonio/Emoji-List-Unicode
 
 
 
