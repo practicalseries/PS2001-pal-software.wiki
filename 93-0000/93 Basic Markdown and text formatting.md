@@ -1642,6 +1642,93 @@ Markdown supports several such space characters; this is a full list — the spa
 
 Table 93.17 &mdash; HTML common escape sequences and codes
 
+
+<table align="center">
+<!-- Header row -->     <tr>
+                            <th align="center">Single<br>Space</th>
+                            <th align="center">Four<br>Spaces</th>
+                            <th align="center">Name</th>
+                            <th align="center">Escape sequence</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>█&emsp;█</p></th>
+                            <th align="center"><p>█&emsp;&emsp;&emsp;&emsp;█</p></th>
+                            <th align="center"><p>Em space</p></th>
+                            <th align="center"><p>&emsp;</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                        </tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
 These different size spaces are used extensively in the PracticalSeries Wiki page headings and tables of contents to ensure that the gaps between the heading numbers and the heading text are consistent. The size of the gap between the number on the left and the text on the right, depends on how many numbers there are (90.10.20. has six numbers, 1.2.4 only has three. Both are valid section numbers, but the first will have a smaller space between the last full stop and the heading text)
 
 The width of each type of space depends on if the space is in a heading (all headings are different) or body text. Similarly, if the text is in a sidebar or footer, the spacings are again different for both headings and body text. 
