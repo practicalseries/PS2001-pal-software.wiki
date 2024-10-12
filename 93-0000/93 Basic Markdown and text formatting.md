@@ -756,7 +756,7 @@ The following characters can all be “escaped” by placing a backslash before 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 93.9.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Unicode and HTML escape sequences
+### 93.9.2&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Unicode and HTML escape sequences
 
 In much the same way that Markdown requires escape characters to display characters that are normally used for text formatting, HTML requires the same. HTML makes great use of the less (<) than and greater than signs (>), in fact all HTML tags are surrounded by them. 
 
@@ -817,29 +817,15 @@ The second mechanism is to use the Unicode value of the character as an “escap
 
 Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8[<sup>1</sup>](#fn001)). For example, the letter “A” has a Unicode value of 65, “B” 66 &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters.
 
-In HTML, any character can be entered by using its Unicode value as an escape code. HTML escape codes are preceded by the ampersand and hash characters (&#) and finished with a semicolon (;).
+In HTML, any character can be entered by using its Unicode value as an escape code. HTML escape codes are preceded by the ampersand and hash characters (&#) and finished with a semicolon (;&zwj;).
 
 Continuing the previous example Unicode value for the letter “A” is 65 (decimal). To enter the letter “A” in HTML using an escape code, use the following:
+
 &emsp;&emsp;&emsp;```&#65;```
 
+GitHub Markdown accepts the use of both HTML escape sequence and escape codes
 
-> <sup>1</sup><a name="fn001"></a>&emsp;UTF-8 is a Unicode character set that is backwards compatible with the old 7-bit ASCII char-acters that those of us of a certain age will remember. The 8 means it uses 8-bit blocks (bytes to most people, but octets in the Unicode standard) to represent characters, it can have up to 4 bytes and can represent all Unicode characters (there is a lot of them — ‘bout a million).
-
-> UTF-8 is the standard character set for web pages and E-mail.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+The following table gives a list of common escape sequence and escape codes:
 
 <table>
 <!-- Header row -->     <tr>
@@ -1589,12 +1575,72 @@ Continuing the previous example Unicode value for the letter “A” is 65 (deci
                             <td align="center">&amp;#0937;</td>
                         </tr>
 <!-- Caption -->        <tr>
-                            <td colspan="8" class="table-caption">Table 6.4 &emsp; HTML character codes</td>
+                            <td colspan="8" class="table-caption">Table 93.14 &mdash; HTML common escape sequences and codes</td>
                         </tr>
 </table>
 
+This table just contains the most common escape sequences and codes, [Appendix A](App-A-HTML-escape-characters) has a complete list of all HTML escape sequences (they all work in GitHub Markdown).
 
-&times;	&#0215;
+> <sup>1</sup><a name="fn001"></a>&emsp;UTF-8 is a Unicode character set that is backwards compatible with the old 7-bit ASCII char-acters that those of us of a certain age will remember. The 8 means it uses 8-bit blocks (bytes to most people, but octets in the Unicode standard) to represent characters, it can have up to 4 bytes and can represent all Unicode characters (there is a lot of them — ‘bout a million).
+
+> UTF-8 is the standard character set for web pages and E-mail.
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.9.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->The use of special space characters
+
+Markdown (and GitHub Markdown) ignore multiple spaces. In the following example, the two words “TEST” are separated by five spaces:
+
+<table align="center"><tr></tr>
+        <th>MARKDOWN</th>
+        <th>GITHUB OUTPUT</th>
+</tr>
+<!-- Data row -->       <tr>
+                            <td align="center">Test∘∘∘∘∘Test</td>
+                            <td align="center">Test          Test</td>
+                        </tr>
+<tr>
+<td colspan="2" align="center"><em>Figure 93.14 &mdash; Markdown ignores multiple consecutive spaces</em></td>
+</tr><tr>
+<td colspan="2" align="right">∘&emsp;<em>indicates a space</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+Markdown does not, however, ignore the non-breaking space character ```&nbsp;```, this has exactly the same spacing as a normal space character, but will be rendered by Markdown.
+
+This is the same example with five non-breaking spaces between the two words “TEST”
+
+<table align="center"><tr></tr>
+        <th>MARKDOWN</th>
+        <th>GITHUB OUTPUT</th>
+</tr>
+<!-- Data row -->       <tr>
+                            <td align="center">Test&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Test</td>
+                            <td align="center">Test&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Test</td>
+                        </tr>
+<tr>
+<td colspan="2" align="center"><em>Figure 93.15 &mdash; Markdown does not ignore multiple consecutive non-breaking spaces</em></td>
+</tr><tr>
+<td colspan="2" align="right">∘&emsp;<em>indicates a space</em></td>
+</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
+
+Markdown supports several such space characters; this is a full list — the spaces are bounded by full blocks to give an idea of the width of each type of space, the second column shows four of each type of space to emphasize the different relative sizes:
+
+Markdown supports several such space characters; this is a full list — the spaces are bounded by full blocks to give an idea of the width of each type of space, the second column shows four of each type of space to emphasize the different relative sizes:
+
+| Space | Four concecutive spaces | Name | Escape symbol
+|----------|-------------------|-----------|------------|
+|█&emsp;█ |█&emsp;&emsp;&emsp;&emsp;█ |Em space | ```&emsp;```|
+|█&numsp;█|█&numsp;&numsp;&numsp;&numsp;█ |Number space | ```&numsp;```| 
+|█&ensp;█ |█&ensp;&ensp;&ensp;&ensp;█ |En space | ```&ensp;```| 
+|█&emsp13;█ |█&emsp13;&emsp13;&emsp13;&emsp13;█ |Em/3 space | ```&numsp;```| 
+|█&nbsp;█|█&nbsp;&nbsp;&nbsp;&nbsp;█ |Non-breaking space | ```&nbsp;```|  
+|█ █|█&nbsp;&nbsp;&nbsp;&nbsp;█ |Normal space | | 
+|█&emsp14;█|█&emsp14;&emsp14;&emsp14;&emsp14;█ |Em/4 space | ```&emsp14;```| 
+|█&puncsp;█|█&puncsp;&puncsp;&puncsp;&puncsp;█ |Punctuation space | ```&puncsp;```| 
+|█&thinsp;█|█&thinsp;&thinsp;&thinsp;&thinsp;█ |Thin space | ```&thinsp;```| 
+|█&hairsp;█|█&hairsp;&hairsp;&hairsp;&hairsp;█ |Hair space | ```&hairsp;```| 
+
+
 
 
 
