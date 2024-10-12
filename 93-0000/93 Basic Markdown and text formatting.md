@@ -652,6 +652,115 @@ This is what it looks like on a Wiki page (below):
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr>
 
+## 20.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Escape characters and character codes
+
+Markdown has a mechanism for displaying characters that would otherwise be use to format text (asterisks for example), this mechanism is called *“escaping the character”*. It is also possible to use Unicode value to display a specific character and all the HTML symbol codes (the ones that begin with an ampersand) are also supported. 
+
+### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown escape characters
+
+With Markdown, to display a literal character (i.e. to make the character appear in the text rather than format the text) precede it with a backslash character (\\).
+
+For example if the text:
+
+\* Without a backslash this is rendered as a list (see section xxx), it looks like this:
+
+* Without a backslash this is rendered as a list (see section xxx), it looks like this
+
+If a backslash is placed in front of the asterisk
+
+\\* With a backslash this is rendered as an asterisk, like this:
+
+\* With a backslash this is rendered as an asterisk, like this.
+
+The following characters can all be “escaped” by placing a backslash before the character:
+
+
+<table align="center">
+<!-- Header row -->     <tr>
+                            <th align="left">Character</th>
+                            <th align="left">Name</th>
+                            <th align="center">Escape symbol</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>\</p></td>
+                            <td align="left"><p>Backslash</p></td>
+                            <td align="center"><p>\\</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>`</p></td>
+                            <td align="left"><p>Backtick</p></td>
+                            <td align="center"><p>\`</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>*</p></td>
+                            <td align="left"><p>Asterisk</p></td>
+                            <td align="center"><p>\*</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>_</p></td>
+                            <td align="left"><p>Underscore</p></td>
+                            <td align="center"><p>\_</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>{ }</p></td>
+                            <td align="left"><p>Braces</p></td>
+                            <td align="center"><p>\{ \}</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>[ ]</p></td>
+                            <td align="left"><p>Brackets</p></td>
+                            <td align="center"><p>\[ \]</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>&lt; &gt;</p></td>
+                            <td align="left"><p>Angle brackets</p></td>
+                            <td align="center"><p>\&lt; \&gt;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>( )</p></td>
+                            <td align="left"><p>Parentheses</p></td>
+                            <td align="center"><p>\( \)</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>#</p></td>
+                            <td align="left"><p>Hash sign</p></td>
+                            <td align="center"><p>\#</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>+</p></td>
+                            <td align="left"><p>Plus sign</p></td>
+                            <td align="center"><p>\+</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>-</p></td>
+                            <td align="left"><p>Minus sign (hyphen)</p></td>
+                            <td align="center"><p>\-</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>.</p></td>
+                            <td align="left"><p>Full stop</p></td>
+                            <td align="center"><p>\.</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>!</p></td>
+                            <td align="left"><p>Exclamation mark</p></td>
+                            <td align="center"><p>\!</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>|</p></td>
+                            <td align="left"><p>Pipe</p></td>
+                            <td align="center"><p>\|</p></td>
+                        </tr>
+<tr>
+<td colspan="3" align="center"><em>Table 93.12 &mdash; Markdown escape characters</em></td>
+</tr></table>
+
+
+
+
+
+
+
 
 <table align="center">
 <!-- Header row -->     <tr>
