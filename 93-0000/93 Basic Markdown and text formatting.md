@@ -815,7 +815,7 @@ Escape sequences always start with the ampersand character (&) and end with a se
 
 The second mechanism is to use the Unicode value of the character as an “escape code” (as opposed to an escape sequence).
 
-Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8**[<sup>1</sup>](#fn001)**). For example, the letter “A” has a Unicode value of 65, “B” 66 &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters.
+Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8[<sup>1</sup>](#fn001)). For example, the letter “A” has a Unicode value of 65, “B” 66 &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters.
 
 In HTML, any character can be entered by using its Unicode value as an escape code. HTML escape codes are preceded by the ampersand and hash characters (&#) and finished with a semicolon (;).
 
