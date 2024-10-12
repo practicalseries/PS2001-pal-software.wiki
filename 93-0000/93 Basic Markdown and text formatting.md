@@ -1627,22 +1627,6 @@ Markdown supports several such space characters; this is a full list — the spa
 
 Markdown supports several such space characters; this is a full list — the spaces are bounded by full blocks to give an idea of the width of each type of space, the second column shows four of each type of space to emphasize the different relative sizes:
 
-| Space | Four concecutive spaces | Name | Escape symbol
-|----------|-------------------|-----------|------------|
-|█&emsp;█ |█&emsp;&emsp;&emsp;&emsp;█ |Em space | ```&emsp;```|
-|█&numsp;█|█&numsp;&numsp;&numsp;&numsp;█ |Number space | ```&numsp;```| 
-|█&ensp;█ |█&ensp;&ensp;&ensp;&ensp;█ |En space | ```&ensp;```| 
-|█&emsp13;█ |█&emsp13;&emsp13;&emsp13;&emsp13;█ |Em/3 space | ```&numsp;```| 
-|█&nbsp;█|█&nbsp;&nbsp;&nbsp;&nbsp;█ |Non-breaking space | ```&nbsp;```|  
-|█ █|█&nbsp;&nbsp;&nbsp;&nbsp;█ |Normal space | | 
-|█&emsp14;█|█&emsp14;&emsp14;&emsp14;&emsp14;█ |Em/4 space | ```&emsp14;```| 
-|█&puncsp;█|█&puncsp;&puncsp;&puncsp;&puncsp;█ |Punctuation space | ```&puncsp;```| 
-|█&thinsp;█|█&thinsp;&thinsp;&thinsp;&thinsp;█ |Thin space | ```&thinsp;```| 
-|█&hairsp;█|█&hairsp;&hairsp;&hairsp;&hairsp;█ |Hair space | ```&hairsp;```| 
-
-Table 93.17 &mdash; HTML common escape sequences and codes
-
-
 <table align="center">
 <!-- Header row -->     <tr>
                             <th align="center">Single<br>Space</th>
@@ -1657,20 +1641,20 @@ Table 93.17 &mdash; HTML common escape sequences and codes
                             <td align="center"><p>&amp;emsp;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p>█&numsp;█</p></td>
-                            <td align="center"><p>█&numsp;&numsp;&numsp;&numsp;█</p></td>
+                            <td align="center"><p>█&#8199;█</p></td>
+                            <td align="center"><p>█&#8199;&#8199;&#8199;&#8199;█</p></td>
                             <td align="center"><p>Number space</p></td>
                             <td align="center"><p>&amp;numsp;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&ensp;█</p></td>
-                            <td align="center"><p>█&ensp;&ensp;&ensp;&ensp;</p></td>
+                            <td align="center"><p>█&ensp;&ensp;&ensp;&ensp;█</p></td>
                             <td align="center"><p>En space</p></td>
                             <td align="center"><p>&amp;ensp;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p>█&emsp13;█</p></td>
-                            <td align="center"><p>█&emsp13;&emsp13;&emsp13;&emsp13;█</p></td>
+                            <td align="center"><p>█&#8196;█</p></td>
+                            <td align="center"><p>█&#8196;&#8196;&#8196;&#8196;█</p></td>
                             <td align="center"><p>Em/3 space</p></td>
                             <td align="center"><p>&amp;emsp13;</p></td>
                         </tr>
@@ -1681,14 +1665,14 @@ Table 93.17 &mdash; HTML common escape sequences and codes
                             <td align="center"><p>&amp;nbsp;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p>█&emsp14;█</p></td>
-                            <td align="center"><p>H|█&emsp14;&emsp14;&emsp14;&emsp14;█2</p></td>
+                            <td align="center"><p>█&#8197;█</p></td>
+                            <td align="center"><p>█&#8197;&#8197;&#8197;&#8197;█</p></td>
                             <td align="center"><p>Em/4 space</p></td>
                             <td align="center"><p>&amp;emsp14;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p>█&puncsp;█</p></td>
-                            <td align="center"><p>█&puncsp;&puncsp;&puncsp;&puncsp;█</p></td>
+                            <td align="center"><p>█&#8200;█</p></td>
+                            <td align="center"><p>█&#8200;&#8200;&#8200;&#8200;█</p></td>
                             <td align="center"><p>Punctuation space</p></td>
                             <td align="center"><p>&amp;puncsp;</p></td>
                         </tr>
@@ -1720,17 +1704,7 @@ Table 93.17 &mdash; HTML common escape sequences and codes
 <td colspan="8" align="center"><em>Table 93.17 &mdash; Differnt spaces and relative widths</em></td>
 </tr></table>
 
-
-
-
-
-
-
-
-
-
-
-
+> The column containing four consecutive spaces (of each type) is included to amplify the differences in size between the differnet types of spaces. The space types are listed in order of diminishing width.
 
 These different size spaces are used extensively in the PracticalSeries Wiki page headings and tables of contents to ensure that the gaps between the heading numbers and the heading text are consistent. The size of the gap between the number on the left and the text on the right, depends on how many numbers there are (90.10.20. has six numbers, 1.2.4 only has three. Both are valid section numbers, but the first will have a smaller space between the last full stop and the heading text)
 
