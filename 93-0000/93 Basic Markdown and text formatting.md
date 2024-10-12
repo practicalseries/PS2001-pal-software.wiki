@@ -631,7 +631,6 @@ This is what it looks like on a Wiki page (below):
 1. Use the ```<hr>``` tag for horizontal rules
 2. Always put a blank line before and after the ```<hr>```
 
-
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### 93.6.2&emsp;&emsp;&ensp;&nbsp;&puncsp;&thinsp;&thinsp;<!-- H3 -->Underlined text examples
@@ -652,11 +651,11 @@ This is what it looks like on a Wiki page (below):
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr>
 
-## 20.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Escape characters and character codes
+## 93.9.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Escape characters and character codes
 
 Markdown has a mechanism for displaying characters that would otherwise be use to format text (asterisks for example), this mechanism is called *“escaping the character”*. It is also possible to use Unicode value to display a specific character and all the HTML symbol codes (the ones that begin with an ampersand) are also supported. 
 
-### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown escape characters
+### 93.9.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Markdown escape characters
 
 With Markdown, to display a literal character (i.e. to make the character appear in the text rather than format the text) precede it with a backslash character (\\).
 
@@ -755,12 +754,13 @@ The following characters can all be “escaped” by placing a backslash before 
 <td colspan="3" align="center"><em>Table 93.12 &mdash; Markdown escape characters</em></td>
 </tr></table>
 
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### 93.9.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Unicode and HTML escape sequences
 
+In much the same way that Markdown requires escape characters to display characters that are normally used for text formatting, HTML requires the same. HTML makes great use of the less (<) than and greater than signs (>), in fact all HTML tags are surrounded by them. 
 
-
-
-
-
+There are several of these reserved characters in HTML:
 
 <table align="center">
 <!-- Header row -->     <tr>
@@ -800,14 +800,33 @@ The following characters can all be “escaped” by placing a backslash before 
                             <td align="left"><p>&amp;apos;</p></td>
                         </tr>
 <tr>
-<td colspan="4" align="center"><em>Table 93.11 &mdash; HTML reserved characters</em></td>
+<td colspan="4" align="center"><em>Table 93.13 &mdash; HTML reserved characters</em></td>
 </tr></table>
 
+HTML provides two mechanisms for getting around this problem, the first is a series of escape sequences *(sometimes called symbol codes)* that start with an ampersand (&) followed by a meaningful group of characters *(well, meaningful in a way, some require a degree of interpretation)* and ending with a semicolon (;&zwj;). For example, the escape sequence for a less than symbol (<) is ```&lt;```
+
+Basically, escape sequences are a group of characters that are translated by the browser into a different symbol.
+
+Whenever the browser comes across the sequence of characters ```&lt;```, it will display a less than sign (<).
+
+So whenever you want to put any of the five characters above HTML tag but want the text to be displayed, use the &code that is given as a substitute.
+
+Escape sequences always start with the ampersand character (&) and end with a semicolon (;).
+
+The second mechanism is to use the Unicode value of the character as an “escape code” (as opposed to an escape sequence).
+
+Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8**[<sup>1</sup>](#fn001)**). For example, the letter “A” has a Unicode value of 65, “B” 66 &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters.
+
+In HTML, any character can be entered by using its Unicode value as an escape code. HTML escape codes are preceded by the ampersand and hash characters (&#) and finished with a semicolon (;).
+
+Continuing the previous example Unicode value for the letter “A” is 65 (decimal). To enter the letter “A” in HTML using an escape code, use the following:
+&emsp;&emsp;&emsp;```&#65;```
 
 
+> <sup>1</sup><a name="fn001"></a> UTF-8 is a Unicode character set that is backwards compatible with the old 7-bit ASCII char-acters that those of us of a certain age will remember. The 8 means it uses 8-bit blocks (bytes to most people, but octets in the Unicode standard) to represent characters, it can have up to 4 bytes and can represent all Unicode characters (there is a lot of them — ‘bout a million).
 
+> UTF-8 is the standard character set for web pages and E-mail.
 
-Test             Test
 
 
 
