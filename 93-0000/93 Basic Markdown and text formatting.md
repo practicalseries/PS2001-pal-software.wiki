@@ -1943,7 +1943,7 @@ The following tables give the width in pixels of each different type of space ch
 
 &#x2733;
 
-&#x1f1e6;
+&#x1f1e6;&#x1f1e8;
 
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
