@@ -909,10 +909,10 @@ Test             Test
                             <td align="center"></td>
                         </tr>
 <!-- Header row -->     <tr valign="bottom">
-                            <th colspan="2"><br><br><br>spacing</th>
+                            <th colspan="2"><br><br><br>Spacing</th>
                             <th>html</th>
                             <th>code</th>
-                            <th colspan="2">currency</th>
+                            <th colspan="2">Spacing</th>
                             <th>html</th>
                             <th>code</th>
                         </tr>
@@ -936,15 +936,43 @@ Test             Test
                             <td align="center">&amp;pound;</td>
                             <td align="center">&amp;#0163;</td>
                         </tr>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>Currency</th>
+                            <th>html</th>
+                            <th>code</th>
+                            <th colspan="2">Currency</th>
+                            <th>html</th>
+                            <th>code</th>
+                        </tr>
 <!-- Data row -->       <tr>
-                            <td align="center">&#0160;</td>
-                            <td align="left">Non-breaking space </td>
-                            <td align="center">&amp;nbsp;</td>
-                            <td align="center">&amp;#0160;</td>
+                            <td align="center">&dollar;</td>
+                            <td align="left">Dollar</td>
+                            <td align="center">&amp;dollar;</td>
+                            <td align="center">&amp;#0036;</td>
+                            <td align="center">&#0162;</td>
+                            <td align="left">Cent sign</td>
+                            <td align="center">&amp;cent;</td>
+                            <td align="center">&amp;#0162;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                           <td align="center">&#0163;</td>
+                            <td align="left">Pound sign</td>
+                            <td align="center">&amp;pound;</td>
+                            <td align="center">&amp;#0163;</td>
+                            <td align="center">&yen;</td>
+                            <td align="left">Yen</td>
+                            <td align="center">&amp;yen;</td>
+                            <td align="center">&amp;#0165;</td>
+                         </tr>
+<!-- Data row -->       <tr>
                             <td align="center">&euro;</td>
                             <td align="left">Euro sign</td>
                             <td align="center">&amp;euro;</td>
                             <td align="center">&amp;#0128;</td>
+                            <td align="center">&curren;</td>
+                            <td align="left">Curren</td>
+                            <td align="center">&amp;curren;</td>
+                            <td align="center">&amp;#0164;</td>
                         </tr>
 <!-- Header row -->     <tr valign="bottom">
                             <th colspan="2"><br><br><br>numbers</th>
