@@ -805,13 +805,21 @@ There are several of these reserved characters in HTML:
 
 HTML provides two mechanisms for getting around this problem, the first is a series of escape sequences *(sometimes called symbol codes)* that start with an ampersand (&) followed by a meaningful group of characters *(well, meaningful in a way, some require a degree of interpretation)* and ending with a semicolon (;&zwj;). For example, the escape sequence for a less than symbol (<) is ```&lt;```
 
-Basically, escape sequences are a group of characters that are translated by the browser into a different symbol.
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### <!-- H4 -->HTML escape sequences
+
+Basically, HTML escape sequences are a group of characters that are translated by the browser into a different symbol.
 
 Whenever the browser comes across the sequence of characters ```&lt;```, it will display a less than sign (<).
 
 So whenever you want to put any of the five characters above HTML tag but want the text to be displayed, use the &code that is given as a substitute.
 
 Escape sequences always start with the ampersand character (&) and end with a semicolon (;&zwj;).
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### <!-- H4 -->HTML decimal escape codes
 
 The second mechanism is to use the Unicode value of the character as an “escape code” (as opposed to an escape sequence).
 
@@ -1588,6 +1596,16 @@ This table just contains the most common escape sequences and codes, [Appendix A
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### <!-- H4 -->HTML hexadecimal escape codes
+
+The escape codes in the previous section used decimal numbers for the Unicode characters ```&#65;``` where 65 is the decimal value of the Unicode number for “A”. 
+
+The escape codes can also be in hexadecimal and this will work within GitHub Markdown and Wiki pages. The hexadecimal equivalent of 65 is 41. To use the hexadecimal number in an escape code, precede it with &#x and follow it with a semicolon (;&zwj;). Thus
+
+&emsp;&emsp;&emsp;```&#65;``` and ```&#x41;``` both display the “A” character (first with a decimal number, second with a hexadecimal number).
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### 93.9.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->The use of special space characters
 
 Markdown (and GitHub Markdown) ignore multiple spaces. In the following example, the two words “TEST” are separated by five spaces:
@@ -1940,13 +1958,12 @@ The following tables give the width in pixels of each different type of space ch
 
 > All widths are measured using the Edge browser with page maginification set to 100% on a monitor set to its native resolution (2560 × 1440px).
 
-&#65;
 
-&#x41;
+:no_good:
 
-&#x2733;
+&#x1f196;
 
-&#x1f1e6;&#x1f1e8;
+
 
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
