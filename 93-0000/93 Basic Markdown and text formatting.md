@@ -1688,18 +1688,6 @@ Markdown supports several such space characters; this is a full list — the spa
                             <td align="center"><p>Hair space</p></td>
                             <td align="center"><p>&amp;hairsp;</p></td>
                         </tr>
-<!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>&amp;emsp;</p></td>
-                        </tr>
-<!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>&amp;emsp;</p></td>
-                        </tr>
 <tr>
 <td colspan="8" align="center"><em>Table 93.17 &mdash; Differnt spaces and relative widths</em></td>
 </tr></table>
