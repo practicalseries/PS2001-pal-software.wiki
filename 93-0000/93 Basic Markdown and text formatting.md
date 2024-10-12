@@ -1654,7 +1654,7 @@ Table 93.17 &mdash; HTML common escape sequences and codes
                             <th align="center"><p>█&emsp;█</p></th>
                             <th align="center"><p>█&emsp;&emsp;&emsp;&emsp;█</p></th>
                             <th align="center"><p>Em space</p></th>
-                            <th align="center"><p>&emsp;</p></th>
+                            <th align="center"><p>&amp;emsp;</p></th>
                         </tr>
 <!-- Data row -->       <tr>
                             <th align="center"><p>H1</p></th>
