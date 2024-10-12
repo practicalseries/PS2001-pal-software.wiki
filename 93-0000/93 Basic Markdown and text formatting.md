@@ -1942,6 +1942,8 @@ The following tables give the width in pixels of each different type of space ch
 
 &#65;
 
+&#x41;
+
 &#x2733;
 
 &#x1f1e6;&#x1f1e8;
