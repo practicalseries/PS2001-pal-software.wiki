@@ -1651,70 +1651,70 @@ Table 93.17 &mdash; HTML common escape sequences and codes
                             <th align="center">Escape sequence</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>█&emsp;█</p></th>
-                            <th align="center"><p>█&emsp;&emsp;&emsp;&emsp;█</p></th>
-                            <th align="center"><p>Em space</p></th>
-                            <th align="center"><p>&amp;emsp;</p></th>
+                            <td align="center"><p>█&emsp;█</p></td>
+                            <td align="center"><p>█&emsp;&emsp;&emsp;&emsp;█</p></td>
+                            <td align="center"><p>Em space</p></td>
+                            <td align="center"><p>&amp;emsp;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <th align="center"><p>H1</p></th>
-                            <th align="center"><p>H2</p></th>
-                            <th align="center"><p>H3</p></th>
-                            <th align="center"><p>H4</p></th>
+                            <td align="center"><p>H1</p></td>
+                            <td align="center"><p>H2</p></td>
+                            <td align="center"><p>H3</p></td>
+                            <td align="center"><p>H4</p></td>
                         </tr>
 
 
