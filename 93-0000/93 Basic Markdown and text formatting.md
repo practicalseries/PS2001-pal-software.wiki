@@ -909,22 +909,14 @@ Test             Test
                             <td align="center"></td>
                         </tr>
 <!-- Header row -->     <tr valign="bottom">
-                            <th colspan="2"><br><br><br>Spacing</th>
+                            <th>&emsp;&emsp;&emsp;</th>
+                            <th><br><br><br>Spacing</th>
                             <th>html</th>
                             <th>code</th>
-                            <th colspan="2">Spacing</th>
+                            <th>&emsp;&emsp;&emsp;</th>
+                            <th>Spacing</th>
                             <th>html</th>
                             <th>code</th>
-                        </tr>
-<!-- Data row -->       <tr>
-                            <td align="center">&emsp;&emsp;&emsp;</td>
-                            <td align="left"> </td>
-                            <td align="center"> </td>
-                            <td align="center"> </td>
-                            <td align="center">&emsp;&emsp;&emsp;</td>
-                            <td align="left"> </td>
-                            <td align="center"> </td>
-                            <td align="center"> </td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center">█&emsp;█</td>
