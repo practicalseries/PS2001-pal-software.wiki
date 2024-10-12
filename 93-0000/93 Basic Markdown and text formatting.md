@@ -702,24 +702,24 @@ The following characters can all be “escaped” by placing a backslash before 
                             <td align="center"><p>\_</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="left"><p>{ }</p></td>
+                            <td align="left"><p>{&emsp;}</p></td>
                             <td align="left"><p>Braces</p></td>
-                            <td align="center"><p>\{ \}</p></td>
+                            <td align="center"><p>\{&emsp;\}</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="left"><p>[ ]</p></td>
+                            <td align="left"><p>[&emsp;]</p></td>
                             <td align="left"><p>Brackets</p></td>
-                            <td align="center"><p>\[ \]</p></td>
+                            <td align="center"><p>\[&emsp;\]</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="left"><p>&lt; &gt;</p></td>
+                            <td align="left"><p>&lt;&emsp;&gt;</p></td>
                             <td align="left"><p>Angle brackets</p></td>
-                            <td align="center"><p>\&lt; \&gt;</p></td>
+                            <td align="center"><p>\&lt;&emsp;\&gt;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="left"><p>( )</p></td>
+                            <td align="left"><p>(&emsp;)</p></td>
                             <td align="left"><p>Parentheses</p></td>
-                            <td align="center"><p>\( \)</p></td>
+                            <td align="center"><p>\(&emsp;\)</p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>#</p></td>
