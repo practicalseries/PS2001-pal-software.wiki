@@ -1966,6 +1966,10 @@ The following tables give the width in pixels of each different type of space ch
 
 &#x1f7e0;
 
+:u7a7a:
+
+:u41:
+
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
 <a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
