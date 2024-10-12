@@ -1699,8 +1699,8 @@ Table 93.17 &mdash; HTML common escape sequences and codes
                             <td align="center"><p>&amp;thinsp;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p>&#9608;&hairsp;&#9608;</p></td>
-                            <td align="center"><p>█&hairsp;&hairsp;&hairsp;&hairsp;█</p></td>
+                            <td align="center"><p>█&#8202;█</p></td>
+                            <td align="center"><p>█&#8202;&#8202;&#8202;&#8202;█</p></td>
                             <td align="center"><p>Hair space</p></td>
                             <td align="center"><p>&amp;hairsp;</p></td>
                         </tr>
