@@ -1968,7 +1968,7 @@ The following tables give the width in pixels of each different type of space ch
 
 :u7a7a:
 
-:u41:
+:u2733:
 
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
