@@ -1651,7 +1651,7 @@ The following tables give the width in pixels of each different type of space ch
 
 <table align="center">
 <!-- Header row -->     <tr>
-                            <th colspan="8" align="center">Space witdth in pixels for the main page</th>
+                            <th colspan="8" align="center">Space witdths in pixels for the main page</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p></p></td>
@@ -1769,7 +1769,7 @@ The following tables give the width in pixels of each different type of space ch
 
 <table align="center">
 <!-- Header row -->     <tr>
-                            <th colspan="8" align="center">Space witdth in pixels for sidebars and footers</th>
+                            <th colspan="8" align="center">Space witdths in pixels for sidebars and footers</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p></p></td>
@@ -1885,7 +1885,7 @@ The following tables give the width in pixels of each different type of space ch
 <td colspan="8" align="center"><em>Table 93.19 &mdash; Space widths (in pixels) for the sidebars and footers</em></td>
 </tr></table>
 
-
+> All widths are measured using the Edge browser with page maginification set to 100% on a monitor set to its native resolution (2560 × 1440px).
 
 
 
