@@ -1654,14 +1654,14 @@ The following tables give the width in pixels of each different type of space ch
                             <th colspan="8" align="center">Space witdths in pixels for the main page</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p></p></td>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
-                            <td align="center"><p>H5</p></td>
-                            <td align="center"><p>H6</p></td>
-                            <td align="center"><p>Body text</p></td>
+                            <th align="center"><p></p></th>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                            <th align="center"><p>H5</p></th>
+                            <th align="center"><p>H6</p></th>
+                            <th align="center"><p>Body text</p></th>
                         </tr>
 <!-- Data row -->       <tr>
                             <th align="right"><p>Em space</p></th>
@@ -1772,14 +1772,14 @@ The following tables give the width in pixels of each different type of space ch
                             <th colspan="8" align="center">Space witdths in pixels for sidebars and footers</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p></p></td>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
-                            <td align="center"><p>H5</p></td>
-                            <td align="center"><p>H6</p></td>
-                            <td align="center"><p>Body text</p></td>
+                            <th align="center"><p></p></th>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                            <th align="center"><p>H5</p></th>
+                            <th align="center"><p>H6</p></th>
+                            <th align="center"><p>Body text</p></th>
                         </tr>
 <!-- Data row -->       <tr>
                             <th align="right"><p>Em space</p></th>
