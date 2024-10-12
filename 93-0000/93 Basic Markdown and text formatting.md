@@ -945,7 +945,7 @@ Test             Test
                             <th>code</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center">&dollar;</td>
+                            <td align="center">&#0162;</td>
                             <td align="left">Dollar</td>
                             <td align="center">&amp;dollar;</td>
                             <td align="center">&amp;#0036;</td>
