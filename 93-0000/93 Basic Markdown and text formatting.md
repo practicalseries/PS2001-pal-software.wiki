@@ -1657,65 +1657,68 @@ Table 93.17 &mdash; HTML common escape sequences and codes
                             <td align="center"><p>&amp;emsp;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
+                            <td align="center"><p>█&numsp;█</p></td>
+                            <td align="center"><p>█&numsp;&numsp;&numsp;&numsp;█</p></td>
+                            <td align="center"><p>Number space</p></td>
+                            <td align="center"><p>&amp;numsp;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>█&ensp;█</p></td>
+                            <td align="center"><p>█&ensp;&ensp;&ensp;&ensp;</p></td>
+                            <td align="center"><p>En space</p></td>
+                            <td align="center"><p>&amp;ensp;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>█&emsp13;█</p></td>
+                            <td align="center"><p>█&emsp13;&emsp13;&emsp13;&emsp13;█</p></td>
+                            <td align="center"><p>Em/3 space</p></td>
+                            <td align="center"><p>&amp;emsp13;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>█&nbsp;█</p></td>
+                            <td align="center"><p>█&nbsp;&nbsp;&nbsp;&nbsp;█</p></td>
+                            <td align="center"><p>Non-breaking space</p></td>
+                            <td align="center"><p>&amp;nbsp;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>█&emsp14;█</p></td>
+                            <td align="center"><p>H|█&emsp14;&emsp14;&emsp14;&emsp14;█2</p></td>
+                            <td align="center"><p>Em/4 space</p></td>
+                            <td align="center"><p>&amp;emsp14;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>█&puncsp;█</p></td>
+                            <td align="center"><p>█&puncsp;&puncsp;&puncsp;&puncsp;█</p></td>
+                            <td align="center"><p>Punctuation space</p></td>
+                            <td align="center"><p>&amp;puncsp;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>█&thinsp;█</p></td>
+                            <td align="center"><p>█&thinsp;&thinsp;&thinsp;&thinsp;█</p></td>
+                            <td align="center"><p>Thin space</p></td>
+                            <td align="center"><p>&amp;thinsp;</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>█&hairsp;█</p></td>
+                            <td align="center"><p>█&hairsp;&hairsp;&hairsp;&hairsp;█</p></td>
+                            <td align="center"><p>Hair space</p></td>
+                            <td align="center"><p>&amp;hairsp;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>H1</p></td>
                             <td align="center"><p>H2</p></td>
                             <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
+                            <td align="center"><p>&amp;emsp;</p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>H1</p></td>
                             <td align="center"><p>H2</p></td>
                             <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
+                            <td align="center"><p>&amp;emsp;</p></td>
                         </tr>
-<!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
-                        </tr>
-<!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
-                        </tr>
-<!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
-                        </tr>
-<!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
-                        </tr>
-<!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
-                        </tr>
-<!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
-                        </tr>
-<!-- Data row -->       <tr>
-                            <td align="center"><p>H1</p></td>
-                            <td align="center"><p>H2</p></td>
-                            <td align="center"><p>H3</p></td>
-                            <td align="center"><p>H4</p></td>
-                        </tr>
+<tr>
+<td colspan="8" align="center"><em>Table 93.17 &mdash; Differnt spaces and relative widths</em></td>
+</tr></table>
 
 
 
