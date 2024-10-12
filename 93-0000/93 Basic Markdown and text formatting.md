@@ -937,7 +937,7 @@ Test             Test
                             <td align="center">&amp;#8197;</td>
                         </tr>
 <!-- Data row -->       <tr>                            
-                            <td align="center">&#8194;</td>
+                            <td align="center">█&#8194;█</td>
                             <td align="left">En space</td>
                             <td align="center">&amp;ensp;</td>
                             <td align="center">&amp;#8194;</td>
@@ -965,12 +965,6 @@ Test             Test
                             <td align="left">Hair space</td>
                             <td align="center">&amp;hairsp;</td>
                             <td align="center">&amp;#8202;</td>
-                        </tr>
-<!-- Data row -->       <tr>
-                            <td align="center">&#0163;</td>
-                            <td align="left">Pound sign</td>
-                            <td align="center">&amp;pound;</td>
-                            <td align="center">&amp;#0163;</td>
                         </tr>
 <!-- Header row -->     <tr valign="bottom">
                             <th colspan="2"><br><br><br>Currency</th>
