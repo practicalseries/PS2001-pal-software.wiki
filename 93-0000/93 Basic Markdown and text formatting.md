@@ -918,50 +918,60 @@ Test             Test
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center">&emsp;&emsp;&emsp;</td>
+                            <td align="left"> </td>
+                            <td align="center"> </td>
+                            <td align="center"> </td>
+                            <td align="center">&emsp;&emsp;&emsp;</td>
+                            <td align="left"> </td>
+                            <td align="center"> </td>
+                            <td align="center"> </td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">█&emsp█</td>
                             <td align="left">Em space</td>
                             <td align="center">&amp;emsp;</td>
                             <td align="center">&amp;#8195;</td>
-                            <td align="center">&#9608; &#9608;</td>
+                            <td align="center">█ █</td>
                             <td align="left">Space</td>
                             <td align="center"> </td>
                             <td align="center">&amp;#0032;</td>
                         </tr>
 <!-- Data row -->       <tr>                            
-                            <td align="center">&#9608;&#8199;&#9608;</td>
+                            <td align="center">█&#8199;█</td>
                             <td align="left">Number space</td>
                             <td align="center">&amp;numsp;</td>
                             <td align="center">&amp;#8199;</td>
-                            <td align="center">&#9608;&#8197;&#9608;</td>
+                            <td align="center">█&#8197;█</td>
                             <td align="left">Em/4 space</td>
                             <td align="center">&amp;emsp14;</td>
                             <td align="center">&amp;#8197;</td>
                         </tr>
 <!-- Data row -->       <tr>                            
-                            <td align="center">&#9608;&#8194;&#9608;</td>
+                            <td align="center">█&#8194;█</td>
                             <td align="left">En space</td>
                             <td align="center">&amp;ensp;</td>
                             <td align="center">&amp;#8194;</td>
-                            <td align="center">&#9608;&#8200;&#9608;</td>
+                            <td align="center">█&#8200;█</td>
                             <td align="left">Punctuation space</td>
                             <td align="center">&amp;puncsp;</td>
                             <td align="center">&amp;#8200;</td>
                         </tr>
 <!-- Data row -->       <tr>                            
-                            <td align="center">&#9608;&#8196;&#9608;</td>
+                            <td align="center">█&#8196;█</td>
                             <td align="left">Em/3 space</td>
                             <td align="center">&amp;emsp13;</td>
                             <td align="center">&amp;#8196;</td>
-                            <td align="center">&#9608;&#8201;&#9608;</td>
+                            <td align="center">█&#8201;█</td>
                             <td align="left">Thin space</td>
                             <td align="center">&amp;thinsp;</td>
                             <td align="center">&amp;#8201;</td>
                         </tr>
 <!-- Data row -->       <tr>                            
-                            <td align="center">&#9608;&#0160;&#9608;</td>
+                            <td align="center">█&#0160;█</td>
                             <td align="left">Non-breaking space</td>
                             <td align="center">&amp;nbsp;</td>
                             <td align="center">&amp;#0160;</td>
-                            <td align="center">&#9608;&#8202;&#9608;</td>
+                            <td align="center">█&#8202;█</td>
                             <td align="left">Hair space</td>
                             <td align="center">&amp;hairsp;</td>
                             <td align="center">&amp;#8202;</td>
