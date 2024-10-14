@@ -7,206 +7,279 @@
 
 # A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Full list of all emoji characters
 
+
+
 :grinning face:
-:grinning face with big eyes:
-:grinning face with smiling eyes:
-:beaming face with smiling eyes:
-:grinning squinting face:
-:grinning face with sweat:
-:rolling on the floor laughing:
-:face with tears of joy:
-:slightly smiling face:
-:upside-down face:
-:winking face:
-:smiling face with smiling eyes:
-:smiling face with halo:
-:smiling face with hearts:
-:smiling face with heart-eyes:
+
+:grinning_face:
+
+:arrow_up::arrow_up:
+
+
+:grinning_face:
+:grinning_face_with_big_eyes:
+:grinning_face_with_smiling_eyes:
+:beaming_face_with_smiling_eyes:
+:grinning_squinting_face:
+:grinning_face_with_sweat:
+:rolling_on_the_floor_laughing:
+:face_with_tears_of_joy:
+:slightly_smiling_face:
+:upside-down_face:
+:winking_face:
+:smiling_face_with_smiling_eyes:
+:smiling_face_with_halo:
+
+
+
+:smiling_face_with_hearts:
+:smiling_face_with_heart-eyes:
 :star-struck:
-:face blowing a kiss:
-:kissing face:
-:smiling face:
-:kissing face with closed eyes:
-:kissing face with smiling eyes:
-:smiling face with tear:
-:face savoring food:
-:face with tongue:
-:winking face with tongue:
-:zany face:
-:squinting face with tongue:
-:money-mouth face:
-:hugging face:
-:face with hand over mouth:
-:shushing face:
-:thinking face:
-:zipper-mouth face:
-:face with raised eyebrow:
-:neutral face:
-:expressionless face:
-:face without mouth:
-:face in clouds:
-:smirking face:
-:unamused face:
-:face with rolling eyes:
-:grimacing face:
-:face exhaling:
-:lying face:
-:relieved face:
-:pensive face:
-:sleepy face:
-:drooling face:
-:sleeping face:
-:face with medical mask:
-:face with thermometer:
-:face with head-bandage:
-:nauseated face:
-:face vomiting:
-:sneezing face:
-:hot face:
-:cold face:
-:woozy face:
-:knocked-out face:
-:face with spiral eyes:
-:exploding head:
-:cowboy hat face:
-:partying face:
-:disguised face:
-:smiling face with sunglasses:
-:nerd face:
-:face with monocle:
-:confused face:
-:worried face:
-:slightly frowning face:
-:frowning face:
-:face with open mouth:
-:hushed face:
-:astonished face:
-:flushed face:
-:pleading face:
-:frowning face with open mouth:
-:anguished face:
-:fearful face:
-:anxious face with sweat:
-:sad but relieved face:
-:crying face:
-:loudly crying face:
-:face screaming in fear:
-:confounded face:
-:persevering face:
-:disappointed face:
-:downcast face with sweat:
-:weary face:
-:tired face:
-:yawning face:
-:face with steam from nose:
-:pouting face:
-:angry face:
-:face with symbols on mouth:
-:smiling face with horns:
-:angry face with horns:
+:face_blowing_a_kiss:
+:kissing_face:
+:smiling_face:
+:kissing_face_with_closed_eyes:
+:kissing_face_with_smiling_eyes:
+:smiling_face_with_tear:
+
+
+
+:face_savoring_food:
+:face_with_tongue:
+:winking_face_with_tongue:
+:zany_face:
+:squinting_face_with_tongue:
+:money-mouth_face:
+
+
+
+:hugging_face:
+:face_with_hand_over_mouth:
+:shushing_face:
+:thinking_face:
+
+
+
+:zipper-mouth_face:
+:face_with_raised_eyebrow:
+:neutral_face:
+:expressionless_face:
+:face_without_mouth:
+:face_in_clouds:
+:smirking_face:
+:unamused_face:
+:face_with_rolling_eyes:
+:grimacing_face:
+:face_exhaling:
+:lying_face:
+
+
+
+:relieved_face:
+:pensive_face:
+:sleepy_face:
+:drooling_face:
+:sleeping_face:
+
+
+
+:face_with_medical_mask:
+:face_with_thermometer:
+:face_with_head-bandage:
+:nauseated_face:
+:face_vomiting:
+:sneezing_face:
+:hot_face:
+:cold_face:
+:woozy_face:
+:knocked-out_face:
+:face_with_spiral_eyes:
+:exploding_head:
+
+
+
+:cowboy_hat_face:
+:partying_face:
+:disguised_face:
+
+
+
+:smiling_face_with_sunglasses:
+:nerd_face:
+:face_with_monocle:
+
+
+
+:confused_face:
+:worried_face:
+:slightly_frowning_face:
+:frowning_face:
+:face_with_open_mouth:
+:hushed_face:
+:astonished_face:
+:flushed_face:
+:pleading_face:
+:frowning_face_with_open_mouth:
+:anguished_face:
+:fearful_face:
+:anxious_face_with_sweat:
+:sad_but_relieved_face:
+:crying_face:
+:loudly_crying_face:
+:face_screaming_in_fear:
+:confounded_face:
+:persevering_face:
+:disappointed_face:
+:downcast_face_with_sweat:
+:weary_face:
+:tired_face:
+:yawning_face:
+
+
+
+:face_with_steam_from_nose:
+:pouting_face:
+:angry_face:
+:face_with_symbols_on_mouth:
+:smiling_face_with_horns:
+:angry_face_with_horns:
 :skull:
-:skull and crossbones:
-:pile of poo:
-:clown face:
+:skull_and_crossbones:
+
+
+
+:pile_of_poo:
+:clown_face:
 :ogre:
 :goblin:
 :ghost:
 :alien:
-:alien monster:
+:alien_monster:
 :robot:
-:grinning cat:
-:grinning cat with smiling eyes:
-:cat with tears of joy:
-:smiling cat with heart-eyes:
-:cat with wry smile:
-:kissing cat:
-:weary cat:
-:crying cat:
-:pouting cat:
-:see-no-evil monkey:
-:hear-no-evil monkey:
-:speak-no-evil monkey:
-:kiss mark:
-:love letter:
-:heart with arrow:
-:heart with ribbon:
-:sparkling heart:
-:growing heart:
-:beating heart:
-:revolving hearts:
-:two hearts:
-:heart decoration:
-:heart exclamation:
-:broken heart:
-:heart on fire:
-:mending heart:
-:red heart:
-:orange heart:
-:yellow heart:
-:green heart:
-:blue heart:
-:purple heart:
-:brown heart:
-:black heart:
-:white heart:
-:hundred points:
-:anger symbol:
+
+
+
+:grinning_cat:
+:grinning_cat_with_smiling_eyes:
+:cat_with_tears_of_joy:
+:smiling_cat_with_heart-eyes:
+:cat_with_wry_smile:
+:kissing_cat:
+:weary_cat:
+:crying_cat:
+:pouting_cat:
+
+
+
+:see-no-evil_monkey:
+:hear-no-evil_monkey:
+:speak-no-evil_monkey:
+
+
+
+:kiss_mark:
+:love_letter:
+:heart_with_arrow:
+:heart_with_ribbon:
+:sparkling_heart:
+:growing_heart:
+:beating_heart:
+:revolving_hearts:
+:two_hearts:
+:heart_decoration:
+:heart_exclamation:
+:broken_heart:
+:heart_on_fire:
+:mending_heart:
+:red_heart:
+:orange_heart:
+:yellow_heart:
+:green_heart:
+:blue_heart:
+:purple_heart:
+:brown_heart:
+:black_heart:
+:white_heart:
+:hundred_points:
+:anger_symbol:
 :collision:
 :dizzy:
-:sweat droplets:
-:dashing away:
+:sweat_droplets:
+:dashing_away:
 :hole:
 :bomb:
-:speech balloon:
-:eye in speech bubble:
-:left speech bubble:
-:right anger bubble:
-:thought balloon:
+:speech_balloon:
+:eye_in_speech_bubble:
+:left_speech_bubble:
+:right_anger_bubble:
+:thought_balloon:
 :zzz:
-:waving hand:
-:raised back of hand:
-:hand with fingers splayed:
-:raised hand:
-:vulcan salute:
-:OK hand:
-:pinched fingers:
-:pinching hand:
-:victory hand:
-:crossed fingers:
-:love-you gesture:
-:sign of the horns:
-:call me hand:
-:backhand index pointing left:
-:backhand index pointing right:
-:backhand index pointing up:
-:middle finger:
-:backhand index pointing down:
-:index pointing up:
-:thumbs up:
-:thumbs down:
-:raised fist:
-:oncoming fist:
-:left-facing fist:
-:right-facing fist:
-:clapping hands:
-:raising hands:
-:open hands:
-:palms up together:
+
+
+
+
+:waving_hand:
+:raised_back_of_hand:
+:hand_with_fingers_splayed:
+:raised_hand:
+:vulcan_salute:
+
+
+
+:OK_hand:
+:pinched_fingers:
+:pinching_hand:
+:victory_hand:
+:crossed_fingers:
+:love-you_gesture:
+:sign_of_the_horns:
+:call_me_hand:
+
+
+
+:backhand_index_pointing_left:
+:backhand_index_pointing_right:
+:backhand_index_pointing_up:
+:middle_finger:
+:backhand_index_pointing_down:
+:index_pointing_up:
+
+
+
+:thumbs_up:
+:thumbs_down:
+:raised_fist:
+:oncoming_fist:
+:left-facing_fist:
+:right-facing_fist:
+
+
+
+:clapping_hands:
+:raising_hands:
+:open_hands:
+:palms_up_together:
 :handshake:
-:folded hands:
-:writing hand:
-:nail polish:
+:folded_hands:
+
+
+
+:writing_hand:
+:nail_polish:
 :selfie:
-:flexed biceps:
-:mechanical arm:
-:mechanical leg:
+
+
+
+:flexed_biceps:
+:mechanical_arm:
+:mechanical_leg:
 :leg:
 :foot:
 :ear:
-:ear with hearing aid:
+:ear_with_hearing_aid:
 :nose:
 :brain:
-:anatomical heart:
+:anatomical_heart:
 :lungs:
 :tooth:
 :bone:
@@ -214,364 +287,399 @@
 :eye:
 :tongue:
 :mouth:
+
+
+
 :baby:
 :child:
 :boy:
 :girl:
 :person:
-:person: blond hair:
+:person:_blond_hair:
 :man:
-:person: beard:
-:man: beard:
-:woman: beard:
-:man: red hair:
-:man: curly hair:
-:man: white hair:
-:man: bald:
+:person:_beard:
+:man:_beard:
+:woman:_beard:
+:man:_red_hair:
+:man:_curly_hair:
+:man:_white_hair:
+:man:_bald:
 :woman:
-:woman: red hair:
-:person: red hair:
-:woman: curly hair:
-:person: curly hair:
-:woman: white hair:
-:person: white hair:
-:woman: bald:
-:person: bald:
-:woman: blond hair:
-:man: blond hair:
-:older person:
-:old man:
-:old woman:
-:person frowning:
-:man frowning:
-:woman frowning:
-:person pouting:
-:man pouting:
-:woman pouting:
-:person gesturing NO:
-:man gesturing NO:
-:woman gesturing NO:
-:person gesturing OK:
-:man gesturing OK:
-:woman gesturing OK:
-:person tipping hand:
-:man tipping hand:
-:woman tipping hand:
-:person raising hand:
-:man raising hand:
-:woman raising hand:
-:deaf person:
-:deaf man:
-:deaf woman:
-:person bowing:
-:man bowing:
-:woman bowing:
-:person facepalming:
-:man facepalming:
-:woman facepalming:
-:person shrugging:
-:man shrugging:
-:woman shrugging:
-:health worker:
-:man health worker:
-:woman health worker:
+:woman:_red_hair:
+:person:_red_hair:
+:woman:_curly_hair:
+:person:_curly_hair:
+:woman:_white_hair:
+:person:_white_hair:
+:woman:_bald:
+:person:_bald:
+:woman:_blond_hair:
+:man:_blond_hair:
+:older_person:
+:old_man:
+:old_woman:
+
+
+
+:person_frowning:
+:man_frowning:
+:woman_frowning:
+:person_pouting:
+:man_pouting:
+:woman_pouting:
+:person_gesturing_NO:
+:man_gesturing_NO:
+:woman_gesturing_NO:
+:person_gesturing_OK:
+:man_gesturing_OK:
+:woman_gesturing_OK:
+:person_tipping_hand:
+:man_tipping_hand:
+:woman_tipping_hand:
+:person_raising_hand:
+:man_raising_hand:
+:woman_raising_hand:
+:deaf_person:
+:deaf_man:
+:deaf_woman:
+:person_bowing:
+:man_bowing:
+:woman_bowing:
+:person_facepalming:
+:man_facepalming:
+:woman_facepalming:
+:person_shrugging:
+:man_shrugging:
+:woman_shrugging:
+
+
+
+:health_worker:
+:man_health_worker:
+:woman_health_worker:
 :student:
-:man student:
-:woman student:
+:man_student:
+:woman_student:
 :teacher:
-:man teacher:
-:woman teacher:
+:man_teacher:
+:woman_teacher:
 :judge:
-:man judge:
-:woman judge:
+:man_judge:
+:woman_judge:
 :farmer:
-:man farmer:
-:woman farmer:
+:man_farmer:
+:woman_farmer:
 :cook:
-:man cook:
-:woman cook:
+:man_cook:
+:woman_cook:
 :mechanic:
-:man mechanic:
-:woman mechanic:
-:factory worker:
-:man factory worker:
-:woman factory worker:
-:office worker:
-:man office worker:
-:woman office worker:
+:man_mechanic:
+:woman_mechanic:
+:factory_worker:
+:man_factory_worker:
+:woman_factory_worker:
+:office_worker:
+:man_office_worker:
+:woman_office_worker:
 :scientist:
-:man scientist:
-:woman scientist:
+:man_scientist:
+:woman_scientist:
 :technologist:
-:man technologist:
-:woman technologist:
+:man_technologist:
+:woman_technologist:
 :singer:
-:man singer:
-:woman singer:
+:man_singer:
+:woman_singer:
 :artist:
-:man artist:
-:woman artist:
+:man_artist:
+:woman_artist:
 :pilot:
-:man pilot:
-:woman pilot:
+:man_pilot:
+:woman_pilot:
 :astronaut:
-:man astronaut:
-:woman astronaut:
+:man_astronaut:
+:woman_astronaut:
 :firefighter:
-:man firefighter:
-:woman firefighter:
-:police officer:
-:man police officer:
-:woman police officer:
+:man_firefighter:
+:woman_firefighter:
+:police_officer:
+:man_police_officer:
+:woman_police_officer:
 :detective:
-:man detective:
-:woman detective:
+:man_detective:
+:woman_detective:
 :guard:
-:man guard:
-:woman guard:
+:man_guard:
+:woman_guard:
 :ninja:
-:construction worker:
-:man construction worker:
-:woman construction worker:
+:construction_worker:
+:man_construction_worker:
+:woman_construction_worker:
 :prince:
 :princess:
-:person wearing turban:
-:man wearing turban:
-:woman wearing turban:
-:person with skullcap:
-:woman with headscarf:
-:person in tuxedo:
-:man in tuxedo:
-:woman in tuxedo:
-:person with veil:
-:man with veil:
-:woman with veil:
-:pregnant woman:
+:person_wearing_turban:
+:man_wearing_turban:
+:woman_wearing_turban:
+:person_with_skullcap:
+:woman_with_headscarf:
+:person_in_tuxedo:
+:man_in_tuxedo:
+:woman_in_tuxedo:
+:person_with_veil:
+:man_with_veil:
+:woman_with_veil:
+:pregnant_woman:
 :breast-feeding:
-:woman feeding baby:
-:man feeding baby:
-:person feeding baby:
-:baby angel:
-:Santa Claus:
-:Mrs. Claus:
-:mx claus:
+:woman_feeding_baby:
+:man_feeding_baby:
+:person_feeding_baby:
+
+
+
+:baby_angel:
+:Santa_Claus:
+:Mrs._Claus:
+:mx_claus:
 :superhero:
-:man superhero:
-:woman superhero:
+:man_superhero:
+:woman_superhero:
 :supervillain:
-:man supervillain:
-:woman supervillain:
+:man_supervillain:
+:woman_supervillain:
 :mage:
-:man mage:
-:woman mage:
+:man_mage:
+:woman_mage:
 :fairy:
-:man fairy:
-:woman fairy:
+:man_fairy:
+:woman_fairy:
 :vampire:
-:man vampire:
-:woman vampire:
+:man_vampire:
+:woman_vampire:
 :merperson:
 :merman:
 :mermaid:
 :elf:
-:man elf:
-:woman elf:
+:man_elf:
+:woman_elf:
 :genie:
-:man genie:
-:woman genie:
+:man_genie:
+:woman_genie:
 :zombie:
-:man zombie:
-:woman zombie:
-:person getting massage:
-:man getting massage:
-:woman getting massage:
-:person getting haircut:
-:man getting haircut:
-:woman getting haircut:
-:person walking:
-:man walking:
-:woman walking:
-:person standing:
-:man standing:
-:woman standing:
-:person kneeling:
-:man kneeling:
-:woman kneeling:
-:person with white cane:
-:man with white cane:
-:woman with white cane:
-:person in motorized wheelchair:
-:man in motorized wheelchair:
-:woman in motorized wheelchair:
-:person in manual wheelchair:
-:man in manual wheelchair:
-:woman in manual wheelchair:
-:person running:
-:man running:
-:woman running:
-:woman dancing:
-:man dancing:
-:person in suit levitating:
-:people with bunny ears:
-:men with bunny ears:
-:women with bunny ears:
-:person in steamy room:
-:man in steamy room:
-:woman in steamy room:
-:person climbing:
-:man climbing:
-:woman climbing:
-:person fencing:
-:horse racing:
+:man_zombie:
+:woman_zombie:
+
+
+
+:person_getting_massage:
+:man_getting_massage:
+:woman_getting_massage:
+:person_getting_haircut:
+:man_getting_haircut:
+:woman_getting_haircut:
+:person_walking:
+:man_walking:
+:woman_walking:
+:person_standing:
+:man_standing:
+:woman_standing:
+:person_kneeling:
+:man_kneeling:
+:woman_kneeling:
+:person_with_white_cane:
+:man_with_white_cane:
+:woman_with_white_cane:
+:person_in_motorized_wheelchair:
+:man_in_motorized_wheelchair:
+:woman_in_motorized_wheelchair:
+:person_in_manual_wheelchair:
+:man_in_manual_wheelchair:
+:woman_in_manual_wheelchair:
+:person_running:
+:man_running:
+:woman_running:
+:woman_dancing:
+:man_dancing:
+:person_in_suit_levitating:
+:people_with_bunny_ears:
+:men_with_bunny_ears:
+:women_with_bunny_ears:
+:person_in_steamy_room:
+:man_in_steamy_room:
+:woman_in_steamy_room:
+:person_climbing:
+:man_climbing:
+:woman_climbing:
+
+
+
+:person_fencing:
+:horse_racing:
 :skier:
 :snowboarder:
-:person golfing:
-:man golfing:
-:woman golfing:
-:person surfing:
-:man surfing:
-:woman surfing:
-:person rowing boat:
-:man rowing boat:
-:woman rowing boat:
-:person swimming:
-:man swimming:
-:woman swimming:
-:person bouncing ball:
-:man bouncing ball:
-:woman bouncing ball:
-:person lifting weights:
-:man lifting weights:
-:woman lifting weights:
-:person biking:
-:man biking:
-:woman biking:
-:person mountain biking:
-:man mountain biking:
-:woman mountain biking:
-:person cartwheeling:
-:man cartwheeling:
-:woman cartwheeling:
-:people wrestling:
-:men wrestling:
-:women wrestling:
-:person playing water polo:
-:man playing water polo:
-:woman playing water polo:
-:person playing handball:
-:man playing handball:
-:woman playing handball:
-:person juggling:
-:man juggling:
-:woman juggling:
-:person in lotus position:
-:man in lotus position:
-:woman in lotus position:
-:person taking bath:
-:person in bed:
-:people holding hands:
-:women holding hands:
-:woman and man holding hands:
-:men holding hands:
+:person_golfing:
+:man_golfing:
+:woman_golfing:
+:person_surfing:
+:man_surfing:
+:woman_surfing:
+:person_rowing_boat:
+:man_rowing_boat:
+:woman_rowing_boat:
+:person_swimming:
+:man_swimming:
+:woman_swimming:
+:person_bouncing_ball:
+:man_bouncing_ball:
+:woman_bouncing_ball:
+:person_lifting_weights:
+:man_lifting_weights:
+:woman_lifting_weights:
+:person_biking:
+:man_biking:
+:woman_biking:
+:person_mountain_biking:
+:man_mountain_biking:
+:woman_mountain_biking:
+:person_cartwheeling:
+:man_cartwheeling:
+:woman_cartwheeling:
+:people_wrestling:
+:men_wrestling:
+:women_wrestling:
+:person_playing_water_polo:
+:man_playing_water_polo:
+:woman_playing_water_polo:
+:person_playing_handball:
+:man_playing_handball:
+:woman_playing_handball:
+:person_juggling:
+:man_juggling:
+:woman_juggling:
+
+
+
+:person_in_lotus_position:
+:man_in_lotus_position:
+:woman_in_lotus_position:
+:person_taking_bath:
+:person_in_bed:
+
+
+
+:people_holding_hands:
+:women_holding_hands:
+:woman_and_man_holding_hands:
+:men_holding_hands:
 :kiss:
-:kiss: woman, man:
-:kiss: man, man:
-:kiss: woman, woman:
-:couple with heart:
-:couple with heart: woman, man:
-:couple with heart: man, man:
-:couple with heart: woman, woman:
+:kiss:_woman,_man:
+:kiss:_man,_man:
+:kiss:_woman,_woman:
+:couple_with_heart:
+:couple_with_heart:_woman,_man:
+:couple_with_heart:_man,_man:
+:couple_with_heart:_woman,_woman:
 :family:
-:family: man, woman, boy:
-:family: man, woman, girl:
-:family: man, woman, girl, boy:
-:family: man, woman, boy, boy:
-:family: man, woman, girl, girl:
-:family: man, man, boy:
-:family: man, man, girl:
-:family: man, man, girl, boy:
-:family: man, man, boy, boy:
-:family: man, man, girl, girl:
-:family: woman, woman, boy:
-:family: woman, woman, girl:
-:family: woman, woman, girl, boy:
-:family: woman, woman, boy, boy:
-:family: woman, woman, girl, girl:
-:family: man, boy:
-:family: man, boy, boy:
-:family: man, girl:
-:family: man, girl, boy:
-:family: man, girl, girl:
-:family: woman, boy:
-:family: woman, boy, boy:
-:family: woman, girl:
-:family: woman, girl, boy:
-:family: woman, girl, girl:
-:speaking head:
-:bust in silhouette:
-:busts in silhouette:
-:people hugging:
+:family:_man,_woman,_boy:
+:family:_man,_woman,_girl:
+:family:_man,_woman,_girl,_boy:
+:family:_man,_woman,_boy,_boy:
+:family:_man,_woman,_girl,_girl:
+:family:_man,_man,_boy:
+:family:_man,_man,_girl:
+:family:_man,_man,_girl,_boy:
+:family:_man,_man,_boy,_boy:
+:family:_man,_man,_girl,_girl:
+:family:_woman,_woman,_boy:
+:family:_woman,_woman,_girl:
+:family:_woman,_woman,_girl,_boy:
+:family:_woman,_woman,_boy,_boy:
+:family:_woman,_woman,_girl,_girl:
+:family:_man,_boy:
+:family:_man,_boy,_boy:
+:family:_man,_girl:
+:family:_man,_girl,_boy:
+:family:_man,_girl,_girl:
+:family:_woman,_boy:
+:family:_woman,_boy,_boy:
+:family:_woman,_girl:
+:family:_woman,_girl,_boy:
+:family:_woman,_girl,_girl:
+
+
+
+:speaking_head:
+:bust_in_silhouette:
+:busts_in_silhouette:
+:people_hugging:
 :footprints:
-:red hair:
-:curly hair:
-:white hair:
+
+
+
+
+:red_hair:
+:curly_hair:
+:white_hair:
 :bald:
-:monkey face:
+
+
+
+
+:monkey_face:
 :monkey:
 :gorilla:
 :orangutan:
-:dog face:
+:dog_face:
 :dog:
-:guide dog:
-:service dog:
+:guide_dog:
+:service_dog:
 :poodle:
 :wolf:
 :fox:
 :raccoon:
-:cat face:
+:cat_face:
 :cat:
-:black cat:
+:black_cat:
 :lion:
-:tiger face:
+:tiger_face:
 :tiger:
 :leopard:
-:horse face:
+:horse_face:
 :horse:
 :unicorn:
 :zebra:
 :deer:
 :bison:
-:cow face:
+:cow_face:
 :ox:
-:water buffalo:
+:water_buffalo:
 :cow:
-:pig face:
+:pig_face:
 :pig:
 :boar:
-:pig nose:
+:pig_nose:
 :ram:
 :ewe:
 :goat:
 :camel:
-:two-hump camel:
+:two-hump_camel:
 :llama:
 :giraffe:
 :elephant:
 :mammoth:
 :rhinoceros:
 :hippopotamus:
-:mouse face:
+:mouse_face:
 :mouse:
 :rat:
 :hamster:
-:rabbit face:
+:rabbit_face:
 :rabbit:
 :chipmunk:
 :beaver:
 :hedgehog:
 :bat:
 :bear:
-:polar bear:
+:polar_bear:
 :koala:
 :panda:
 :sloth:
@@ -579,13 +687,16 @@
 :skunk:
 :kangaroo:
 :badger:
-:paw prints:
+:paw_prints:
+
+
+
 :turkey:
 :chicken:
 :rooster:
-:hatching chick:
-:baby chick:
-:front-facing baby chick:
+:hatching_chick:
+:baby_chick:
+:front-facing_baby_chick:
 :bird:
 :penguin:
 :dove:
@@ -598,64 +709,86 @@
 :flamingo:
 :peacock:
 :parrot:
+
+
+
 :frog:
+
+
+
 :crocodile:
 :turtle:
 :lizard:
 :snake:
-:dragon face:
+:dragon_face:
 :dragon:
 :sauropod:
 :T-Rex:
-:spouting whale:
+
+
+
+:spouting_whale:
 :whale:
 :dolphin:
 :seal:
 :fish:
-:tropical fish:
+:tropical_fish:
 :blowfish:
 :shark:
 :octopus:
-:spiral shell:
+:spiral_shell:
+
+
+
 :snail:
 :butterfly:
 :bug:
 :ant:
 :honeybee:
 :beetle:
-:lady beetle:
+:lady_beetle:
 :cricket:
 :cockroach:
 :spider:
-:spider web:
+:spider_web:
 :scorpion:
 :mosquito:
 :fly:
 :worm:
 :microbe:
+
+
+
 :bouquet:
-:cherry blossom:
-:white flower:
+:cherry_blossom:
+:white_flower:
 :rosette:
 :rose:
-:wilted flower:
+:wilted_flower:
 :hibiscus:
 :sunflower:
 :blossom:
 :tulip:
+
+
+
 :seedling:
-:potted plant:
-:evergreen tree:
-:deciduous tree:
-:palm tree:
+:potted_plant:
+:evergreen_tree:
+:deciduous_tree:
+:palm_tree:
 :cactus:
-:sheaf of rice:
+:sheaf_of_rice:
 :herb:
 :shamrock:
-:four leaf clover:
-:maple leaf:
-:fallen leaf:
-:leaf fluttering in wind:
+:four_leaf_clover:
+:maple_leaf:
+:fallen_leaf:
+:leaf_fluttering_in_wind:
+
+
+
+
 :grapes:
 :melon:
 :watermelon:
@@ -664,430 +797,506 @@
 :banana:
 :pineapple:
 :mango:
-:red apple:
-:green apple:
+:red_apple:
+:green_apple:
 :pear:
 :peach:
 :cherries:
 :strawberry:
 :blueberries:
-:kiwi fruit:
+:kiwi_fruit:
 :tomato:
 :olive:
 :coconut:
+
+
+
 :avocado:
 :eggplant:
 :potato:
 :carrot:
-:ear of corn:
-:hot pepper:
-:bell pepper:
+:ear_of_corn:
+:hot_pepper:
+:bell_pepper:
 :cucumber:
-:leafy green:
+:leafy_green:
 :broccoli:
 :garlic:
 :onion:
 :mushroom:
 :peanuts:
 :chestnut:
+
+
+
 :bread:
 :croissant:
-:baguette bread:
+:baguette_bread:
 :flatbread:
 :pretzel:
 :bagel:
 :pancakes:
 :waffle:
-:cheese wedge:
-:meat on bone:
-:poultry leg:
-:cut of meat:
+:cheese_wedge:
+:meat_on_bone:
+:poultry_leg:
+:cut_of_meat:
 :bacon:
 :hamburger:
-:french fries:
+:french_fries:
 :pizza:
-:hot dog:
+:hot_dog:
 :sandwich:
 :taco:
 :burrito:
 :tamale:
-:stuffed flatbread:
+:stuffed_flatbread:
 :falafel:
 :egg:
 :cooking:
-:shallow pan of food:
-:pot of food:
+:shallow_pan_of_food:
+:pot_of_food:
 :fondue:
-:bowl with spoon:
-:green salad:
+:bowl_with_spoon:
+:green_salad:
 :popcorn:
 :butter:
 :salt:
-:canned food:
-:bento box:
-:rice cracker:
-:rice ball:
-:cooked rice:
-:curry rice:
-:steaming bowl:
+:canned_food:
+
+
+
+:bento_box:
+:rice_cracker:
+:rice_ball:
+:cooked_rice:
+:curry_rice:
+:steaming_bowl:
 :spaghetti:
-:roasted sweet potato:
+:roasted_sweet_potato:
 :oden:
 :sushi:
-:fried shrimp:
-:fish cake with swirl:
-:moon cake:
+:fried_shrimp:
+:fish_cake_with_swirl:
+:moon_cake:
 :dango:
 :dumpling:
-:fortune cookie:
-:takeout box:
+:fortune_cookie:
+:takeout_box:
+
+
+
 :crab:
 :lobster:
 :shrimp:
 :squid:
 :oyster:
-:soft ice cream:
-:shaved ice:
-:ice cream:
+
+
+
+:soft_ice_cream:
+:shaved_ice:
+:ice_cream:
 :doughnut:
 :cookie:
-:birthday cake:
+:birthday_cake:
 :shortcake:
 :cupcake:
 :pie:
-:chocolate bar:
+:chocolate_bar:
 :candy:
 :lollipop:
 :custard:
-:honey pot:
-:baby bottle:
-:glass of milk:
-:hot beverage:
+:honey_pot:
+
+
+
+:baby_bottle:
+:glass_of_milk:
+:hot_beverage:
 :teapot:
-:teacup without handle:
+:teacup_without_handle:
 :sake:
-:bottle with popping cork:
-:wine glass:
-:cocktail glass:
-:tropical drink:
-:beer mug:
-:clinking beer mugs:
-:clinking glasses:
-:tumbler glass:
-:cup with straw:
-:bubble tea:
-:beverage box:
+:bottle_with_popping_cork:
+:wine_glass:
+:cocktail_glass:
+:tropical_drink:
+:beer_mug:
+:clinking_beer_mugs:
+:clinking_glasses:
+:tumbler_glass:
+:cup_with_straw:
+:bubble_tea:
+:beverage_box:
 :mate:
 :ice:
+
+
+
 :chopsticks:
-:fork and knife with plate:
-:fork and knife:
+:fork_and_knife_with_plate:
+:fork_and_knife:
 :spoon:
-:kitchen knife:
+:kitchen_knife:
 :amphora:
-:globe showing Europe-Africa:
-:globe showing Americas:
-:globe showing Asia-Australia:
-:globe with meridians:
-:world map:
-:map of Japan:
+
+
+
+
+:globe_showing_Europe-Africa:
+:globe_showing_Americas:
+:globe_showing_Asia-Australia:
+:globe_with_meridians:
+:world_map:
+:map_of_Japan:
 :compass:
-:snow-capped mountain:
+
+
+
+:snow-capped_mountain:
 :mountain:
 :volcano:
-:mount fuji:
+:mount_fuji:
 :camping:
-:beach with umbrella:
+:beach_with_umbrella:
 :desert:
-:desert island:
-:national park:
+:desert_island:
+:national_park:
+
+
+
 :stadium:
-:classical building:
-:building construction:
+:classical_building:
+:building_construction:
 :brick:
 :rock:
 :wood:
 :hut:
 :houses:
-:derelict house:
+:derelict_house:
 :house:
-:house with garden:
-:office building:
-:Japanese post office:
-:post office:
+:house_with_garden:
+:office_building:
+:Japanese_post_office:
+:post_office:
 :hospital:
 :bank:
 :hotel:
-:love hotel:
-:convenience store:
+:love_hotel:
+:convenience_store:
 :school:
-:department store:
+:department_store:
 :factory:
-:Japanese castle:
+:Japanese_castle:
 :castle:
 :wedding:
-:Tokyo tower:
-:Statue of Liberty:
+:Tokyo_tower:
+:Statue_of_Liberty:
+
+
+
 :church:
 :mosque:
-:hindu temple:
+:hindu_temple:
 :synagogue:
-:shinto shrine:
+:shinto_shrine:
 :kaaba:
+
+
+
 :fountain:
 :tent:
 :foggy:
-:night with stars:
+:night_with_stars:
 :cityscape:
-:sunrise over mountains:
+:sunrise_over_mountains:
 :sunrise:
-:cityscape at dusk:
+:cityscape_at_dusk:
 :sunset:
-:bridge at night:
-:hot springs:
-:carousel horse:
-:ferris wheel:
-:roller coaster:
-:barber pole:
-:circus tent:
+:bridge_at_night:
+:hot_springs:
+:carousel_horse:
+:ferris_wheel:
+:roller_coaster:
+:barber_pole:
+:circus_tent:
+
+
+
 :locomotive:
-:railway car:
-:high-speed train:
-:bullet train:
+:railway_car:
+:high-speed_train:
+:bullet_train:
 :train:
 :metro:
-:light rail:
+:light_rail:
 :station:
 :tram:
 :monorail:
-:mountain railway:
-:tram car:
+:mountain_railway:
+:tram_car:
 :bus:
-:oncoming bus:
+:oncoming_bus:
 :trolleybus:
 :minibus:
 :ambulance:
-:fire engine:
-:police car:
-:oncoming police car:
+:fire_engine:
+:police_car:
+:oncoming_police_car:
 :taxi:
-:oncoming taxi:
+:oncoming_taxi:
 :automobile:
-:oncoming automobile:
-:sport utility vehicle:
-:pickup truck:
-:delivery truck:
-:articulated lorry:
+:oncoming_automobile:
+:sport_utility_vehicle:
+:pickup_truck:
+:delivery_truck:
+:articulated_lorry:
 :tractor:
-:racing car:
+:racing_car:
 :motorcycle:
-:motor scooter:
-:manual wheelchair:
-:motorized wheelchair:
-:auto rickshaw:
+:motor_scooter:
+:manual_wheelchair:
+:motorized_wheelchair:
+:auto_rickshaw:
 :bicycle:
-:kick scooter:
+:kick_scooter:
 :skateboard:
-:roller skate:
-:bus stop:
+:roller_skate:
+:bus_stop:
 :motorway:
-:railway track:
-:oil drum:
-:fuel pump:
-:police car light:
-:horizontal traffic light:
-:vertical traffic light:
-:stop sign:
+:railway_track:
+:oil_drum:
+:fuel_pump:
+:police_car_light:
+:horizontal_traffic_light:
+:vertical_traffic_light:
+:stop_sign:
 :construction:
+
+
+
 :anchor:
 :sailboat:
 :canoe:
 :speedboat:
-:passenger ship:
+:passenger_ship:
 :ferry:
-:motor boat:
+:motor_boat:
 :ship:
+
+
+
 :airplane:
-:small airplane:
-:airplane departure:
-:airplane arrival:
+:small_airplane:
+:airplane_departure:
+:airplane_arrival:
 :parachute:
 :seat:
 :helicopter:
-:suspension railway:
-:mountain cableway:
-:aerial tramway:
+:suspension_railway:
+:mountain_cableway:
+:aerial_tramway:
 :satellite:
 :rocket:
-:flying saucer:
-:bellhop bell:
+:flying_saucer:
+
+
+
+:bellhop_bell:
 :luggage:
-:hourglass done:
-:hourglass not done:
+
+
+
+:hourglass_done:
+:hourglass_not_done:
 :watch:
-:alarm clock:
+:alarm_clock:
 :stopwatch:
-:timer clock:
-:mantelpiece clock:
-:twelve o’clock:
+:timer_clock:
+:mantelpiece_clock:
+:twelve_o’clock:
 :twelve-thirty:
-:one o’clock:
+:one_o’clock:
 :one-thirty:
-:two o’clock:
+:two_o’clock:
 :two-thirty:
-:three o’clock:
+:three_o’clock:
 :three-thirty:
-:four o’clock:
+:four_o’clock:
 :four-thirty:
-:five o’clock:
+:five_o’clock:
 :five-thirty:
-:six o’clock:
+:six_o’clock:
 :six-thirty:
-:seven o’clock:
+:seven_o’clock:
 :seven-thirty:
-:eight o’clock:
+:eight_o’clock:
 :eight-thirty:
-:nine o’clock:
+:nine_o’clock:
 :nine-thirty:
-:ten o’clock:
+:ten_o’clock:
 :ten-thirty:
-:eleven o’clock:
+:eleven_o’clock:
 :eleven-thirty:
-:new moon:
-:waxing crescent moon:
-:first quarter moon:
-:waxing gibbous moon:
-:full moon:
-:waning gibbous moon:
-:last quarter moon:
-:waning crescent moon:
-:crescent moon:
-:new moon face:
-:first quarter moon face:
-:last quarter moon face:
+
+
+
+:new_moon:
+:waxing_crescent_moon:
+:first_quarter_moon:
+:waxing_gibbous_moon:
+:full_moon:
+:waning_gibbous_moon:
+:last_quarter_moon:
+:waning_crescent_moon:
+:crescent_moon:
+:new_moon_face:
+:first_quarter_moon_face:
+:last_quarter_moon_face:
 :thermometer:
 :sun:
-:full moon face:
-:sun with face:
-:ringed planet:
+:full_moon_face:
+:sun_with_face:
+:ringed_planet:
 :star:
-:glowing star:
-:shooting star:
-:milky way:
+:glowing_star:
+:shooting_star:
+:milky_way:
 :cloud:
-:sun behind cloud:
-:cloud with lightning and rain:
-:sun behind small cloud:
-:sun behind large cloud:
-:sun behind rain cloud:
-:cloud with rain:
-:cloud with snow:
-:cloud with lightning:
+:sun_behind_cloud:
+:cloud_with_lightning_and_rain:
+:sun_behind_small_cloud:
+:sun_behind_large_cloud:
+:sun_behind_rain_cloud:
+:cloud_with_rain:
+:cloud_with_snow:
+:cloud_with_lightning:
 :tornado:
 :fog:
-:wind face:
+:wind_face:
 :cyclone:
 :rainbow:
-:closed umbrella:
+:closed_umbrella:
 :umbrella:
-:umbrella with rain drops:
-:umbrella on ground:
-:high voltage:
+:umbrella_with_rain_drops:
+:umbrella_on_ground:
+:high_voltage:
 :snowflake:
 :snowman:
-:snowman without snow:
+:snowman_without_snow:
 :comet:
 :fire:
 :droplet:
-:water wave:
+:water_wave:
+
+
+
+
 :jack-o-lantern:
-:Christmas tree:
+:Christmas_tree:
 :fireworks:
 :sparkler:
 :firecracker:
 :sparkles:
 :balloon:
-:party popper:
-:confetti ball:
-:tanabata tree:
-:pine decoration:
-:Japanese dolls:
-:carp streamer:
-:wind chime:
-:moon viewing ceremony:
-:red envelope:
+:party_popper:
+:confetti_ball:
+:tanabata_tree:
+:pine_decoration:
+:Japanese_dolls:
+:carp_streamer:
+:wind_chime:
+:moon_viewing_ceremony:
+:red_envelope:
 :ribbon:
-:wrapped gift:
-:reminder ribbon:
-:admission tickets:
+:wrapped_gift:
+:reminder_ribbon:
+:admission_tickets:
 :ticket:
-:military medal:
+
+
+
+:military_medal:
 :trophy:
-:sports medal:
-:1st place medal:
-:2nd place medal:
-:3rd place medal:
-:soccer ball:
+:sports_medal:
+:1st_place_medal:
+:2nd_place_medal:
+:3rd_place_medal:
+
+
+
+:soccer_ball:
 :baseball:
 :softball:
 :basketball:
 :volleyball:
-:american football:
-:rugby football:
+:american_football:
+:rugby_football:
 :tennis:
-:flying disc:
+:flying_disc:
 :bowling:
-:cricket game:
-:field hockey:
-:ice hockey:
+:cricket_game:
+:field_hockey:
+:ice_hockey:
 :lacrosse:
-:ping pong:
+:ping_pong:
 :badminton:
-:boxing glove:
-:martial arts uniform:
-:goal net:
-:ice skate:
-:fishing pole:
-:diving mask:
-:running shirt:
+:boxing_glove:
+:martial_arts_uniform:
+:goal_net:
+
+:ice_skate:
+:fishing_pole:
+:diving_mask:
+:running_shirt:
 :skis:
 :sled:
-:curling stone:
+:curling_stone:
+
+
+
 :bullseye:
 :yo-yo:
 :kite:
-:pool 8 ball:
-:crystal ball:
-:magic wand:
-:nazar amulet:
-:video game:
+:pool_8_ball:
+:crystal_ball:
+:magic_wand:
+:nazar_amulet:
+:video_game:
 :joystick:
-:slot machine:
-:game die:
-:puzzle piece:
-:teddy bear:
+:slot_machine:
+:game_die:
+:puzzle_piece:
+:teddy_bear:
 :piñata:
-:nesting dolls:
-:spade suit:
-:heart suit:
-:diamond suit:
-:club suit:
-:chess pawn:
+:nesting_dolls:
+:spade_suit:
+:heart_suit:
+:diamond_suit:
+:club_suit:
+:chess_pawn:
 :joker:
-:mahjong red dragon:
-:flower playing cards:
-:performing arts:
-:framed picture:
-:artist palette:
+:mahjong_red_dragon:
+:flower_playing_cards:
+
+
+
+:performing_arts:
+:framed_picture:
+:artist_palette:
 :thread:
-:sewing needle:
+:sewing_needle:
 :yarn:
 :knot:
+
+
+
+
 :glasses:
 :sunglasses:
 :goggles:
-:lab coat:
-:safety vest:
+:lab_coat:
+:safety_vest:
 :necktie:
 :t-shirt:
 :jeans:
@@ -1098,300 +1307,367 @@
 :dress:
 :kimono:
 :sari:
-:one-piece swimsuit:
+:one-piece_swimsuit:
 :briefs:
 :shorts:
 :bikini:
-:woman’s clothes:
+:woman’s_clothes:
 :purse:
 :handbag:
-:clutch bag:
-:shopping bags:
+:clutch_bag:
+:shopping_bags:
 :backpack:
-:thong sandal:
-:man’s shoe:
-:running shoe:
-:hiking boot:
-:flat shoe:
-:high-heeled shoe:
-:woman’s sandal:
-:ballet shoes:
-:woman’s boot:
+:thong_sandal:
+:man’s_shoe:
+:running_shoe:
+:hiking_boot:
+:flat_shoe:
+:high-heeled_shoe:
+:woman’s_sandal:
+:ballet_shoes:
+:woman’s_boot:
 :crown:
-:woman’s hat:
-:top hat:
-:graduation cap:
-:billed cap:
-:military helmet:
-:rescue worker’s helmet:
-:prayer beads:
+:woman’s_hat:
+:top_hat:
+:graduation_cap:
+:billed_cap:
+:military_helmet:
+:rescue_worker’s_helmet:
+:prayer_beads:
 :lipstick:
 :ring:
-:gem stone:
-:muted speaker:
-:speaker low volume:
-:speaker medium volume:
-:speaker high volume:
+:gem_stone:
+
+
+
+:muted_speaker:
+:speaker_low_volume:
+:speaker_medium_volume:
+:speaker_high_volume:
 :loudspeaker:
 :megaphone:
-:postal horn:
+:postal_horn:
 :bell:
-:bell with slash:
-:musical score:
-:musical note:
-:musical notes:
-:studio microphone:
-:level slider:
-:control knobs:
+:bell_with_slash:
+
+
+
+:musical_score:
+:musical_note:
+:musical_notes:
+:studio_microphone:
+:level_slider:
+:control_knobs:
 :microphone:
 :headphone:
 :radio:
+
+
+
 :saxophone:
 :accordion:
 :guitar:
-:musical keyboard:
+:musical_keyboard:
 :trumpet:
 :violin:
 :banjo:
 :drum:
-:long drum:
-:mobile phone:
-:mobile phone with arrow:
+:long_drum:
+
+
+
+:mobile_phone:
+:mobile_phone_with_arrow:
 :telephone:
-:telephone receiver:
+:telephone_receiver:
 :pager:
-:fax machine:
+:fax_machine:
+
+
+
 :battery:
-:electric plug:
+:electric_plug:
 :laptop:
-:desktop computer:
+:desktop_computer:
 :printer:
 :keyboard:
-:computer mouse:
+:computer_mouse:
 :trackball:
-:computer disk:
-:floppy disk:
-:optical disk:
+:computer_disk:
+:floppy_disk:
+:optical_disk:
 :dvd:
 :abacus:
-:movie camera:
-:film frames:
-:film projector:
-:clapper board:
+
+
+
+:movie_camera:
+:film_frames:
+:film_projector:
+:clapper_board:
 :television:
 :camera:
-:camera with flash:
-:video camera:
+:camera_with_flash:
+:video_camera:
 :videocassette:
-:magnifying glass tilted left:
-:magnifying glass tilted right:
+:magnifying_glass_tilted_left:
+:magnifying_glass_tilted_right:
 :candle:
-:light bulb:
+:light_bulb:
 :flashlight:
-:red paper lantern:
-:diya lamp:
-:notebook with decorative cover:
-:closed book:
-:open book:
-:green book:
-:blue book:
-:orange book:
+:red_paper_lantern:
+:diya_lamp:
+
+
+
+:notebook_with_decorative_cover:
+:closed_book:
+:open_book:
+:green_book:
+:blue_book:
+:orange_book:
 :books:
 :notebook:
 :ledger:
-:page with curl:
+:page_with_curl:
 :scroll:
-:page facing up:
+:page_facing_up:
 :newspaper:
-:rolled-up newspaper:
-:bookmark tabs:
+:rolled-up_newspaper:
+:bookmark_tabs:
 :bookmark:
 :label:
-:money bag:
+
+
+
+:money_bag:
 :coin:
-:yen banknote:
-:dollar banknote:
-:euro banknote:
-:pound banknote:
-:money with wings:
-:credit card:
+:yen_banknote:
+:dollar_banknote:
+:euro_banknote:
+:pound_banknote:
+:money_with_wings:
+:credit_card:
 :receipt:
-:chart increasing with yen:
+:chart_increasing_with_yen:
+
+
+
 :envelope:
 :e-mail:
-:incoming envelope:
-:envelope with arrow:
-:outbox tray:
-:inbox tray:
+:incoming_envelope:
+:envelope_with_arrow:
+:outbox_tray:
+:inbox_tray:
 :package:
-:closed mailbox with raised flag:
-:closed mailbox with lowered flag:
-:open mailbox with raised flag:
-:open mailbox with lowered flag:
+:closed_mailbox_with_raised_flag:
+:closed_mailbox_with_lowered_flag:
+:open_mailbox_with_raised_flag:
+:open_mailbox_with_lowered_flag:
 :postbox:
-:ballot box with ballot:
+:ballot_box_with_ballot:
+
+
+
 :pencil:
-:black nib:
-:fountain pen:
+:black_nib:
+:fountain_pen:
 :pen:
 :paintbrush:
 :crayon:
 :memo:
+
+
+
 :briefcase:
-:file folder:
-:open file folder:
-:card index dividers:
+:file_folder:
+:open_file_folder:
+:card_index_dividers:
 :calendar:
-:tear-off calendar:
-:spiral notepad:
-:spiral calendar:
-:card index:
-:chart increasing:
-:chart decreasing:
-:bar chart:
+:tear-off_calendar:
+:spiral_notepad:
+:spiral_calendar:
+:card_index:
+:chart_increasing:
+:chart_decreasing:
+:bar_chart:
 :clipboard:
 :pushpin:
-:round pushpin:
+:round_pushpin:
 :paperclip:
-:linked paperclips:
-:straight ruler:
-:triangular ruler:
+:linked_paperclips:
+:straight_ruler:
+:triangular_ruler:
 :scissors:
-:card file box:
-:file cabinet:
+:card_file_box:
+:file_cabinet:
 :wastebasket:
+
+
+
 :locked:
 :unlocked:
-:locked with pen:
-:locked with key:
+:locked_with_pen:
+:locked_with_key:
 :key:
-:old key:
+:old_key:
+
+
+
 :hammer:
 :axe:
 :pick:
-:hammer and pick:
-:hammer and wrench:
+:hammer_and_pick:
+:hammer_and_wrench:
 :dagger:
-:crossed swords:
-:water pistol:
+:crossed_swords:
+:water_pistol:
 :boomerang:
-:bow and arrow:
+:bow_and_arrow:
 :shield:
-:carpentry saw:
+:carpentry_saw:
 :wrench:
 :screwdriver:
-:nut and bolt:
+:nut_and_bolt:
 :gear:
 :clamp:
-:balance scale:
-:white cane:
+:balance_scale:
+:white_cane:
 :link:
 :chains:
 :hook:
 :toolbox:
 :magnet:
 :ladder:
+
+
+
 :alembic:
-:test tube:
-:petri dish:
+:test_tube:
+:petri_dish:
 :dna:
 :microscope:
 :telescope:
-:satellite antenna:
+:satellite_antenna:
+
+
+
 :syringe:
-:drop of blood:
+:drop_of_blood:
 :pill:
-:adhesive bandage:
+:adhesive_bandage:
 :stethoscope:
+
+
+
 :door:
 :elevator:
 :mirror:
 :window:
 :bed:
-:couch and lamp:
+:couch_and_lamp:
 :chair:
 :toilet:
 :plunger:
 :shower:
 :bathtub:
-:mouse trap:
+:mouse_trap:
 :razor:
-:lotion bottle:
-:safety pin:
+:lotion_bottle:
+:safety_pin:
 :broom:
 :basket:
-:roll of paper:
+:roll_of_paper:
 :bucket:
 :soap:
 :toothbrush:
 :sponge:
-:fire extinguisher:
-:shopping cart:
+:fire_extinguisher:
+:shopping_cart:
+
+
+
 :cigarette:
 :coffin:
 :headstone:
-:funeral urn:
+:funeral_urn:
 :moai:
 :placard:
-:ATM sign:
-:litter in bin sign:
-:potable water:
-:wheelchair symbol:
-:men’s room:
-:women’s room:
+
+
+
+
+:ATM_sign:
+:litter_in_bin_sign:
+:potable_water:
+:wheelchair_symbol:
+:men’s_room:
+:women’s_room:
 :restroom:
-:baby symbol:
-:water closet:
-:passport control:
+:baby_symbol:
+:water_closet:
+:passport_control:
 :customs:
-:baggage claim:
-:left luggage:
+:baggage_claim:
+:left_luggage:
+
+
+
 :warning:
-:children crossing:
-:no entry:
+:children_crossing:
+:no_entry:
 :prohibited:
-:no bicycles:
-:no smoking:
-:no littering:
-:non-potable water:
-:no pedestrians:
-:no mobile phones:
-:no one under eighteen:
+:no_bicycles:
+:no_smoking:
+:no_littering:
+:non-potable_water:
+:no_pedestrians:
+:no_mobile_phones:
+:no_one_under_eighteen:
 :radioactive:
 :biohazard:
-:up arrow:
-:up-right arrow:
-:right arrow:
-:down-right arrow:
-:down arrow:
-:down-left arrow:
-:left arrow:
-:up-left arrow:
-:up-down arrow:
-:left-right arrow:
-:right arrow curving left:
-:left arrow curving right:
-:right arrow curving up:
-:right arrow curving down:
-:clockwise vertical arrows:
-:counterclockwise arrows button:
-:BACK arrow:
-:END arrow:
-:ON! arrow:
-:SOON arrow:
-:TOP arrow:
-:place of worship:
-:atom symbol:
+
+
+
+:up_arrow:
+:up-right_arrow:
+:right_arrow:
+:down-right_arrow:
+:down_arrow:
+:down-left_arrow:
+:left_arrow:
+:up-left_arrow:
+:up-down_arrow:
+:left-right_arrow:
+:right_arrow_curving_left:
+:left_arrow_curving_right:
+:right_arrow_curving_up:
+:right_arrow_curving_down:
+:clockwise_vertical_arrows:
+:counterclockwise_arrows_button:
+:BACK_arrow:
+:END_arrow:
+:ON!_arrow:
+:SOON_arrow:
+:TOP_arrow:
+
+
+
+:place_of_worship:
+:atom_symbol:
 :om:
-:star of David:
-:wheel of dharma:
-:yin yang:
-:latin cross:
-:orthodox cross:
-:star and crescent:
-:peace symbol:
+:star_of_David:
+:wheel_of_dharma:
+:yin_yang:
+:latin_cross:
+:orthodox_cross:
+:star_and_crescent:
+:peace_symbol:
 :menorah:
-:dotted six-pointed star:
+:dotted_six-pointed_star:
+
+
+
 :Aries:
 :Taurus:
 :Gemini:
@@ -1405,162 +1681,194 @@
 :Aquarius:
 :Pisces:
 :Ophiuchus:
-:shuffle tracks button:
-:repeat button:
-:repeat single button:
-:play button:
-:fast-forward button:
-:next track button:
-:play or pause button:
-:reverse button:
-:fast reverse button:
-:last track button:
-:upwards button:
-:fast up button:
-:downwards button:
-:fast down button:
-:pause button:
-:stop button:
-:record button:
-:eject button:
+
+
+
+:shuffle_tracks_button:
+:repeat_button:
+:repeat_single_button:
+:play_button:
+:fast-forward_button:
+:next_track_button:
+:play_or_pause_button:
+:reverse_button:
+:fast_reverse_button:
+:last_track_button:
+:upwards_button:
+:fast_up_button:
+:downwards_button:
+:fast_down_button:
+:pause_button:
+:stop_button:
+:record_button:
+:eject_button:
 :cinema:
-:dim button:
-:bright button:
-:antenna bars:
-:vibration mode:
-:mobile phone off:
-:female sign:
-:male sign:
-:transgender symbol:
+:dim_button:
+:bright_button:
+:antenna_bars:
+:vibration_mode:
+:mobile_phone_off:
+
+
+
+:female_sign:
+:male_sign:
+:transgender_symbol:
+
+
+
 :multiply:
 :plus:
 :minus:
 :divide:
 :infinity:
-:double exclamation mark:
-:exclamation question mark:
-:red question mark:
-:white question mark:
-:white exclamation mark:
-:red exclamation mark:
-:wavy dash:
-:currency exchange:
-:heavy dollar sign:
-:medical symbol:
-:recycling symbol:
+
+
+
+:double_exclamation_mark:
+:exclamation_question_mark:
+:red_question_mark:
+:white_question_mark:
+:white_exclamation_mark:
+:red_exclamation_mark:
+:wavy_dash:
+
+
+
+:currency_exchange:
+:heavy_dollar_sign:
+
+
+
+:medical_symbol:
+:recycling_symbol:
 :fleur-de-lis:
-:trident emblem:
-:name badge:
-:Japanese symbol for beginner:
-:hollow red circle:
-:check mark button:
-:check box with check:
-:check mark:
-:cross mark:
-:cross mark button:
-:curly loop:
-:double curly loop:
-:part alternation mark:
-:eight-spoked asterisk:
-:eight-pointed star:
+:trident_emblem:
+:name_badge:
+:Japanese_symbol_for_beginner:
+:hollow_red_circle:
+:check_mark_button:
+:check_box_with_check:
+:check_mark:
+:cross_mark:
+:cross_mark_button:
+:curly_loop:
+:double_curly_loop:
+:part_alternation_mark:
+:eight-spoked_asterisk:
+:eight-pointed_star:
 :sparkle:
 :copyright:
 :registered:
-:trade mark:
-:keycap: #:
-:keycap: *:
-:keycap: 0:
-:keycap: 1:
-:keycap: 2:
-:keycap: 3:
-:keycap: 4:
-:keycap: 5:
-:keycap: 6:
-:keycap: 7:
-:keycap: 8:
-:keycap: 9:
-:keycap: 10:
-:input latin uppercase:
-:input latin lowercase:
-:input numbers:
-:input symbols:
-:input latin letters:
-:A button (blood type):
-:AB button (blood type):
-:B button (blood type):
-:CL button:
-:COOL button:
-:FREE button:
+:trade_mark:
+
+
+
+:keycap:_#:
+:keycap:_*:
+:keycap:_0:
+:keycap:_1:
+:keycap:_2:
+:keycap:_3:
+:keycap:_4:
+:keycap:_5:
+:keycap:_6:
+:keycap:_7:
+:keycap:_8:
+:keycap:_9:
+:keycap:_10:
+
+
+
+:input_latin_uppercase:
+:input_latin_lowercase:
+:input_numbers:
+:input_symbols:
+:input_latin_letters:
+:A_button_(blood_type):
+:AB_button_(blood_type):
+:B_button_(blood_type):
+:CL_button:
+:COOL_button:
+:FREE_button:
 :information:
-:ID button:
-:circled M:
-:NEW button:
-:NG button:
-:O button (blood type):
-:OK button:
-:P button:
-:SOS button:
-:UP! button:
-:VS button:
-:Japanese “here” button:
-:Japanese “service charge” button:
-:Japanese “monthly amount” button:
-:Japanese “not free of charge” button:
-:Japanese “reserved” button:
-:Japanese “bargain” button:
-:Japanese “discount” button:
-:Japanese “free of charge” button:
-:Japanese “prohibited” button:
-:Japanese “acceptable” button:
-:Japanese “application” button:
-:Japanese “passing grade” button:
-:Japanese “vacancy” button:
-:Japanese “congratulations” button:
-:Japanese “secret” button:
-:Japanese “open for business” button:
-:Japanese “no vacancy” button:
-:red circle:
-:orange circle:
-:yellow circle:
-:green circle:
-:blue circle:
-:purple circle:
-:brown circle:
-:black circle:
-:white circle:
-:red square:
-:orange square:
-:yellow square:
-:green square:
-:blue square:
-:purple square:
-:brown square:
-:black large square:
-:white large square:
-:black medium square:
-:white medium square:
-:black medium-small square:
-:white medium-small square:
-:black small square:
-:white small square:
-:large orange diamond:
-:large blue diamond:
-:small orange diamond:
-:small blue diamond:
-:red triangle pointed up:
-:red triangle pointed down:
-:diamond with a dot:
-:radio button:
-:white square button:
-:black square button:
-:chequered flag:
-:triangular flag:
-:crossed flags:
-:black flag:
-:white flag:
-:rainbow flag:
-:transgender flag:
-:pirate flag:
+:ID_button:
+:circled_M:
+:NEW_button:
+:NG_button:
+:O_button_(blood_type):
+:OK_button:
+:P_button:
+:SOS_button:
+:UP!_button:
+:VS_button:
+:Japanese_“here”_button:
+:Japanese_“service_charge”_button:
+:Japanese_“monthly_amount”_button:
+:Japanese_“not_free_of_charge”_button:
+:Japanese_“reserved”_button:
+:Japanese_“bargain”_button:
+:Japanese_“discount”_button:
+:Japanese_“free_of_charge”_button:
+:Japanese_“prohibited”_button:
+:Japanese_“acceptable”_button:
+:Japanese_“application”_button:
+:Japanese_“passing_grade”_button:
+:Japanese_“vacancy”_button:
+:Japanese_“congratulations”_button:
+:Japanese_“secret”_button:
+:Japanese_“open_for_business”_button:
+:Japanese_“no_vacancy”_button:
+
+
+
+:red_circle:
+:orange_circle:
+:yellow_circle:
+:green_circle:
+:blue_circle:
+:purple_circle:
+:brown_circle:
+:black_circle:
+:white_circle:
+:red_square:
+:orange_square:
+:yellow_square:
+:green_square:
+:blue_square:
+:purple_square:
+:brown_square:
+:black_large_square:
+:white_large_square:
+:black_medium_square:
+:white_medium_square:
+:black_medium-small_square:
+:white_medium-small_square:
+:black_small_square:
+:white_small_square:
+:large_orange_diamond:
+:large_blue_diamond:
+:small_orange_diamond:
+:small_blue_diamond:
+:red_triangle_pointed_up:
+:red_triangle_pointed_down:
+:diamond_with_a_dot:
+:radio_button:
+:white_square_button:
+:black_square_button:
+
+
+
+
+:chequered_flag:
+:triangular_flag:
+:crossed_flags:
+:black_flag:
+:white_flag:
+:rainbow_flag:
+:transgender_flag:
+:pirate_flag:
+
 
 
 
