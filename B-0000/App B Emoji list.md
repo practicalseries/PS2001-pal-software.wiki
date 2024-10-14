@@ -7,7 +7,9 @@
 
 # A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Full list of all emoji characters
 
-#### face-smiling
+## Smileys-and-Emotion
+
+#### Face-Smiling
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 😀 | `:grinning face:` |&amp;#128512;|&amp;#x1F600;|
@@ -23,7 +25,10 @@
 | 😉 | `:winking face:` |&amp;#128521;|&amp;#x1F609;|
 | 😊 | `:smiling face with smiling eyes:` |&amp;#128522;|&amp;#x1F60A;|
 | 😇 | `:smiling face with halo:` |&amp;#128519;|&amp;#x1F607;|
-#### face-affection
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Affection
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🥰 | `:smiling face with hearts:` |&amp;#129392;|&amp;#x1F970;|
@@ -35,7 +40,10 @@
 | 😚 | `:kissing face with closed eyes:` |&amp;#128538;|&amp;#x1F61A;|
 | 😙 | `:kissing face with smiling eyes:` |&amp;#128537;|&amp;#x1F619;|
 | 🥲 | `:smiling face with tear:` |&amp;#129394;|&amp;#x1F972;|
-#### face-tongue
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Tongue
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 😋 | `:face savoring food:` |&amp;#128523;|&amp;#x1F60B;|
@@ -44,14 +52,20 @@
 | 🤪 | `:zany face:` |&amp;#129322;|&amp;#x1F92A;|
 | 😝 | `:squinting face with tongue:` |&amp;#128541;|&amp;#x1F61D;|
 | 🤑 | `:money-mouth face:` |&amp;#129297;|&amp;#x1F911;|
-#### face-hand
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Hand
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🤗 | `:hugging face:` |&amp;#129303;|&amp;#x1F917;|
 | 🤭 | `:face with hand over mouth:` |&amp;#129325;|&amp;#x1F92D;|
 | 🤫 | `:shushing face:` |&amp;#129323;|&amp;#x1F92B;|
 | 🤔 | `:thinking face:` |&amp;#129300;|&amp;#x1F914;|
-#### face-neutral-skeptical
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Neutral-Skeptical
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🤐 | `:zipper-mouth face:` |&amp;#129296;|&amp;#x1F910;|
@@ -66,7 +80,10 @@
 | 😬 | `:grimacing face:` |&amp;#128556;|&amp;#x1F62C;|
 | 😮‍💨 | `:face exhaling:` |N/A|N/A|
 | 🤥 | `:lying face:` |&amp;#129317;|&amp;#x1F925;|
-#### face-sleepy
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Sleepy
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 😌 | `:relieved face:` |&amp;#128524;|&amp;#x1F60C;|
@@ -74,7 +91,10 @@
 | 😪 | `:sleepy face:` |&amp;#128554;|&amp;#x1F62A;|
 | 🤤 | `:drooling face:` |&amp;#129316;|&amp;#x1F924;|
 | 😴 | `:sleeping face:` |&amp;#128564;|&amp;#x1F634;|
-#### face-unwell
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Unwell
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 😷 | `:face with medical mask:` |&amp;#128567;|&amp;#x1F637;|
@@ -89,19 +109,28 @@
 | 😵 | `:knocked-out face:` |&amp;#128565;|&amp;#x1F635;|
 | 😵‍💫 | `:face with spiral eyes:` |N/A|N/A|
 | 🤯 | `:exploding head:` |&amp;#129327;|&amp;#x1F92F;|
-#### face-hat
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Hat
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🤠 | `:cowboy hat face:` |&amp;#129312;|&amp;#x1F920;|
 | 🥳 | `:partying face:` |&amp;#129395;|&amp;#x1F973;|
 | 🥸 | `:disguised face:` |&amp;#129400;|&amp;#x1F978;|
-#### face-glasses
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Glasses
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 😎 | `:smiling face with sunglasses:` |&amp;#128526;|&amp;#x1F60E;|
 | 🤓 | `:nerd face:` |&amp;#129299;|&amp;#x1F913;|
 | 🧐 | `:face with monocle:` |&amp;#129488;|&amp;#x1F9D0;|
-#### face-concerned
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Concerned
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 😕 | `:confused face:` |&amp;#128533;|&amp;#x1F615;|
@@ -128,7 +157,10 @@
 | 😩 | `:weary face:` |&amp;#128553;|&amp;#x1F629;|
 | 😫 | `:tired face:` |&amp;#128555;|&amp;#x1F62B;|
 | 🥱 | `:yawning face:` |&amp;#129393;|&amp;#x1F971;|
-#### face-negative
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Negative
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 😤 | `:face with steam from nose:` |&amp;#128548;|&amp;#x1F624;|
@@ -139,7 +171,10 @@
 | 👿 | `:angry face with horns:` |&amp;#128127;|&amp;#x1F47F;|
 | 💀 | `:skull:` |&amp;#128128;|&amp;#x1F480;|
 | ☠ | `:skull and crossbones:` |&amp;#9760;|&amp;#x2620;|
-#### face-costume
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Face-Costume
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 💩 | `:pile of poo:` |&amp;#128169;|&amp;#x1F4A9;|
@@ -150,7 +185,10 @@
 | 👽 | `:alien:` |&amp;#128125;|&amp;#x1F47D;|
 | 👾 | `:alien monster:` |&amp;#128126;|&amp;#x1F47E;|
 | 🤖 | `:robot:` |&amp;#129302;|&amp;#x1F916;|
-#### cat-face
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Cat-Face
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 😺 | `:grinning cat:` |&amp;#128570;|&amp;#x1F63A;|
@@ -162,13 +200,19 @@
 | 🙀 | `:weary cat:` |&amp;#128576;|&amp;#x1F640;|
 | 😿 | `:crying cat:` |&amp;#128575;|&amp;#x1F63F;|
 | 😾 | `:pouting cat:` |&amp;#128574;|&amp;#x1F63E;|
-#### monkey-face
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Monkey-Face
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🙈 | `:see-no-evil monkey:` |&amp;#128584;|&amp;#x1F648;|
 | 🙉 | `:hear-no-evil monkey:` |&amp;#128585;|&amp;#x1F649;|
 | 🙊 | `:speak-no-evil monkey:` |&amp;#128586;|&amp;#x1F64A;|
-#### emotion
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Emotion
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 💋 | `:kiss mark:` |&amp;#128139;|&amp;#x1F48B;|
@@ -208,8 +252,10 @@
 | 🗯 | `:right anger bubble:` |&amp;#128495;|&amp;#x1F5EF;|
 | 💭 | `:thought balloon:` |&amp;#128173;|&amp;#x1F4AD;|
 | 💤 | `:zzz:` |&amp;#128164;|&amp;#x1F4A4;|
+
+<br><br><br>
 ## People-and-Body
-#### hand-fingers-open
+#### Hand-Fingers-Open
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 👋 | `:waving hand:` |&amp;#128075;|&amp;#x1F44B;|
@@ -217,7 +263,10 @@
 | 🖐 | `:hand with fingers splayed:` |&amp;#128400;|&amp;#x1F590;|
 | ✋ | `:raised hand:` |&amp;#9995;|&amp;#x270B;|
 | 🖖 | `:vulcan salute:` |&amp;#128406;|&amp;#x1F596;|
-#### hand-fingers-partial
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Hand-Fingers-Partial
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 👌 | `:OK hand:` |&amp;#128076;|&amp;#x1F44C;|
@@ -228,7 +277,10 @@
 | 🤟 | `:love-you gesture:` |&amp;#129311;|&amp;#x1F91F;|
 | 🤘 | `:sign of the horns:` |&amp;#129304;|&amp;#x1F918;|
 | 🤙 | `:call me hand:` |&amp;#129305;|&amp;#x1F919;|
-#### hand-single-finger
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Hand-Single-Finger
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 👈 | `:backhand index pointing left:` |&amp;#128072;|&amp;#x1F448;|
@@ -237,7 +289,10 @@
 | 🖕 | `:middle finger:` |&amp;#128405;|&amp;#x1F595;|
 | 👇 | `:backhand index pointing down:` |&amp;#128071;|&amp;#x1F447;|
 | ☝ | `:index pointing up:` |&amp;#9757;|&amp;#x261D;|
-#### hand-fingers-closed
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Hand-Fingers-Closed
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 👍 | `:thumbs up:` |&amp;#128077;|&amp;#x1F44D;|
@@ -246,7 +301,10 @@
 | 👊 | `:oncoming fist:` |&amp;#128074;|&amp;#x1F44A;|
 | 🤛 | `:left-facing fist:` |&amp;#129307;|&amp;#x1F91B;|
 | 🤜 | `:right-facing fist:` |&amp;#129308;|&amp;#x1F91C;|
-#### hands
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Hands
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 👏 | `:clapping hands:` |&amp;#128079;|&amp;#x1F44F;|
@@ -255,13 +313,19 @@
 | 🤲 | `:palms up together:` |&amp;#129330;|&amp;#x1F932;|
 | 🤝 | `:handshake:` |&amp;#129309;|&amp;#x1F91D;|
 | 🙏 | `:folded hands:` |&amp;#128591;|&amp;#x1F64F;|
-#### hand-prop
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Hand-Prop
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ✍ | `:writing hand:` |&amp;#9997;|&amp;#x270D;|
 | 💅 | `:nail polish:` |&amp;#128133;|&amp;#x1F485;|
 | 🤳 | `:selfie:` |&amp;#129331;|&amp;#x1F933;|
-#### body-parts
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Body-Parts
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 💪 | `:flexed biceps:` |&amp;#128170;|&amp;#x1F4AA;|
@@ -281,7 +345,10 @@
 | 👁 | `:eye:` |&amp;#128065;|&amp;#x1F441;|
 | 👅 | `:tongue:` |&amp;#128069;|&amp;#x1F445;|
 | 👄 | `:mouth:` |&amp;#128068;|&amp;#x1F444;|
-#### person
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Person
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 👶 | `:baby:` |&amp;#128118;|&amp;#x1F476;|
@@ -312,7 +379,10 @@
 | 🧓 | `:older person:` |&amp;#129491;|&amp;#x1F9D3;|
 | 👴 | `:old man:` |&amp;#128116;|&amp;#x1F474;|
 | 👵 | `:old woman:` |&amp;#128117;|&amp;#x1F475;|
-#### person-gesture
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Person-Gesture
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🙍 | `:person frowning:` |&amp;#128589;|&amp;#x1F64D;|
@@ -345,7 +415,10 @@
 | 🤷 | `:person shrugging:` |&amp;#129335;|&amp;#x1F937;|
 | 🤷‍♂️ | `:man shrugging:` |N/A|N/A|
 | 🤷‍♀️ | `:woman shrugging:` |N/A|N/A|
-#### person-role
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Person-Role
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🧑‍⚕️ | `:health worker:` |N/A|N/A|
@@ -427,7 +500,10 @@
 | 👩‍🍼 | `:woman feeding baby:` |N/A|N/A|
 | 👨‍🍼 | `:man feeding baby:` |N/A|N/A|
 | 🧑‍🍼 | `:person feeding baby:` |N/A|N/A|
-#### person-fantasy
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Person-Fantasy
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 👼 | `:baby angel:` |&amp;#128124;|&amp;#x1F47C;|
@@ -461,7 +537,10 @@
 | 🧟 | `:zombie:` |&amp;#129503;|&amp;#x1F9DF;|
 | 🧟‍♂️ | `:man zombie:` |N/A|N/A|
 | 🧟‍♀️ | `:woman zombie:` |N/A|N/A|
-#### person-activity
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Person-Activity
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 💆 | `:person getting massage:` |&amp;#128134;|&amp;#x1F486;|
@@ -503,7 +582,10 @@
 | 🧗 | `:person climbing:` |&amp;#129495;|&amp;#x1F9D7;|
 | 🧗‍♂️ | `:man climbing:` |N/A|N/A|
 | 🧗‍♀️ | `:woman climbing:` |N/A|N/A|
-#### person-sport
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Person-Sport
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🤺 | `:person fencing:` |&amp;#129338;|&amp;#x1F93A;|
@@ -549,7 +631,10 @@
 | 🤹 | `:person juggling:` |&amp;#129337;|&amp;#x1F939;|
 | 🤹‍♂️ | `:man juggling:` |N/A|N/A|
 | 🤹‍♀️ | `:woman juggling:` |N/A|N/A|
-#### person-resting
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Person-Resting
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🧘 | `:person in lotus position:` |&amp;#129496;|&amp;#x1F9D8;|
@@ -557,7 +642,10 @@
 | 🧘‍♀️ | `:woman in lotus position:` |N/A|N/A|
 | 🛀 | `:person taking bath:` |&amp;#128704;|&amp;#x1F6C0;|
 | 🛌 | `:person in bed:` |&amp;#128716;|&amp;#x1F6CC;|
-#### family
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Family
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🧑‍🤝‍🧑 | `:people holding hands:` |N/A|N/A|
@@ -598,7 +686,10 @@
 | 👩‍👧 | `:family: woman, girl:` |N/A|N/A|
 | 👩‍👧‍👦 | `:family: woman, girl, boy:` |N/A|N/A|
 | 👩‍👧‍👧 | `:family: woman, girl, girl:` |N/A|N/A|
-#### person-symbol
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Person-Symbol
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🗣 | `:speaking head:` |&amp;#128483;|&amp;#x1F5E3;|
@@ -606,16 +697,20 @@
 | 👥 | `:busts in silhouette:` |&amp;#128101;|&amp;#x1F465;|
 | 🫂 | `:people hugging:` |&amp;#129730;|&amp;#x1FAC2;|
 | 👣 | `:footprints:` |&amp;#128099;|&amp;#x1F463;|
+
+<br><br><br>
 ## Component
-#### hair-style
+#### Hair-Style
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🦰 | `:red hair:` |&amp;#129456;|&amp;#x1F9B0;|
 | 🦱 | `:curly hair:` |&amp;#129457;|&amp;#x1F9B1;|
 | 🦳 | `:white hair:` |&amp;#129459;|&amp;#x1F9B3;|
 | 🦲 | `:bald:` |&amp;#129458;|&amp;#x1F9B2;|
+
+<br><br><br>
 ## Animals-and-Nature
-#### animal-mammal
+#### Animal-Mammal
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🐵 | `:monkey face:` |&amp;#128053;|&amp;#x1F435;|
@@ -682,7 +777,10 @@
 | 🦘 | `:kangaroo:` |&amp;#129432;|&amp;#x1F998;|
 | 🦡 | `:badger:` |&amp;#129441;|&amp;#x1F9A1;|
 | 🐾 | `:paw prints:` |&amp;#128062;|&amp;#x1F43E;|
-#### animal-bird
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Animal-Bird
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🦃 | `:turkey:` |&amp;#129411;|&amp;#x1F983;|
@@ -703,11 +801,17 @@
 | 🦩 | `:flamingo:` |&amp;#129449;|&amp;#x1F9A9;|
 | 🦚 | `:peacock:` |&amp;#129434;|&amp;#x1F99A;|
 | 🦜 | `:parrot:` |&amp;#129436;|&amp;#x1F99C;|
-#### animal-amphibian
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Animal-Amphibian
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🐸 | `:frog:` |||
-#### animal-reptile
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Animal-Reptile
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🐊 | `:crocodile:` |&amp;#128010;|&amp;#x1F40A;|
@@ -718,7 +822,10 @@
 | 🐉 | `:dragon:` |&amp;#128009;|&amp;#x1F409;|
 | 🦕 | `:sauropod:` |&amp;#129429;|&amp;#x1F995;|
 | 🦖 | `:T-Rex:` |&amp;#129430;|&amp;#x1F996;|
-#### animal-marine
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Animal-Marine
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🐳 | `:spouting whale:` |&amp;#128051;|&amp;#x1F433;|
@@ -731,7 +838,10 @@
 | 🦈 | `:shark:` |&amp;#129416;|&amp;#x1F988;|
 | 🐙 | `:octopus:` |&amp;#128025;|&amp;#x1F419;|
 | 🐚 | `:spiral shell:` |&amp;#128026;|&amp;#x1F41A;|
-#### animal-bug
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Animal-Bug
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🐌 | `:snail:` |&amp;#128012;|&amp;#x1F40C;|
@@ -750,7 +860,10 @@
 | 🪰 | `:fly:` |&amp;#129712;|&amp;#x1FAB0;|
 | 🪱 | `:worm:` |&amp;#129713;|&amp;#x1FAB1;|
 | 🦠 | `:microbe:` |&amp;#129440;|&amp;#x1F9A0;|
-#### plant-flower
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Plant-Flower
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 💐 | `:bouquet:` |&amp;#128144;|&amp;#x1F490;|
@@ -763,7 +876,10 @@
 | 🌻 | `:sunflower:` |&amp;#127803;|&amp;#x1F33B;|
 | 🌼 | `:blossom:` |&amp;#127804;|&amp;#x1F33C;|
 | 🌷 | `:tulip:` |&amp;#127799;|&amp;#x1F337;|
-#### plant-other
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Plant-Other
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🌱 | `:seedling:` |&amp;#127793;|&amp;#x1F331;|
@@ -778,9 +894,10 @@
 | 🍀 | `:four leaf clover:` |&amp;#127808;|&amp;#x1F340;|
 | 🍁 | `:maple leaf:` |&amp;#127809;|&amp;#x1F341;|
 | 🍂 | `:fallen leaf:` |&amp;#127810;|&amp;#x1F342;|
-| 🍃 | `:leaf fluttering in wind:` |&amp;#127811;|&amp;#x1F343;|
+| 🍃 | `:leaf fluttering in wind:` |&amp;#127811;|&amp;#x1F343;
+<br><br><br>
 ## Food-and-Drink
-#### food-fruit
+#### Food-Fruit
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🍇 | `:grapes:` |&amp;#127815;|&amp;#x1F347;|
@@ -802,7 +919,10 @@
 | 🍅 | `:tomato:` |&amp;#127813;|&amp;#x1F345;|
 | 🫒 | `:olive:` |&amp;#129746;|&amp;#x1FAD2;|
 | 🥥 | `:coconut:` |&amp;#129381;|&amp;#x1F965;|
-#### food-vegetable
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Food-Vegetable
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🥑 | `:avocado:` |&amp;#129361;|&amp;#x1F951;|
@@ -820,7 +940,10 @@
 | 🍄 | `:mushroom:` |&amp;#127812;|&amp;#x1F344;|
 | 🥜 | `:peanuts:` |&amp;#129372;|&amp;#x1F95C;|
 | 🌰 | `:chestnut:` |&amp;#127792;|&amp;#x1F330;|
-#### food-prepared
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Food-Prepared
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🍞 | `:bread:` |&amp;#127838;|&amp;#x1F35E;|
@@ -857,7 +980,10 @@
 | 🧈 | `:butter:` |&amp;#129480;|&amp;#x1F9C8;|
 | 🧂 | `:salt:` |&amp;#129474;|&amp;#x1F9C2;|
 | 🥫 | `:canned food:` |&amp;#129387;|&amp;#x1F96B;|
-#### food-asian
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Food-Asian
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🍱 | `:bento box:` |&amp;#127857;|&amp;#x1F371;|
@@ -877,7 +1003,10 @@
 | 🥟 | `:dumpling:` |&amp;#129375;|&amp;#x1F95F;|
 | 🥠 | `:fortune cookie:` |&amp;#129376;|&amp;#x1F960;|
 | 🥡 | `:takeout box:` |&amp;#129377;|&amp;#x1F961;|
-#### food-marine
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Food-Marine
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🦀 | `:crab:` |&amp;#129408;|&amp;#x1F980;|
@@ -885,7 +1014,10 @@
 | 🦐 | `:shrimp:` |&amp;#129424;|&amp;#x1F990;|
 | 🦑 | `:squid:` |&amp;#129425;|&amp;#x1F991;|
 | 🦪 | `:oyster:` |&amp;#129450;|&amp;#x1F9AA;|
-#### food-sweet
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Food-Sweet
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🍦 | `:soft ice cream:` |&amp;#127846;|&amp;#x1F366;|
@@ -902,7 +1034,10 @@
 | 🍭 | `:lollipop:` |&amp;#127853;|&amp;#x1F36D;|
 | 🍮 | `:custard:` |&amp;#127854;|&amp;#x1F36E;|
 | 🍯 | `:honey pot:` |&amp;#127855;|&amp;#x1F36F;|
-#### drink
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Drink
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🍼 | `:baby bottle:` |&amp;#127868;|&amp;#x1F37C;|
@@ -924,7 +1059,10 @@
 | 🧃 | `:beverage box:` |&amp;#129475;|&amp;#x1F9C3;|
 | 🧉 | `:mate:` |&amp;#129481;|&amp;#x1F9C9;|
 | 🧊 | `:ice:` |&amp;#129482;|&amp;#x1F9CA;|
-#### dishware
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Dishware
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🥢 | `:chopsticks:` |&amp;#129378;|&amp;#x1F962;|
@@ -933,8 +1071,10 @@
 | 🥄 | `:spoon:` |&amp;#129348;|&amp;#x1F944;|
 | 🔪 | `:kitchen knife:` |&amp;#128298;|&amp;#x1F52A;|
 | 🏺 | `:amphora:` |&amp;#127994;|&amp;#x1F3FA;|
+
+<br><br><br>
 ## Travel-and-Places
-#### place-map
+#### Place-Map
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🌍 | `:globe showing Europe-Africa:` |&amp;#127757;|&amp;#x1F30D;|
@@ -944,7 +1084,10 @@
 | 🗺 | `:world map:` |&amp;#128506;|&amp;#x1F5FA;|
 | 🗾 | `:map of Japan:` |&amp;#128510;|&amp;#x1F5FE;|
 | 🧭 | `:compass:` |&amp;#129517;|&amp;#x1F9ED;|
-#### place-geographic
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Place-Geographic
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🏔 | `:snow-capped mountain:` |&amp;#127956;|&amp;#x1F3D4;|
@@ -956,7 +1099,10 @@
 | 🏜 | `:desert:` |&amp;#127964;|&amp;#x1F3DC;|
 | 🏝 | `:desert island:` |&amp;#127965;|&amp;#x1F3DD;|
 | 🏞 | `:national park:` |&amp;#127966;|&amp;#x1F3DE;|
-#### place-building
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Place-Building
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🏟 | `:stadium:` |&amp;#127967;|&amp;#x1F3DF;|
@@ -986,7 +1132,10 @@
 | 💒 | `:wedding:` |&amp;#128146;|&amp;#x1F492;|
 | 🗼 | `:Tokyo tower:` |&amp;#128508;|&amp;#x1F5FC;|
 | 🗽 | `:Statue of Liberty:` |&amp;#128509;|&amp;#x1F5FD;|
-#### place-religious
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Place-Religious
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ⛪ | `:church:` |&amp;#9962;|&amp;#x26EA;|
@@ -995,7 +1144,10 @@
 | 🕍 | `:synagogue:` |&amp;#128333;|&amp;#x1F54D;|
 | ⛩ | `:shinto shrine:` |&amp;#9961;|&amp;#x26E9;|
 | 🕋 | `:kaaba:` |&amp;#128331;|&amp;#x1F54B;|
-#### place-other
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Place-Other
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ⛲ | `:fountain:` |&amp;#9970;|&amp;#x26F2;|
@@ -1014,7 +1166,10 @@
 | 🎢 | `:roller coaster:` |&amp;#127906;|&amp;#x1F3A2;|
 | 💈 | `:barber pole:` |&amp;#128136;|&amp;#x1F488;|
 | 🎪 | `:circus tent:` |&amp;#127914;|&amp;#x1F3AA;|
-#### transport-ground
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Transport-Ground
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🚂 | `:locomotive:` |&amp;#128642;|&amp;#x1F682;|
@@ -1066,7 +1221,10 @@
 | 🚦 | `:vertical traffic light:` |&amp;#128678;|&amp;#x1F6A6;|
 | 🛑 | `:stop sign:` |&amp;#128721;|&amp;#x1F6D1;|
 | 🚧 | `:construction:` |&amp;#128679;|&amp;#x1F6A7;|
-#### transport-water
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Transport-Water
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ⚓ | `:anchor:` |&amp;#9875;|&amp;#x2693;|
@@ -1077,7 +1235,10 @@
 | ⛴ | `:ferry:` |&amp;#9972;|&amp;#x26F4;|
 | 🛥 | `:motor boat:` |&amp;#128741;|&amp;#x1F6E5;|
 | 🚢 | `:ship:` |&amp;#128674;|&amp;#x1F6A2;|
-#### transport-air
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Transport-Air
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ✈ | `:airplane:` |&amp;#9992;|&amp;#x2708;|
@@ -1093,12 +1254,18 @@
 | 🛰 | `:satellite:` |&amp;#128752;|&amp;#x1F6F0;|
 | 🚀 | `:rocket:` |&amp;#128640;|&amp;#x1F680;|
 | 🛸 | `:flying saucer:` |&amp;#128760;|&amp;#x1F6F8;|
-#### hotel
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Hotel
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🛎 | `:bellhop bell:` |&amp;#128718;|&amp;#x1F6CE;|
 | 🧳 | `:luggage:` |&amp;#129523;|&amp;#x1F9F3;|
-#### time
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Time
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ⌛ | `:hourglass done:` |&amp;#8987;|&amp;#x231B;|
@@ -1132,7 +1299,10 @@
 | 🕥 | `:ten-thirty:` |&amp;#128357;|&amp;#x1F565;|
 | 🕚 | `:eleven o’clock:` |&amp;#128346;|&amp;#x1F55A;|
 | 🕦 | `:eleven-thirty:` |&amp;#128358;|&amp;#x1F566;|
-#### sky-and-weather
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Sky-And-Weather
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🌑 | `:new moon:` |&amp;#127761;|&amp;#x1F311;|
@@ -1182,8 +1352,10 @@
 | 🔥 | `:fire:` |&amp;#128293;|&amp;#x1F525;|
 | 💧 | `:droplet:` |&amp;#128167;|&amp;#x1F4A7;|
 | 🌊 | `:water wave:` |&amp;#127754;|&amp;#x1F30A;|
+
+<br><br><br>
 ## Activities
-#### event
+#### Event
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🎃 | `:jack-o-lantern:` |&amp;#127875;|&amp;#x1F383;|
@@ -1207,7 +1379,10 @@
 | 🎗 | `:reminder ribbon:` |&amp;#127895;|&amp;#x1F397;|
 | 🎟 | `:admission tickets:` |&amp;#127903;|&amp;#x1F39F;|
 | 🎫 | `:ticket:` |&amp;#127915;|&amp;#x1F3AB;|
-#### award-medal
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Award-Medal
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🎖 | `:military medal:` |&amp;#127894;|&amp;#x1F396;|
@@ -1216,7 +1391,10 @@
 | 🥇 | `:1st place medal:` |&amp;#129351;|&amp;#x1F947;|
 | 🥈 | `:2nd place medal:` |&amp;#129352;|&amp;#x1F948;|
 | 🥉 | `:3rd place medal:` |&amp;#129353;|&amp;#x1F949;|
-#### sport
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Sport
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ⚽ | `:soccer ball:` |&amp;#9917;|&amp;#x26BD;|
@@ -1246,7 +1424,10 @@
 | 🎿 | `:skis:` |&amp;#127935;|&amp;#x1F3BF;|
 | 🛷 | `:sled:` |&amp;#128759;|&amp;#x1F6F7;|
 | 🥌 | `:curling stone:` |&amp;#129356;|&amp;#x1F94C;|
-#### game
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Game
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🎯 | `:bullseye:` |&amp;#127919;|&amp;#x1F3AF;|
@@ -1272,7 +1453,10 @@
 | 🃏 | `:joker:` |&amp;#127183;|&amp;#x1F0CF;|
 | 🀄 | `:mahjong red dragon:` |&amp;#126980;|&amp;#x1F004;|
 | 🎴 | `:flower playing cards:` |&amp;#127924;|&amp;#x1F3B4;|
-#### arts-and-crafts
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Arts-And-Crafts
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🎭 | `:performing arts:` |&amp;#127917;|&amp;#x1F3AD;|
@@ -1282,8 +1466,10 @@
 | 🪡 | `:sewing needle:` |&amp;#129697;|&amp;#x1FAA1;|
 | 🧶 | `:yarn:` |&amp;#129526;|&amp;#x1F9F6;|
 | 🪢 | `:knot:` |&amp;#129698;|&amp;#x1FAA2;|
+
+<br><br><br>
 ## Objects
-#### clothing
+#### Clothing
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 👓 | `:glasses:` |&amp;#128083;|&amp;#x1F453;|
@@ -1331,7 +1517,10 @@
 | 💄 | `:lipstick:` |&amp;#128132;|&amp;#x1F484;|
 | 💍 | `:ring:` |&amp;#128141;|&amp;#x1F48D;|
 | 💎 | `:gem stone:` |&amp;#128142;|&amp;#x1F48E;|
-#### sound
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Sound
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🔇 | `:muted speaker:` |&amp;#128263;|&amp;#x1F507;|
@@ -1343,7 +1532,10 @@
 | 📯 | `:postal horn:` |&amp;#128239;|&amp;#x1F4EF;|
 | 🔔 | `:bell:` |&amp;#128276;|&amp;#x1F514;|
 | 🔕 | `:bell with slash:` |&amp;#128277;|&amp;#x1F515;|
-#### music
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Music
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🎼 | `:musical score:` |&amp;#127932;|&amp;#x1F3BC;|
@@ -1355,7 +1547,10 @@
 | 🎤 | `:microphone:` |&amp;#127908;|&amp;#x1F3A4;|
 | 🎧 | `:headphone:` |&amp;#127911;|&amp;#x1F3A7;|
 | 📻 | `:radio:` |&amp;#128251;|&amp;#x1F4FB;|
-#### musical-instrument
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Musical-Instrument
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🎷 | `:saxophone:` |&amp;#127927;|&amp;#x1F3B7;|
@@ -1367,7 +1562,10 @@
 | 🪕 | `:banjo:` |&amp;#129685;|&amp;#x1FA95;|
 | 🥁 | `:drum:` |&amp;#129345;|&amp;#x1F941;|
 | 🪘 | `:long drum:` |&amp;#129688;|&amp;#x1FA98;|
-#### phone
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Phone
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 📱 | `:mobile phone:` |&amp;#128241;|&amp;#x1F4F1;|
@@ -1376,7 +1574,10 @@
 | 📞 | `:telephone receiver:` |&amp;#128222;|&amp;#x1F4DE;|
 | 📟 | `:pager:` |&amp;#128223;|&amp;#x1F4DF;|
 | 📠 | `:fax machine:` |&amp;#128224;|&amp;#x1F4E0;|
-#### computer
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Computer
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🔋 | `:battery:` |&amp;#128267;|&amp;#x1F50B;|
@@ -1392,7 +1593,10 @@
 | 💿 | `:optical disk:` |&amp;#128191;|&amp;#x1F4BF;|
 | 📀 | `:dvd:` |&amp;#128192;|&amp;#x1F4C0;|
 | 🧮 | `:abacus:` |&amp;#129518;|&amp;#x1F9EE;|
-#### light-and-video
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Light-And-Video
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🎥 | `:movie camera:` |&amp;#127909;|&amp;#x1F3A5;|
@@ -1411,7 +1615,10 @@
 | 🔦 | `:flashlight:` |&amp;#128294;|&amp;#x1F526;|
 | 🏮 | `:red paper lantern:` |&amp;#127982;|&amp;#x1F3EE;|
 | 🪔 | `:diya lamp:` |&amp;#129684;|&amp;#x1FA94;|
-#### book-paper
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Book-Paper
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 📔 | `:notebook with decorative cover:` |&amp;#128212;|&amp;#x1F4D4;|
@@ -1431,7 +1638,10 @@
 | 📑 | `:bookmark tabs:` |&amp;#128209;|&amp;#x1F4D1;|
 | 🔖 | `:bookmark:` |&amp;#128278;|&amp;#x1F516;|
 | 🏷 | `:label:` |&amp;#127991;|&amp;#x1F3F7;|
-#### money
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Money
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 💰 | `:money bag:` |&amp;#128176;|&amp;#x1F4B0;|
@@ -1444,7 +1654,10 @@
 | 💳 | `:credit card:` |&amp;#128179;|&amp;#x1F4B3;|
 | 🧾 | `:receipt:` |&amp;#129534;|&amp;#x1F9FE;|
 | 💹 | `:chart increasing with yen:` |&amp;#128185;|&amp;#x1F4B9;|
-#### mail
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Mail
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ✉ | `:envelope:` |&amp;#9993;|&amp;#x2709;|
@@ -1460,7 +1673,10 @@
 | 📭 | `:open mailbox with lowered flag:` |&amp;#128237;|&amp;#x1F4ED;|
 | 📮 | `:postbox:` |&amp;#128238;|&amp;#x1F4EE;|
 | 🗳 | `:ballot box with ballot:` |&amp;#128499;|&amp;#x1F5F3;|
-#### writing
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Writing
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ✏ | `:pencil:` |&amp;#9999;|&amp;#x270F;|
@@ -1470,7 +1686,10 @@
 | 🖌 | `:paintbrush:` |&amp;#128396;|&amp;#x1F58C;|
 | 🖍 | `:crayon:` |&amp;#128397;|&amp;#x1F58D;|
 | 📝 | `:memo:` |&amp;#128221;|&amp;#x1F4DD;|
-#### office
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Office
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 💼 | `:briefcase:` |&amp;#128188;|&amp;#x1F4BC;|
@@ -1496,7 +1715,10 @@
 | 🗃 | `:card file box:` |&amp;#128451;|&amp;#x1F5C3;|
 | 🗄 | `:file cabinet:` |&amp;#128452;|&amp;#x1F5C4;|
 | 🗑 | `:wastebasket:` |&amp;#128465;|&amp;#x1F5D1;|
-#### lock
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Lock
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🔒 | `:locked:` |&amp;#128274;|&amp;#x1F512;|
@@ -1505,7 +1727,10 @@
 | 🔐 | `:locked with key:` |&amp;#128272;|&amp;#x1F510;|
 | 🔑 | `:key:` |&amp;#128273;|&amp;#x1F511;|
 | 🗝 | `:old key:` |&amp;#128477;|&amp;#x1F5DD;|
-#### tool
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Tool
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🔨 | `:hammer:` |&amp;#128296;|&amp;#x1F528;|
@@ -1533,7 +1758,10 @@
 | 🧰 | `:toolbox:` |&amp;#129520;|&amp;#x1F9F0;|
 | 🧲 | `:magnet:` |&amp;#129522;|&amp;#x1F9F2;|
 | 🪜 | `:ladder:` |&amp;#129692;|&amp;#x1FA9C;|
-#### science
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Science
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ⚗ | `:alembic:` |&amp;#9879;|&amp;#x2697;|
@@ -1543,7 +1771,10 @@
 | 🔬 | `:microscope:` |&amp;#128300;|&amp;#x1F52C;|
 | 🔭 | `:telescope:` |&amp;#128301;|&amp;#x1F52D;|
 | 📡 | `:satellite antenna:` |&amp;#128225;|&amp;#x1F4E1;|
-#### medical
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Medical
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 💉 | `:syringe:` |&amp;#128137;|&amp;#x1F489;|
@@ -1551,7 +1782,10 @@
 | 💊 | `:pill:` |&amp;#128138;|&amp;#x1F48A;|
 | 🩹 | `:adhesive bandage:` |&amp;#129657;|&amp;#x1FA79;|
 | 🩺 | `:stethoscope:` |&amp;#129658;|&amp;#x1FA7A;|
-#### household
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Household
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🚪 | `:door:` |&amp;#128682;|&amp;#x1F6AA;|
@@ -1578,7 +1812,10 @@
 | 🧽 | `:sponge:` |&amp;#129533;|&amp;#x1F9FD;|
 | 🧯 | `:fire extinguisher:` |&amp;#129519;|&amp;#x1F9EF;|
 | 🛒 | `:shopping cart:` |&amp;#128722;|&amp;#x1F6D2;|
-#### other-object
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Other-Object
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🚬 | `:cigarette:` |&amp;#128684;|&amp;#x1F6AC;|
@@ -1587,8 +1824,10 @@
 | ⚱ | `:funeral urn:` |&amp;#9905;|&amp;#x26B1;|
 | 🗿 | `:moai:` |&amp;#128511;|&amp;#x1F5FF;|
 | 🪧 | `:placard:` |&amp;#129703;|&amp;#x1FAA7;|
+
+<br><br><br>
 ## Symbols
-#### transport-sign
+#### Transport-Sign
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🏧 | `:ATM sign:` |&amp;#127975;|&amp;#x1F3E7;|
@@ -1604,7 +1843,10 @@
 | 🛃 | `:customs:` |&amp;#128707;|&amp;#x1F6C3;|
 | 🛄 | `:baggage claim:` |&amp;#128708;|&amp;#x1F6C4;|
 | 🛅 | `:left luggage:` |&amp;#128709;|&amp;#x1F6C5;|
-#### warning
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Warning
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ⚠ | `:warning:` |&amp;#9888;|&amp;#x26A0;|
@@ -1620,7 +1862,10 @@
 | 🔞 | `:no one under eighteen:` |&amp;#128286;|&amp;#x1F51E;|
 | ☢ | `:radioactive:` |&amp;#9762;|&amp;#x2622;|
 | ☣ | `:biohazard:` |&amp;#9763;|&amp;#x2623;|
-#### arrow
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Arrow
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ⬆ | `:up arrow:` |&amp;#11014;|&amp;#x2B06;|
@@ -1644,7 +1889,10 @@
 | 🔛 | `:ON! arrow:` |&amp;#128283;|&amp;#x1F51B;|
 | 🔜 | `:SOON arrow:` |&amp;#128284;|&amp;#x1F51C;|
 | 🔝 | `:TOP arrow:` |&amp;#128285;|&amp;#x1F51D;|
-#### religion
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Religion
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🛐 | `:place of worship:` |&amp;#128720;|&amp;#x1F6D0;|
@@ -1659,7 +1907,10 @@
 | ☮ | `:peace symbol:` |&amp;#9774;|&amp;#x262E;|
 | 🕎 | `:menorah:` |&amp;#128334;|&amp;#x1F54E;|
 | 🔯 | `:dotted six-pointed star:` |&amp;#128303;|&amp;#x1F52F;|
-#### zodiac
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Zodiac
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ♈ | `:Aries:` |&amp;#9800;|&amp;#x2648;|
@@ -1675,7 +1926,10 @@
 | ♒ | `:Aquarius:` |&amp;#9810;|&amp;#x2652;|
 | ♓ | `:Pisces:` |&amp;#9811;|&amp;#x2653;|
 | ⛎ | `:Ophiuchus:` |&amp;#9934;|&amp;#x26CE;|
-#### av-symbol
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Av-Symbol
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🔀 | `:shuffle tracks button:` |&amp;#128256;|&amp;#x1F500;|
@@ -1702,13 +1956,19 @@
 | 📶 | `:antenna bars:` |&amp;#128246;|&amp;#x1F4F6;|
 | 📳 | `:vibration mode:` |&amp;#128243;|&amp;#x1F4F3;|
 | 📴 | `:mobile phone off:` |&amp;#128244;|&amp;#x1F4F4;|
-#### gender
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Gender
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ♀ | `:female sign:` |&amp;#9792;|&amp;#x2640;|
 | ♂ | `:male sign:` |&amp;#9794;|&amp;#x2642;|
 | ⚧ | `:transgender symbol:` |&amp;#9895;|&amp;#x26A7;|
-#### math
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Math
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ✖ | `:multiply:` |&amp;#10006;|&amp;#x2716;|
@@ -1716,7 +1976,10 @@
 | ➖ | `:minus:` |&amp;#10134;|&amp;#x2796;|
 | ➗ | `:divide:` |&amp;#10135;|&amp;#x2797;|
 | ♾ | `:infinity:` |&amp;#9854;|&amp;#x267E;|
-#### punctuation
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Punctuation
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ‼ | `:double exclamation mark:` |&amp;#8252;|&amp;#x203C;|
@@ -1726,12 +1989,18 @@
 | ❕ | `:white exclamation mark:` |&amp;#10069;|&amp;#x2755;|
 | ❗ | `:red exclamation mark:` |&amp;#10071;|&amp;#x2757;|
 | 〰 | `:wavy dash:` |&amp;#12336;|&amp;#x3030;|
-#### currency
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Currency
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 💱 | `:currency exchange:` |&amp;#128177;|&amp;#x1F4B1;|
 | 💲 | `:heavy dollar sign:` |&amp;#128178;|&amp;#x1F4B2;|
-#### other-symbol
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Other-Symbol
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | ⚕ | `:medical symbol:` |&amp;#9877;|&amp;#x2695;|
@@ -1755,7 +2024,10 @@
 | © | `:copyright:` |&amp;#169;|&amp;#x00A9;|
 | ® | `:registered:` |&amp;#174;|&amp;#x00AE;|
 | ™ | `:trade mark:` |&amp;#8482;|&amp;#x2122;|
-#### keycap
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Keycap
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | #️⃣ | `:keycap: #:` |N/A|N/A|
@@ -1771,7 +2043,10 @@
 | 8️⃣ | `:keycap: 8:` |N/A|N/A|
 | 9️⃣ | `:keycap: 9:` |N/A|N/A|
 | 🔟 | `:keycap: 10:` |&amp;#128287;|&amp;#x1F51F;|
-#### alphanum
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Alphanum
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🔠 | `:input latin uppercase:` |&amp;#128288;|&amp;#x1F520;|
@@ -1813,7 +2088,10 @@
 | ㊙ | `:Japanese “secret” button:` |&amp;#12953;|&amp;#x3299;|
 | 🈺 | `:Japanese “open for business” button:` |&amp;#127546;|&amp;#x1F23A;|
 | 🈵 | `:Japanese “no vacancy” button:` |&amp;#127541;|&amp;#x1F235;|
-#### geometric
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+#### Geometric
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🔴 | `:red circle:` |&amp;#128308;|&amp;#x1F534;|
@@ -1849,9 +2127,11 @@
 | 💠 | `:diamond with a dot:` |&amp;#128160;|&amp;#x1F4A0;|
 | 🔘 | `:radio button:` |&amp;#128280;|&amp;#x1F518;|
 | 🔳 | `:white square button:` |&amp;#128307;|&amp;#x1F533;|
-| 🔲 | `:black square button:` |&amp;#128306;|&amp;#x1F532;|
+| 🔲 | `:black square button:` |&amp;#128306;|&amp;#x1F532;
+
+<br><br><br>
 ## Flags
-#### flag
+#### Flag
 | Emoji | Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|---:|---:|
 | 🏁 | `:chequered flag:` |&amp;#127937;|&amp;#x1F3C1;|
@@ -1862,9 +2142,6 @@
 | 🏳️‍🌈 | `:rainbow flag:` |N/A|N/A|
 | 🏳️‍⚧️ | `:transgender flag:` |N/A|N/A|
 | 🏴‍☠️ | `:pirate flag:` |N/A|N/A|
-
-
-
 
 
 
