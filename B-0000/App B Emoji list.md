@@ -8,9 +8,6 @@
 # A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Full list of all emoji characters
 
 ## Smileys-and-Emotion
-#### Face-Smiling
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |😀|`:grinning face:`|&amp;#128512;|&amp;#x1F600;|
 |😃|`:grinning face with big eyes:`|&amp;#128515;|&amp;#x1F603;|
 |😄|`:grinning face with smiling eyes:`|&amp;#128516;|&amp;#x1F604;|
@@ -24,9 +21,6 @@
 |😉|`:winking face:`|&amp;#128521;|&amp;#x1F609;|
 |😊|`:smiling face with smiling eyes:`|&amp;#128522;|&amp;#x1F60A;|
 |😇|`:smiling face with halo:`|&amp;#128519;|&amp;#x1F607;|
-#### Face-Affection
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🥰|`:smiling face with hearts:`|&amp;#129392;|&amp;#x1F970;|
 |😍|`:smiling face with heart-eyes:`|&amp;#128525;|&amp;#x1F60D;|
 |🤩|`:star-struck:`|&amp;#129321;|&amp;#x1F929;|
@@ -36,48 +30,33 @@
 |😚|`:kissing face with closed eyes:`|&amp;#128538;|&amp;#x1F61A;|
 |😙|`:kissing face with smiling eyes:`|&amp;#128537;|&amp;#x1F619;|
 |🥲|`:smiling face with tear:`|&amp;#129394;|&amp;#x1F972;|
-#### Face-Tongue
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |😋|`:face savoring food:`|&amp;#128523;|&amp;#x1F60B;|
 |😛|`:face with tongue:`|&amp;#128539;|&amp;#x1F61B;|
 |😜|`:winking face with tongue:`|&amp;#128540;|&amp;#x1F61C;|
 |🤪|`:zany face:`|&amp;#129322;|&amp;#x1F92A;|
 |😝|`:squinting face with tongue:`|&amp;#128541;|&amp;#x1F61D;|
 |🤑|`:money-mouth face:`|&amp;#129297;|&amp;#x1F911;|
-#### Face-Hand
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🤗|`:hugging face:`|&amp;#129303;|&amp;#x1F917;|
 |🤭|`:face with hand over mouth:`|&amp;#129325;|&amp;#x1F92D;|
 |🤫|`:shushing face:`|&amp;#129323;|&amp;#x1F92B;|
 |🤔|`:thinking face:`|&amp;#129300;|&amp;#x1F914;|
-#### Face-Neutral-Skeptical
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🤐|`:zipper-mouth face:`|&amp;#129296;|&amp;#x1F910;|
 |🤨|`:face with raised eyebrow:`|&amp;#129320;|&amp;#x1F928;|
 |😐|`:neutral face:`|&amp;#128528;|&amp;#x1F610;|
 |😑|`:expressionless face:`|&amp;#128529;|&amp;#x1F611;|
 |😶|`:face without mouth:`|&amp;#128566;|&amp;#x1F636;|
-|😶‍🌫️|`:face in clouds:`|&amp;#128566;&amp;#8205;&amp;#127787;&amp;#65039;|&amp;#x1F636;&amp;#x200D;&amp;#x1F32B;&amp;#xFE0F;|
+|😶‍🌫️|`:face in clouds:`|<sup>&amp;#128566;&amp;#8205;&amp;#127787;&amp;#65039;</sup>|<sup>&amp;#x1F636;&amp;#x200D;&amp;#x1F32B;&amp;#xFE0F;</sup>|
 |😏|`:smirking face:`|&amp;#128527;|&amp;#x1F60F;|
 |😒|`:unamused face:`|&amp;#128530;|&amp;#x1F612;|
 |🙄|`:face with rolling eyes:`|&amp;#128580;|&amp;#x1F644;|
 |😬|`:grimacing face:`|&amp;#128556;|&amp;#x1F62C;|
-|😮‍💨|`:face exhaling:`|&amp;#128558;&amp;#8205;&amp;#128168;|&amp;#x1F62E;&amp;#x200D;&amp;#x1F4A8;|
+|😮‍💨|`:face exhaling:`|<sup>&amp;#128558;&amp;#8205;&amp;#128168;</sup>|<sup>&amp;#x1F62E;&amp;#x200D;&amp;#x1F4A8;</sup>|
 |🤥|`:lying face:`|&amp;#129317;|&amp;#x1F925;|
-#### Face-Sleepy
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |😌|`:relieved face:`|&amp;#128524;|&amp;#x1F60C;|
 |😔|`:pensive face:`|&amp;#128532;|&amp;#x1F614;|
 |😪|`:sleepy face:`|&amp;#128554;|&amp;#x1F62A;|
 |🤤|`:drooling face:`|&amp;#129316;|&amp;#x1F924;|
 |😴|`:sleeping face:`|&amp;#128564;|&amp;#x1F634;|
-#### Face-Unwell
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |😷|`:face with medical mask:`|&amp;#128567;|&amp;#x1F637;|
 |🤒|`:face with thermometer:`|&amp;#129298;|&amp;#x1F912;|
 |🤕|`:face with head-bandage:`|&amp;#129301;|&amp;#x1F915;|
@@ -88,23 +67,14 @@
 |🥶|`:cold face:`|&amp;#129398;|&amp;#x1F976;|
 |🥴|`:woozy face:`|&amp;#129396;|&amp;#x1F974;|
 |😵|`:knocked-out face:`|&amp;#128565;|&amp;#x1F635;|
-|😵‍💫|`:face with spiral eyes:`|&amp;#128565;&amp;#8205;&amp;#128171;|&amp;#x1F635;&amp;#x200D;&amp;#x1F4AB;|
+|😵‍💫|`:face with spiral eyes:`|<sup>&amp;#128565;&amp;#8205;&amp;#128171;</sup>|<sup>&amp;#x1F635;&amp;#x200D;&amp;#x1F4AB;</sup>|
 |🤯|`:exploding head:`|&amp;#129327;|&amp;#x1F92F;|
-#### Face-Hat
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🤠|`:cowboy hat face:`|&amp;#129312;|&amp;#x1F920;|
 |🥳|`:partying face:`|&amp;#129395;|&amp;#x1F973;|
 |🥸|`:disguised face:`|&amp;#129400;|&amp;#x1F978;|
-#### Face-Glasses
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |😎|`:smiling face with sunglasses:`|&amp;#128526;|&amp;#x1F60E;|
 |🤓|`:nerd face:`|&amp;#129299;|&amp;#x1F913;|
 |🧐|`:face with monocle:`|&amp;#129488;|&amp;#x1F9D0;|
-#### Face-Concerned
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |😕|`:confused face:`|&amp;#128533;|&amp;#x1F615;|
 |😟|`:worried face:`|&amp;#128543;|&amp;#x1F61F;|
 |🙁|`:slightly frowning face:`|&amp;#128577;|&amp;#x1F641;|
@@ -129,9 +99,6 @@
 |😩|`:weary face:`|&amp;#128553;|&amp;#x1F629;|
 |😫|`:tired face:`|&amp;#128555;|&amp;#x1F62B;|
 |🥱|`:yawning face:`|&amp;#129393;|&amp;#x1F971;|
-#### Face-Negative
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |😤|`:face with steam from nose:`|&amp;#128548;|&amp;#x1F624;|
 |😡|`:pouting face:`|&amp;#128545;|&amp;#x1F621;|
 |😠|`:angry face:`|&amp;#128544;|&amp;#x1F620;|
@@ -140,9 +107,6 @@
 |👿|`:angry face with horns:`|&amp;#128127;|&amp;#x1F47F;|
 |💀|`:skull:`|&amp;#128128;|&amp;#x1F480;|
 |☠|`:skull and crossbones:`|&amp;#9760;|&amp;#x2620;|
-#### Face-Costume
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |💩|`:pile of poo:`|&amp;#128169;|&amp;#x1F4A9;|
 |🤡|`:clown face:`|&amp;#129313;|&amp;#x1F921;|
 |👹|`:ogre:`|&amp;#128121;|&amp;#x1F479;|
@@ -151,9 +115,6 @@
 |👽|`:alien:`|&amp;#128125;|&amp;#x1F47D;|
 |👾|`:alien monster:`|&amp;#128126;|&amp;#x1F47E;|
 |🤖|`:robot:`|&amp;#129302;|&amp;#x1F916;|
-#### Cat-Face
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |😺|`:grinning cat:`|&amp;#128570;|&amp;#x1F63A;|
 |😸|`:grinning cat with smiling eyes:`|&amp;#128568;|&amp;#x1F638;|
 |😹|`:cat with tears of joy:`|&amp;#128569;|&amp;#x1F639;|
@@ -163,15 +124,9 @@
 |🙀|`:weary cat:`|&amp;#128576;|&amp;#x1F640;|
 |😿|`:crying cat:`|&amp;#128575;|&amp;#x1F63F;|
 |😾|`:pouting cat:`|&amp;#128574;|&amp;#x1F63E;|
-#### Monkey-Face
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🙈|`:see-no-evil monkey:`|&amp;#128584;|&amp;#x1F648;|
 |🙉|`:hear-no-evil monkey:`|&amp;#128585;|&amp;#x1F649;|
 |🙊|`:speak-no-evil monkey:`|&amp;#128586;|&amp;#x1F64A;|
-#### Emotion
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |💋|`:kiss mark:`|&amp;#128139;|&amp;#x1F48B;|
 |💌|`:love letter:`|&amp;#128140;|&amp;#x1F48C;|
 |💘|`:heart with arrow:`|&amp;#128152;|&amp;#x1F498;|
@@ -184,8 +139,8 @@
 |💟|`:heart decoration:`|&amp;#128159;|&amp;#x1F49F;|
 |❣|`:heart exclamation:`|&amp;#10083;|&amp;#x2763;|
 |💔|`:broken heart:`|&amp;#128148;|&amp;#x1F494;|
-|❤️‍🔥|`:heart on fire:`|&amp;#10084;&amp;#65039;&amp;#8205;|&amp;#x2764;&amp;#xFE0F;&amp;#x200D;|
-|❤️‍🩹|`:mending heart:`|&amp;#10084;&amp;#65039;&amp;#8205;|&amp;#x2764;&amp;#xFE0F;&amp;#x200D;|
+|❤️‍🔥|`:heart on fire:`|<sup>&amp;#10084;&amp;#65039;&amp;#8205;</sup>|<sup>&amp;#x2764;&amp;#xFE0F;&amp;#x200D;</sup>|
+|❤️‍🩹|`:mending heart:`|<sup>&amp;#10084;&amp;#65039;&amp;#8205;</sup>|<sup>&amp;#x2764;&amp;#xFE0F;&amp;#x200D;</sup>|
 |❤|`:red heart:`|&amp;#10084;|&amp;#x2764;|
 |🧡|`:orange heart:`|&amp;#129505;|&amp;#x1F9E1;|
 |💛|`:yellow heart:`|&amp;#128155;|&amp;#x1F49B;|
@@ -204,23 +159,16 @@
 |🕳|`:hole:`|&amp;#128371;|&amp;#x1F573;|
 |💣|`:bomb:`|&amp;#128163;|&amp;#x1F4A3;|
 |💬|`:speech balloon:`|&amp;#128172;|&amp;#x1F4AC;|
-|👁️‍🗨️|`:eye in speech bubble:`|&amp;#128065;&amp;#65039;&amp;#8205;&amp;#128488;&amp;#65039;|&amp;#x1F441;&amp;#xFE0F;&amp;#x200D;&amp;#x1F5E8;&amp;#xFE0F;|
+|👁️‍🗨️|`:eye in speech bubble:`|<sup>&amp;#128065;&amp;#65039;&amp;#8205;&amp;#128488;&amp;#65039;</sup>|<sup>&amp;#x1F441;&amp;#xFE0F;&amp;#x200D;&amp;#x1F5E8;&amp;#xFE0F;</sup>|
 |🗨|`:left speech bubble:`|&amp;#128488;|&amp;#x1F5E8;|
 |🗯|`:right anger bubble:`|&amp;#128495;|&amp;#x1F5EF;|
 |💭|`:thought balloon:`|&amp;#128173;|&amp;#x1F4AD;|
 |💤|`:zzz:`|&amp;#128164;|&amp;#x1F4A4;|
-## People-and-Body
-#### Hand-Fingers-Open
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |👋|`:waving hand:`|&amp;#128075;|&amp;#x1F44B;|
 |🤚|`:raised back of hand:`|&amp;#129306;|&amp;#x1F91A;|
 |🖐|`:hand with fingers splayed:`|&amp;#128400;|&amp;#x1F590;|
 |✋|`:raised hand:`|&amp;#9995;|&amp;#x270B;|
 |🖖|`:vulcan salute:`|&amp;#128406;|&amp;#x1F596;|
-#### Hand-Fingers-Partial
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |👌|`:OK hand:`|&amp;#128076;|&amp;#x1F44C;|
 |🤌|`:pinched fingers:`|&amp;#129292;|&amp;#x1F90C;|
 |🤏|`:pinching hand:`|&amp;#129295;|&amp;#x1F90F;|
@@ -229,42 +177,27 @@
 |🤟|`:love-you gesture:`|&amp;#129311;|&amp;#x1F91F;|
 |🤘|`:sign of the horns:`|&amp;#129304;|&amp;#x1F918;|
 |🤙|`:call me hand:`|&amp;#129305;|&amp;#x1F919;|
-#### Hand-Single-Finger
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |👈|`:backhand index pointing left:`|&amp;#128072;|&amp;#x1F448;|
 |👉|`:backhand index pointing right:`|&amp;#128073;|&amp;#x1F449;|
 |👆|`:backhand index pointing up:`|&amp;#128070;|&amp;#x1F446;|
 |🖕|`:middle finger:`|&amp;#128405;|&amp;#x1F595;|
 |👇|`:backhand index pointing down:`|&amp;#128071;|&amp;#x1F447;|
 |☝|`:index pointing up:`|&amp;#9757;|&amp;#x261D;|
-#### Hand-Fingers-Closed
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |👍|`:thumbs up:`|&amp;#128077;|&amp;#x1F44D;|
 |👎|`:thumbs down:`|&amp;#128078;|&amp;#x1F44E;|
 |✊|`:raised fist:`|&amp;#9994;|&amp;#x270A;|
 |👊|`:oncoming fist:`|&amp;#128074;|&amp;#x1F44A;|
 |🤛|`:left-facing fist:`|&amp;#129307;|&amp;#x1F91B;|
 |🤜|`:right-facing fist:`|&amp;#129308;|&amp;#x1F91C;|
-#### Hands
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |👏|`:clapping hands:`|&amp;#128079;|&amp;#x1F44F;|
 |🙌|`:raising hands:`|&amp;#128588;|&amp;#x1F64C;|
 |👐|`:open hands:`|&amp;#128080;|&amp;#x1F450;|
 |🤲|`:palms up together:`|&amp;#129330;|&amp;#x1F932;|
 |🤝|`:handshake:`|&amp;#129309;|&amp;#x1F91D;|
 |🙏|`:folded hands:`|&amp;#128591;|&amp;#x1F64F;|
-#### Hand-Prop
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |✍|`:writing hand:`|&amp;#9997;|&amp;#x270D;|
 |💅|`:nail polish:`|&amp;#128133;|&amp;#x1F485;|
 |🤳|`:selfie:`|&amp;#129331;|&amp;#x1F933;|
-#### Body-Parts
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |💪|`:flexed biceps:`|&amp;#128170;|&amp;#x1F4AA;|
 |🦾|`:mechanical arm:`|&amp;#129470;|&amp;#x1F9BE;|
 |🦿|`:mechanical leg:`|&amp;#129471;|&amp;#x1F9BF;|
@@ -282,9 +215,6 @@
 |👁|`:eye:`|&amp;#128065;|&amp;#x1F441;|
 |👅|`:tongue:`|&amp;#128069;|&amp;#x1F445;|
 |👄|`:mouth:`|&amp;#128068;|&amp;#x1F444;|
-#### Person
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |👶|`:baby:`|&amp;#128118;|&amp;#x1F476;|
 |🧒|`:child:`|&amp;#129490;|&amp;#x1F9D2;|
 |👦|`:boy:`|&amp;#128102;|&amp;#x1F466;|
@@ -293,332 +223,300 @@
 |👱|`:person: blond hair:`|&amp;#128113;|&amp;#x1F471;|
 |👨|`:man:`|&amp;#128104;|&amp;#x1F468;|
 |🧔|`:person: beard:`|&amp;#129492;|&amp;#x1F9D4;|
-|🧔‍♂️|`:man: beard:`|&amp;#129492;&amp;#8205;&amp;#9794;|&amp;#x1F9D4;&amp;#x200D;&amp;#x2642;|
-|🧔‍♀️|`:woman: beard:`|&amp;#129492;&amp;#8205;&amp;#9792;|&amp;#x1F9D4;&amp;#x200D;&amp;#x2640;|
-|👨‍🦰|`:man: red hair:`|&amp;#128104;&amp;#8205;&amp;#129456;|&amp;#x1F468;&amp;#x200D;&amp;#x1F9B0;|
-|👨‍🦱|`:man: curly hair:`|&amp;#128104;&amp;#8205;&amp;#129457;|&amp;#x1F468;&amp;#x200D;&amp;#x1F9B1;|
-|👨‍🦳|`:man: white hair:`|&amp;#128104;&amp;#8205;&amp;#129459;|&amp;#x1F468;&amp;#x200D;&amp;#x1F9B3;|
-|👨‍🦲|`:man: bald:`|&amp;#128104;&amp;#8205;&amp;#129458;|&amp;#x1F468;&amp;#x200D;&amp;#x1F9B2;|
+|🧔‍♂️|`:man: beard:`|<sup>&amp;#129492;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9D4;&amp;#x200D;&amp;#x2642;</sup>|
+|🧔‍♀️|`:woman: beard:`|<sup>&amp;#129492;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9D4;&amp;#x200D;&amp;#x2640;</sup>|
+|👨‍🦰|`:man: red hair:`|<sup>&amp;#128104;&amp;#8205;&amp;#129456;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F9B0;</sup>|
+|👨‍🦱|`:man: curly hair:`|<sup>&amp;#128104;&amp;#8205;&amp;#129457;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F9B1;</sup>|
+|👨‍🦳|`:man: white hair:`|<sup>&amp;#128104;&amp;#8205;&amp;#129459;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F9B3;</sup>|
+|👨‍🦲|`:man: bald:`|<sup>&amp;#128104;&amp;#8205;&amp;#129458;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F9B2;</sup>|
 |👩|`:woman:`|&amp;#128105;|&amp;#x1F469;|
-|👩‍🦰|`:woman: red hair:`|&amp;#128105;&amp;#8205;&amp;#129456;|&amp;#x1F469;&amp;#x200D;&amp;#x1F9B0;|
-|🧑‍🦰|`:person: red hair:`|&amp;#129489;&amp;#8205;&amp;#129456;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9B0;|
-|👩‍🦱|`:woman: curly hair:`|&amp;#128105;&amp;#8205;&amp;#129457;|&amp;#x1F469;&amp;#x200D;&amp;#x1F9B1;|
-|🧑‍🦱|`:person: curly hair:`|&amp;#129489;&amp;#8205;&amp;#129457;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9B1;|
-|👩‍🦳|`:woman: white hair:`|&amp;#128105;&amp;#8205;&amp;#129459;|&amp;#x1F469;&amp;#x200D;&amp;#x1F9B3;|
-|🧑‍🦳|`:person: white hair:`|&amp;#129489;&amp;#8205;&amp;#129459;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9B3;|
-|👩‍🦲|`:woman: bald:`|&amp;#128105;&amp;#8205;&amp;#129458;|&amp;#x1F469;&amp;#x200D;&amp;#x1F9B2;|
-|🧑‍🦲|`:person: bald:`|&amp;#129489;&amp;#8205;&amp;#129458;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9B2;|
-|👱‍♀️|`:woman: blond hair:`|&amp;#128113;&amp;#8205;&amp;#9792;|&amp;#x1F471;&amp;#x200D;&amp;#x2640;|
-|👱‍♂️|`:man: blond hair:`|&amp;#128113;&amp;#8205;&amp;#9794;|&amp;#x1F471;&amp;#x200D;&amp;#x2642;|
+|👩‍🦰|`:woman: red hair:`|<sup>&amp;#128105;&amp;#8205;&amp;#129456;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F9B0;</sup>|
+|🧑‍🦰|`:person: red hair:`|<sup>&amp;#129489;&amp;#8205;&amp;#129456;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9B0;</sup>|
+|👩‍🦱|`:woman: curly hair:`|<sup>&amp;#128105;&amp;#8205;&amp;#129457;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F9B1;</sup>|
+|🧑‍🦱|`:person: curly hair:`|<sup>&amp;#129489;&amp;#8205;&amp;#129457;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9B1;</sup>|
+|👩‍🦳|`:woman: white hair:`|<sup>&amp;#128105;&amp;#8205;&amp;#129459;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F9B3;</sup>|
+|🧑‍🦳|`:person: white hair:`|<sup>&amp;#129489;&amp;#8205;&amp;#129459;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9B3;</sup>|
+|👩‍🦲|`:woman: bald:`|<sup>&amp;#128105;&amp;#8205;&amp;#129458;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F9B2;</sup>|
+|🧑‍🦲|`:person: bald:`|<sup>&amp;#129489;&amp;#8205;&amp;#129458;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9B2;</sup>|
+|👱‍♀️|`:woman: blond hair:`|<sup>&amp;#128113;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F471;&amp;#x200D;&amp;#x2640;</sup>|
+|👱‍♂️|`:man: blond hair:`|<sup>&amp;#128113;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F471;&amp;#x200D;&amp;#x2642;</sup>|
 |🧓|`:older person:`|&amp;#129491;|&amp;#x1F9D3;|
 |👴|`:old man:`|&amp;#128116;|&amp;#x1F474;|
 |👵|`:old woman:`|&amp;#128117;|&amp;#x1F475;|
-#### Person-Gesture
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🙍|`:person frowning:`|&amp;#128589;|&amp;#x1F64D;|
-|🙍‍♂️|`:man frowning:`|&amp;#128589;&amp;#8205;&amp;#9794;|&amp;#x1F64D;&amp;#x200D;&amp;#x2642;|
-|🙍‍♀️|`:woman frowning:`|&amp;#128589;&amp;#8205;&amp;#9792;|&amp;#x1F64D;&amp;#x200D;&amp;#x2640;|
+|🙍‍♂️|`:man frowning:`|<sup>&amp;#128589;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F64D;&amp;#x200D;&amp;#x2642;</sup>|
+|🙍‍♀️|`:woman frowning:`|<sup>&amp;#128589;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F64D;&amp;#x200D;&amp;#x2640;</sup>|
 |🙎|`:person pouting:`|&amp;#128590;|&amp;#x1F64E;|
-|🙎‍♂️|`:man pouting:`|&amp;#128590;&amp;#8205;&amp;#9794;|&amp;#x1F64E;&amp;#x200D;&amp;#x2642;|
-|🙎‍♀️|`:woman pouting:`|&amp;#128590;&amp;#8205;&amp;#9792;|&amp;#x1F64E;&amp;#x200D;&amp;#x2640;|
+|🙎‍♂️|`:man pouting:`|<sup>&amp;#128590;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F64E;&amp;#x200D;&amp;#x2642;</sup>|
+|🙎‍♀️|`:woman pouting:`|<sup>&amp;#128590;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F64E;&amp;#x200D;&amp;#x2640;</sup>|
 |🙅|`:person gesturing NO:`|&amp;#128581;|&amp;#x1F645;|
-|🙅‍♂️|`:man gesturing NO:`|&amp;#128581;&amp;#8205;&amp;#9794;|&amp;#x1F645;&amp;#x200D;&amp;#x2642;|
-|🙅‍♀️|`:woman gesturing NO:`|&amp;#128581;&amp;#8205;&amp;#9792;|&amp;#x1F645;&amp;#x200D;&amp;#x2640;|
+|🙅‍♂️|`:man gesturing NO:`|<sup>&amp;#128581;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F645;&amp;#x200D;&amp;#x2642;</sup>|
+|🙅‍♀️|`:woman gesturing NO:`|<sup>&amp;#128581;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F645;&amp;#x200D;&amp;#x2640;</sup>|
 |🙆|`:person gesturing OK:`|&amp;#128582;|&amp;#x1F646;|
-|🙆‍♂️|`:man gesturing OK:`|&amp;#128582;&amp;#8205;&amp;#9794;|&amp;#x1F646;&amp;#x200D;&amp;#x2642;|
-|🙆‍♀️|`:woman gesturing OK:`|&amp;#128582;&amp;#8205;&amp;#9792;|&amp;#x1F646;&amp;#x200D;&amp;#x2640;|
+|🙆‍♂️|`:man gesturing OK:`|<sup>&amp;#128582;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F646;&amp;#x200D;&amp;#x2642;</sup>|
+|🙆‍♀️|`:woman gesturing OK:`|<sup>&amp;#128582;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F646;&amp;#x200D;&amp;#x2640;</sup>|
 |💁|`:person tipping hand:`|&amp;#128129;|&amp;#x1F481;|
-|💁‍♂️|`:man tipping hand:`|&amp;#128129;&amp;#8205;&amp;#9794;|&amp;#x1F481;&amp;#x200D;&amp;#x2642;|
-|💁‍♀️|`:woman tipping hand:`|&amp;#128129;&amp;#8205;&amp;#9792;|&amp;#x1F481;&amp;#x200D;&amp;#x2640;|
+|💁‍♂️|`:man tipping hand:`|<sup>&amp;#128129;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F481;&amp;#x200D;&amp;#x2642;</sup>|
+|💁‍♀️|`:woman tipping hand:`|<sup>&amp;#128129;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F481;&amp;#x200D;&amp;#x2640;</sup>|
 |🙋|`:person raising hand:`|&amp;#128587;|&amp;#x1F64B;|
-|🙋‍♂️|`:man raising hand:`|&amp;#128587;&amp;#8205;&amp;#9794;|&amp;#x1F64B;&amp;#x200D;&amp;#x2642;|
-|🙋‍♀️|`:woman raising hand:`|&amp;#128587;&amp;#8205;&amp;#9792;|&amp;#x1F64B;&amp;#x200D;&amp;#x2640;|
+|🙋‍♂️|`:man raising hand:`|<sup>&amp;#128587;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F64B;&amp;#x200D;&amp;#x2642;</sup>|
+|🙋‍♀️|`:woman raising hand:`|<sup>&amp;#128587;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F64B;&amp;#x200D;&amp;#x2640;</sup>|
 |🧏|`:deaf person:`|&amp;#129487;|&amp;#x1F9CF;|
-|🧏‍♂️|`:deaf man:`|&amp;#129487;&amp;#8205;&amp;#9794;|&amp;#x1F9CF;&amp;#x200D;&amp;#x2642;|
-|🧏‍♀️|`:deaf woman:`|&amp;#129487;&amp;#8205;&amp;#9792;|&amp;#x1F9CF;&amp;#x200D;&amp;#x2640;|
+|🧏‍♂️|`:deaf man:`|<sup>&amp;#129487;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9CF;&amp;#x200D;&amp;#x2642;</sup>|
+|🧏‍♀️|`:deaf woman:`|<sup>&amp;#129487;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9CF;&amp;#x200D;&amp;#x2640;</sup>|
 |🙇|`:person bowing:`|&amp;#128583;|&amp;#x1F647;|
-|🙇‍♂️|`:man bowing:`|&amp;#128583;&amp;#8205;&amp;#9794;|&amp;#x1F647;&amp;#x200D;&amp;#x2642;|
-|🙇‍♀️|`:woman bowing:`|&amp;#128583;&amp;#8205;&amp;#9792;|&amp;#x1F647;&amp;#x200D;&amp;#x2640;|
+|🙇‍♂️|`:man bowing:`|<sup>&amp;#128583;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F647;&amp;#x200D;&amp;#x2642;</sup>|
+|🙇‍♀️|`:woman bowing:`|<sup>&amp;#128583;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F647;&amp;#x200D;&amp;#x2640;</sup>|
 |🤦|`:person facepalming:`|&amp;#129318;|&amp;#x1F926;|
-|🤦‍♂️|`:man facepalming:`|&amp;#129318;&amp;#8205;&amp;#9794;|&amp;#x1F926;&amp;#x200D;&amp;#x2642;|
-|🤦‍♀️|`:woman facepalming:`|&amp;#129318;&amp;#8205;&amp;#9792;|&amp;#x1F926;&amp;#x200D;&amp;#x2640;|
+|🤦‍♂️|`:man facepalming:`|<sup>&amp;#129318;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F926;&amp;#x200D;&amp;#x2642;</sup>|
+|🤦‍♀️|`:woman facepalming:`|<sup>&amp;#129318;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F926;&amp;#x200D;&amp;#x2640;</sup>|
 |🤷|`:person shrugging:`|&amp;#129335;|&amp;#x1F937;|
-|🤷‍♂️|`:man shrugging:`|&amp;#129335;&amp;#8205;&amp;#9794;|&amp;#x1F937;&amp;#x200D;&amp;#x2642;|
-|🤷‍♀️|`:woman shrugging:`|&amp;#129335;&amp;#8205;&amp;#9792;|&amp;#x1F937;&amp;#x200D;&amp;#x2640;|
-#### Person-Role
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
-|🧑‍⚕️|`:health worker:`|&amp;#129489;&amp;#8205;&amp;#9877;|&amp;#x1F9D1;&amp;#x200D;&amp;#x2695;|
-|👨‍⚕️|`:man health worker:`|&amp;#128104;&amp;#8205;&amp;#9877;|&amp;#x1F468;&amp;#x200D;&amp;#x2695;|
-|👩‍⚕️|`:woman health worker:`|&amp;#128105;&amp;#8205;&amp;#9877;|&amp;#x1F469;&amp;#x200D;&amp;#x2695;|
-|🧑‍🎓|`:student:`|&amp;#129489;&amp;#8205;&amp;#127891;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F393;|
-|👨‍🎓|`:man student:`|&amp;#128104;&amp;#8205;&amp;#127891;|&amp;#x1F468;&amp;#x200D;&amp;#x1F393;|
-|👩‍🎓|`:woman student:`|&amp;#128105;&amp;#8205;&amp;#127891;|&amp;#x1F469;&amp;#x200D;&amp;#x1F393;|
-|🧑‍🏫|`:teacher:`|&amp;#129489;&amp;#8205;&amp;#127979;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F3EB;|
-|👨‍🏫|`:man teacher:`|&amp;#128104;&amp;#8205;&amp;#127979;|&amp;#x1F468;&amp;#x200D;&amp;#x1F3EB;|
-|👩‍🏫|`:woman teacher:`|&amp;#128105;&amp;#8205;&amp;#127979;|&amp;#x1F469;&amp;#x200D;&amp;#x1F3EB;|
-|🧑‍⚖️|`:judge:`|&amp;#129489;&amp;#8205;&amp;#9878;|&amp;#x1F9D1;&amp;#x200D;&amp;#x2696;|
-|👨‍⚖️|`:man judge:`|&amp;#128104;&amp;#8205;&amp;#9878;|&amp;#x1F468;&amp;#x200D;&amp;#x2696;|
-|👩‍⚖️|`:woman judge:`|&amp;#128105;&amp;#8205;&amp;#9878;|&amp;#x1F469;&amp;#x200D;&amp;#x2696;|
-|🧑‍🌾|`:farmer:`|&amp;#129489;&amp;#8205;&amp;#127806;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F33E;|
-|👨‍🌾|`:man farmer:`|&amp;#128104;&amp;#8205;&amp;#127806;|&amp;#x1F468;&amp;#x200D;&amp;#x1F33E;|
-|👩‍🌾|`:woman farmer:`|&amp;#128105;&amp;#8205;&amp;#127806;|&amp;#x1F469;&amp;#x200D;&amp;#x1F33E;|
-|🧑‍🍳|`:cook:`|&amp;#129489;&amp;#8205;&amp;#127859;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F373;|
-|👨‍🍳|`:man cook:`|&amp;#128104;&amp;#8205;&amp;#127859;|&amp;#x1F468;&amp;#x200D;&amp;#x1F373;|
-|👩‍🍳|`:woman cook:`|&amp;#128105;&amp;#8205;&amp;#127859;|&amp;#x1F469;&amp;#x200D;&amp;#x1F373;|
-|🧑‍🔧|`:mechanic:`|&amp;#129489;&amp;#8205;&amp;#128295;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F527;|
-|👨‍🔧|`:man mechanic:`|&amp;#128104;&amp;#8205;&amp;#128295;|&amp;#x1F468;&amp;#x200D;&amp;#x1F527;|
-|👩‍🔧|`:woman mechanic:`|&amp;#128105;&amp;#8205;&amp;#128295;|&amp;#x1F469;&amp;#x200D;&amp;#x1F527;|
-|🧑‍🏭|`:factory worker:`|&amp;#129489;&amp;#8205;&amp;#127981;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F3ED;|
-|👨‍🏭|`:man factory worker:`|&amp;#128104;&amp;#8205;&amp;#127981;|&amp;#x1F468;&amp;#x200D;&amp;#x1F3ED;|
-|👩‍🏭|`:woman factory worker:`|&amp;#128105;&amp;#8205;&amp;#127981;|&amp;#x1F469;&amp;#x200D;&amp;#x1F3ED;|
-|🧑‍💼|`:office worker:`|&amp;#129489;&amp;#8205;&amp;#128188;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F4BC;|
-|👨‍💼|`:man office worker:`|&amp;#128104;&amp;#8205;&amp;#128188;|&amp;#x1F468;&amp;#x200D;&amp;#x1F4BC;|
-|👩‍💼|`:woman office worker:`|&amp;#128105;&amp;#8205;&amp;#128188;|&amp;#x1F469;&amp;#x200D;&amp;#x1F4BC;|
-|🧑‍🔬|`:scientist:`|&amp;#129489;&amp;#8205;&amp;#128300;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F52C;|
-|👨‍🔬|`:man scientist:`|&amp;#128104;&amp;#8205;&amp;#128300;|&amp;#x1F468;&amp;#x200D;&amp;#x1F52C;|
-|👩‍🔬|`:woman scientist:`|&amp;#128105;&amp;#8205;&amp;#128300;|&amp;#x1F469;&amp;#x200D;&amp;#x1F52C;|
-|🧑‍💻|`:technologist:`|&amp;#129489;&amp;#8205;&amp;#128187;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F4BB;|
-|👨‍💻|`:man technologist:`|&amp;#128104;&amp;#8205;&amp;#128187;|&amp;#x1F468;&amp;#x200D;&amp;#x1F4BB;|
-|👩‍💻|`:woman technologist:`|&amp;#128105;&amp;#8205;&amp;#128187;|&amp;#x1F469;&amp;#x200D;&amp;#x1F4BB;|
-|🧑‍🎤|`:singer:`|&amp;#129489;&amp;#8205;&amp;#127908;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F3A4;|
-|👨‍🎤|`:man singer:`|&amp;#128104;&amp;#8205;&amp;#127908;|&amp;#x1F468;&amp;#x200D;&amp;#x1F3A4;|
-|👩‍🎤|`:woman singer:`|&amp;#128105;&amp;#8205;&amp;#127908;|&amp;#x1F469;&amp;#x200D;&amp;#x1F3A4;|
-|🧑‍🎨|`:artist:`|&amp;#129489;&amp;#8205;&amp;#127912;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F3A8;|
-|👨‍🎨|`:man artist:`|&amp;#128104;&amp;#8205;&amp;#127912;|&amp;#x1F468;&amp;#x200D;&amp;#x1F3A8;|
-|👩‍🎨|`:woman artist:`|&amp;#128105;&amp;#8205;&amp;#127912;|&amp;#x1F469;&amp;#x200D;&amp;#x1F3A8;|
-|🧑‍✈️|`:pilot:`|&amp;#129489;&amp;#8205;&amp;#9992;|&amp;#x1F9D1;&amp;#x200D;&amp;#x2708;|
-|👨‍✈️|`:man pilot:`|&amp;#128104;&amp;#8205;&amp;#9992;|&amp;#x1F468;&amp;#x200D;&amp;#x2708;|
-|👩‍✈️|`:woman pilot:`|&amp;#128105;&amp;#8205;&amp;#9992;|&amp;#x1F469;&amp;#x200D;&amp;#x2708;|
-|🧑‍🚀|`:astronaut:`|&amp;#129489;&amp;#8205;&amp;#128640;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F680;|
-|👨‍🚀|`:man astronaut:`|&amp;#128104;&amp;#8205;&amp;#128640;|&amp;#x1F468;&amp;#x200D;&amp;#x1F680;|
-|👩‍🚀|`:woman astronaut:`|&amp;#128105;&amp;#8205;&amp;#128640;|&amp;#x1F469;&amp;#x200D;&amp;#x1F680;|
-|🧑‍🚒|`:firefighter:`|&amp;#129489;&amp;#8205;&amp;#128658;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F692;|
-|👨‍🚒|`:man firefighter:`|&amp;#128104;&amp;#8205;&amp;#128658;|&amp;#x1F468;&amp;#x200D;&amp;#x1F692;|
-|👩‍🚒|`:woman firefighter:`|&amp;#128105;&amp;#8205;&amp;#128658;|&amp;#x1F469;&amp;#x200D;&amp;#x1F692;|
+|🤷‍♂️|`:man shrugging:`|<sup>&amp;#129335;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F937;&amp;#x200D;&amp;#x2642;</sup>|
+|🤷‍♀️|`:woman shrugging:`|<sup>&amp;#129335;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F937;&amp;#x200D;&amp;#x2640;</sup>|
+|🧑‍⚕️|`:health worker:`|<sup>&amp;#129489;&amp;#8205;&amp;#9877;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x2695;</sup>|
+|👨‍⚕️|`:man health worker:`|<sup>&amp;#128104;&amp;#8205;&amp;#9877;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x2695;</sup>|
+|👩‍⚕️|`:woman health worker:`|<sup>&amp;#128105;&amp;#8205;&amp;#9877;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x2695;</sup>|
+|🧑‍🎓|`:student:`|<sup>&amp;#129489;&amp;#8205;&amp;#127891;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F393;</sup>|
+|👨‍🎓|`:man student:`|<sup>&amp;#128104;&amp;#8205;&amp;#127891;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F393;</sup>|
+|👩‍🎓|`:woman student:`|<sup>&amp;#128105;&amp;#8205;&amp;#127891;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F393;</sup>|
+|🧑‍🏫|`:teacher:`|<sup>&amp;#129489;&amp;#8205;&amp;#127979;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F3EB;</sup>|
+|👨‍🏫|`:man teacher:`|<sup>&amp;#128104;&amp;#8205;&amp;#127979;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F3EB;</sup>|
+|👩‍🏫|`:woman teacher:`|<sup>&amp;#128105;&amp;#8205;&amp;#127979;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F3EB;</sup>|
+|🧑‍⚖️|`:judge:`|<sup>&amp;#129489;&amp;#8205;&amp;#9878;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x2696;</sup>|
+|👨‍⚖️|`:man judge:`|<sup>&amp;#128104;&amp;#8205;&amp;#9878;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x2696;</sup>|
+|👩‍⚖️|`:woman judge:`|<sup>&amp;#128105;&amp;#8205;&amp;#9878;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x2696;</sup>|
+|🧑‍🌾|`:farmer:`|<sup>&amp;#129489;&amp;#8205;&amp;#127806;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F33E;</sup>|
+|👨‍🌾|`:man farmer:`|<sup>&amp;#128104;&amp;#8205;&amp;#127806;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F33E;</sup>|
+|👩‍🌾|`:woman farmer:`|<sup>&amp;#128105;&amp;#8205;&amp;#127806;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F33E;</sup>|
+|🧑‍🍳|`:cook:`|<sup>&amp;#129489;&amp;#8205;&amp;#127859;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F373;</sup>|
+|👨‍🍳|`:man cook:`|<sup>&amp;#128104;&amp;#8205;&amp;#127859;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F373;</sup>|
+|👩‍🍳|`:woman cook:`|<sup>&amp;#128105;&amp;#8205;&amp;#127859;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F373;</sup>|
+|🧑‍🔧|`:mechanic:`|<sup>&amp;#129489;&amp;#8205;&amp;#128295;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F527;</sup>|
+|👨‍🔧|`:man mechanic:`|<sup>&amp;#128104;&amp;#8205;&amp;#128295;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F527;</sup>|
+|👩‍🔧|`:woman mechanic:`|<sup>&amp;#128105;&amp;#8205;&amp;#128295;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F527;</sup>|
+|🧑‍🏭|`:factory worker:`|<sup>&amp;#129489;&amp;#8205;&amp;#127981;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F3ED;</sup>|
+|👨‍🏭|`:man factory worker:`|<sup>&amp;#128104;&amp;#8205;&amp;#127981;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F3ED;</sup>|
+|👩‍🏭|`:woman factory worker:`|<sup>&amp;#128105;&amp;#8205;&amp;#127981;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F3ED;</sup>|
+|🧑‍💼|`:office worker:`|<sup>&amp;#129489;&amp;#8205;&amp;#128188;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F4BC;</sup>|
+|👨‍💼|`:man office worker:`|<sup>&amp;#128104;&amp;#8205;&amp;#128188;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F4BC;</sup>|
+|👩‍💼|`:woman office worker:`|<sup>&amp;#128105;&amp;#8205;&amp;#128188;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F4BC;</sup>|
+|🧑‍🔬|`:scientist:`|<sup>&amp;#129489;&amp;#8205;&amp;#128300;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F52C;</sup>|
+|👨‍🔬|`:man scientist:`|<sup>&amp;#128104;&amp;#8205;&amp;#128300;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F52C;</sup>|
+|👩‍🔬|`:woman scientist:`|<sup>&amp;#128105;&amp;#8205;&amp;#128300;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F52C;</sup>|
+|🧑‍💻|`:technologist:`|<sup>&amp;#129489;&amp;#8205;&amp;#128187;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F4BB;</sup>|
+|👨‍💻|`:man technologist:`|<sup>&amp;#128104;&amp;#8205;&amp;#128187;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F4BB;</sup>|
+|👩‍💻|`:woman technologist:`|<sup>&amp;#128105;&amp;#8205;&amp;#128187;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F4BB;</sup>|
+|🧑‍🎤|`:singer:`|<sup>&amp;#129489;&amp;#8205;&amp;#127908;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F3A4;</sup>|
+|👨‍🎤|`:man singer:`|<sup>&amp;#128104;&amp;#8205;&amp;#127908;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F3A4;</sup>|
+|👩‍🎤|`:woman singer:`|<sup>&amp;#128105;&amp;#8205;&amp;#127908;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F3A4;</sup>|
+|🧑‍🎨|`:artist:`|<sup>&amp;#129489;&amp;#8205;&amp;#127912;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F3A8;</sup>|
+|👨‍🎨|`:man artist:`|<sup>&amp;#128104;&amp;#8205;&amp;#127912;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F3A8;</sup>|
+|👩‍🎨|`:woman artist:`|<sup>&amp;#128105;&amp;#8205;&amp;#127912;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F3A8;</sup>|
+|🧑‍✈️|`:pilot:`|<sup>&amp;#129489;&amp;#8205;&amp;#9992;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x2708;</sup>|
+|👨‍✈️|`:man pilot:`|<sup>&amp;#128104;&amp;#8205;&amp;#9992;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x2708;</sup>|
+|👩‍✈️|`:woman pilot:`|<sup>&amp;#128105;&amp;#8205;&amp;#9992;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x2708;</sup>|
+|🧑‍🚀|`:astronaut:`|<sup>&amp;#129489;&amp;#8205;&amp;#128640;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F680;</sup>|
+|👨‍🚀|`:man astronaut:`|<sup>&amp;#128104;&amp;#8205;&amp;#128640;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F680;</sup>|
+|👩‍🚀|`:woman astronaut:`|<sup>&amp;#128105;&amp;#8205;&amp;#128640;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F680;</sup>|
+|🧑‍🚒|`:firefighter:`|<sup>&amp;#129489;&amp;#8205;&amp;#128658;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F692;</sup>|
+|👨‍🚒|`:man firefighter:`|<sup>&amp;#128104;&amp;#8205;&amp;#128658;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F692;</sup>|
+|👩‍🚒|`:woman firefighter:`|<sup>&amp;#128105;&amp;#8205;&amp;#128658;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F692;</sup>|
 |👮|`:police officer:`|&amp;#128110;|&amp;#x1F46E;|
-|👮‍♂️|`:man police officer:`|&amp;#128110;&amp;#8205;&amp;#9794;|&amp;#x1F46E;&amp;#x200D;&amp;#x2642;|
-|👮‍♀️|`:woman police officer:`|&amp;#128110;&amp;#8205;&amp;#9792;|&amp;#x1F46E;&amp;#x200D;&amp;#x2640;|
+|👮‍♂️|`:man police officer:`|<sup>&amp;#128110;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F46E;&amp;#x200D;&amp;#x2642;</sup>|
+|👮‍♀️|`:woman police officer:`|<sup>&amp;#128110;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F46E;&amp;#x200D;&amp;#x2640;</sup>|
 |🕵|`:detective:`|&amp;#128373;|&amp;#x1F575;|
-|🕵️‍♂️|`:man detective:`|&amp;#128373;&amp;#65039;&amp;#8205;&amp;#9794;&amp;#65039;|&amp;#x1F575;&amp;#xFE0F;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;|
-|🕵️‍♀️|`:woman detective:`|&amp;#128373;&amp;#65039;&amp;#8205;&amp;#9792;&amp;#65039;|&amp;#x1F575;&amp;#xFE0F;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;|
+|🕵️‍♂️|`:man detective:`|<sup>&amp;#128373;&amp;#65039;&amp;#8205;&amp;#9794;&amp;#65039;</sup>|<sup>&amp;#x1F575;&amp;#xFE0F;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;</sup>|
+|🕵️‍♀️|`:woman detective:`|<sup>&amp;#128373;&amp;#65039;&amp;#8205;&amp;#9792;&amp;#65039;</sup>|<sup>&amp;#x1F575;&amp;#xFE0F;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;</sup>|
 |💂|`:guard:`|&amp;#128130;|&amp;#x1F482;|
-|💂‍♂️|`:man guard:`|&amp;#128130;&amp;#8205;&amp;#9794;|&amp;#x1F482;&amp;#x200D;&amp;#x2642;|
-|💂‍♀️|`:woman guard:`|&amp;#128130;&amp;#8205;&amp;#9792;|&amp;#x1F482;&amp;#x200D;&amp;#x2640;|
+|💂‍♂️|`:man guard:`|<sup>&amp;#128130;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F482;&amp;#x200D;&amp;#x2642;</sup>|
+|💂‍♀️|`:woman guard:`|<sup>&amp;#128130;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F482;&amp;#x200D;&amp;#x2640;</sup>|
 |🥷|`:ninja:`|&amp;#129399;|&amp;#x1F977;|
 |👷|`:construction worker:`|&amp;#128119;|&amp;#x1F477;|
-|👷‍♂️|`:man construction worker:`|&amp;#128119;&amp;#8205;&amp;#9794;|&amp;#x1F477;&amp;#x200D;&amp;#x2642;|
-|👷‍♀️|`:woman construction worker:`|&amp;#128119;&amp;#8205;&amp;#9792;|&amp;#x1F477;&amp;#x200D;&amp;#x2640;|
+|👷‍♂️|`:man construction worker:`|<sup>&amp;#128119;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F477;&amp;#x200D;&amp;#x2642;</sup>|
+|👷‍♀️|`:woman construction worker:`|<sup>&amp;#128119;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F477;&amp;#x200D;&amp;#x2640;</sup>|
 |🤴|`:prince:`|&amp;#129332;|&amp;#x1F934;|
 |👸|`:princess:`|&amp;#128120;|&amp;#x1F478;|
 |👳|`:person wearing turban:`|&amp;#128115;|&amp;#x1F473;|
-|👳‍♂️|`:man wearing turban:`|&amp;#128115;&amp;#8205;&amp;#9794;|&amp;#x1F473;&amp;#x200D;&amp;#x2642;|
-|👳‍♀️|`:woman wearing turban:`|&amp;#128115;&amp;#8205;&amp;#9792;|&amp;#x1F473;&amp;#x200D;&amp;#x2640;|
+|👳‍♂️|`:man wearing turban:`|<sup>&amp;#128115;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F473;&amp;#x200D;&amp;#x2642;</sup>|
+|👳‍♀️|`:woman wearing turban:`|<sup>&amp;#128115;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F473;&amp;#x200D;&amp;#x2640;</sup>|
 |👲|`:person with skullcap:`|&amp;#128114;|&amp;#x1F472;|
 |🧕|`:woman with headscarf:`|&amp;#129493;|&amp;#x1F9D5;|
 |🤵|`:person in tuxedo:`|&amp;#129333;|&amp;#x1F935;|
-|🤵‍♂️|`:man in tuxedo:`|&amp;#129333;&amp;#8205;&amp;#9794;|&amp;#x1F935;&amp;#x200D;&amp;#x2642;|
-|🤵‍♀️|`:woman in tuxedo:`|&amp;#129333;&amp;#8205;&amp;#9792;|&amp;#x1F935;&amp;#x200D;&amp;#x2640;|
+|🤵‍♂️|`:man in tuxedo:`|<sup>&amp;#129333;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F935;&amp;#x200D;&amp;#x2642;</sup>|
+|🤵‍♀️|`:woman in tuxedo:`|<sup>&amp;#129333;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F935;&amp;#x200D;&amp;#x2640;</sup>|
 |👰|`:person with veil:`|&amp;#128112;|&amp;#x1F470;|
-|👰‍♂️|`:man with veil:`|&amp;#128112;&amp;#8205;&amp;#9794;|&amp;#x1F470;&amp;#x200D;&amp;#x2642;|
-|👰‍♀️|`:woman with veil:`|&amp;#128112;&amp;#8205;&amp;#9792;|&amp;#x1F470;&amp;#x200D;&amp;#x2640;|
+|👰‍♂️|`:man with veil:`|<sup>&amp;#128112;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F470;&amp;#x200D;&amp;#x2642;</sup>|
+|👰‍♀️|`:woman with veil:`|<sup>&amp;#128112;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F470;&amp;#x200D;&amp;#x2640;</sup>|
 |🤰|`:pregnant woman:`|&amp;#129328;|&amp;#x1F930;|
 |🤱|`:breast-feeding:`|&amp;#129329;|&amp;#x1F931;|
-|👩‍🍼|`:woman feeding baby:`|&amp;#128105;&amp;#8205;&amp;#127868;|&amp;#x1F469;&amp;#x200D;&amp;#x1F37C;|
-|👨‍🍼|`:man feeding baby:`|&amp;#128104;&amp;#8205;&amp;#127868;|&amp;#x1F468;&amp;#x200D;&amp;#x1F37C;|
-|🧑‍🍼|`:person feeding baby:`|&amp;#129489;&amp;#8205;&amp;#127868;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F37C;|
-#### Person-Fantasy
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
+|👩‍🍼|`:woman feeding baby:`|<sup>&amp;#128105;&amp;#8205;&amp;#127868;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F37C;</sup>|
+|👨‍🍼|`:man feeding baby:`|<sup>&amp;#128104;&amp;#8205;&amp;#127868;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F37C;</sup>|
+|🧑‍🍼|`:person feeding baby:`|<sup>&amp;#129489;&amp;#8205;&amp;#127868;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F37C;</sup>|
 |👼|`:baby angel:`|&amp;#128124;|&amp;#x1F47C;|
 |🎅|`:Santa Claus:`|&amp;#127877;|&amp;#x1F385;|
 |🤶|`:Mrs. Claus:`|&amp;#129334;|&amp;#x1F936;|
-|🧑‍🎄|`:mx claus:`|&amp;#129489;&amp;#8205;&amp;#127876;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F384;|
+|🧑‍🎄|`:mx claus:`|<sup>&amp;#129489;&amp;#8205;&amp;#127876;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F384;</sup>|
 |🦸|`:superhero:`|&amp;#129464;|&amp;#x1F9B8;|
-|🦸‍♂️|`:man superhero:`|&amp;#129464;&amp;#8205;&amp;#9794;|&amp;#x1F9B8;&amp;#x200D;&amp;#x2642;|
-|🦸‍♀️|`:woman superhero:`|&amp;#129464;&amp;#8205;&amp;#9792;|&amp;#x1F9B8;&amp;#x200D;&amp;#x2640;|
+|🦸‍♂️|`:man superhero:`|<sup>&amp;#129464;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9B8;&amp;#x200D;&amp;#x2642;</sup>|
+|🦸‍♀️|`:woman superhero:`|<sup>&amp;#129464;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9B8;&amp;#x200D;&amp;#x2640;</sup>|
 |🦹|`:supervillain:`|&amp;#129465;|&amp;#x1F9B9;|
-|🦹‍♂️|`:man supervillain:`|&amp;#129465;&amp;#8205;&amp;#9794;|&amp;#x1F9B9;&amp;#x200D;&amp;#x2642;|
-|🦹‍♀️|`:woman supervillain:`|&amp;#129465;&amp;#8205;&amp;#9792;|&amp;#x1F9B9;&amp;#x200D;&amp;#x2640;|
+|🦹‍♂️|`:man supervillain:`|<sup>&amp;#129465;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9B9;&amp;#x200D;&amp;#x2642;</sup>|
+|🦹‍♀️|`:woman supervillain:`|<sup>&amp;#129465;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9B9;&amp;#x200D;&amp;#x2640;</sup>|
 |🧙|`:mage:`|&amp;#129497;|&amp;#x1F9D9;|
-|🧙‍♂️|`:man mage:`|&amp;#129497;&amp;#8205;&amp;#9794;|&amp;#x1F9D9;&amp;#x200D;&amp;#x2642;|
-|🧙‍♀️|`:woman mage:`|&amp;#129497;&amp;#8205;&amp;#9792;|&amp;#x1F9D9;&amp;#x200D;&amp;#x2640;|
+|🧙‍♂️|`:man mage:`|<sup>&amp;#129497;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9D9;&amp;#x200D;&amp;#x2642;</sup>|
+|🧙‍♀️|`:woman mage:`|<sup>&amp;#129497;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9D9;&amp;#x200D;&amp;#x2640;</sup>|
 |🧚|`:fairy:`|&amp;#129498;|&amp;#x1F9DA;|
-|🧚‍♂️|`:man fairy:`|&amp;#129498;&amp;#8205;&amp;#9794;|&amp;#x1F9DA;&amp;#x200D;&amp;#x2642;|
-|🧚‍♀️|`:woman fairy:`|&amp;#129498;&amp;#8205;&amp;#9792;|&amp;#x1F9DA;&amp;#x200D;&amp;#x2640;|
+|🧚‍♂️|`:man fairy:`|<sup>&amp;#129498;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9DA;&amp;#x200D;&amp;#x2642;</sup>|
+|🧚‍♀️|`:woman fairy:`|<sup>&amp;#129498;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9DA;&amp;#x200D;&amp;#x2640;</sup>|
 |🧛|`:vampire:`|&amp;#129499;|&amp;#x1F9DB;|
-|🧛‍♂️|`:man vampire:`|&amp;#129499;&amp;#8205;&amp;#9794;|&amp;#x1F9DB;&amp;#x200D;&amp;#x2642;|
-|🧛‍♀️|`:woman vampire:`|&amp;#129499;&amp;#8205;&amp;#9792;|&amp;#x1F9DB;&amp;#x200D;&amp;#x2640;|
+|🧛‍♂️|`:man vampire:`|<sup>&amp;#129499;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9DB;&amp;#x200D;&amp;#x2642;</sup>|
+|🧛‍♀️|`:woman vampire:`|<sup>&amp;#129499;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9DB;&amp;#x200D;&amp;#x2640;</sup>|
 |🧜|`:merperson:`|&amp;#129500;|&amp;#x1F9DC;|
-|🧜‍♂️|`:merman:`|&amp;#129500;&amp;#8205;&amp;#9794;|&amp;#x1F9DC;&amp;#x200D;&amp;#x2642;|
-|🧜‍♀️|`:mermaid:`|&amp;#129500;&amp;#8205;&amp;#9792;|&amp;#x1F9DC;&amp;#x200D;&amp;#x2640;|
+|🧜‍♂️|`:merman:`|<sup>&amp;#129500;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9DC;&amp;#x200D;&amp;#x2642;</sup>|
+|🧜‍♀️|`:mermaid:`|<sup>&amp;#129500;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9DC;&amp;#x200D;&amp;#x2640;</sup>|
 |🧝|`:elf:`|&amp;#129501;|&amp;#x1F9DD;|
-|🧝‍♂️|`:man elf:`|&amp;#129501;&amp;#8205;&amp;#9794;|&amp;#x1F9DD;&amp;#x200D;&amp;#x2642;|
-|🧝‍♀️|`:woman elf:`|&amp;#129501;&amp;#8205;&amp;#9792;|&amp;#x1F9DD;&amp;#x200D;&amp;#x2640;|
+|🧝‍♂️|`:man elf:`|<sup>&amp;#129501;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9DD;&amp;#x200D;&amp;#x2642;</sup>|
+|🧝‍♀️|`:woman elf:`|<sup>&amp;#129501;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9DD;&amp;#x200D;&amp;#x2640;</sup>|
 |🧞|`:genie:`|&amp;#129502;|&amp;#x1F9DE;|
-|🧞‍♂️|`:man genie:`|&amp;#129502;&amp;#8205;&amp;#9794;|&amp;#x1F9DE;&amp;#x200D;&amp;#x2642;|
-|🧞‍♀️|`:woman genie:`|&amp;#129502;&amp;#8205;&amp;#9792;|&amp;#x1F9DE;&amp;#x200D;&amp;#x2640;|
+|🧞‍♂️|`:man genie:`|<sup>&amp;#129502;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9DE;&amp;#x200D;&amp;#x2642;</sup>|
+|🧞‍♀️|`:woman genie:`|<sup>&amp;#129502;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9DE;&amp;#x200D;&amp;#x2640;</sup>|
 |🧟|`:zombie:`|&amp;#129503;|&amp;#x1F9DF;|
-|🧟‍♂️|`:man zombie:`|&amp;#129503;&amp;#8205;&amp;#9794;|&amp;#x1F9DF;&amp;#x200D;&amp;#x2642;|
-|🧟‍♀️|`:woman zombie:`|&amp;#129503;&amp;#8205;&amp;#9792;|&amp;#x1F9DF;&amp;#x200D;&amp;#x2640;|
-#### Person-Activity
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
+|🧟‍♂️|`:man zombie:`|<sup>&amp;#129503;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9DF;&amp;#x200D;&amp;#x2642;</sup>|
+|🧟‍♀️|`:woman zombie:`|<sup>&amp;#129503;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9DF;&amp;#x200D;&amp;#x2640;</sup>|
 |💆|`:person getting massage:`|&amp;#128134;|&amp;#x1F486;|
-|💆‍♂️|`:man getting massage:`|&amp;#128134;&amp;#8205;&amp;#9794;|&amp;#x1F486;&amp;#x200D;&amp;#x2642;|
-|💆‍♀️|`:woman getting massage:`|&amp;#128134;&amp;#8205;&amp;#9792;|&amp;#x1F486;&amp;#x200D;&amp;#x2640;|
+|💆‍♂️|`:man getting massage:`|<sup>&amp;#128134;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F486;&amp;#x200D;&amp;#x2642;</sup>|
+|💆‍♀️|`:woman getting massage:`|<sup>&amp;#128134;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F486;&amp;#x200D;&amp;#x2640;</sup>|
 |💇|`:person getting haircut:`|&amp;#128135;|&amp;#x1F487;|
-|💇‍♂️|`:man getting haircut:`|&amp;#128135;&amp;#8205;&amp;#9794;|&amp;#x1F487;&amp;#x200D;&amp;#x2642;|
-|💇‍♀️|`:woman getting haircut:`|&amp;#128135;&amp;#8205;&amp;#9792;|&amp;#x1F487;&amp;#x200D;&amp;#x2640;|
+|💇‍♂️|`:man getting haircut:`|<sup>&amp;#128135;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F487;&amp;#x200D;&amp;#x2642;</sup>|
+|💇‍♀️|`:woman getting haircut:`|<sup>&amp;#128135;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F487;&amp;#x200D;&amp;#x2640;</sup>|
 |🚶|`:person walking:`|&amp;#128694;|&amp;#x1F6B6;|
-|🚶‍♂️|`:man walking:`|&amp;#128694;&amp;#8205;&amp;#9794;|&amp;#x1F6B6;&amp;#x200D;&amp;#x2642;|
-|🚶‍♀️|`:woman walking:`|&amp;#128694;&amp;#8205;&amp;#9792;|&amp;#x1F6B6;&amp;#x200D;&amp;#x2640;|
+|🚶‍♂️|`:man walking:`|<sup>&amp;#128694;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F6B6;&amp;#x200D;&amp;#x2642;</sup>|
+|🚶‍♀️|`:woman walking:`|<sup>&amp;#128694;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F6B6;&amp;#x200D;&amp;#x2640;</sup>|
 |🧍|`:person standing:`|&amp;#129485;|&amp;#x1F9CD;|
-|🧍‍♂️|`:man standing:`|&amp;#129485;&amp;#8205;&amp;#9794;|&amp;#x1F9CD;&amp;#x200D;&amp;#x2642;|
-|🧍‍♀️|`:woman standing:`|&amp;#129485;&amp;#8205;&amp;#9792;|&amp;#x1F9CD;&amp;#x200D;&amp;#x2640;|
+|🧍‍♂️|`:man standing:`|<sup>&amp;#129485;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9CD;&amp;#x200D;&amp;#x2642;</sup>|
+|🧍‍♀️|`:woman standing:`|<sup>&amp;#129485;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9CD;&amp;#x200D;&amp;#x2640;</sup>|
 |🧎|`:person kneeling:`|&amp;#129486;|&amp;#x1F9CE;|
-|🧎‍♂️|`:man kneeling:`|&amp;#129486;&amp;#8205;&amp;#9794;|&amp;#x1F9CE;&amp;#x200D;&amp;#x2642;|
-|🧎‍♀️|`:woman kneeling:`|&amp;#129486;&amp;#8205;&amp;#9792;|&amp;#x1F9CE;&amp;#x200D;&amp;#x2640;|
-|🧑‍🦯|`:person with white cane:`|&amp;#129489;&amp;#8205;&amp;#129455;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9AF;|
-|👨‍🦯|`:man with white cane:`|&amp;#128104;&amp;#8205;&amp;#129455;|&amp;#x1F468;&amp;#x200D;&amp;#x1F9AF;|
-|👩‍🦯|`:woman with white cane:`|&amp;#128105;&amp;#8205;&amp;#129455;|&amp;#x1F469;&amp;#x200D;&amp;#x1F9AF;|
-|🧑‍🦼|`:person in motorized wheelchair:`|&amp;#129489;&amp;#8205;&amp;#129468;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9BC;|
-|👨‍🦼|`:man in motorized wheelchair:`|&amp;#128104;&amp;#8205;&amp;#129468;|&amp;#x1F468;&amp;#x200D;&amp;#x1F9BC;|
-|👩‍🦼|`:woman in motorized wheelchair:`|&amp;#128105;&amp;#8205;&amp;#129468;|&amp;#x1F469;&amp;#x200D;&amp;#x1F9BC;|
-|🧑‍🦽|`:person in manual wheelchair:`|&amp;#129489;&amp;#8205;&amp;#129469;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9BD;|
-|👨‍🦽|`:man in manual wheelchair:`|&amp;#128104;&amp;#8205;&amp;#129469;|&amp;#x1F468;&amp;#x200D;&amp;#x1F9BD;|
-|👩‍🦽|`:woman in manual wheelchair:`|&amp;#128105;&amp;#8205;&amp;#129469;|&amp;#x1F469;&amp;#x200D;&amp;#x1F9BD;|
+|🧎‍♂️|`:man kneeling:`|<sup>&amp;#129486;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9CE;&amp;#x200D;&amp;#x2642;</sup>|
+|🧎‍♀️|`:woman kneeling:`|<sup>&amp;#129486;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9CE;&amp;#x200D;&amp;#x2640;</sup>|
+|🧑‍🦯|`:person with white cane:`|<sup>&amp;#129489;&amp;#8205;&amp;#129455;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9AF;</sup>|
+|👨‍🦯|`:man with white cane:`|<sup>&amp;#128104;&amp;#8205;&amp;#129455;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F9AF;</sup>|
+|👩‍🦯|`:woman with white cane:`|<sup>&amp;#128105;&amp;#8205;&amp;#129455;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F9AF;</sup>|
+|🧑‍🦼|`:person in motorized wheelchair:`|<sup>&amp;#129489;&amp;#8205;&amp;#129468;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9BC;</sup>|
+|👨‍🦼|`:man in motorized wheelchair:`|<sup>&amp;#128104;&amp;#8205;&amp;#129468;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F9BC;</sup>|
+|👩‍🦼|`:woman in motorized wheelchair:`|<sup>&amp;#128105;&amp;#8205;&amp;#129468;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F9BC;</sup>|
+|🧑‍🦽|`:person in manual wheelchair:`|<sup>&amp;#129489;&amp;#8205;&amp;#129469;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9BD;</sup>|
+|👨‍🦽|`:man in manual wheelchair:`|<sup>&amp;#128104;&amp;#8205;&amp;#129469;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F9BD;</sup>|
+|👩‍🦽|`:woman in manual wheelchair:`|<sup>&amp;#128105;&amp;#8205;&amp;#129469;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F9BD;</sup>|
 |🏃|`:person running:`|&amp;#127939;|&amp;#x1F3C3;|
-|🏃‍♂️|`:man running:`|&amp;#127939;&amp;#8205;&amp;#9794;|&amp;#x1F3C3;&amp;#x200D;&amp;#x2642;|
-|🏃‍♀️|`:woman running:`|&amp;#127939;&amp;#8205;&amp;#9792;|&amp;#x1F3C3;&amp;#x200D;&amp;#x2640;|
+|🏃‍♂️|`:man running:`|<sup>&amp;#127939;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F3C3;&amp;#x200D;&amp;#x2642;</sup>|
+|🏃‍♀️|`:woman running:`|<sup>&amp;#127939;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F3C3;&amp;#x200D;&amp;#x2640;</sup>|
 |💃|`:woman dancing:`|&amp;#128131;|&amp;#x1F483;|
 |🕺|`:man dancing:`|&amp;#128378;|&amp;#x1F57A;|
 |🕴|`:person in suit levitating:`|&amp;#128372;|&amp;#x1F574;|
 |👯|`:people with bunny ears:`|&amp;#128111;|&amp;#x1F46F;|
-|👯‍♂️|`:men with bunny ears:`|&amp;#128111;&amp;#8205;&amp;#9794;|&amp;#x1F46F;&amp;#x200D;&amp;#x2642;|
-|👯‍♀️|`:women with bunny ears:`|&amp;#128111;&amp;#8205;&amp;#9792;|&amp;#x1F46F;&amp;#x200D;&amp;#x2640;|
+|👯‍♂️|`:men with bunny ears:`|<sup>&amp;#128111;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F46F;&amp;#x200D;&amp;#x2642;</sup>|
+|👯‍♀️|`:women with bunny ears:`|<sup>&amp;#128111;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F46F;&amp;#x200D;&amp;#x2640;</sup>|
 |🧖|`:person in steamy room:`|&amp;#129494;|&amp;#x1F9D6;|
-|🧖‍♂️|`:man in steamy room:`|&amp;#129494;&amp;#8205;&amp;#9794;|&amp;#x1F9D6;&amp;#x200D;&amp;#x2642;|
-|🧖‍♀️|`:woman in steamy room:`|&amp;#129494;&amp;#8205;&amp;#9792;|&amp;#x1F9D6;&amp;#x200D;&amp;#x2640;|
+|🧖‍♂️|`:man in steamy room:`|<sup>&amp;#129494;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9D6;&amp;#x200D;&amp;#x2642;</sup>|
+|🧖‍♀️|`:woman in steamy room:`|<sup>&amp;#129494;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9D6;&amp;#x200D;&amp;#x2640;</sup>|
 |🧗|`:person climbing:`|&amp;#129495;|&amp;#x1F9D7;|
-|🧗‍♂️|`:man climbing:`|&amp;#129495;&amp;#8205;&amp;#9794;|&amp;#x1F9D7;&amp;#x200D;&amp;#x2642;|
-|🧗‍♀️|`:woman climbing:`|&amp;#129495;&amp;#8205;&amp;#9792;|&amp;#x1F9D7;&amp;#x200D;&amp;#x2640;|
-#### Person-Sport
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
+|🧗‍♂️|`:man climbing:`|<sup>&amp;#129495;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9D7;&amp;#x200D;&amp;#x2642;</sup>|
+|🧗‍♀️|`:woman climbing:`|<sup>&amp;#129495;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9D7;&amp;#x200D;&amp;#x2640;</sup>|
 |🤺|`:person fencing:`|&amp;#129338;|&amp;#x1F93A;|
 |🏇|`:horse racing:`|&amp;#127943;|&amp;#x1F3C7;|
 |⛷|`:skier:`|&amp;#9975;|&amp;#x26F7;|
 |🏂|`:snowboarder:`|&amp;#127938;|&amp;#x1F3C2;|
 |🏌|`:person golfing:`|&amp;#127948;|&amp;#x1F3CC;|
-|🏌️‍♂️|`:man golfing:`|&amp;#127948;&amp;#65039;&amp;#8205;&amp;#9794;&amp;#65039;|&amp;#x1F3CC;&amp;#xFE0F;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;|
-|🏌️‍♀️|`:woman golfing:`|&amp;#127948;&amp;#65039;&amp;#8205;&amp;#9792;&amp;#65039;|&amp;#x1F3CC;&amp;#xFE0F;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;|
+|🏌️‍♂️|`:man golfing:`|<sup>&amp;#127948;&amp;#65039;&amp;#8205;&amp;#9794;&amp;#65039;</sup>|<sup>&amp;#x1F3CC;&amp;#xFE0F;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;</sup>|
+|🏌️‍♀️|`:woman golfing:`|<sup>&amp;#127948;&amp;#65039;&amp;#8205;&amp;#9792;&amp;#65039;</sup>|<sup>&amp;#x1F3CC;&amp;#xFE0F;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;</sup>|
 |🏄|`:person surfing:`|&amp;#127940;|&amp;#x1F3C4;|
-|🏄‍♂️|`:man surfing:`|&amp;#127940;&amp;#8205;&amp;#9794;|&amp;#x1F3C4;&amp;#x200D;&amp;#x2642;|
-|🏄‍♀️|`:woman surfing:`|&amp;#127940;&amp;#8205;&amp;#9792;|&amp;#x1F3C4;&amp;#x200D;&amp;#x2640;|
+|🏄‍♂️|`:man surfing:`|<sup>&amp;#127940;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F3C4;&amp;#x200D;&amp;#x2642;</sup>|
+|🏄‍♀️|`:woman surfing:`|<sup>&amp;#127940;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F3C4;&amp;#x200D;&amp;#x2640;</sup>|
 |🚣|`:person rowing boat:`|&amp;#128675;|&amp;#x1F6A3;|
-|🚣‍♂️|`:man rowing boat:`|&amp;#128675;&amp;#8205;&amp;#9794;|&amp;#x1F6A3;&amp;#x200D;&amp;#x2642;|
-|🚣‍♀️|`:woman rowing boat:`|&amp;#128675;&amp;#8205;&amp;#9792;|&amp;#x1F6A3;&amp;#x200D;&amp;#x2640;|
+|🚣‍♂️|`:man rowing boat:`|<sup>&amp;#128675;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F6A3;&amp;#x200D;&amp;#x2642;</sup>|
+|🚣‍♀️|`:woman rowing boat:`|<sup>&amp;#128675;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F6A3;&amp;#x200D;&amp;#x2640;</sup>|
 |🏊|`:person swimming:`|&amp;#127946;|&amp;#x1F3CA;|
-|🏊‍♂️|`:man swimming:`|&amp;#127946;&amp;#8205;&amp;#9794;|&amp;#x1F3CA;&amp;#x200D;&amp;#x2642;|
-|🏊‍♀️|`:woman swimming:`|&amp;#127946;&amp;#8205;&amp;#9792;|&amp;#x1F3CA;&amp;#x200D;&amp;#x2640;|
+|🏊‍♂️|`:man swimming:`|<sup>&amp;#127946;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F3CA;&amp;#x200D;&amp;#x2642;</sup>|
+|🏊‍♀️|`:woman swimming:`|<sup>&amp;#127946;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F3CA;&amp;#x200D;&amp;#x2640;</sup>|
 |⛹|`:person bouncing ball:`|&amp;#9977;|&amp;#x26F9;|
-|⛹️‍♂️|`:man bouncing ball:`|&amp;#9977;&amp;#65039;&amp;#8205;&amp;#9794;&amp;#65039;|&amp;#x26F9;&amp;#xFE0F;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;|
-|⛹️‍♀️|`:woman bouncing ball:`|&amp;#9977;&amp;#65039;&amp;#8205;&amp;#9792;&amp;#65039;|&amp;#x26F9;&amp;#xFE0F;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;|
+|⛹️‍♂️|`:man bouncing ball:`|<sup>&amp;#9977;&amp;#65039;&amp;#8205;&amp;#9794;&amp;#65039;</sup>|<sup>&amp;#x26F9;&amp;#xFE0F;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;</sup>|
+|⛹️‍♀️|`:woman bouncing ball:`|<sup>&amp;#9977;&amp;#65039;&amp;#8205;&amp;#9792;&amp;#65039;</sup>|<sup>&amp;#x26F9;&amp;#xFE0F;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;</sup>|
 |🏋|`:person lifting weights:`|&amp;#127947;|&amp;#x1F3CB;|
-|🏋️‍♂️|`:man lifting weights:`|&amp;#127947;&amp;#65039;&amp;#8205;&amp;#9794;&amp;#65039;|&amp;#x1F3CB;&amp;#xFE0F;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;|
-|🏋️‍♀️|`:woman lifting weights:`|&amp;#127947;&amp;#65039;&amp;#8205;&amp;#9792;&amp;#65039;|&amp;#x1F3CB;&amp;#xFE0F;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;|
+|🏋️‍♂️|`:man lifting weights:`|<sup>&amp;#127947;&amp;#65039;&amp;#8205;&amp;#9794;&amp;#65039;</sup>|<sup>&amp;#x1F3CB;&amp;#xFE0F;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;</sup>|
+|🏋️‍♀️|`:woman lifting weights:`|<sup>&amp;#127947;&amp;#65039;&amp;#8205;&amp;#9792;&amp;#65039;</sup>|<sup>&amp;#x1F3CB;&amp;#xFE0F;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;</sup>|
 |🚴|`:person biking:`|&amp;#128692;|&amp;#x1F6B4;|
-|🚴‍♂️|`:man biking:`|&amp;#128692;&amp;#8205;&amp;#9794;|&amp;#x1F6B4;&amp;#x200D;&amp;#x2642;|
-|🚴‍♀️|`:woman biking:`|&amp;#128692;&amp;#8205;&amp;#9792;|&amp;#x1F6B4;&amp;#x200D;&amp;#x2640;|
+|🚴‍♂️|`:man biking:`|<sup>&amp;#128692;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F6B4;&amp;#x200D;&amp;#x2642;</sup>|
+|🚴‍♀️|`:woman biking:`|<sup>&amp;#128692;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F6B4;&amp;#x200D;&amp;#x2640;</sup>|
 |🚵|`:person mountain biking:`|&amp;#128693;|&amp;#x1F6B5;|
-|🚵‍♂️|`:man mountain biking:`|&amp;#128693;&amp;#8205;&amp;#9794;|&amp;#x1F6B5;&amp;#x200D;&amp;#x2642;|
-|🚵‍♀️|`:woman mountain biking:`|&amp;#128693;&amp;#8205;&amp;#9792;|&amp;#x1F6B5;&amp;#x200D;&amp;#x2640;|
+|🚵‍♂️|`:man mountain biking:`|<sup>&amp;#128693;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F6B5;&amp;#x200D;&amp;#x2642;</sup>|
+|🚵‍♀️|`:woman mountain biking:`|<sup>&amp;#128693;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F6B5;&amp;#x200D;&amp;#x2640;</sup>|
 |🤸|`:person cartwheeling:`|&amp;#129336;|&amp;#x1F938;|
-|🤸‍♂️|`:man cartwheeling:`|&amp;#129336;&amp;#8205;&amp;#9794;|&amp;#x1F938;&amp;#x200D;&amp;#x2642;|
-|🤸‍♀️|`:woman cartwheeling:`|&amp;#129336;&amp;#8205;&amp;#9792;|&amp;#x1F938;&amp;#x200D;&amp;#x2640;|
+|🤸‍♂️|`:man cartwheeling:`|<sup>&amp;#129336;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F938;&amp;#x200D;&amp;#x2642;</sup>|
+|🤸‍♀️|`:woman cartwheeling:`|<sup>&amp;#129336;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F938;&amp;#x200D;&amp;#x2640;</sup>|
 |🤼|`:people wrestling:`|&amp;#129340;|&amp;#x1F93C;|
-|🤼‍♂️|`:men wrestling:`|&amp;#129340;&amp;#8205;&amp;#9794;|&amp;#x1F93C;&amp;#x200D;&amp;#x2642;|
-|🤼‍♀️|`:women wrestling:`|&amp;#129340;&amp;#8205;&amp;#9792;|&amp;#x1F93C;&amp;#x200D;&amp;#x2640;|
+|🤼‍♂️|`:men wrestling:`|<sup>&amp;#129340;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F93C;&amp;#x200D;&amp;#x2642;</sup>|
+|🤼‍♀️|`:women wrestling:`|<sup>&amp;#129340;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F93C;&amp;#x200D;&amp;#x2640;</sup>|
 |🤽|`:person playing water polo:`|&amp;#129341;|&amp;#x1F93D;|
-|🤽‍♂️|`:man playing water polo:`|&amp;#129341;&amp;#8205;&amp;#9794;|&amp;#x1F93D;&amp;#x200D;&amp;#x2642;|
-|🤽‍♀️|`:woman playing water polo:`|&amp;#129341;&amp;#8205;&amp;#9792;|&amp;#x1F93D;&amp;#x200D;&amp;#x2640;|
+|🤽‍♂️|`:man playing water polo:`|<sup>&amp;#129341;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F93D;&amp;#x200D;&amp;#x2642;</sup>|
+|🤽‍♀️|`:woman playing water polo:`|<sup>&amp;#129341;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F93D;&amp;#x200D;&amp;#x2640;</sup>|
 |🤾|`:person playing handball:`|&amp;#129342;|&amp;#x1F93E;|
-|🤾‍♂️|`:man playing handball:`|&amp;#129342;&amp;#8205;&amp;#9794;|&amp;#x1F93E;&amp;#x200D;&amp;#x2642;|
-|🤾‍♀️|`:woman playing handball:`|&amp;#129342;&amp;#8205;&amp;#9792;|&amp;#x1F93E;&amp;#x200D;&amp;#x2640;|
+|🤾‍♂️|`:man playing handball:`|<sup>&amp;#129342;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F93E;&amp;#x200D;&amp;#x2642;</sup>|
+|🤾‍♀️|`:woman playing handball:`|<sup>&amp;#129342;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F93E;&amp;#x200D;&amp;#x2640;</sup>|
 |🤹|`:person juggling:`|&amp;#129337;|&amp;#x1F939;|
-|🤹‍♂️|`:man juggling:`|&amp;#129337;&amp;#8205;&amp;#9794;|&amp;#x1F939;&amp;#x200D;&amp;#x2642;|
-|🤹‍♀️|`:woman juggling:`|&amp;#129337;&amp;#8205;&amp;#9792;|&amp;#x1F939;&amp;#x200D;&amp;#x2640;|
-#### Person-Resting
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
+|🤹‍♂️|`:man juggling:`|<sup>&amp;#129337;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F939;&amp;#x200D;&amp;#x2642;</sup>|
+|🤹‍♀️|`:woman juggling:`|<sup>&amp;#129337;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F939;&amp;#x200D;&amp;#x2640;</sup>|
 |🧘|`:person in lotus position:`|&amp;#129496;|&amp;#x1F9D8;|
-|🧘‍♂️|`:man in lotus position:`|&amp;#129496;&amp;#8205;&amp;#9794;|&amp;#x1F9D8;&amp;#x200D;&amp;#x2642;|
-|🧘‍♀️|`:woman in lotus position:`|&amp;#129496;&amp;#8205;&amp;#9792;|&amp;#x1F9D8;&amp;#x200D;&amp;#x2640;|
+|🧘‍♂️|`:man in lotus position:`|<sup>&amp;#129496;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9D8;&amp;#x200D;&amp;#x2642;</sup>|
+|🧘‍♀️|`:woman in lotus position:`|<sup>&amp;#129496;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9D8;&amp;#x200D;&amp;#x2640;</sup>|
 |🛀|`:person taking bath:`|&amp;#128704;|&amp;#x1F6C0;|
 |🛌|`:person in bed:`|&amp;#128716;|&amp;#x1F6CC;|
-#### Family
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
-|🧑‍🤝‍🧑|`:people holding hands:`|&amp;#129489;&amp;#8205;&amp;#129309;&amp;#8205;&amp;#129489;|&amp;#x1F9D1;&amp;#x200D;&amp;#x1F91D;&amp;#x200D;&amp;#x1F9D1;|
+|🧑‍🤝‍🧑|`:people holding hands:`|<sup>&amp;#129489;&amp;#8205;&amp;#129309;&amp;#8205;&amp;#129489;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F91D;&amp;#x200D;&amp;#x1F9D1;</sup>|
 |👭|`:women holding hands:`|&amp;#128109;|&amp;#x1F46D;|
 |👫|`:woman and man holding hands:`|&amp;#128107;|&amp;#x1F46B;|
 |👬|`:men holding hands:`|&amp;#128108;|&amp;#x1F46C;|
 |💏|`:kiss:`|&amp;#128143;|&amp;#x1F48F;|
-|👩‍❤️‍💋‍👨|`:kiss: woman, man:`|&amp;#128105;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;|&amp;#x1F469;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;|
-|👨‍❤️‍💋‍👨|`:kiss: man, man:`|&amp;#128104;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;|&amp;#x1F468;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;|
-|👩‍❤️‍💋‍👩|`:kiss: woman, woman:`|&amp;#128105;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;|&amp;#x1F469;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;|
+|👩‍❤️‍💋‍👨|`:kiss: woman, man:`|<sup>&amp;#128105;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;</sup>|
+|👨‍❤️‍💋‍👨|`:kiss: man, man:`|<sup>&amp;#128104;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;</sup>|
+|👩‍❤️‍💋‍👩|`:kiss: woman, woman:`|<sup>&amp;#128105;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;</sup>|
 |💑|`:couple with heart:`|&amp;#128145;|&amp;#x1F491;|
-|👩‍❤️‍👨|`:couple with heart: woman, man:`|&amp;#128105;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;|&amp;#x1F469;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;|
-|👨‍❤️‍👨|`:couple with heart: man, man:`|&amp;#128104;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;|&amp;#x1F468;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;|
-|👩‍❤️‍👩|`:couple with heart: woman, woman:`|&amp;#128105;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;|&amp;#x1F469;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;|
+|👩‍❤️‍👨|`:couple with heart: woman, man:`|<sup>&amp;#128105;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;</sup>|
+|👨‍❤️‍👨|`:couple with heart: man, man:`|<sup>&amp;#128104;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;</sup>|
+|👩‍❤️‍👩|`:couple with heart: woman, woman:`|<sup>&amp;#128105;&amp;#8205;&amp;#10084;&amp;#65039;&amp;#8205;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x2764;&amp;#xFE0F;&amp;#x200D;</sup>|
 |👪|`:family:`|&amp;#128106;|&amp;#x1F46A;|
-|👨‍👩‍👦|`:family: man, woman, boy:`|&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128102;|&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F466;|
-|👨‍👩‍👧|`:family: man, woman, girl:`|&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;|&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;|
-|👨‍👩‍👧‍👦|`:family: man, woman, girl, boy:`|&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;|&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;|
-|👨‍👩‍👦‍👦|`:family: man, woman, boy, boy:`|&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128102;|&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F466;|
-|👨‍👩‍👧‍👧|`:family: man, woman, girl, girl:`|&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;|&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;|
-|👨‍👨‍👦|`:family: man, man, boy:`|&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128102;|&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F466;|
-|👨‍👨‍👧|`:family: man, man, girl:`|&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128103;|&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F467;|
-|👨‍👨‍👧‍👦|`:family: man, man, girl, boy:`|&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128103;|&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F467;|
-|👨‍👨‍👦‍👦|`:family: man, man, boy, boy:`|&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128102;|&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F466;|
-|👨‍👨‍👧‍👧|`:family: man, man, girl, girl:`|&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128103;|&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F467;|
-|👩‍👩‍👦|`:family: woman, woman, boy:`|&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128102;|&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F466;|
-|👩‍👩‍👧|`:family: woman, woman, girl:`|&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;|&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;|
-|👩‍👩‍👧‍👦|`:family: woman, woman, girl, boy:`|&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;|&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;|
-|👩‍👩‍👦‍👦|`:family: woman, woman, boy, boy:`|&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128102;|&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F466;|
-|👩‍👩‍👧‍👧|`:family: woman, woman, girl, girl:`|&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;|&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;|
-|👨‍👦|`:family: man, boy:`|&amp;#128104;&amp;#8205;&amp;#128102;|&amp;#x1F468;&amp;#x200D;&amp;#x1F466;|
-|👨‍👦‍👦|`:family: man, boy, boy:`|&amp;#128104;&amp;#8205;&amp;#128102;&amp;#8205;&amp;#128102;|&amp;#x1F468;&amp;#x200D;&amp;#x1F466;&amp;#x200D;&amp;#x1F466;|
-|👨‍👧|`:family: man, girl:`|&amp;#128104;&amp;#8205;&amp;#128103;|&amp;#x1F468;&amp;#x200D;&amp;#x1F467;|
-|👨‍👧‍👦|`:family: man, girl, boy:`|&amp;#128104;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128102;|&amp;#x1F468;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F466;|
-|👨‍👧‍👧|`:family: man, girl, girl:`|&amp;#128104;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128103;|&amp;#x1F468;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F467;|
-|👩‍👦|`:family: woman, boy:`|&amp;#128105;&amp;#8205;&amp;#128102;|&amp;#x1F469;&amp;#x200D;&amp;#x1F466;|
-|👩‍👦‍👦|`:family: woman, boy, boy:`|&amp;#128105;&amp;#8205;&amp;#128102;&amp;#8205;&amp;#128102;|&amp;#x1F469;&amp;#x200D;&amp;#x1F466;&amp;#x200D;&amp;#x1F466;|
-|👩‍👧|`:family: woman, girl:`|&amp;#128105;&amp;#8205;&amp;#128103;|&amp;#x1F469;&amp;#x200D;&amp;#x1F467;|
-|👩‍👧‍👦|`:family: woman, girl, boy:`|&amp;#128105;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128102;|&amp;#x1F469;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F466;|
-|👩‍👧‍👧|`:family: woman, girl, girl:`|&amp;#128105;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128103;|&amp;#x1F469;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F467;|
-#### Person-Symbol
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
+|👨‍👩‍👦|`:family: man, woman, boy:`|<sup>&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F466;</sup>|
+|👨‍👩‍👧|`:family: man, woman, girl:`|<sup>&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;</sup>|
+|👨‍👩‍👧‍👦|`:family: man, woman, girl, boy:`|<sup>&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;</sup>|
+|👨‍👩‍👦‍👦|`:family: man, woman, boy, boy:`|<sup>&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F466;</sup>|
+|👨‍👩‍👧‍👧|`:family: man, woman, girl, girl:`|<sup>&amp;#128104;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;</sup>|
+|👨‍👨‍👦|`:family: man, man, boy:`|<sup>&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F466;</sup>|
+|👨‍👨‍👧|`:family: man, man, girl:`|<sup>&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F467;</sup>|
+|👨‍👨‍👧‍👦|`:family: man, man, girl, boy:`|<sup>&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F467;</sup>|
+|👨‍👨‍👦‍👦|`:family: man, man, boy, boy:`|<sup>&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F466;</sup>|
+|👨‍👨‍👧‍👧|`:family: man, man, girl, girl:`|<sup>&amp;#128104;&amp;#8205;&amp;#128104;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F468;&amp;#x200D;&amp;#x1F467;</sup>|
+|👩‍👩‍👦|`:family: woman, woman, boy:`|<sup>&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F466;</sup>|
+|👩‍👩‍👧|`:family: woman, woman, girl:`|<sup>&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;</sup>|
+|👩‍👩‍👧‍👦|`:family: woman, woman, girl, boy:`|<sup>&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;</sup>|
+|👩‍👩‍👦‍👦|`:family: woman, woman, boy, boy:`|<sup>&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F466;</sup>|
+|👩‍👩‍👧‍👧|`:family: woman, woman, girl, girl:`|<sup>&amp;#128105;&amp;#8205;&amp;#128105;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F469;&amp;#x200D;&amp;#x1F467;</sup>|
+|👨‍👦|`:family: man, boy:`|<sup>&amp;#128104;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F466;</sup>|
+|👨‍👦‍👦|`:family: man, boy, boy:`|<sup>&amp;#128104;&amp;#8205;&amp;#128102;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F466;&amp;#x200D;&amp;#x1F466;</sup>|
+|👨‍👧|`:family: man, girl:`|<sup>&amp;#128104;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F467;</sup>|
+|👨‍👧‍👦|`:family: man, girl, boy:`|<sup>&amp;#128104;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F466;</sup>|
+|👨‍👧‍👧|`:family: man, girl, girl:`|<sup>&amp;#128104;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F467;</sup>|
+|👩‍👦|`:family: woman, boy:`|<sup>&amp;#128105;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F466;</sup>|
+|👩‍👦‍👦|`:family: woman, boy, boy:`|<sup>&amp;#128105;&amp;#8205;&amp;#128102;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F466;&amp;#x200D;&amp;#x1F466;</sup>|
+|👩‍👧|`:family: woman, girl:`|<sup>&amp;#128105;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F467;</sup>|
+|👩‍👧‍👦|`:family: woman, girl, boy:`|<sup>&amp;#128105;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128102;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F466;</sup>|
+|👩‍👧‍👧|`:family: woman, girl, girl:`|<sup>&amp;#128105;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128103;</sup>|<sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F467;</sup>|
 |🗣|`:speaking head:`|&amp;#128483;|&amp;#x1F5E3;|
 |👤|`:bust in silhouette:`|&amp;#128100;|&amp;#x1F464;|
 |👥|`:busts in silhouette:`|&amp;#128101;|&amp;#x1F465;|
 |🫂|`:people hugging:`|&amp;#129730;|&amp;#x1FAC2;|
 |👣|`:footprints:`|&amp;#128099;|&amp;#x1F463;|
-## Component
-#### Hair-Style
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🦰|`:red hair:`|&amp;#129456;|&amp;#x1F9B0;|
 |🦱|`:curly hair:`|&amp;#129457;|&amp;#x1F9B1;|
 |🦳|`:white hair:`|&amp;#129459;|&amp;#x1F9B3;|
 |🦲|`:bald:`|&amp;#129458;|&amp;#x1F9B2;|
-## Animals-and-Nature
-#### Animal-Mammal
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🐵|`:monkey face:`|&amp;#128053;|&amp;#x1F435;|
 |🐒|`:monkey:`|&amp;#128018;|&amp;#x1F412;|
 |🦍|`:gorilla:`|&amp;#129421;|&amp;#x1F98D;|
@@ -626,14 +524,14 @@
 |🐶|`:dog face:`|&amp;#128054;|&amp;#x1F436;|
 |🐕|`:dog:`|&amp;#128021;|&amp;#x1F415;|
 |🦮|`:guide dog:`|&amp;#129454;|&amp;#x1F9AE;|
-|🐕‍🦺|`:service dog:`|&amp;#128021;&amp;#8205;&amp;#129466;|&amp;#x1F415;&amp;#x200D;&amp;#x1F9BA;|
+|🐕‍🦺|`:service dog:`|<sup>&amp;#128021;&amp;#8205;&amp;#129466;</sup>|<sup>&amp;#x1F415;&amp;#x200D;&amp;#x1F9BA;</sup>|
 |🐩|`:poodle:`|&amp;#128041;|&amp;#x1F429;|
 |🐺|`:wolf:`|&amp;#128058;|&amp;#x1F43A;|
 |🦊|`:fox:`|&amp;#129418;|&amp;#x1F98A;|
 |🦝|`:raccoon:`|&amp;#129437;|&amp;#x1F99D;|
 |🐱|`:cat face:`|&amp;#128049;|&amp;#x1F431;|
 |🐈|`:cat:`|&amp;#128008;|&amp;#x1F408;|
-|🐈‍⬛|`:black cat:`|&amp;#128008;&amp;#8205;&amp;#11035;|&amp;#x1F408;&amp;#x200D;&amp;#x2B1B;|
+|🐈‍⬛|`:black cat:`|<sup>&amp;#128008;&amp;#8205;&amp;#11035;</sup>|<sup>&amp;#x1F408;&amp;#x200D;&amp;#x2B1B;</sup>|
 |🦁|`:lion:`|&amp;#129409;|&amp;#x1F981;|
 |🐯|`:tiger face:`|&amp;#128047;|&amp;#x1F42F;|
 |🐅|`:tiger:`|&amp;#128005;|&amp;#x1F405;|
@@ -674,7 +572,7 @@
 |🦔|`:hedgehog:`|&amp;#129428;|&amp;#x1F994;|
 |🦇|`:bat:`|&amp;#129415;|&amp;#x1F987;|
 |🐻|`:bear:`|&amp;#128059;|&amp;#x1F43B;|
-|🐻‍❄️|`:polar bear:`|&amp;#128059;&amp;#8205;&amp;#10052;|&amp;#x1F43B;&amp;#x200D;&amp;#x2744;|
+|🐻‍❄️|`:polar bear:`|<sup>&amp;#128059;&amp;#8205;&amp;#10052;</sup>|<sup>&amp;#x1F43B;&amp;#x200D;&amp;#x2744;</sup>|
 |🐨|`:koala:`|&amp;#128040;|&amp;#x1F428;|
 |🐼|`:panda:`|&amp;#128060;|&amp;#x1F43C;|
 |🦥|`:sloth:`|&amp;#129445;|&amp;#x1F9A5;|
@@ -683,9 +581,6 @@
 |🦘|`:kangaroo:`|&amp;#129432;|&amp;#x1F998;|
 |🦡|`:badger:`|&amp;#129441;|&amp;#x1F9A1;|
 |🐾|`:paw prints:`|&amp;#128062;|&amp;#x1F43E;|
-#### Animal-Bird
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🦃|`:turkey:`|&amp;#129411;|&amp;#x1F983;|
 |🐔|`:chicken:`|&amp;#128020;|&amp;#x1F414;|
 |🐓|`:rooster:`|&amp;#128019;|&amp;#x1F413;|
@@ -704,13 +599,7 @@
 |🦩|`:flamingo:`|&amp;#129449;|&amp;#x1F9A9;|
 |🦚|`:peacock:`|&amp;#129434;|&amp;#x1F99A;|
 |🦜|`:parrot:`|&amp;#129436;|&amp;#x1F99C;|
-#### Animal-Amphibian
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🐸|`:frog:`|&amp;#128056;|&amp;#x1F438;|
-#### Animal-Reptile
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🐊|`:crocodile:`|&amp;#128010;|&amp;#x1F40A;|
 |🐢|`:turtle:`|&amp;#128034;|&amp;#x1F422;|
 |🦎|`:lizard:`|&amp;#129422;|&amp;#x1F98E;|
@@ -719,9 +608,6 @@
 |🐉|`:dragon:`|&amp;#128009;|&amp;#x1F409;|
 |🦕|`:sauropod:`|&amp;#129429;|&amp;#x1F995;|
 |🦖|`:T-Rex:`|&amp;#129430;|&amp;#x1F996;|
-#### Animal-Marine
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🐳|`:spouting whale:`|&amp;#128051;|&amp;#x1F433;|
 |🐋|`:whale:`|&amp;#128011;|&amp;#x1F40B;|
 |🐬|`:dolphin:`|&amp;#128044;|&amp;#x1F42C;|
@@ -732,9 +618,6 @@
 |🦈|`:shark:`|&amp;#129416;|&amp;#x1F988;|
 |🐙|`:octopus:`|&amp;#128025;|&amp;#x1F419;|
 |🐚|`:spiral shell:`|&amp;#128026;|&amp;#x1F41A;|
-#### Animal-Bug
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🐌|`:snail:`|&amp;#128012;|&amp;#x1F40C;|
 |🦋|`:butterfly:`|&amp;#129419;|&amp;#x1F98B;|
 |🐛|`:bug:`|&amp;#128027;|&amp;#x1F41B;|
@@ -751,9 +634,6 @@
 |🪰|`:fly:`|&amp;#129712;|&amp;#x1FAB0;|
 |🪱|`:worm:`|&amp;#129713;|&amp;#x1FAB1;|
 |🦠|`:microbe:`|&amp;#129440;|&amp;#x1F9A0;|
-#### Plant-Flower
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |💐|`:bouquet:`|&amp;#128144;|&amp;#x1F490;|
 |🌸|`:cherry blossom:`|&amp;#127800;|&amp;#x1F338;|
 |💮|`:white flower:`|&amp;#128174;|&amp;#x1F4AE;|
@@ -764,9 +644,6 @@
 |🌻|`:sunflower:`|&amp;#127803;|&amp;#x1F33B;|
 |🌼|`:blossom:`|&amp;#127804;|&amp;#x1F33C;|
 |🌷|`:tulip:`|&amp;#127799;|&amp;#x1F337;|
-#### Plant-Other
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🌱|`:seedling:`|&amp;#127793;|&amp;#x1F331;|
 |🪴|`:potted plant:`|&amp;#129716;|&amp;#x1FAB4;|
 |🌲|`:evergreen tree:`|&amp;#127794;|&amp;#x1F332;|
@@ -780,10 +657,6 @@
 |🍁|`:maple leaf:`|&amp;#127809;|&amp;#x1F341;|
 |🍂|`:fallen leaf:`|&amp;#127810;|&amp;#x1F342;|
 |🍃|`:leaf fluttering in wind:`|&amp;#127811;|&amp;#x1F343;|
-## Food-and-Drink
-#### Food-Fruit
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🍇|`:grapes:`|&amp;#127815;|&amp;#x1F347;|
 |🍈|`:melon:`|&amp;#127816;|&amp;#x1F348;|
 |🍉|`:watermelon:`|&amp;#127817;|&amp;#x1F349;|
@@ -803,9 +676,6 @@
 |🍅|`:tomato:`|&amp;#127813;|&amp;#x1F345;|
 |🫒|`:olive:`|&amp;#129746;|&amp;#x1FAD2;|
 |🥥|`:coconut:`|&amp;#129381;|&amp;#x1F965;|
-#### Food-Vegetable
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🥑|`:avocado:`|&amp;#129361;|&amp;#x1F951;|
 |🍆|`:eggplant:`|&amp;#127814;|&amp;#x1F346;|
 |🥔|`:potato:`|&amp;#129364;|&amp;#x1F954;|
@@ -821,9 +691,6 @@
 |🍄|`:mushroom:`|&amp;#127812;|&amp;#x1F344;|
 |🥜|`:peanuts:`|&amp;#129372;|&amp;#x1F95C;|
 |🌰|`:chestnut:`|&amp;#127792;|&amp;#x1F330;|
-#### Food-Prepared
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🍞|`:bread:`|&amp;#127838;|&amp;#x1F35E;|
 |🥐|`:croissant:`|&amp;#129360;|&amp;#x1F950;|
 |🥖|`:baguette bread:`|&amp;#129366;|&amp;#x1F956;|
@@ -858,9 +725,6 @@
 |🧈|`:butter:`|&amp;#129480;|&amp;#x1F9C8;|
 |🧂|`:salt:`|&amp;#129474;|&amp;#x1F9C2;|
 |🥫|`:canned food:`|&amp;#129387;|&amp;#x1F96B;|
-#### Food-Asian
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🍱|`:bento box:`|&amp;#127857;|&amp;#x1F371;|
 |🍘|`:rice cracker:`|&amp;#127832;|&amp;#x1F358;|
 |🍙|`:rice ball:`|&amp;#127833;|&amp;#x1F359;|
@@ -878,17 +742,11 @@
 |🥟|`:dumpling:`|&amp;#129375;|&amp;#x1F95F;|
 |🥠|`:fortune cookie:`|&amp;#129376;|&amp;#x1F960;|
 |🥡|`:takeout box:`|&amp;#129377;|&amp;#x1F961;|
-#### Food-Marine
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🦀|`:crab:`|&amp;#129408;|&amp;#x1F980;|
 |🦞|`:lobster:`|&amp;#129438;|&amp;#x1F99E;|
 |🦐|`:shrimp:`|&amp;#129424;|&amp;#x1F990;|
 |🦑|`:squid:`|&amp;#129425;|&amp;#x1F991;|
 |🦪|`:oyster:`|&amp;#129450;|&amp;#x1F9AA;|
-#### Food-Sweet
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🍦|`:soft ice cream:`|&amp;#127846;|&amp;#x1F366;|
 |🍧|`:shaved ice:`|&amp;#127847;|&amp;#x1F367;|
 |🍨|`:ice cream:`|&amp;#127848;|&amp;#x1F368;|
@@ -903,9 +761,6 @@
 |🍭|`:lollipop:`|&amp;#127853;|&amp;#x1F36D;|
 |🍮|`:custard:`|&amp;#127854;|&amp;#x1F36E;|
 |🍯|`:honey pot:`|&amp;#127855;|&amp;#x1F36F;|
-#### Drink
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🍼|`:baby bottle:`|&amp;#127868;|&amp;#x1F37C;|
 |🥛|`:glass of milk:`|&amp;#129371;|&amp;#x1F95B;|
 |☕|`:hot beverage:`|&amp;#9749;|&amp;#x2615;|
@@ -925,19 +780,12 @@
 |🧃|`:beverage box:`|&amp;#129475;|&amp;#x1F9C3;|
 |🧉|`:mate:`|&amp;#129481;|&amp;#x1F9C9;|
 |🧊|`:ice:`|&amp;#129482;|&amp;#x1F9CA;|
-#### Dishware
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🥢|`:chopsticks:`|&amp;#129378;|&amp;#x1F962;|
 |🍽|`:fork and knife with plate:`|&amp;#127869;|&amp;#x1F37D;|
 |🍴|`:fork and knife:`|&amp;#127860;|&amp;#x1F374;|
 |🥄|`:spoon:`|&amp;#129348;|&amp;#x1F944;|
 |🔪|`:kitchen knife:`|&amp;#128298;|&amp;#x1F52A;|
 |🏺|`:amphora:`|&amp;#127994;|&amp;#x1F3FA;|
-## Travel-and-Places
-#### Place-Map
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🌍|`:globe showing Europe-Africa:`|&amp;#127757;|&amp;#x1F30D;|
 |🌎|`:globe showing Americas:`|&amp;#127758;|&amp;#x1F30E;|
 |🌏|`:globe showing Asia-Australia:`|&amp;#127759;|&amp;#x1F30F;|
@@ -945,9 +793,6 @@
 |🗺|`:world map:`|&amp;#128506;|&amp;#x1F5FA;|
 |🗾|`:map of Japan:`|&amp;#128510;|&amp;#x1F5FE;|
 |🧭|`:compass:`|&amp;#129517;|&amp;#x1F9ED;|
-#### Place-Geographic
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🏔|`:snow-capped mountain:`|&amp;#127956;|&amp;#x1F3D4;|
 |⛰|`:mountain:`|&amp;#9968;|&amp;#x26F0;|
 |🌋|`:volcano:`|&amp;#127755;|&amp;#x1F30B;|
@@ -957,9 +802,6 @@
 |🏜|`:desert:`|&amp;#127964;|&amp;#x1F3DC;|
 |🏝|`:desert island:`|&amp;#127965;|&amp;#x1F3DD;|
 |🏞|`:national park:`|&amp;#127966;|&amp;#x1F3DE;|
-#### Place-Building
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🏟|`:stadium:`|&amp;#127967;|&amp;#x1F3DF;|
 |🏛|`:classical building:`|&amp;#127963;|&amp;#x1F3DB;|
 |🏗|`:building construction:`|&amp;#127959;|&amp;#x1F3D7;|
@@ -987,18 +829,12 @@
 |💒|`:wedding:`|&amp;#128146;|&amp;#x1F492;|
 |🗼|`:Tokyo tower:`|&amp;#128508;|&amp;#x1F5FC;|
 |🗽|`:Statue of Liberty:`|&amp;#128509;|&amp;#x1F5FD;|
-#### Place-Religious
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |⛪|`:church:`|&amp;#9962;|&amp;#x26EA;|
 |🕌|`:mosque:`|&amp;#128332;|&amp;#x1F54C;|
 |🛕|`:hindu temple:`|&amp;#128725;|&amp;#x1F6D5;|
 |🕍|`:synagogue:`|&amp;#128333;|&amp;#x1F54D;|
 |⛩|`:shinto shrine:`|&amp;#9961;|&amp;#x26E9;|
 |🕋|`:kaaba:`|&amp;#128331;|&amp;#x1F54B;|
-#### Place-Other
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |⛲|`:fountain:`|&amp;#9970;|&amp;#x26F2;|
 |⛺|`:tent:`|&amp;#9978;|&amp;#x26FA;|
 |🌁|`:foggy:`|&amp;#127745;|&amp;#x1F301;|
@@ -1015,9 +851,6 @@
 |🎢|`:roller coaster:`|&amp;#127906;|&amp;#x1F3A2;|
 |💈|`:barber pole:`|&amp;#128136;|&amp;#x1F488;|
 |🎪|`:circus tent:`|&amp;#127914;|&amp;#x1F3AA;|
-#### Transport-Ground
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🚂|`:locomotive:`|&amp;#128642;|&amp;#x1F682;|
 |🚃|`:railway car:`|&amp;#128643;|&amp;#x1F683;|
 |🚄|`:high-speed train:`|&amp;#128644;|&amp;#x1F684;|
@@ -1067,9 +900,6 @@
 |🚦|`:vertical traffic light:`|&amp;#128678;|&amp;#x1F6A6;|
 |🛑|`:stop sign:`|&amp;#128721;|&amp;#x1F6D1;|
 |🚧|`:construction:`|&amp;#128679;|&amp;#x1F6A7;|
-#### Transport-Water
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |⚓|`:anchor:`|&amp;#9875;|&amp;#x2693;|
 |⛵|`:sailboat:`|&amp;#9973;|&amp;#x26F5;|
 |🛶|`:canoe:`|&amp;#128758;|&amp;#x1F6F6;|
@@ -1078,9 +908,6 @@
 |⛴|`:ferry:`|&amp;#9972;|&amp;#x26F4;|
 |🛥|`:motor boat:`|&amp;#128741;|&amp;#x1F6E5;|
 |🚢|`:ship:`|&amp;#128674;|&amp;#x1F6A2;|
-#### Transport-Air
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |✈|`:airplane:`|&amp;#9992;|&amp;#x2708;|
 |🛩|`:small airplane:`|&amp;#128745;|&amp;#x1F6E9;|
 |🛫|`:airplane departure:`|&amp;#128747;|&amp;#x1F6EB;|
@@ -1094,14 +921,8 @@
 |🛰|`:satellite:`|&amp;#128752;|&amp;#x1F6F0;|
 |🚀|`:rocket:`|&amp;#128640;|&amp;#x1F680;|
 |🛸|`:flying saucer:`|&amp;#128760;|&amp;#x1F6F8;|
-#### Hotel
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🛎|`:bellhop bell:`|&amp;#128718;|&amp;#x1F6CE;|
 |🧳|`:luggage:`|&amp;#129523;|&amp;#x1F9F3;|
-#### Time
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |⌛|`:hourglass done:`|&amp;#8987;|&amp;#x231B;|
 |⏳|`:hourglass not done:`|&amp;#9203;|&amp;#x23F3;|
 |⌚|`:watch:`|&amp;#8986;|&amp;#x231A;|
@@ -1133,9 +954,6 @@
 |🕥|`:ten-thirty:`|&amp;#128357;|&amp;#x1F565;|
 |🕚|`:eleven o’clock:`|&amp;#128346;|&amp;#x1F55A;|
 |🕦|`:eleven-thirty:`|&amp;#128358;|&amp;#x1F566;|
-#### Sky-And-Weather
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🌑|`:new moon:`|&amp;#127761;|&amp;#x1F311;|
 |🌒|`:waxing crescent moon:`|&amp;#127762;|&amp;#x1F312;|
 |🌓|`:first quarter moon:`|&amp;#127763;|&amp;#x1F313;|
@@ -1183,10 +1001,6 @@
 |🔥|`:fire:`|&amp;#128293;|&amp;#x1F525;|
 |💧|`:droplet:`|&amp;#128167;|&amp;#x1F4A7;|
 |🌊|`:water wave:`|&amp;#127754;|&amp;#x1F30A;|
-## Activities
-#### Event
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🎃|`:jack-o-lantern:`|&amp;#127875;|&amp;#x1F383;|
 |🎄|`:Christmas tree:`|&amp;#127876;|&amp;#x1F384;|
 |🎆|`:fireworks:`|&amp;#127878;|&amp;#x1F386;|
@@ -1208,18 +1022,12 @@
 |🎗|`:reminder ribbon:`|&amp;#127895;|&amp;#x1F397;|
 |🎟|`:admission tickets:`|&amp;#127903;|&amp;#x1F39F;|
 |🎫|`:ticket:`|&amp;#127915;|&amp;#x1F3AB;|
-#### Award-Medal
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🎖|`:military medal:`|&amp;#127894;|&amp;#x1F396;|
 |🏆|`:trophy:`|&amp;#127942;|&amp;#x1F3C6;|
 |🏅|`:sports medal:`|&amp;#127941;|&amp;#x1F3C5;|
 |🥇|`:1st place medal:`|&amp;#129351;|&amp;#x1F947;|
 |🥈|`:2nd place medal:`|&amp;#129352;|&amp;#x1F948;|
 |🥉|`:3rd place medal:`|&amp;#129353;|&amp;#x1F949;|
-#### Sport
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |⚽|`:soccer ball:`|&amp;#9917;|&amp;#x26BD;|
 |⚾|`:baseball:`|&amp;#9918;|&amp;#x26BE;|
 |🥎|`:softball:`|&amp;#129358;|&amp;#x1F94E;|
@@ -1247,9 +1055,6 @@
 |🎿|`:skis:`|&amp;#127935;|&amp;#x1F3BF;|
 |🛷|`:sled:`|&amp;#128759;|&amp;#x1F6F7;|
 |🥌|`:curling stone:`|&amp;#129356;|&amp;#x1F94C;|
-#### Game
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🎯|`:bullseye:`|&amp;#127919;|&amp;#x1F3AF;|
 |🪀|`:yo-yo:`|&amp;#129664;|&amp;#x1FA80;|
 |🪁|`:kite:`|&amp;#129665;|&amp;#x1FA81;|
@@ -1273,9 +1078,6 @@
 |🃏|`:joker:`|&amp;#127183;|&amp;#x1F0CF;|
 |🀄|`:mahjong red dragon:`|&amp;#126980;|&amp;#x1F004;|
 |🎴|`:flower playing cards:`|&amp;#127924;|&amp;#x1F3B4;|
-#### Arts-And-Crafts
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🎭|`:performing arts:`|&amp;#127917;|&amp;#x1F3AD;|
 |🖼|`:framed picture:`|&amp;#128444;|&amp;#x1F5BC;|
 |🎨|`:artist palette:`|&amp;#127912;|&amp;#x1F3A8;|
@@ -1283,10 +1085,6 @@
 |🪡|`:sewing needle:`|&amp;#129697;|&amp;#x1FAA1;|
 |🧶|`:yarn:`|&amp;#129526;|&amp;#x1F9F6;|
 |🪢|`:knot:`|&amp;#129698;|&amp;#x1FAA2;|
-## Objects
-#### Clothing
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |👓|`:glasses:`|&amp;#128083;|&amp;#x1F453;|
 |🕶|`:sunglasses:`|&amp;#128374;|&amp;#x1F576;|
 |🥽|`:goggles:`|&amp;#129405;|&amp;#x1F97D;|
@@ -1332,9 +1130,6 @@
 |💄|`:lipstick:`|&amp;#128132;|&amp;#x1F484;|
 |💍|`:ring:`|&amp;#128141;|&amp;#x1F48D;|
 |💎|`:gem stone:`|&amp;#128142;|&amp;#x1F48E;|
-#### Sound
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🔇|`:muted speaker:`|&amp;#128263;|&amp;#x1F507;|
 |🔈|`:speaker low volume:`|&amp;#128264;|&amp;#x1F508;|
 |🔉|`:speaker medium volume:`|&amp;#128265;|&amp;#x1F509;|
@@ -1344,9 +1139,6 @@
 |📯|`:postal horn:`|&amp;#128239;|&amp;#x1F4EF;|
 |🔔|`:bell:`|&amp;#128276;|&amp;#x1F514;|
 |🔕|`:bell with slash:`|&amp;#128277;|&amp;#x1F515;|
-#### Music
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🎼|`:musical score:`|&amp;#127932;|&amp;#x1F3BC;|
 |🎵|`:musical note:`|&amp;#127925;|&amp;#x1F3B5;|
 |🎶|`:musical notes:`|&amp;#127926;|&amp;#x1F3B6;|
@@ -1356,9 +1148,6 @@
 |🎤|`:microphone:`|&amp;#127908;|&amp;#x1F3A4;|
 |🎧|`:headphone:`|&amp;#127911;|&amp;#x1F3A7;|
 |📻|`:radio:`|&amp;#128251;|&amp;#x1F4FB;|
-#### Musical-Instrument
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🎷|`:saxophone:`|&amp;#127927;|&amp;#x1F3B7;|
 |🪗|`:accordion:`|&amp;#129687;|&amp;#x1FA97;|
 |🎸|`:guitar:`|&amp;#127928;|&amp;#x1F3B8;|
@@ -1368,18 +1157,12 @@
 |🪕|`:banjo:`|&amp;#129685;|&amp;#x1FA95;|
 |🥁|`:drum:`|&amp;#129345;|&amp;#x1F941;|
 |🪘|`:long drum:`|&amp;#129688;|&amp;#x1FA98;|
-#### Phone
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |📱|`:mobile phone:`|&amp;#128241;|&amp;#x1F4F1;|
 |📲|`:mobile phone with arrow:`|&amp;#128242;|&amp;#x1F4F2;|
 |☎|`:telephone:`|&amp;#9742;|&amp;#x260E;|
 |📞|`:telephone receiver:`|&amp;#128222;|&amp;#x1F4DE;|
 |📟|`:pager:`|&amp;#128223;|&amp;#x1F4DF;|
 |📠|`:fax machine:`|&amp;#128224;|&amp;#x1F4E0;|
-#### Computer
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🔋|`:battery:`|&amp;#128267;|&amp;#x1F50B;|
 |🔌|`:electric plug:`|&amp;#128268;|&amp;#x1F50C;|
 |💻|`:laptop:`|&amp;#128187;|&amp;#x1F4BB;|
@@ -1393,9 +1176,6 @@
 |💿|`:optical disk:`|&amp;#128191;|&amp;#x1F4BF;|
 |📀|`:dvd:`|&amp;#128192;|&amp;#x1F4C0;|
 |🧮|`:abacus:`|&amp;#129518;|&amp;#x1F9EE;|
-#### Light-And-Video
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🎥|`:movie camera:`|&amp;#127909;|&amp;#x1F3A5;|
 |🎞|`:film frames:`|&amp;#127902;|&amp;#x1F39E;|
 |📽|`:film projector:`|&amp;#128253;|&amp;#x1F4FD;|
@@ -1412,9 +1192,6 @@
 |🔦|`:flashlight:`|&amp;#128294;|&amp;#x1F526;|
 |🏮|`:red paper lantern:`|&amp;#127982;|&amp;#x1F3EE;|
 |🪔|`:diya lamp:`|&amp;#129684;|&amp;#x1FA94;|
-#### Book-Paper
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |📔|`:notebook with decorative cover:`|&amp;#128212;|&amp;#x1F4D4;|
 |📕|`:closed book:`|&amp;#128213;|&amp;#x1F4D5;|
 |📖|`:open book:`|&amp;#128214;|&amp;#x1F4D6;|
@@ -1432,9 +1209,6 @@
 |📑|`:bookmark tabs:`|&amp;#128209;|&amp;#x1F4D1;|
 |🔖|`:bookmark:`|&amp;#128278;|&amp;#x1F516;|
 |🏷|`:label:`|&amp;#127991;|&amp;#x1F3F7;|
-#### Money
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |💰|`:money bag:`|&amp;#128176;|&amp;#x1F4B0;|
 |🪙|`:coin:`|&amp;#129689;|&amp;#x1FA99;|
 |💴|`:yen banknote:`|&amp;#128180;|&amp;#x1F4B4;|
@@ -1445,9 +1219,6 @@
 |💳|`:credit card:`|&amp;#128179;|&amp;#x1F4B3;|
 |🧾|`:receipt:`|&amp;#129534;|&amp;#x1F9FE;|
 |💹|`:chart increasing with yen:`|&amp;#128185;|&amp;#x1F4B9;|
-#### Mail
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |✉|`:envelope:`|&amp;#9993;|&amp;#x2709;|
 |📧|`:e-mail:`|&amp;#128231;|&amp;#x1F4E7;|
 |📨|`:incoming envelope:`|&amp;#128232;|&amp;#x1F4E8;|
@@ -1461,9 +1232,6 @@
 |📭|`:open mailbox with lowered flag:`|&amp;#128237;|&amp;#x1F4ED;|
 |📮|`:postbox:`|&amp;#128238;|&amp;#x1F4EE;|
 |🗳|`:ballot box with ballot:`|&amp;#128499;|&amp;#x1F5F3;|
-#### Writing
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |✏|`:pencil:`|&amp;#9999;|&amp;#x270F;|
 |✒|`:black nib:`|&amp;#10002;|&amp;#x2712;|
 |🖋|`:fountain pen:`|&amp;#128395;|&amp;#x1F58B;|
@@ -1471,9 +1239,6 @@
 |🖌|`:paintbrush:`|&amp;#128396;|&amp;#x1F58C;|
 |🖍|`:crayon:`|&amp;#128397;|&amp;#x1F58D;|
 |📝|`:memo:`|&amp;#128221;|&amp;#x1F4DD;|
-#### Office
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |💼|`:briefcase:`|&amp;#128188;|&amp;#x1F4BC;|
 |📁|`:file folder:`|&amp;#128193;|&amp;#x1F4C1;|
 |📂|`:open file folder:`|&amp;#128194;|&amp;#x1F4C2;|
@@ -1497,18 +1262,12 @@
 |🗃|`:card file box:`|&amp;#128451;|&amp;#x1F5C3;|
 |🗄|`:file cabinet:`|&amp;#128452;|&amp;#x1F5C4;|
 |🗑|`:wastebasket:`|&amp;#128465;|&amp;#x1F5D1;|
-#### Lock
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🔒|`:locked:`|&amp;#128274;|&amp;#x1F512;|
 |🔓|`:unlocked:`|&amp;#128275;|&amp;#x1F513;|
 |🔏|`:locked with pen:`|&amp;#128271;|&amp;#x1F50F;|
 |🔐|`:locked with key:`|&amp;#128272;|&amp;#x1F510;|
 |🔑|`:key:`|&amp;#128273;|&amp;#x1F511;|
 |🗝|`:old key:`|&amp;#128477;|&amp;#x1F5DD;|
-#### Tool
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🔨|`:hammer:`|&amp;#128296;|&amp;#x1F528;|
 |🪓|`:axe:`|&amp;#129683;|&amp;#x1FA93;|
 |⛏|`:pick:`|&amp;#9935;|&amp;#x26CF;|
@@ -1534,9 +1293,6 @@
 |🧰|`:toolbox:`|&amp;#129520;|&amp;#x1F9F0;|
 |🧲|`:magnet:`|&amp;#129522;|&amp;#x1F9F2;|
 |🪜|`:ladder:`|&amp;#129692;|&amp;#x1FA9C;|
-#### Science
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |⚗|`:alembic:`|&amp;#9879;|&amp;#x2697;|
 |🧪|`:test tube:`|&amp;#129514;|&amp;#x1F9EA;|
 |🧫|`:petri dish:`|&amp;#129515;|&amp;#x1F9EB;|
@@ -1544,17 +1300,11 @@
 |🔬|`:microscope:`|&amp;#128300;|&amp;#x1F52C;|
 |🔭|`:telescope:`|&amp;#128301;|&amp;#x1F52D;|
 |📡|`:satellite antenna:`|&amp;#128225;|&amp;#x1F4E1;|
-#### Medical
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |💉|`:syringe:`|&amp;#128137;|&amp;#x1F489;|
 |🩸|`:drop of blood:`|&amp;#129656;|&amp;#x1FA78;|
 |💊|`:pill:`|&amp;#128138;|&amp;#x1F48A;|
 |🩹|`:adhesive bandage:`|&amp;#129657;|&amp;#x1FA79;|
 |🩺|`:stethoscope:`|&amp;#129658;|&amp;#x1FA7A;|
-#### Household
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🚪|`:door:`|&amp;#128682;|&amp;#x1F6AA;|
 |🛗|`:elevator:`|&amp;#128727;|&amp;#x1F6D7;|
 |🪞|`:mirror:`|&amp;#129694;|&amp;#x1FA9E;|
@@ -1579,19 +1329,12 @@
 |🧽|`:sponge:`|&amp;#129533;|&amp;#x1F9FD;|
 |🧯|`:fire extinguisher:`|&amp;#129519;|&amp;#x1F9EF;|
 |🛒|`:shopping cart:`|&amp;#128722;|&amp;#x1F6D2;|
-#### Other-Object
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🚬|`:cigarette:`|&amp;#128684;|&amp;#x1F6AC;|
 |⚰|`:coffin:`|&amp;#9904;|&amp;#x26B0;|
 |🪦|`:headstone:`|&amp;#129702;|&amp;#x1FAA6;|
 |⚱|`:funeral urn:`|&amp;#9905;|&amp;#x26B1;|
 |🗿|`:moai:`|&amp;#128511;|&amp;#x1F5FF;|
 |🪧|`:placard:`|&amp;#129703;|&amp;#x1FAA7;|
-## Symbols
-#### Transport-Sign
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🏧|`:ATM sign:`|&amp;#127975;|&amp;#x1F3E7;|
 |🚮|`:litter in bin sign:`|&amp;#128686;|&amp;#x1F6AE;|
 |🚰|`:potable water:`|&amp;#128688;|&amp;#x1F6B0;|
@@ -1605,9 +1348,6 @@
 |🛃|`:customs:`|&amp;#128707;|&amp;#x1F6C3;|
 |🛄|`:baggage claim:`|&amp;#128708;|&amp;#x1F6C4;|
 |🛅|`:left luggage:`|&amp;#128709;|&amp;#x1F6C5;|
-#### Warning
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |⚠|`:warning:`|&amp;#9888;|&amp;#x26A0;|
 |🚸|`:children crossing:`|&amp;#128696;|&amp;#x1F6B8;|
 |⛔|`:no entry:`|&amp;#9940;|&amp;#x26D4;|
@@ -1621,9 +1361,6 @@
 |🔞|`:no one under eighteen:`|&amp;#128286;|&amp;#x1F51E;|
 |☢|`:radioactive:`|&amp;#9762;|&amp;#x2622;|
 |☣|`:biohazard:`|&amp;#9763;|&amp;#x2623;|
-#### Arrow
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |⬆|`:up arrow:`|&amp;#11014;|&amp;#x2B06;|
 |↗|`:up-right arrow:`|&amp;#8599;|&amp;#x2197;|
 |➡|`:right arrow:`|&amp;#10145;|&amp;#x27A1;|
@@ -1645,9 +1382,6 @@
 |🔛|`:ON! arrow:`|&amp;#128283;|&amp;#x1F51B;|
 |🔜|`:SOON arrow:`|&amp;#128284;|&amp;#x1F51C;|
 |🔝|`:TOP arrow:`|&amp;#128285;|&amp;#x1F51D;|
-#### Religion
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🛐|`:place of worship:`|&amp;#128720;|&amp;#x1F6D0;|
 |⚛|`:atom symbol:`|&amp;#9883;|&amp;#x269B;|
 |🕉|`:om:`|&amp;#128329;|&amp;#x1F549;|
@@ -1660,9 +1394,6 @@
 |☮|`:peace symbol:`|&amp;#9774;|&amp;#x262E;|
 |🕎|`:menorah:`|&amp;#128334;|&amp;#x1F54E;|
 |🔯|`:dotted six-pointed star:`|&amp;#128303;|&amp;#x1F52F;|
-#### Zodiac
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |♈|`:Aries:`|&amp;#9800;|&amp;#x2648;|
 |♉|`:Taurus:`|&amp;#9801;|&amp;#x2649;|
 |♊|`:Gemini:`|&amp;#9802;|&amp;#x264A;|
@@ -1676,9 +1407,6 @@
 |♒|`:Aquarius:`|&amp;#9810;|&amp;#x2652;|
 |♓|`:Pisces:`|&amp;#9811;|&amp;#x2653;|
 |⛎|`:Ophiuchus:`|&amp;#9934;|&amp;#x26CE;|
-#### Av-Symbol
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🔀|`:shuffle tracks button:`|&amp;#128256;|&amp;#x1F500;|
 |🔁|`:repeat button:`|&amp;#128257;|&amp;#x1F501;|
 |🔂|`:repeat single button:`|&amp;#128258;|&amp;#x1F502;|
@@ -1703,23 +1431,14 @@
 |📶|`:antenna bars:`|&amp;#128246;|&amp;#x1F4F6;|
 |📳|`:vibration mode:`|&amp;#128243;|&amp;#x1F4F3;|
 |📴|`:mobile phone off:`|&amp;#128244;|&amp;#x1F4F4;|
-#### Gender
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |♀|`:female sign:`|&amp;#9792;|&amp;#x2640;|
 |♂|`:male sign:`|&amp;#9794;|&amp;#x2642;|
 |⚧|`:transgender symbol:`|&amp;#9895;|&amp;#x26A7;|
-#### Math
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |✖|`:multiply:`|&amp;#10006;|&amp;#x2716;|
 |➕|`:plus:`|&amp;#10133;|&amp;#x2795;|
 |➖|`:minus:`|&amp;#10134;|&amp;#x2796;|
 |➗|`:divide:`|&amp;#10135;|&amp;#x2797;|
 |♾|`:infinity:`|&amp;#9854;|&amp;#x267E;|
-#### Punctuation
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |‼|`:double exclamation mark:`|&amp;#8252;|&amp;#x203C;|
 |⁉|`:exclamation question mark:`|&amp;#8265;|&amp;#x2049;|
 |❓|`:red question mark:`|&amp;#10067;|&amp;#x2753;|
@@ -1727,14 +1446,8 @@
 |❕|`:white exclamation mark:`|&amp;#10069;|&amp;#x2755;|
 |❗|`:red exclamation mark:`|&amp;#10071;|&amp;#x2757;|
 |〰|`:wavy dash:`|&amp;#12336;|&amp;#x3030;|
-#### Currency
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |💱|`:currency exchange:`|&amp;#128177;|&amp;#x1F4B1;|
 |💲|`:heavy dollar sign:`|&amp;#128178;|&amp;#x1F4B2;|
-#### Other-Symbol
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |⚕|`:medical symbol:`|&amp;#9877;|&amp;#x2695;|
 |♻|`:recycling symbol:`|&amp;#9851;|&amp;#x267B;|
 |⚜|`:fleur-de-lis:`|&amp;#9884;|&amp;#x269C;|
@@ -1756,25 +1469,19 @@
 |©|`:copyright:`|&amp;#169;|&amp;#x00A9;|
 |®|`:registered:`|&amp;#174;|&amp;#x00AE;|
 |™|`:trade mark:`|&amp;#8482;|&amp;#x2122;|
-#### Keycap
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
-|#️⃣|`:keycap: #:`|&amp;#35;&amp;#65039;&amp;#8419;|&amp;#x0023;&amp;#xFE0F;&amp;#x20E3;|
-|*️⃣|`:keycap: *:`|&amp;#42;&amp;#65039;&amp;#8419;|&amp;#x002A;&amp;#xFE0F;&amp;#x20E3;|
-|0️⃣|`:keycap: 0:`|&amp;#48;&amp;#65039;&amp;#8419;|&amp;#x0030;&amp;#xFE0F;&amp;#x20E3;|
-|1️⃣|`:keycap: 1:`|&amp;#49;&amp;#65039;&amp;#8419;|&amp;#x0031;&amp;#xFE0F;&amp;#x20E3;|
-|2️⃣|`:keycap: 2:`|&amp;#50;&amp;#65039;&amp;#8419;|&amp;#x0032;&amp;#xFE0F;&amp;#x20E3;|
-|3️⃣|`:keycap: 3:`|&amp;#51;&amp;#65039;&amp;#8419;|&amp;#x0033;&amp;#xFE0F;&amp;#x20E3;|
-|4️⃣|`:keycap: 4:`|&amp;#52;&amp;#65039;&amp;#8419;|&amp;#x0034;&amp;#xFE0F;&amp;#x20E3;|
-|5️⃣|`:keycap: 5:`|&amp;#53;&amp;#65039;&amp;#8419;|&amp;#x0035;&amp;#xFE0F;&amp;#x20E3;|
-|6️⃣|`:keycap: 6:`|&amp;#54;&amp;#65039;&amp;#8419;|&amp;#x0036;&amp;#xFE0F;&amp;#x20E3;|
-|7️⃣|`:keycap: 7:`|&amp;#55;&amp;#65039;&amp;#8419;|&amp;#x0037;&amp;#xFE0F;&amp;#x20E3;|
-|8️⃣|`:keycap: 8:`|&amp;#56;&amp;#65039;&amp;#8419;|&amp;#x0038;&amp;#xFE0F;&amp;#x20E3;|
-|9️⃣|`:keycap: 9:`|&amp;#57;&amp;#65039;&amp;#8419;|&amp;#x0039;&amp;#xFE0F;&amp;#x20E3;|
+|#️⃣|`:keycap: #:`|<sup>&amp;#35;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0023;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|*️⃣|`:keycap: *:`|<sup>&amp;#42;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x002A;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|0️⃣|`:keycap: 0:`|<sup>&amp;#48;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0030;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|1️⃣|`:keycap: 1:`|<sup>&amp;#49;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0031;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|2️⃣|`:keycap: 2:`|<sup>&amp;#50;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0032;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|3️⃣|`:keycap: 3:`|<sup>&amp;#51;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0033;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|4️⃣|`:keycap: 4:`|<sup>&amp;#52;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0034;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|5️⃣|`:keycap: 5:`|<sup>&amp;#53;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0035;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|6️⃣|`:keycap: 6:`|<sup>&amp;#54;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0036;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|7️⃣|`:keycap: 7:`|<sup>&amp;#55;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0037;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|8️⃣|`:keycap: 8:`|<sup>&amp;#56;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0038;&amp;#xFE0F;&amp;#x20E3;</sup>|
+|9️⃣|`:keycap: 9:`|<sup>&amp;#57;&amp;#65039;&amp;#8419;</sup>|<sup>&amp;#x0039;&amp;#xFE0F;&amp;#x20E3;</sup>|
 |🔟|`:keycap: 10:`|&amp;#128287;|&amp;#x1F51F;|
-#### Alphanum
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🔠|`:input latin uppercase:`|&amp;#128288;|&amp;#x1F520;|
 |🔡|`:input latin lowercase:`|&amp;#128289;|&amp;#x1F521;|
 |🔢|`:input numbers:`|&amp;#128290;|&amp;#x1F522;|
@@ -1814,9 +1521,6 @@
 |㊙|`:Japanese “secret” button:`|&amp;#12953;|&amp;#x3299;|
 |🈺|`:Japanese “open for business” button:`|&amp;#127546;|&amp;#x1F23A;|
 |🈵|`:Japanese “no vacancy” button:`|&amp;#127541;|&amp;#x1F235;|
-#### Geometric
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🔴|`:red circle:`|&amp;#128308;|&amp;#x1F534;|
 |🟠|`:orange circle:`|&amp;#128992;|&amp;#x1F7E0;|
 |🟡|`:yellow circle:`|&amp;#128993;|&amp;#x1F7E1;|
@@ -1851,18 +1555,14 @@
 |🔘|`:radio button:`|&amp;#128280;|&amp;#x1F518;|
 |🔳|`:white square button:`|&amp;#128307;|&amp;#x1F533;|
 |🔲|`:black square button:`|&amp;#128306;|&amp;#x1F532;|
-## Flags
-#### Flag
-|Emoji| Short Name |Dec code|Hex code|
-|:---:|:---|:---|:---|
 |🏁|`:chequered flag:`|&amp;#127937;|&amp;#x1F3C1;|
 |🚩|`:triangular flag:`|&amp;#128681;|&amp;#x1F6A9;|
 |🎌|`:crossed flags:`|&amp;#127884;|&amp;#x1F38C;|
 |🏴|`:black flag:`|&amp;#127988;|&amp;#x1F3F4;|
 |🏳|`:white flag:`|&amp;#127987;|&amp;#x1F3F3;|
-|🏳️‍🌈|`:rainbow flag:`|&amp;#127987;&amp;#65039;&amp;#8205;&amp;#127752;|&amp;#x1F3F3;&amp;#xFE0F;&amp;#x200D;&amp;#x1F308;|
-|🏳️‍⚧️|`:transgender flag:`|&amp;#127987;&amp;#65039;&amp;#8205;&amp;#9895;&amp;#65039;|&amp;#x1F3F3;&amp;#xFE0F;&amp;#x200D;&amp;#x26A7;&amp;#xFE0F;|
-|🏴‍☠️|`:pirate flag:`|&amp;#127988;&amp;#8205;&amp;#9760;|&amp;#x1F3F4;&amp;#x200D;&amp;#x2620;|
+|🏳️‍🌈|`:rainbow flag:`|<sup>&amp;#127987;&amp;#65039;&amp;#8205;&amp;#127752;</sup>|<sup>&amp;#x1F3F3;&amp;#xFE0F;&amp;#x200D;&amp;#x1F308;</sup>|
+|🏳️‍⚧️|`:transgender flag:`|<sup>&amp;#127987;&amp;#65039;&amp;#8205;&amp;#9895;&amp;#65039;</sup>|<sup>&amp;#x1F3F3;&amp;#xFE0F;&amp;#x200D;&amp;#x26A7;&amp;#xFE0F;</sup>|
+|🏴‍☠️|`:pirate flag:`|<sup>&amp;#127988;&amp;#8205;&amp;#9760;</sup>|<sup>&amp;#x1F3F4;&amp;#x200D;&amp;#x2620;</sup>|
 
 
 
