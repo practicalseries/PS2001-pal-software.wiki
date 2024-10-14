@@ -170,7 +170,7 @@
 |🙉|`:hear-no-evil monkey:`|&amp;#128585;|&amp;#x1F649;|
 |🙊|`:speak-no-evil monkey:`|&amp;#128586;|&amp;#x1F64A;|
 #### Emotion
-|Emoji|Short&nbsp;Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&numsp;|Dec code|Hex code|
+|Emoji|Short&nbsp;Name|Dec code|Hex code|
 |:---:|:---|:---|:---|
 |💋|`:kiss mark:`|&amp;#128139;|&amp;#x1F48B;|
 |💌|`:love letter:`|&amp;#128140;|&amp;#x1F48C;|
@@ -347,7 +347,7 @@
 |🤷‍♂️|`:man shrugging:`|<sup>&amp;#129335;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F937;&amp;#x200D;&amp;#x2642;</sup>|
 |🤷‍♀️|`:woman shrugging:`|<sup>&amp;#129335;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F937;&amp;#x200D;&amp;#x2640;</sup>|
 #### Person-Role
-|Emoji|Short&nbsp;Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&numsp;|Dec code|Hex code|
+|Emoji|Short&nbsp;Name|Dec code|Hex code|
 |:---:|:---|:---|:---|
 |🧑‍⚕️|`:health worker:`|<sup>&amp;#129489;&amp;#8205;&amp;#9877;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x2695;</sup>|
 |👨‍⚕️|`:man health worker:`|<sup>&amp;#128104;&amp;#8205;&amp;#9877;</sup>|<sup>&amp;#x1F468;&amp;#x200D;&amp;#x2695;</sup>|
@@ -505,7 +505,7 @@
 |🧗‍♂️|`:man climbing:`|<sup>&amp;#129495;&amp;#8205;&amp;#9794;</sup>|<sup>&amp;#x1F9D7;&amp;#x200D;&amp;#x2642;</sup>|
 |🧗‍♀️|`:woman climbing:`|<sup>&amp;#129495;&amp;#8205;&amp;#9792;</sup>|<sup>&amp;#x1F9D7;&amp;#x200D;&amp;#x2640;</sup>|
 #### Person-Sport
-|Emoji|Short&nbsp;Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&numsp;|Dec code|Hex code|
+|Emoji|Short&nbsp;Name|Dec code|Hex code|
 |:---:|:---|:---|:---|
 |🤺|`:person fencing:`|&amp;#129338;|&amp;#x1F93A;|
 |🏇|`:horse racing:`|&amp;#127943;|&amp;#x1F3C7;|
@@ -559,7 +559,7 @@
 |🛀|`:person taking bath:`|&amp;#128704;|&amp;#x1F6C0;|
 |🛌|`:person in bed:`|&amp;#128716;|&amp;#x1F6CC;|
 #### Family
-|Emoji|Short&nbsp;Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&numsp;|Dec code|Hex code|
+|Emoji|Short&nbsp;Name|Dec code|Hex code|
 |:---:|:---|:---|:---|
 |🧑‍🤝‍🧑|`:people holding hands:`|<sup>&amp;#129489;&amp;#8205;&amp;#129309;&amp;#8205;&amp;#129489;</sup>|<sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F91D;&amp;#x200D;&amp;#x1F9D1;</sup>|
 |👭|`:women holding hands:`|&amp;#128109;|&amp;#x1F46D;|
@@ -1239,7 +1239,7 @@
 |🥊|`:boxing glove:`|&amp;#129354;|&amp;#x1F94A;|
 |🥋|`:martial arts uniform:`|&amp;#129355;|&amp;#x1F94B;|
 |🥅|`:goal net:`|&amp;#129349;|&amp;#x1F945;|
-|⛳|`:flag in hole:`|&amp;#9971;|&amp;#x26F3;|
+|⛳|Short&nbsp;Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&numsp;|&amp;#9971;|&amp;#x26F3;|
 |⛸|`:ice skate:`|&amp;#9976;|&amp;#x26F8;|
 |🎣|`:fishing pole:`|&amp;#127907;|&amp;#x1F3A3;|
 |🤿|`:diving mask:`|&amp;#129343;|&amp;#x1F93F;|
@@ -1853,7 +1853,7 @@
 |🔲|`:black square button:`|&amp;#128306;|&amp;#x1F532;|
 ## Flags
 #### Flag
-|Emoji|Short&nbsp;Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&numsp;|Dec code|Hex code|
+|Emoji|Short&nbsp;Name|Dec code|Hex code|
 |:---:|:---|:---|:---|
 |🏁|`:chequered flag:`|&amp;#127937;|&amp;#x1F3C1;|
 |🚩|`:triangular flag:`|&amp;#128681;|&amp;#x1F6A9;|
