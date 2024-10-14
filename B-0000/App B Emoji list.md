@@ -1853,7 +1853,7 @@
 |🔲|`:black square button:`|&amp;#128306;|&amp;#x1F532;|
 ## Flags
 #### Flag
-|Emoji| Short Name |Dec code|Hex code|
+|Emoji| Short Name&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; |Dec code|Hex code|
 |:---:|:---|:---|:---|
 |🏁|`:chequered flag:`|&amp;#127937;|&amp;#x1F3C1;|
 |🚩|`:triangular flag:`|&amp;#128681;|&amp;#x1F6A9;|
