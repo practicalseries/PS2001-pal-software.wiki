@@ -1978,6 +1978,8 @@ Engineer have only one rule for using emojis:<br><br>
 <img src="https://github.com/practicalseries/PS2001-pal-software/wiki/93-0000/02-images/fig-92-04.png?bxno=1202" alt="A Markdown file">
 
 
+& ampersand
+
 :flag: Ascension Island:
 
 &#128512;
