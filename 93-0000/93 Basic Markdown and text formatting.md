@@ -1965,16 +1965,13 @@ The following tables give the width in pixels of each different type of space ch
 Emojis and emoticons are pictograms that can be embedded in text to convey some form of emotion, smiley face symbols, that sort of thing. They are popular with teenagers and the intellectually challenged.
 
 <table align="center">
-<!-- Header row -->     <tr>
-                            <th colspan="2" align="center">A note by the Author</th>
-                        </tr>
 <!-- Data row -->       <tr>
-                            <td align="left"><p>Well, I’m an engineer and engineers in particular are not at home to emojis <em>(we’re not generally tainted with emotion)</em>.<br><br>
+<td valign="top" align="left"><p><strong>A note by the Author</strong><br><br>Well, I’m an engineer and engineers in particular are not at home to emojis <em>(we’re not generally tainted with emotion)</em>.<br><br>
 Engineer have only one rule for using emojis:<br><br>
 <strong>DON’T EVER!</strong>
 </p></td>
-                            <td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/93-0000/02-images/sgsmiley.png?bxno=1202"></td>
-                        </tr>
+<td valign="top" align="center"><img height="200px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/93-0000/02-images/sgsmiley.png?bxno=1202"></td>
+</tr>
 </table>
 
 
