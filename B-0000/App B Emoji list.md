@@ -1861,7 +1861,7 @@
 | 🏴 | `:black flag:` |&amp;#127988;|&amp;#x1F3F4;|
 | 🏳 | `:white flag:` |&amp;#127987;|&amp;#x1F3F3;|
 | 🏳️‍🌈 | `:rainbow flag:` |&amp;#127987;&amp;#65039;&amp;#8205;&amp;#127752;|&amp;#x1F3F3;&amp;#xFE0F;&amp;#x200D;&amp;#x1F308;|
-| 🏳️‍⚧️ | `:transgender flag:` |<sup>&amp;#127987;&amp;#65039;&amp;#8205;&amp;#9895;&amp;#65039;|&amp;#x1F3F3;&amp;#xFE0F;&amp;#x200D;&amp;#x26A7;&amp;#xFE0F;</sup>|
+| 🏳️‍⚧️ | `:transgender flag:` |<sup>&amp;#127987;&amp;#65039;&amp;#8205;&amp;#9895;&amp;#65039;</sup>|<sup>&amp;#x1F3F3;&amp;#xFE0F;&amp;#x200D;&amp;#x26A7;&amp;#xFE0F;</sup>|
 | 🏴‍☠️ | `:pirate flag:` |&amp;#127988;&amp;#8205;&amp;#9760;|&amp;#x1F3F4;&amp;#x200D;&amp;#x2620;|
 
 
