@@ -1966,7 +1966,7 @@ Emojis and emoticons are pictograms that can be embedded in text to convey some 
 
 <table align="center">
 <!-- Data row -->       <tr>
-<td valign="top" align="left"><p><strong>A note by the Author</strong><br><br>Well, I’m an engineer and engineers in particular are not at home to emojis <em>(we’re not generally tainted with emotion)</em>.<br><br>
+<td valign="top" align="left"><p><strong>A note by the Author</strong><br><br>Well, I’m an engineer and engineers in particular are not at home to emojis<br><em>(we’re not generally tainted with emotion)</em>.<br><br>
 Engineer have only one rule for using emojis:<br><br>
 <strong>DON’T EVER!</strong>
 </p></td>
