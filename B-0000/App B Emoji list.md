@@ -16,8 +16,6 @@
 :arrow_up::arrow_up:
 
 
-:keycap:_#:
-:keycap:_*:
 :keycap:_0:
 :keycap:_1:
 :keycap:_2:
