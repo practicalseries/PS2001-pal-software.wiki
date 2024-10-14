@@ -1958,9 +1958,9 @@ The following tables give the width in pixels of each different type of space ch
 
 > All widths are measured using the Edge browser with page maginification set to 100% on a monitor set to its native resolution (2560 × 1440px).
 
-
-
-
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## 20.10.&emsp;&emsp;&nbsp;&nbsp;<!-- H2 -->Emojis and emoticons
 
 
 

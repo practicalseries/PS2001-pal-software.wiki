@@ -248,7 +248,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus l
 ## 24.4.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
 ## 24.7.&emsp;&emsp;&nbsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
 ## 27.7.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->█Heading 1.1 (Section)█
-## 20.10.&emsp;&emsp<!-- H2 -->█Heading 1.1 (Section)█
+## 20.10.&emsp;&emsp;&nbsp;&nbsp;<!-- H2 -->█Heading 1.1 (Section)█
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus leo. Curabitur sem turpis, blandit id pharetra vitae, commodo at felis. Mauris ut pellentesque urna. Pellentesque vehicula ante eget elementum lobortis. Suspendisse id eros massa. Ut quis justo blandit, luctus leo non, euismod eros. Suspendisse a gravida felis. Proin.
 <br>
