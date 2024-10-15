@@ -1077,7 +1077,168 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 |🫂|GitHub: `:people_hugging:`<br>CLDR:&emsp;`people hugging`|&amp;#129730;<br>&amp;#x1FAC2;|
 |👣|GitHub: `:footprints:`<br>CLDR:&emsp;`footprints`|&amp;#128099;<br>&amp;#x1F463;
 
+<br>
+<table>
+<tr valign="top">
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
+&emsp;&ensp; [Face-Affection](#face-affection)<br>
+&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
+&emsp;&ensp; [Face-Hand](#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
+&emsp;&ensp; [Face-Hat](#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
+&emsp;&ensp; [Face-Negative](#face-negative)<br>
+&emsp;&ensp; [Face-Costume](#face-costume)<br>
+&emsp;&ensp; [Cat-Face](#cat-face)<br>
+&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Emotion](#emotion)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hands](#hands)<br>
+&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
+&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Person](#person)<br>
+&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
+&emsp;&ensp; [Person-Role](#person-role)<br>
+&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person-Activity](#person-activity)<br>
+&emsp;&ensp; [Person-Sport](#person-sport)<br>
+&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Family](#family)<br>
+&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hair-Style](#hair-style)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Animal-Mammal](#animal-mammal)<br>
+&emsp;&ensp; [Animal-Bird](#animal-bird)<br>
+&emsp;&ensp; [Animal-Amphibian](#animal-amphibian)<br>
+&emsp;&ensp; [Animal-Reptile](#animal-reptile)<br>
+&emsp;&ensp; [Animal-Marine](#animal-marine)<br>
+&emsp;&ensp; [Animal-Bug](#animal-bug)<br>
+&emsp;&ensp; [Plant-Flower](#plant-flower)<br>
+&emsp;&ensp; [Plant-Other](#plant-other)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and Drink</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Food-Fruit](#food-fruit)<br>
+&emsp;&ensp; [Food-Vegetable](#food-vegetable)<br>
+&emsp;&ensp; [Food-Prepared](#food-prepared)<br>
+&emsp;&ensp; [Food-Asian](#food-asian)<br>
+&emsp;&ensp; [Food-Marine](#food-marine)<br>
+&emsp;&ensp; [Food-Sweet](#food-sweet)<br>
+&emsp;&ensp; [Drink](#drink)<br>
+&emsp;&ensp; [Dishware](#dishware)<br>
+</details>
+&emsp;<a href="#idtop"><strong>⬆️ Top of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Place-Map](#place-map)<br>
+&emsp;&ensp;  [Place-Geographic](#place-geographic)<br>
+&emsp;&ensp;  [Place-Building](#place-building)<br>
+&emsp;&ensp;  [Place-Religious](#place-religious)<br>
+&emsp;&ensp;  [Place-Other](#place-other)<br>
+&emsp;&ensp;  [Transport-Ground](#transport-ground)<br>
+&emsp;&ensp;  [Transport-Water](#transport-water)<br>
+&emsp;&ensp;  [Transport-Air](#transport-air)<br>
+&emsp;&ensp;  [Hotel](#hotel)<br>
+&emsp;&ensp;  [Time](#time)<br>
+&emsp;&ensp;  [Sky-And-Weather](#sky-and-weather)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">activities</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Event](#event)<br>
+&emsp;&ensp;  [Award-Medal](#award-medal)<br>
+&emsp;&ensp;  [Sport](#sport)<br>
+&emsp;&ensp;  [Game](#game)<br>
+&emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Clothing](#clothing)<br>
+&emsp;&ensp;  [Sound](#sound)<br>
+&emsp;&ensp;  [Music](#music)<br>
+&emsp;&ensp;  [Musical-Instrument](#musical-instrument)<br>
+&emsp;&ensp;  [Phone](#phone)<br>
+&emsp;&ensp;  [Computer](#computer)<br>
+&emsp;&ensp;  [Light-And-Video](#light-and-video)<br>
+&emsp;&ensp;  [Book-Paper](#book-paper)<br>
+&emsp;&ensp;  [Money](#money)<br>
+&emsp;&ensp;  [Mail](#mail)<br>
+&emsp;&ensp;  [Writing](#writing)<br>
+&emsp;&ensp;  [Office](#office)<br>
+&emsp;&ensp;  [Lock](#lock)<br>
+&emsp;&ensp;  [Tool](#tool)<br>
+&emsp;&ensp;  [Science](#science)<br>
+&emsp;&ensp;  [Medical](#medical)<br>
+&emsp;&ensp;  [Household](#household)<br>
+&emsp;&ensp;  [Other-Object](#other-object)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
+&emsp;&ensp;  [Warning](#warning)<br>
+&emsp;&ensp;  [Arrow](#arrow)<br>
+&emsp;&ensp;  [Religion](#religion)<br>
+&emsp;&ensp;  [Zodiac](#zodiac)<br>
+&emsp;&ensp;  [Av-Symbol](#av-symbol)<br>
+&emsp;&ensp;  [Gender](#gender)<br>
+&emsp;&ensp;  [Math](#math)<br>
+&emsp;&ensp;  [Punctuation](#punctuation)<br>
+&emsp;&ensp;  [Currency](#currency)<br>
+&emsp;&ensp;  [Other-Symbol](#other-symbol)<br>
+&emsp;&ensp;  [Keycap](#keycap)<br>
+&emsp;&ensp;  [Alphanum](#alphanum)<br>
+&emsp;&ensp;  [Geometric](#geometric)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Flag-General](#flag-general)<br>
+</details>
+&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+</tr>
+</table>
+
 <br><br><br>
+<hr>
+
 ### Component
 
 <br><br>
@@ -1090,7 +1251,168 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 |🦳|GitHub: `NO-CODE`<br>CLDR:&emsp;`white hair`|&amp;#129459;<br>&amp;#x1F9B3;|
 |🦲|GitHub: `NO-CODE`<br>CLDR:&emsp;`bald`|&amp;#129458;<br>&amp;#x1F9B2;
 
+<br>
+<table>
+<tr valign="top">
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
+&emsp;&ensp; [Face-Affection](#face-affection)<br>
+&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
+&emsp;&ensp; [Face-Hand](#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
+&emsp;&ensp; [Face-Hat](#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
+&emsp;&ensp; [Face-Negative](#face-negative)<br>
+&emsp;&ensp; [Face-Costume](#face-costume)<br>
+&emsp;&ensp; [Cat-Face](#cat-face)<br>
+&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Emotion](#emotion)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hands](#hands)<br>
+&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
+&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Person](#person)<br>
+&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
+&emsp;&ensp; [Person-Role](#person-role)<br>
+&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person-Activity](#person-activity)<br>
+&emsp;&ensp; [Person-Sport](#person-sport)<br>
+&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Family](#family)<br>
+&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hair-Style](#hair-style)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Animal-Mammal](#animal-mammal)<br>
+&emsp;&ensp; [Animal-Bird](#animal-bird)<br>
+&emsp;&ensp; [Animal-Amphibian](#animal-amphibian)<br>
+&emsp;&ensp; [Animal-Reptile](#animal-reptile)<br>
+&emsp;&ensp; [Animal-Marine](#animal-marine)<br>
+&emsp;&ensp; [Animal-Bug](#animal-bug)<br>
+&emsp;&ensp; [Plant-Flower](#plant-flower)<br>
+&emsp;&ensp; [Plant-Other](#plant-other)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and Drink</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Food-Fruit](#food-fruit)<br>
+&emsp;&ensp; [Food-Vegetable](#food-vegetable)<br>
+&emsp;&ensp; [Food-Prepared](#food-prepared)<br>
+&emsp;&ensp; [Food-Asian](#food-asian)<br>
+&emsp;&ensp; [Food-Marine](#food-marine)<br>
+&emsp;&ensp; [Food-Sweet](#food-sweet)<br>
+&emsp;&ensp; [Drink](#drink)<br>
+&emsp;&ensp; [Dishware](#dishware)<br>
+</details>
+&emsp;<a href="#idtop"><strong>⬆️ Top of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Place-Map](#place-map)<br>
+&emsp;&ensp;  [Place-Geographic](#place-geographic)<br>
+&emsp;&ensp;  [Place-Building](#place-building)<br>
+&emsp;&ensp;  [Place-Religious](#place-religious)<br>
+&emsp;&ensp;  [Place-Other](#place-other)<br>
+&emsp;&ensp;  [Transport-Ground](#transport-ground)<br>
+&emsp;&ensp;  [Transport-Water](#transport-water)<br>
+&emsp;&ensp;  [Transport-Air](#transport-air)<br>
+&emsp;&ensp;  [Hotel](#hotel)<br>
+&emsp;&ensp;  [Time](#time)<br>
+&emsp;&ensp;  [Sky-And-Weather](#sky-and-weather)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">activities</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Event](#event)<br>
+&emsp;&ensp;  [Award-Medal](#award-medal)<br>
+&emsp;&ensp;  [Sport](#sport)<br>
+&emsp;&ensp;  [Game](#game)<br>
+&emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Clothing](#clothing)<br>
+&emsp;&ensp;  [Sound](#sound)<br>
+&emsp;&ensp;  [Music](#music)<br>
+&emsp;&ensp;  [Musical-Instrument](#musical-instrument)<br>
+&emsp;&ensp;  [Phone](#phone)<br>
+&emsp;&ensp;  [Computer](#computer)<br>
+&emsp;&ensp;  [Light-And-Video](#light-and-video)<br>
+&emsp;&ensp;  [Book-Paper](#book-paper)<br>
+&emsp;&ensp;  [Money](#money)<br>
+&emsp;&ensp;  [Mail](#mail)<br>
+&emsp;&ensp;  [Writing](#writing)<br>
+&emsp;&ensp;  [Office](#office)<br>
+&emsp;&ensp;  [Lock](#lock)<br>
+&emsp;&ensp;  [Tool](#tool)<br>
+&emsp;&ensp;  [Science](#science)<br>
+&emsp;&ensp;  [Medical](#medical)<br>
+&emsp;&ensp;  [Household](#household)<br>
+&emsp;&ensp;  [Other-Object](#other-object)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
+&emsp;&ensp;  [Warning](#warning)<br>
+&emsp;&ensp;  [Arrow](#arrow)<br>
+&emsp;&ensp;  [Religion](#religion)<br>
+&emsp;&ensp;  [Zodiac](#zodiac)<br>
+&emsp;&ensp;  [Av-Symbol](#av-symbol)<br>
+&emsp;&ensp;  [Gender](#gender)<br>
+&emsp;&ensp;  [Math](#math)<br>
+&emsp;&ensp;  [Punctuation](#punctuation)<br>
+&emsp;&ensp;  [Currency](#currency)<br>
+&emsp;&ensp;  [Other-Symbol](#other-symbol)<br>
+&emsp;&ensp;  [Keycap](#keycap)<br>
+&emsp;&ensp;  [Alphanum](#alphanum)<br>
+&emsp;&ensp;  [Geometric](#geometric)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Flag-General](#flag-general)<br>
+</details>
+&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+</tr>
+</table>
+
 <br><br><br>
+<hr>
+
 ### Animals-and-Nature
 
 <br><br>
@@ -1281,7 +1603,168 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 |🍂|GitHub: `:fallen_leaf:`<br>CLDR:&emsp;`fallen leaf`|&amp;#127810;<br>&amp;#x1F342;|
 |🍃|GitHub: `:leaves:`<br>CLDR:&emsp;`leaf fluttering in wind`|&amp;#127811;<br>&amp;#x1F343;
 
+<br>
+<table>
+<tr valign="top">
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
+&emsp;&ensp; [Face-Affection](#face-affection)<br>
+&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
+&emsp;&ensp; [Face-Hand](#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
+&emsp;&ensp; [Face-Hat](#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
+&emsp;&ensp; [Face-Negative](#face-negative)<br>
+&emsp;&ensp; [Face-Costume](#face-costume)<br>
+&emsp;&ensp; [Cat-Face](#cat-face)<br>
+&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Emotion](#emotion)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hands](#hands)<br>
+&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
+&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Person](#person)<br>
+&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
+&emsp;&ensp; [Person-Role](#person-role)<br>
+&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person-Activity](#person-activity)<br>
+&emsp;&ensp; [Person-Sport](#person-sport)<br>
+&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Family](#family)<br>
+&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hair-Style](#hair-style)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Animal-Mammal](#animal-mammal)<br>
+&emsp;&ensp; [Animal-Bird](#animal-bird)<br>
+&emsp;&ensp; [Animal-Amphibian](#animal-amphibian)<br>
+&emsp;&ensp; [Animal-Reptile](#animal-reptile)<br>
+&emsp;&ensp; [Animal-Marine](#animal-marine)<br>
+&emsp;&ensp; [Animal-Bug](#animal-bug)<br>
+&emsp;&ensp; [Plant-Flower](#plant-flower)<br>
+&emsp;&ensp; [Plant-Other](#plant-other)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and Drink</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Food-Fruit](#food-fruit)<br>
+&emsp;&ensp; [Food-Vegetable](#food-vegetable)<br>
+&emsp;&ensp; [Food-Prepared](#food-prepared)<br>
+&emsp;&ensp; [Food-Asian](#food-asian)<br>
+&emsp;&ensp; [Food-Marine](#food-marine)<br>
+&emsp;&ensp; [Food-Sweet](#food-sweet)<br>
+&emsp;&ensp; [Drink](#drink)<br>
+&emsp;&ensp; [Dishware](#dishware)<br>
+</details>
+&emsp;<a href="#idtop"><strong>⬆️ Top of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Place-Map](#place-map)<br>
+&emsp;&ensp;  [Place-Geographic](#place-geographic)<br>
+&emsp;&ensp;  [Place-Building](#place-building)<br>
+&emsp;&ensp;  [Place-Religious](#place-religious)<br>
+&emsp;&ensp;  [Place-Other](#place-other)<br>
+&emsp;&ensp;  [Transport-Ground](#transport-ground)<br>
+&emsp;&ensp;  [Transport-Water](#transport-water)<br>
+&emsp;&ensp;  [Transport-Air](#transport-air)<br>
+&emsp;&ensp;  [Hotel](#hotel)<br>
+&emsp;&ensp;  [Time](#time)<br>
+&emsp;&ensp;  [Sky-And-Weather](#sky-and-weather)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">activities</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Event](#event)<br>
+&emsp;&ensp;  [Award-Medal](#award-medal)<br>
+&emsp;&ensp;  [Sport](#sport)<br>
+&emsp;&ensp;  [Game](#game)<br>
+&emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Clothing](#clothing)<br>
+&emsp;&ensp;  [Sound](#sound)<br>
+&emsp;&ensp;  [Music](#music)<br>
+&emsp;&ensp;  [Musical-Instrument](#musical-instrument)<br>
+&emsp;&ensp;  [Phone](#phone)<br>
+&emsp;&ensp;  [Computer](#computer)<br>
+&emsp;&ensp;  [Light-And-Video](#light-and-video)<br>
+&emsp;&ensp;  [Book-Paper](#book-paper)<br>
+&emsp;&ensp;  [Money](#money)<br>
+&emsp;&ensp;  [Mail](#mail)<br>
+&emsp;&ensp;  [Writing](#writing)<br>
+&emsp;&ensp;  [Office](#office)<br>
+&emsp;&ensp;  [Lock](#lock)<br>
+&emsp;&ensp;  [Tool](#tool)<br>
+&emsp;&ensp;  [Science](#science)<br>
+&emsp;&ensp;  [Medical](#medical)<br>
+&emsp;&ensp;  [Household](#household)<br>
+&emsp;&ensp;  [Other-Object](#other-object)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
+&emsp;&ensp;  [Warning](#warning)<br>
+&emsp;&ensp;  [Arrow](#arrow)<br>
+&emsp;&ensp;  [Religion](#religion)<br>
+&emsp;&ensp;  [Zodiac](#zodiac)<br>
+&emsp;&ensp;  [Av-Symbol](#av-symbol)<br>
+&emsp;&ensp;  [Gender](#gender)<br>
+&emsp;&ensp;  [Math](#math)<br>
+&emsp;&ensp;  [Punctuation](#punctuation)<br>
+&emsp;&ensp;  [Currency](#currency)<br>
+&emsp;&ensp;  [Other-Symbol](#other-symbol)<br>
+&emsp;&ensp;  [Keycap](#keycap)<br>
+&emsp;&ensp;  [Alphanum](#alphanum)<br>
+&emsp;&ensp;  [Geometric](#geometric)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Flag-General](#flag-general)<br>
+</details>
+&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+</tr>
+</table>
+
 <br><br><br>
+<hr>
+
 ### Food and Drink
 
 <br><br>
@@ -1461,7 +1944,168 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 |🔪|GitHub: `:hocho:`<br>CLDR:&emsp;`kitchen knife`|&amp;#128298;<br>&amp;#x1F52A;|
 |🏺|GitHub: `:amphora:`<br>CLDR:&emsp;`amphora`|&amp;#127994;<br>&amp;#x1F3FA;
 
+<br>
+<table>
+<tr valign="top">
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
+&emsp;&ensp; [Face-Affection](#face-affection)<br>
+&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
+&emsp;&ensp; [Face-Hand](#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
+&emsp;&ensp; [Face-Hat](#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
+&emsp;&ensp; [Face-Negative](#face-negative)<br>
+&emsp;&ensp; [Face-Costume](#face-costume)<br>
+&emsp;&ensp; [Cat-Face](#cat-face)<br>
+&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Emotion](#emotion)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hands](#hands)<br>
+&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
+&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Person](#person)<br>
+&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
+&emsp;&ensp; [Person-Role](#person-role)<br>
+&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person-Activity](#person-activity)<br>
+&emsp;&ensp; [Person-Sport](#person-sport)<br>
+&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Family](#family)<br>
+&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hair-Style](#hair-style)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Animal-Mammal](#animal-mammal)<br>
+&emsp;&ensp; [Animal-Bird](#animal-bird)<br>
+&emsp;&ensp; [Animal-Amphibian](#animal-amphibian)<br>
+&emsp;&ensp; [Animal-Reptile](#animal-reptile)<br>
+&emsp;&ensp; [Animal-Marine](#animal-marine)<br>
+&emsp;&ensp; [Animal-Bug](#animal-bug)<br>
+&emsp;&ensp; [Plant-Flower](#plant-flower)<br>
+&emsp;&ensp; [Plant-Other](#plant-other)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and Drink</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Food-Fruit](#food-fruit)<br>
+&emsp;&ensp; [Food-Vegetable](#food-vegetable)<br>
+&emsp;&ensp; [Food-Prepared](#food-prepared)<br>
+&emsp;&ensp; [Food-Asian](#food-asian)<br>
+&emsp;&ensp; [Food-Marine](#food-marine)<br>
+&emsp;&ensp; [Food-Sweet](#food-sweet)<br>
+&emsp;&ensp; [Drink](#drink)<br>
+&emsp;&ensp; [Dishware](#dishware)<br>
+</details>
+&emsp;<a href="#idtop"><strong>⬆️ Top of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Place-Map](#place-map)<br>
+&emsp;&ensp;  [Place-Geographic](#place-geographic)<br>
+&emsp;&ensp;  [Place-Building](#place-building)<br>
+&emsp;&ensp;  [Place-Religious](#place-religious)<br>
+&emsp;&ensp;  [Place-Other](#place-other)<br>
+&emsp;&ensp;  [Transport-Ground](#transport-ground)<br>
+&emsp;&ensp;  [Transport-Water](#transport-water)<br>
+&emsp;&ensp;  [Transport-Air](#transport-air)<br>
+&emsp;&ensp;  [Hotel](#hotel)<br>
+&emsp;&ensp;  [Time](#time)<br>
+&emsp;&ensp;  [Sky-And-Weather](#sky-and-weather)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">activities</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Event](#event)<br>
+&emsp;&ensp;  [Award-Medal](#award-medal)<br>
+&emsp;&ensp;  [Sport](#sport)<br>
+&emsp;&ensp;  [Game](#game)<br>
+&emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Clothing](#clothing)<br>
+&emsp;&ensp;  [Sound](#sound)<br>
+&emsp;&ensp;  [Music](#music)<br>
+&emsp;&ensp;  [Musical-Instrument](#musical-instrument)<br>
+&emsp;&ensp;  [Phone](#phone)<br>
+&emsp;&ensp;  [Computer](#computer)<br>
+&emsp;&ensp;  [Light-And-Video](#light-and-video)<br>
+&emsp;&ensp;  [Book-Paper](#book-paper)<br>
+&emsp;&ensp;  [Money](#money)<br>
+&emsp;&ensp;  [Mail](#mail)<br>
+&emsp;&ensp;  [Writing](#writing)<br>
+&emsp;&ensp;  [Office](#office)<br>
+&emsp;&ensp;  [Lock](#lock)<br>
+&emsp;&ensp;  [Tool](#tool)<br>
+&emsp;&ensp;  [Science](#science)<br>
+&emsp;&ensp;  [Medical](#medical)<br>
+&emsp;&ensp;  [Household](#household)<br>
+&emsp;&ensp;  [Other-Object](#other-object)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
+&emsp;&ensp;  [Warning](#warning)<br>
+&emsp;&ensp;  [Arrow](#arrow)<br>
+&emsp;&ensp;  [Religion](#religion)<br>
+&emsp;&ensp;  [Zodiac](#zodiac)<br>
+&emsp;&ensp;  [Av-Symbol](#av-symbol)<br>
+&emsp;&ensp;  [Gender](#gender)<br>
+&emsp;&ensp;  [Math](#math)<br>
+&emsp;&ensp;  [Punctuation](#punctuation)<br>
+&emsp;&ensp;  [Currency](#currency)<br>
+&emsp;&ensp;  [Other-Symbol](#other-symbol)<br>
+&emsp;&ensp;  [Keycap](#keycap)<br>
+&emsp;&ensp;  [Alphanum](#alphanum)<br>
+&emsp;&ensp;  [Geometric](#geometric)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Flag-General](#flag-general)<br>
+</details>
+&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+</tr>
+</table>
+
 <br><br><br>
+<hr>
+
 ### Travel and Places
 
 <br><br>
@@ -1745,7 +2389,168 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 |💧|GitHub: `:droplet:`<br>CLDR:&emsp;`droplet`|&amp;#128167;<br>&amp;#x1F4A7;|
 |🌊|GitHub: `:ocean:`<br>CLDR:&emsp;`water wave`|&amp;#127754;<br>&amp;#x1F30A;
 
+<br>
+<table>
+<tr valign="top">
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
+&emsp;&ensp; [Face-Affection](#face-affection)<br>
+&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
+&emsp;&ensp; [Face-Hand](#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
+&emsp;&ensp; [Face-Hat](#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
+&emsp;&ensp; [Face-Negative](#face-negative)<br>
+&emsp;&ensp; [Face-Costume](#face-costume)<br>
+&emsp;&ensp; [Cat-Face](#cat-face)<br>
+&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Emotion](#emotion)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hands](#hands)<br>
+&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
+&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Person](#person)<br>
+&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
+&emsp;&ensp; [Person-Role](#person-role)<br>
+&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person-Activity](#person-activity)<br>
+&emsp;&ensp; [Person-Sport](#person-sport)<br>
+&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Family](#family)<br>
+&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hair-Style](#hair-style)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Animal-Mammal](#animal-mammal)<br>
+&emsp;&ensp; [Animal-Bird](#animal-bird)<br>
+&emsp;&ensp; [Animal-Amphibian](#animal-amphibian)<br>
+&emsp;&ensp; [Animal-Reptile](#animal-reptile)<br>
+&emsp;&ensp; [Animal-Marine](#animal-marine)<br>
+&emsp;&ensp; [Animal-Bug](#animal-bug)<br>
+&emsp;&ensp; [Plant-Flower](#plant-flower)<br>
+&emsp;&ensp; [Plant-Other](#plant-other)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and Drink</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Food-Fruit](#food-fruit)<br>
+&emsp;&ensp; [Food-Vegetable](#food-vegetable)<br>
+&emsp;&ensp; [Food-Prepared](#food-prepared)<br>
+&emsp;&ensp; [Food-Asian](#food-asian)<br>
+&emsp;&ensp; [Food-Marine](#food-marine)<br>
+&emsp;&ensp; [Food-Sweet](#food-sweet)<br>
+&emsp;&ensp; [Drink](#drink)<br>
+&emsp;&ensp; [Dishware](#dishware)<br>
+</details>
+&emsp;<a href="#idtop"><strong>⬆️ Top of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Place-Map](#place-map)<br>
+&emsp;&ensp;  [Place-Geographic](#place-geographic)<br>
+&emsp;&ensp;  [Place-Building](#place-building)<br>
+&emsp;&ensp;  [Place-Religious](#place-religious)<br>
+&emsp;&ensp;  [Place-Other](#place-other)<br>
+&emsp;&ensp;  [Transport-Ground](#transport-ground)<br>
+&emsp;&ensp;  [Transport-Water](#transport-water)<br>
+&emsp;&ensp;  [Transport-Air](#transport-air)<br>
+&emsp;&ensp;  [Hotel](#hotel)<br>
+&emsp;&ensp;  [Time](#time)<br>
+&emsp;&ensp;  [Sky-And-Weather](#sky-and-weather)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">activities</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Event](#event)<br>
+&emsp;&ensp;  [Award-Medal](#award-medal)<br>
+&emsp;&ensp;  [Sport](#sport)<br>
+&emsp;&ensp;  [Game](#game)<br>
+&emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Clothing](#clothing)<br>
+&emsp;&ensp;  [Sound](#sound)<br>
+&emsp;&ensp;  [Music](#music)<br>
+&emsp;&ensp;  [Musical-Instrument](#musical-instrument)<br>
+&emsp;&ensp;  [Phone](#phone)<br>
+&emsp;&ensp;  [Computer](#computer)<br>
+&emsp;&ensp;  [Light-And-Video](#light-and-video)<br>
+&emsp;&ensp;  [Book-Paper](#book-paper)<br>
+&emsp;&ensp;  [Money](#money)<br>
+&emsp;&ensp;  [Mail](#mail)<br>
+&emsp;&ensp;  [Writing](#writing)<br>
+&emsp;&ensp;  [Office](#office)<br>
+&emsp;&ensp;  [Lock](#lock)<br>
+&emsp;&ensp;  [Tool](#tool)<br>
+&emsp;&ensp;  [Science](#science)<br>
+&emsp;&ensp;  [Medical](#medical)<br>
+&emsp;&ensp;  [Household](#household)<br>
+&emsp;&ensp;  [Other-Object](#other-object)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
+&emsp;&ensp;  [Warning](#warning)<br>
+&emsp;&ensp;  [Arrow](#arrow)<br>
+&emsp;&ensp;  [Religion](#religion)<br>
+&emsp;&ensp;  [Zodiac](#zodiac)<br>
+&emsp;&ensp;  [Av-Symbol](#av-symbol)<br>
+&emsp;&ensp;  [Gender](#gender)<br>
+&emsp;&ensp;  [Math](#math)<br>
+&emsp;&ensp;  [Punctuation](#punctuation)<br>
+&emsp;&ensp;  [Currency](#currency)<br>
+&emsp;&ensp;  [Other-Symbol](#other-symbol)<br>
+&emsp;&ensp;  [Keycap](#keycap)<br>
+&emsp;&ensp;  [Alphanum](#alphanum)<br>
+&emsp;&ensp;  [Geometric](#geometric)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Flag-General](#flag-general)<br>
+</details>
+&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+</tr>
+</table>
+
 <br><br><br>
+<hr>
+
 ### Activities
 
 <br><br>
@@ -1862,7 +2667,168 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 |🧶|GitHub: `:yarn:`<br>CLDR:&emsp;`yarn`|&amp;#129526;<br>&amp;#x1F9F6;|
 |🪢|GitHub: `:knot:`<br>CLDR:&emsp;`knot`|&amp;#129698;<br>&amp;#x1FAA2;
 
+<br>
+<table>
+<tr valign="top">
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
+&emsp;&ensp; [Face-Affection](#face-affection)<br>
+&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
+&emsp;&ensp; [Face-Hand](#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
+&emsp;&ensp; [Face-Hat](#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
+&emsp;&ensp; [Face-Negative](#face-negative)<br>
+&emsp;&ensp; [Face-Costume](#face-costume)<br>
+&emsp;&ensp; [Cat-Face](#cat-face)<br>
+&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Emotion](#emotion)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hands](#hands)<br>
+&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
+&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Person](#person)<br>
+&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
+&emsp;&ensp; [Person-Role](#person-role)<br>
+&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person-Activity](#person-activity)<br>
+&emsp;&ensp; [Person-Sport](#person-sport)<br>
+&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Family](#family)<br>
+&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hair-Style](#hair-style)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Animal-Mammal](#animal-mammal)<br>
+&emsp;&ensp; [Animal-Bird](#animal-bird)<br>
+&emsp;&ensp; [Animal-Amphibian](#animal-amphibian)<br>
+&emsp;&ensp; [Animal-Reptile](#animal-reptile)<br>
+&emsp;&ensp; [Animal-Marine](#animal-marine)<br>
+&emsp;&ensp; [Animal-Bug](#animal-bug)<br>
+&emsp;&ensp; [Plant-Flower](#plant-flower)<br>
+&emsp;&ensp; [Plant-Other](#plant-other)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and Drink</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Food-Fruit](#food-fruit)<br>
+&emsp;&ensp; [Food-Vegetable](#food-vegetable)<br>
+&emsp;&ensp; [Food-Prepared](#food-prepared)<br>
+&emsp;&ensp; [Food-Asian](#food-asian)<br>
+&emsp;&ensp; [Food-Marine](#food-marine)<br>
+&emsp;&ensp; [Food-Sweet](#food-sweet)<br>
+&emsp;&ensp; [Drink](#drink)<br>
+&emsp;&ensp; [Dishware](#dishware)<br>
+</details>
+&emsp;<a href="#idtop"><strong>⬆️ Top of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Place-Map](#place-map)<br>
+&emsp;&ensp;  [Place-Geographic](#place-geographic)<br>
+&emsp;&ensp;  [Place-Building](#place-building)<br>
+&emsp;&ensp;  [Place-Religious](#place-religious)<br>
+&emsp;&ensp;  [Place-Other](#place-other)<br>
+&emsp;&ensp;  [Transport-Ground](#transport-ground)<br>
+&emsp;&ensp;  [Transport-Water](#transport-water)<br>
+&emsp;&ensp;  [Transport-Air](#transport-air)<br>
+&emsp;&ensp;  [Hotel](#hotel)<br>
+&emsp;&ensp;  [Time](#time)<br>
+&emsp;&ensp;  [Sky-And-Weather](#sky-and-weather)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">activities</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Event](#event)<br>
+&emsp;&ensp;  [Award-Medal](#award-medal)<br>
+&emsp;&ensp;  [Sport](#sport)<br>
+&emsp;&ensp;  [Game](#game)<br>
+&emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Clothing](#clothing)<br>
+&emsp;&ensp;  [Sound](#sound)<br>
+&emsp;&ensp;  [Music](#music)<br>
+&emsp;&ensp;  [Musical-Instrument](#musical-instrument)<br>
+&emsp;&ensp;  [Phone](#phone)<br>
+&emsp;&ensp;  [Computer](#computer)<br>
+&emsp;&ensp;  [Light-And-Video](#light-and-video)<br>
+&emsp;&ensp;  [Book-Paper](#book-paper)<br>
+&emsp;&ensp;  [Money](#money)<br>
+&emsp;&ensp;  [Mail](#mail)<br>
+&emsp;&ensp;  [Writing](#writing)<br>
+&emsp;&ensp;  [Office](#office)<br>
+&emsp;&ensp;  [Lock](#lock)<br>
+&emsp;&ensp;  [Tool](#tool)<br>
+&emsp;&ensp;  [Science](#science)<br>
+&emsp;&ensp;  [Medical](#medical)<br>
+&emsp;&ensp;  [Household](#household)<br>
+&emsp;&ensp;  [Other-Object](#other-object)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
+&emsp;&ensp;  [Warning](#warning)<br>
+&emsp;&ensp;  [Arrow](#arrow)<br>
+&emsp;&ensp;  [Religion](#religion)<br>
+&emsp;&ensp;  [Zodiac](#zodiac)<br>
+&emsp;&ensp;  [Av-Symbol](#av-symbol)<br>
+&emsp;&ensp;  [Gender](#gender)<br>
+&emsp;&ensp;  [Math](#math)<br>
+&emsp;&ensp;  [Punctuation](#punctuation)<br>
+&emsp;&ensp;  [Currency](#currency)<br>
+&emsp;&ensp;  [Other-Symbol](#other-symbol)<br>
+&emsp;&ensp;  [Keycap](#keycap)<br>
+&emsp;&ensp;  [Alphanum](#alphanum)<br>
+&emsp;&ensp;  [Geometric](#geometric)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Flag-General](#flag-general)<br>
+</details>
+&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+</tr>
+</table>
+
 <br><br><br>
+<hr>
+
 ### Objects
 
 <br><br>
@@ -2223,7 +3189,168 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 |🗿|GitHub: `:moyai:`<br>CLDR:&emsp;`moai`|&amp;#128511;<br>&amp;#x1F5FF;|
 |🪧|GitHub: `:placard:`<br>CLDR:&emsp;`placard`|&amp;#129703;<br>&amp;#x1FAA7;
 
+<br>
+<table>
+<tr valign="top">
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
+&emsp;&ensp; [Face-Affection](#face-affection)<br>
+&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
+&emsp;&ensp; [Face-Hand](#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
+&emsp;&ensp; [Face-Hat](#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
+&emsp;&ensp; [Face-Negative](#face-negative)<br>
+&emsp;&ensp; [Face-Costume](#face-costume)<br>
+&emsp;&ensp; [Cat-Face](#cat-face)<br>
+&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Emotion](#emotion)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hands](#hands)<br>
+&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
+&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Person](#person)<br>
+&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
+&emsp;&ensp; [Person-Role](#person-role)<br>
+&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person-Activity](#person-activity)<br>
+&emsp;&ensp; [Person-Sport](#person-sport)<br>
+&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Family](#family)<br>
+&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hair-Style](#hair-style)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Animal-Mammal](#animal-mammal)<br>
+&emsp;&ensp; [Animal-Bird](#animal-bird)<br>
+&emsp;&ensp; [Animal-Amphibian](#animal-amphibian)<br>
+&emsp;&ensp; [Animal-Reptile](#animal-reptile)<br>
+&emsp;&ensp; [Animal-Marine](#animal-marine)<br>
+&emsp;&ensp; [Animal-Bug](#animal-bug)<br>
+&emsp;&ensp; [Plant-Flower](#plant-flower)<br>
+&emsp;&ensp; [Plant-Other](#plant-other)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and Drink</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Food-Fruit](#food-fruit)<br>
+&emsp;&ensp; [Food-Vegetable](#food-vegetable)<br>
+&emsp;&ensp; [Food-Prepared](#food-prepared)<br>
+&emsp;&ensp; [Food-Asian](#food-asian)<br>
+&emsp;&ensp; [Food-Marine](#food-marine)<br>
+&emsp;&ensp; [Food-Sweet](#food-sweet)<br>
+&emsp;&ensp; [Drink](#drink)<br>
+&emsp;&ensp; [Dishware](#dishware)<br>
+</details>
+&emsp;<a href="#idtop"><strong>⬆️ Top of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Place-Map](#place-map)<br>
+&emsp;&ensp;  [Place-Geographic](#place-geographic)<br>
+&emsp;&ensp;  [Place-Building](#place-building)<br>
+&emsp;&ensp;  [Place-Religious](#place-religious)<br>
+&emsp;&ensp;  [Place-Other](#place-other)<br>
+&emsp;&ensp;  [Transport-Ground](#transport-ground)<br>
+&emsp;&ensp;  [Transport-Water](#transport-water)<br>
+&emsp;&ensp;  [Transport-Air](#transport-air)<br>
+&emsp;&ensp;  [Hotel](#hotel)<br>
+&emsp;&ensp;  [Time](#time)<br>
+&emsp;&ensp;  [Sky-And-Weather](#sky-and-weather)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">activities</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Event](#event)<br>
+&emsp;&ensp;  [Award-Medal](#award-medal)<br>
+&emsp;&ensp;  [Sport](#sport)<br>
+&emsp;&ensp;  [Game](#game)<br>
+&emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Clothing](#clothing)<br>
+&emsp;&ensp;  [Sound](#sound)<br>
+&emsp;&ensp;  [Music](#music)<br>
+&emsp;&ensp;  [Musical-Instrument](#musical-instrument)<br>
+&emsp;&ensp;  [Phone](#phone)<br>
+&emsp;&ensp;  [Computer](#computer)<br>
+&emsp;&ensp;  [Light-And-Video](#light-and-video)<br>
+&emsp;&ensp;  [Book-Paper](#book-paper)<br>
+&emsp;&ensp;  [Money](#money)<br>
+&emsp;&ensp;  [Mail](#mail)<br>
+&emsp;&ensp;  [Writing](#writing)<br>
+&emsp;&ensp;  [Office](#office)<br>
+&emsp;&ensp;  [Lock](#lock)<br>
+&emsp;&ensp;  [Tool](#tool)<br>
+&emsp;&ensp;  [Science](#science)<br>
+&emsp;&ensp;  [Medical](#medical)<br>
+&emsp;&ensp;  [Household](#household)<br>
+&emsp;&ensp;  [Other-Object](#other-object)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
+&emsp;&ensp;  [Warning](#warning)<br>
+&emsp;&ensp;  [Arrow](#arrow)<br>
+&emsp;&ensp;  [Religion](#religion)<br>
+&emsp;&ensp;  [Zodiac](#zodiac)<br>
+&emsp;&ensp;  [Av-Symbol](#av-symbol)<br>
+&emsp;&ensp;  [Gender](#gender)<br>
+&emsp;&ensp;  [Math](#math)<br>
+&emsp;&ensp;  [Punctuation](#punctuation)<br>
+&emsp;&ensp;  [Currency](#currency)<br>
+&emsp;&ensp;  [Other-Symbol](#other-symbol)<br>
+&emsp;&ensp;  [Keycap](#keycap)<br>
+&emsp;&ensp;  [Alphanum](#alphanum)<br>
+&emsp;&ensp;  [Geometric](#geometric)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Flag-General](#flag-general)<br>
+</details>
+&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+</tr>
+</table>
+
 <br><br><br>
+<hr>
+
 ### Symbols
 
 <br><br>
@@ -2530,7 +3657,168 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 |🔳|GitHub: `:white_square_button:`<br>CLDR:&emsp;`white square button`|&amp;#128307;<br>&amp;#x1F533;|
 |🔲|GitHub: `:black_square_button:`<br>CLDR:&emsp;`black square button`|&amp;#128306;<br>&amp;#x1F532;|
 
+<br>
+<table>
+<tr valign="top">
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
+&emsp;&ensp; [Face-Affection](#face-affection)<br>
+&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
+&emsp;&ensp; [Face-Hand](#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
+&emsp;&ensp; [Face-Hat](#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
+&emsp;&ensp; [Face-Negative](#face-negative)<br>
+&emsp;&ensp; [Face-Costume](#face-costume)<br>
+&emsp;&ensp; [Cat-Face](#cat-face)<br>
+&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Emotion](#emotion)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hands](#hands)<br>
+&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
+&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Person](#person)<br>
+&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
+&emsp;&ensp; [Person-Role](#person-role)<br>
+&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person-Activity](#person-activity)<br>
+&emsp;&ensp; [Person-Sport](#person-sport)<br>
+&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Family](#family)<br>
+&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Hair-Style](#hair-style)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Animal-Mammal](#animal-mammal)<br>
+&emsp;&ensp; [Animal-Bird](#animal-bird)<br>
+&emsp;&ensp; [Animal-Amphibian](#animal-amphibian)<br>
+&emsp;&ensp; [Animal-Reptile](#animal-reptile)<br>
+&emsp;&ensp; [Animal-Marine](#animal-marine)<br>
+&emsp;&ensp; [Animal-Bug](#animal-bug)<br>
+&emsp;&ensp; [Plant-Flower](#plant-flower)<br>
+&emsp;&ensp; [Plant-Other](#plant-other)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and Drink</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Food-Fruit](#food-fruit)<br>
+&emsp;&ensp; [Food-Vegetable](#food-vegetable)<br>
+&emsp;&ensp; [Food-Prepared](#food-prepared)<br>
+&emsp;&ensp; [Food-Asian](#food-asian)<br>
+&emsp;&ensp; [Food-Marine](#food-marine)<br>
+&emsp;&ensp; [Food-Sweet](#food-sweet)<br>
+&emsp;&ensp; [Drink](#drink)<br>
+&emsp;&ensp; [Dishware](#dishware)<br>
+</details>
+&emsp;<a href="#idtop"><strong>⬆️ Top of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+<td>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Place-Map](#place-map)<br>
+&emsp;&ensp;  [Place-Geographic](#place-geographic)<br>
+&emsp;&ensp;  [Place-Building](#place-building)<br>
+&emsp;&ensp;  [Place-Religious](#place-religious)<br>
+&emsp;&ensp;  [Place-Other](#place-other)<br>
+&emsp;&ensp;  [Transport-Ground](#transport-ground)<br>
+&emsp;&ensp;  [Transport-Water](#transport-water)<br>
+&emsp;&ensp;  [Transport-Air](#transport-air)<br>
+&emsp;&ensp;  [Hotel](#hotel)<br>
+&emsp;&ensp;  [Time](#time)<br>
+&emsp;&ensp;  [Sky-And-Weather](#sky-and-weather)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">activities</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Event](#event)<br>
+&emsp;&ensp;  [Award-Medal](#award-medal)<br>
+&emsp;&ensp;  [Sport](#sport)<br>
+&emsp;&ensp;  [Game](#game)<br>
+&emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Clothing](#clothing)<br>
+&emsp;&ensp;  [Sound](#sound)<br>
+&emsp;&ensp;  [Music](#music)<br>
+&emsp;&ensp;  [Musical-Instrument](#musical-instrument)<br>
+&emsp;&ensp;  [Phone](#phone)<br>
+&emsp;&ensp;  [Computer](#computer)<br>
+&emsp;&ensp;  [Light-And-Video](#light-and-video)<br>
+&emsp;&ensp;  [Book-Paper](#book-paper)<br>
+&emsp;&ensp;  [Money](#money)<br>
+&emsp;&ensp;  [Mail](#mail)<br>
+&emsp;&ensp;  [Writing](#writing)<br>
+&emsp;&ensp;  [Office](#office)<br>
+&emsp;&ensp;  [Lock](#lock)<br>
+&emsp;&ensp;  [Tool](#tool)<br>
+&emsp;&ensp;  [Science](#science)<br>
+&emsp;&ensp;  [Medical](#medical)<br>
+&emsp;&ensp;  [Household](#household)<br>
+&emsp;&ensp;  [Other-Object](#other-object)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
+&emsp;&ensp;  [Warning](#warning)<br>
+&emsp;&ensp;  [Arrow](#arrow)<br>
+&emsp;&ensp;  [Religion](#religion)<br>
+&emsp;&ensp;  [Zodiac](#zodiac)<br>
+&emsp;&ensp;  [Av-Symbol](#av-symbol)<br>
+&emsp;&ensp;  [Gender](#gender)<br>
+&emsp;&ensp;  [Math](#math)<br>
+&emsp;&ensp;  [Punctuation](#punctuation)<br>
+&emsp;&ensp;  [Currency](#currency)<br>
+&emsp;&ensp;  [Other-Symbol](#other-symbol)<br>
+&emsp;&ensp;  [Keycap](#keycap)<br>
+&emsp;&ensp;  [Alphanum](#alphanum)<br>
+&emsp;&ensp;  [Geometric](#geometric)<br>
+</details>
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;  [Flag-General](#flag-general)<br>
+</details>
+&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+</td>
+</tr>
+</table>
+
 <br><br><br>
+<hr>
+
 ### Flags
 
 <br><br>
