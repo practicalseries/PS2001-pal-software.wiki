@@ -2025,9 +2025,9 @@
 
 :nerd_face:
 
-:thinking_face:
+:thinking:
 
-:face_with_head-bandage:
+:face_with_head_bandage:
 
 :robot:
 
@@ -2099,7 +2099,7 @@
 
 :man_in_tuxedo:
 
-:mrs_Claus:
+:mrs_claus:
 
 :shrug:
 
@@ -2492,8 +2492,6 @@
 
 :judge:
 
-:pilot:
-
 :child:
 
 :older_adult:
@@ -2768,28 +2766,35 @@
 
 :arrow_right_hook:
 
-:watch
+:watch:
+
 :hourglass
 :keyboard:
 
 :eject_button:
 
-:fast_forward
-:rewind
-:arrow_double_up
-:arrow_double_down
+:fast_forward:
+
+:rewind:
+
+:arrow_double_up:
+
+:arrow_double_down:
+
 :next_track_button:
 
 :previous_track_button:
 
 :play_or_pause_button:
 
-:alarm_clock
+:alarm_clock:
+
 :stopwatch:
 
 :timer_clock:
 
-:hourglass_flowing_sand
+:hourglass_flowing_sand:
+
 :pause_button:
 
 :stop_button:
@@ -2810,9 +2815,9 @@
 
 :black_medium_square:
 
-:white_medium-small_square:
+:white_medium_small_square:
 
-:black_medium-small_square:
+:black_medium_small_square:
 
 :sunny:
 
@@ -2828,8 +2833,10 @@
 
 :ballot_box_with_check:
 
-:umbrella
-:coffee
+:umbrella:
+
+:coffee:
+
 :shamrock:
 
 :point_up:
@@ -2858,18 +2865,30 @@
 
 :male_sign:
 
-:aries
-:taurus
-:gemini
-:cancer
-:leo
-:virgo
-:libra
-:scorpius
-:sagittarius
-:capricorn
-:aquarius
-:pisces
+:aries:
+
+:taurus:
+
+:gemini:
+
+:cancer:
+
+:leo:
+
+:virgo:
+
+:libra:
+
+:scorpius:
+
+:sagittarius:
+
+:capricorn:
+
+:aquarius:
+
+:pisces:
+
 :chess_pawn:
 
 :spades:
@@ -2886,10 +2905,12 @@
 
 :infinity:
 
-:wheelchair
+:wheelchair:
+
 :hammer_and_pick:
 
-:anchor
+:anchor:
+
 :crossed_swords:
 
 :medical_symbol:
@@ -2906,19 +2927,25 @@
 
 :warning:
 
-:zap
+:zap:
+
 :transgender_symbol:
 
-:white_circle
-:black_circle
+:white_circle:
+
+:black_circle:
+
 :coffin:
 
 :funeral_urn:
 
-:soccer
+:soccer:
+
 :baseball
-:snowman
-:partly_sunny
+:snowman:
+
+:partly_sunny:
+
 :cloud_with_lightning_and_rain:
 
 :ophiuchus
@@ -2931,16 +2958,20 @@
 :no_entry
 :shinto_shrine:
 
-:church
+:church:
+
 :mountain:
 
 :parasol_on_ground:
 
-:fountain
-:golf
+:fountain:
+
+:golf:
+
 :ferry:
 
-:boat
+:boat:
+
 :skier:
 
 :ice_skate:
@@ -2951,17 +2982,22 @@
 
 :bouncing_ball_man:
 
-:tent
-:fuelpump
+:tent:
+
+:fuelpump:
+
 :scissors:
 
-:white_check_mark
+:white_check_mark:
+
 :airplane:
 
 :envelope:
 
-:fist
-:hand
+:fist:
+
+:hand:
+
 :v:
 
 :writing_hand:
@@ -2976,7 +3012,7 @@
 
 :sparkles:
 
-:star_of_David:
+:star_of_david:
 
 :sparkles:
 
@@ -2990,11 +3026,16 @@
 
 :x:
 
-:negative_squared_cross_mark
-:question
-:grey_question
-:grey_exclamation
-:exclamation
+:negative_squared_cross_mark:
+
+:question:
+
+:grey_question:
+
+:grey_exclamation:
+
+:exclamation:
+
 :heavy_heart_exclamation:
 
 :heart:
@@ -3003,13 +3044,18 @@
 
 :mending_heart:
 
-:heavy_plus_sign
-:heavy_minus_sign
-:heavy_division_sign
+:heavy_plus_sign:
+
+:heavy_minus_sign:
+
+:heavy_division_sign:
+
 :arrow_right:
 
-:curly_loop
-:loop
+:curly_loop:
+
+:loop:
+
 :arrow_heading_up:
 
 :arrow_heading_down:
@@ -3024,7 +3070,8 @@
 
 :white_large_square:
 
-:star
+:star:
+
 :o:
 
 :wavy_dash:
