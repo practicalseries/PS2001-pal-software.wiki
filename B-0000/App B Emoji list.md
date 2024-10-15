@@ -9,6 +9,10 @@
 
 This is a full list of all emojis available to GitHub Wiki pages. 
 
+This page shows the emojis split into various categories (smiley faces, travel and places &c.).
+
+There is a full list of emojis in a single table arranged by Unicode, this is available in [Section B.2](App-B.3-Emoji-by-Escape-Code)
+
 ## B.1.&ensp;&emsp;&emsp;&ensp;&emsp14;&emsp13;<!-- H2 -->Emojis, a brief explanation
 
 Emojis and emoticons are pictograms that can be embedded in text to convey some form of emotion, smiley face symbols, that sort of thing. They are popular with teenagers and the intellectually challenged.
