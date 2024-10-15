@@ -63,11 +63,11 @@ In most cases short names have been assigned to these combinations.
 
 This is a full list of all Unicode emojis along with the short names (both Unicode CLDR and GitHub). All emojis are shown with both deciaml and hexadecimal espcape codes. All work within GitHub Markdown and Wiki pages.
 
-T
+Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Markdown or Wiki page. They will also work if pasted directly between HTML tags ```<p>😀</p>````.
 
 <table><tr valign="top"><td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion🤨</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face-Smiling]( App-B-Emoji-list##face-smiling)<br>
