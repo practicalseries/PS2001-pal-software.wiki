@@ -7,19 +7,21 @@
 
 # A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Full list of all emoji characters
 
+:metal:
+
 :call_me_hand:
 
 :raised_back_of_hand:
 
-:left-facing_fist:
+:left_fist:
 
-:right-facing_fist:
+:right_fist:
 
 :handshake:
 
 :crossed_fingers:
 
-:love-you_gesture:
+:love_you_gesture:
 
 :cowboy_hat_face:
 
@@ -27,39 +29,38 @@
 
 :nauseated_face:
 
-:rolling_on_the_floor_laughing:
+:rofl:
 
 :drooling_face:
 
 :lying_face:
 
-:person_facepalming:
-
+:facepalm
 :woman_facepalming:
 
 :man_facepalming:
 
 :sneezing_face:
 
-:face_with_raised_eyebrow:
+:raised_eyebrow:
 
-:star-struck:
+:star_struck:
 
 :zany_face:
 
 :shushing_face:
 
-:face_with_symbols_on_mouth:
+:cursing_face:
 
-:face_with_hand_over_mouth:
+:hand_over_mouth:
 
-:face_vomiting:
+:vomiting_face:
 
 :exploding_head:
 
 :pregnant_woman:
 
-:breast-feeding:
+:breast_feeding:
 
 :palms_up_together:
 
@@ -68,6 +69,102 @@
 :prince:
 
 :person_in_tuxedo:
+
+:woman_in_tuxedo:
+
+:man_in_tuxedo:
+
+:mrs_Claus:
+
+:shrug:
+
+:woman_shrugging:
+
+:man_shrugging:
+
+:cartwheeling:
+
+:woman_cartwheeling:
+
+:man_cartwheeling:
+
+:juggling_person:
+
+:woman_juggling:
+
+:man_juggling:
+
+:person_fencing:
+
+:wrestling:
+
+:women_wrestling:
+
+:men_wrestling:
+
+:water_polo:
+
+:woman_playing_water_polo:
+
+:man_playing_water_polo:
+
+:handball_person:
+
+:woman_playing_handball:
+
+:man_playing_handball:
+
+:diving_mask:
+
+:diving_mask:
+
+:wilted_flower:
+
+:drum:
+
+:clinking_glasses:
+
+:tumbler_glass:
+
+:spoon:
+
+:goal_net:
+
+:1st_place_medal:
+
+:2nd_place_medal:
+
+:3rd_place_medal:
+
+:boxing_glove:
+
+:martial_arts_uniform:
+
+:curling_stone:
+
+:lacrosse:
+
+:softball:
+
+:flying_disc:
+
+:croissant:
+
+:avocado:
+
+:cucumber:
+
+:bacon:
+
+:potato:
+
+:carrot:
+
+:baguette_bread:
+
+:green_salad:
+
+:shallow_pan_of_food:
 
 
 <br><br><!--END OF PAGE PADDING -->
