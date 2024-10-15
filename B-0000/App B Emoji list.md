@@ -62,7 +62,7 @@ In most cases short names have been assigned to these combinations.
 ## B.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Full list of emojis with short names and escape codes
 
 <table>
-<tr>
+<tr valign="top">
 <td><details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
 </summary><!-- BLANK LINE BELOW -->
