@@ -116,6 +116,8 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 
+
+
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
 </summary><!-- BLANK LINE BELOW -->
