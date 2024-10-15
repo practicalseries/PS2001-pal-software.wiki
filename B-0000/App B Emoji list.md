@@ -3854,7 +3854,7 @@ Country codes do not render as flags (this is generlly true for browsers), but a
 > These abbreviations (in the Emoji column) are special characters (emoji characters) that are a stylised version of the normal alphabet (they are not straight forware letters).
 
 
-|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
+|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 | 🇦🇨 |GitHub: `:AC:`<br>CLDR:&emsp;` :flag: Ascension Island: `|&amp;#127462;&amp;#127464;<br>&amp;#x1F1E6;&amp;#x1F1E8;|
 | 🇦🇩 |GitHub: `:AD:`<br>CLDR:&emsp;` :flag: Andorra: `|&amp;#127462;&amp;#127465;<br>&amp;#x1F1E6;&amp;#x1F1E9;|
