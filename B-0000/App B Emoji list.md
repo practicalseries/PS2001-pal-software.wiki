@@ -70,50 +70,50 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp; [Face-Smiling]( App-B-Emoji-list#face-smiling)<br>
-&emsp;&ensp; [Face-Affection]( App-B-Emoji-list#face-affection)<br>
-&emsp;&ensp; [Face-Tongue]( App-B-Emoji-list#face-tongue)<br>
-&emsp;&ensp; [Face-Hand]( App-B-Emoji-list#face-hand)<br>
-&emsp;&ensp; [Face-Neutral-Skeptical]( App-B-Emoji-list#face-neutral-skeptical)<br>
-&emsp;&ensp; [Face-Sleepy]( App-B-Emoji-list#face-sleepy)<br>
-&emsp;&ensp; [Face-Unwell]( App-B-Emoji-list#face-unwell)<br>
-&emsp;&ensp; [Face-Hat]( App-B-Emoji-list#face-Hat)<br>
-&emsp;&ensp; [Face-Glasses]( App-B-Emoji-list#face-glasses)<br>
-&emsp;&ensp; [Face-Concerned]( App-B-Emoji-list#face-concerned)<br>
-&emsp;&ensp; [Face-Negative]( App-B-Emoji-list#face-negative)<br>
-&emsp;&ensp; [Face-Costume]( App-B-Emoji-list#face-costume)<br>
-&emsp;&ensp; [Cat-Face]( App-B-Emoji-list#cat-face)<br>
-&emsp;&ensp; [Monkey-Face]( App-B-Emoji-list#monkey-face)<br>
-&emsp;&ensp; [Emotion]( App-B-Emoji-list#emotion)<br>
+&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
+&emsp;&ensp; [Face-Affection](#face-affection)<br>
+&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
+&emsp;&ensp; [Face-Hand](#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
+&emsp;&ensp; [Face-Hat](#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
+&emsp;&ensp; [Face-Negative](#face-negative)<br>
+&emsp;&ensp; [Face-Costume](#face-costume)<br>
+&emsp;&ensp; [Cat-Face](#cat-face)<br>
+&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp; [Hand-Fingers-Open]( App-B-Emoji-list#hand-fingers-open)<br>
-&emsp;&ensp; [Hand-Fingers-Partial]( App-B-Emoji-list#hand-fingers-partial)<br>
-&emsp;&ensp; [Hand-Single-Finger]( App-B-Emoji-list#hand-single-finger)<br>
-&emsp;&ensp; [Hand-Fingers-Closed]( App-B-Emoji-list#hand-fingers-closed)<br>
-&emsp;&ensp; [Hands]( App-B-Emoji-list#hands)<br>
-&emsp;&ensp; [Hand-Prop]( App-B-Emoji-list#hand-prop)<br>
-&emsp;&ensp; [Body-Parts]( App-B-Emoji-list#body-parts)<br>
-&emsp;&ensp; [Person]( App-B-Emoji-list#person)<br>
-&emsp;&ensp; [Person-Gesture]( App-B-Emoji-list#person-gesture)<br>
-&emsp;&ensp; [Person-Role]( App-B-Emoji-list#person-role)<br>
-&emsp;&ensp; [Person-Fantasy]( App-B-Emoji-list#person-fantasy)<br>
-&emsp;&ensp; [Person-Activity]( App-B-Emoji-list#person-activity)<br>
-&emsp;&ensp; [Person-Sport]( App-B-Emoji-list#person-sport)<br>
-&emsp;&ensp; [Person-Resting]( App-B-Emoji-list#person-resting)<br>
-&emsp;&ensp; [Family]( App-B-Emoji-list#family)<br>
-&emsp;&ensp; [Person-Symbol]( App-B-Emoji-list#person-symbol)<br>
+&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hands](#hands)<br>
+&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
+&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Person](#person)<br>
+&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
+&emsp;&ensp; [Person-Role](#person-role)<br>
+&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person-Activity](#person-activity)<br>
+&emsp;&ensp; [Person-Sport](#person-sport)<br>
+&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Family](#family)<br>
+&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
 </details>
 
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp; [Hair-Style]( App-B-Emoji-list##hair-style)<br>
+&emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 
 <details>
