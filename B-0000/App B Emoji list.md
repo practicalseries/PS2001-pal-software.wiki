@@ -69,6 +69,9 @@ This is a full list of all Unicode emojis along with the short names (both Unico
 
 Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Markdown or Wiki page. They will also work if pasted directly between HTML tags ```<p>;😀</p>```.
 
+The emojis are split into the following categories:
+
+
 <table>
 <tr valign="top">
 <td>
