@@ -3857,6 +3857,17 @@ Country codes do not render as flags (this is generlly true for browsers), but a
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 | 🇦🇨 |GitHub: `:AC:`<br>CLDR:&emsp;` :flag: Ascension Island: `|&amp;#127462;&amp;#127464;<br>&amp;#x1F1E6;&amp;#x1F1E8;|
+
+
+
+
+
+
+
+
+
+|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
+|:---:|:---|:---|
 | 🇦🇩 |GitHub: `:AD:`<br>CLDR:&emsp;` :flag: Andorra: `|&amp;#127462;&amp;#127465;<br>&amp;#x1F1E6;&amp;#x1F1E9;|
 | 🇦🇪 |GitHub: `:AE:`<br>CLDR:&emsp;` :flag: United Arab Emirates: `|&amp;#127462;&amp;#127466;<br>&amp;#x1F1E6;&amp;#x1F1EA;|
 | 🇦🇫 |GitHub: `:AF:`<br>CLDR:&emsp;` :flag: Afghanistan: `|&amp;#127462;&amp;#127467;<br>&amp;#x1F1E6;&amp;#x1F1EB;|
