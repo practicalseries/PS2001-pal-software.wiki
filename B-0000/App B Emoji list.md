@@ -473,7 +473,7 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 |💭|GitHub: `:thought_balloon:`<br>CLDR:&emsp;`thought balloon`|&amp;#128173;<br>&amp;#x1F4AD;|
 |💤|GitHub: `:zzz:`<br>CLDR:&emsp;`zzz`|&amp;#128164;<br>&amp;#x1F4A4;:
 
-<br><br><br>
+<br>
 <table>
 <tr valign="top">
 <td>
@@ -631,6 +631,7 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 </td>
 </tr>
 </table>
+
 <br><br><br>
 ### People and Body
 
