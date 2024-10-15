@@ -897,8 +897,6 @@
 
 :man_judge:
 
-:man_pilot:
-
 :couple_with_heart_man_man:
 
 :woman:
@@ -969,8 +967,6 @@
 
 :woman_judge:
 
-:woman_pilot:
-
 :couple_with_heart_woman_man:
 
 :couple_with_heart_woman_woman:
@@ -1005,11 +1001,11 @@
 
 :man_with_gua_pi_mao:
 
-:person_wearing_turban:
+:person_with_turban:
 
-:woman_wearing_turban:
+:woman_with_turban:
 
-:man_wearing_turban:
+:man_with_turban:
 
 :older_man:
 
@@ -1041,7 +1037,7 @@
 
 :skull:
 
-:tipping_hand:
+:tipping_hand_person:
 
 :tipping_hand_woman:
 
