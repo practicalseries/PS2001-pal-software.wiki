@@ -8,7 +8,10 @@
 # A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Full list of all emoji characters
 
 ## Smileys-and-Emotion
+
+<br><br>
 #### Face-Smiling
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😀|GitHub: `:grinning:`<br>CLDR:&emsp;`:grinning face:`|&amp;#128512;<br>&amp;#x1F600;|
@@ -24,7 +27,10 @@
 |😉|GitHub: `:wink:`<br>CLDR:&emsp;`:winking face:`|&amp;#128521;<br>&amp;#x1F609;|
 |😊|GitHub: `:blush:`<br>CLDR:&emsp;`:smiling face with smiling eyes:`|&amp;#128522;<br>&amp;#x1F60A;|
 |😇|GitHub: `:innocent:`<br>CLDR:&emsp;`:smiling face with halo:`|&amp;#128519;<br>&amp;#x1F607;|
+
+<br><br>
 #### Face-Affection
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🥰|GitHub: `:smiling_face_with_three_hearts:`<br>CLDR:&emsp;`:smiling face with hearts:`|&amp;#129392;<br>&amp;#x1F970;|
@@ -36,7 +42,10 @@
 |😚|GitHub: `:kissing_closed_eyes:`<br>CLDR:&emsp;`:kissing face with closed eyes:`|&amp;#128538;<br>&amp;#x1F61A;|
 |😙|GitHub: `:kissing_smiling_eyes:`<br>CLDR:&emsp;`:kissing face with smiling eyes:`|&amp;#128537;<br>&amp;#x1F619;|
 |🥲|GitHub: `:smiling_face_with_tear:`<br>CLDR:&emsp;`:smiling face with tear:`|&amp;#129394;<br>&amp;#x1F972;|
+
+<br><br>
 #### Face-Tongue
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😋|GitHub: `:yum:`<br>CLDR:&emsp;`:face savoring food:`|&amp;#128523;<br>&amp;#x1F60B;|
@@ -45,14 +54,20 @@
 |🤪|GitHub: `:zany_face:`<br>CLDR:&emsp;`:zany face:`|&amp;#129322;<br>&amp;#x1F92A;|
 |😝|GitHub: `:stuck_out_tongue_closed_eyes:`<br>CLDR:&emsp;`:squinting face with tongue:`|&amp;#128541;<br>&amp;#x1F61D;|
 |🤑|GitHub: `:money_mouth_face:`<br>CLDR:&emsp;`:money-mouth face:`|&amp;#129297;<br>&amp;#x1F911;|
+
+<br><br>
 #### Face-Hand
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🤗|GitHub: `NO-CODE`<br>CLDR:&emsp;`:hugging face:`|&amp;#129303;<br>&amp;#x1F917;|
 |🤭|GitHub: `:hand_over_mouth:`<br>CLDR:&emsp;`:face with hand over mouth:`|&amp;#129325;<br>&amp;#x1F92D;|
 |🤫|GitHub: `:shushing_face:`<br>CLDR:&emsp;`:shushing face:`|&amp;#129323;<br>&amp;#x1F92B;|
 |🤔|GitHub: `:thinking:`<br>CLDR:&emsp;`:thinking face:`|&amp;#129300;<br>&amp;#x1F914;|
+
+<br><br>
 #### Face-Neutral-Skeptical
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🤐|GitHub: `:zipper_mouth_face:`<br>CLDR:&emsp;`:zipper-mouth face:`|&amp;#129296;<br>&amp;#x1F910;|
@@ -67,7 +82,10 @@
 |😬|GitHub: `:grimacing:`<br>CLDR:&emsp;`:grimacing face:`|&amp;#128556;<br>&amp;#x1F62C;|
 |😮‍💨|GitHub: `:face_exhaling:`<br>CLDR:&emsp;`:face exhaling:`|&amp;#128558;&amp;#8205;&amp;#128168;<br>&amp;#x1F62E;&amp;#x200D;&amp;#x1F4A8;|
 |🤥|GitHub: `:lying_face:`<br>CLDR:&emsp;`:lying face:`|&amp;#129317;<br>&amp;#x1F925;|
+
+<br><br>
 #### Face-Sleepy
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😌|GitHub: `:relieved:`<br>CLDR:&emsp;`:relieved face:`|&amp;#128524;<br>&amp;#x1F60C;|
@@ -75,7 +93,10 @@
 |😪|GitHub: `:sleepy:`<br>CLDR:&emsp;`:sleepy face:`|&amp;#128554;<br>&amp;#x1F62A;|
 |🤤|GitHub: `:drooling_face:`<br>CLDR:&emsp;`:drooling face:`|&amp;#129316;<br>&amp;#x1F924;|
 |😴|GitHub: `:sleeping:`<br>CLDR:&emsp;`:sleeping face:`|&amp;#128564;<br>&amp;#x1F634;|
+
+<br><br>
 #### Face-Unwell
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😷|GitHub: `:mask:`<br>CLDR:&emsp;`:face with medical mask:`|&amp;#128567;<br>&amp;#x1F637;|
@@ -90,19 +111,28 @@
 |😵|GitHub: `:dizzy_face:`<br>CLDR:&emsp;`:knocked-out face:`|&amp;#128565;<br>&amp;#x1F635;|
 |😵‍💫|GitHub: `:face_with_spiral_eyes:`<br>CLDR:&emsp;`:face with spiral eyes:`|&amp;#128565;&amp;#8205;&amp;#128171;<br>&amp;#x1F635;&amp;#x200D;&amp;#x1F4AB;|
 |🤯|GitHub: `:exploding_head:`<br>CLDR:&emsp;`:exploding head:`|&amp;#129327;<br>&amp;#x1F92F;|
+
+<br><br>
 #### Face-Hat
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🤠|GitHub: `:cowboy_hat_face:`<br>CLDR:&emsp;`:cowboy hat face:`|&amp;#129312;<br>&amp;#x1F920;|
 |🥳|GitHub: `:partying_face:`<br>CLDR:&emsp;`:partying face:`|&amp;#129395;<br>&amp;#x1F973;|
 |🥸|GitHub: `:disguised_face:`<br>CLDR:&emsp;`:disguised face:`|&amp;#129400;<br>&amp;#x1F978;|
+
+<br><br>
 #### Face-Glasses
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😎|GitHub: `:sunglasses:`<br>CLDR:&emsp;`:smiling face with sunglasses:`|&amp;#128526;<br>&amp;#x1F60E;|
 |🤓|GitHub: `:nerd_face:`<br>CLDR:&emsp;`:nerd face:`|&amp;#129299;<br>&amp;#x1F913;|
 |🧐|GitHub: `:monocle_face:`<br>CLDR:&emsp;`:face with monocle:`|&amp;#129488;<br>&amp;#x1F9D0;|
+
+<br><br>
 #### Face-Concerned
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😕|GitHub: `:confused:`<br>CLDR:&emsp;`:confused face:`|&amp;#128533;<br>&amp;#x1F615;|
@@ -129,7 +159,10 @@
 |😩|GitHub: `:weary:`<br>CLDR:&emsp;`:weary face:`|&amp;#128553;<br>&amp;#x1F629;|
 |😫|GitHub: `:tired_face:`<br>CLDR:&emsp;`:tired face:`|&amp;#128555;<br>&amp;#x1F62B;|
 |🥱|GitHub: `:yawning_face:`<br>CLDR:&emsp;`:yawning face:`|&amp;#129393;<br>&amp;#x1F971;|
+
+<br><br>
 #### Face-Negative
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😤|GitHub: `:triumph:`<br>CLDR:&emsp;`:face with steam from nose:`|&amp;#128548;<br>&amp;#x1F624;|
@@ -140,7 +173,10 @@
 |👿|GitHub: `:imp:`<br>CLDR:&emsp;`:angry face with horns:`|&amp;#128127;<br>&amp;#x1F47F;|
 |💀|GitHub: `:skull:`<br>CLDR:&emsp;`:skull:`|&amp;#128128;<br>&amp;#x1F480;|
 |☠|GitHub: `:skull_and_crossbones:`<br>CLDR:&emsp;`:skull and crossbones:`|&amp;#9760;<br>&amp;#x2620;|
+
+<br><br>
 #### Face-Costume
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💩|GitHub: `:poop:`<br>CLDR:&emsp;`:pile of poo:`|&amp;#128169;<br>&amp;#x1F4A9;|
@@ -151,7 +187,10 @@
 |👽|GitHub: `:alien:`<br>CLDR:&emsp;`:alien:`|&amp;#128125;<br>&amp;#x1F47D;|
 |👾|GitHub: `:space_invader:`<br>CLDR:&emsp;`:alien monster:`|&amp;#128126;<br>&amp;#x1F47E;|
 |🤖|GitHub: `:robot:`<br>CLDR:&emsp;`:robot:`|&amp;#129302;<br>&amp;#x1F916;|
+
+<br><br>
 #### Cat-Face
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😺|GitHub: `:smiley_cat:`<br>CLDR:&emsp;`:grinning cat:`|&amp;#128570;<br>&amp;#x1F63A;|
@@ -163,13 +202,19 @@
 |🙀|GitHub: `:scream_cat:`<br>CLDR:&emsp;`:weary cat:`|&amp;#128576;<br>&amp;#x1F640;|
 |😿|GitHub: `:crying_cat_face:`<br>CLDR:&emsp;`:crying cat:`|&amp;#128575;<br>&amp;#x1F63F;|
 |😾|GitHub: `:pouting_cat:`<br>CLDR:&emsp;`:pouting cat:`|&amp;#128574;<br>&amp;#x1F63E;|
+
+<br><br>
 #### Monkey-Face
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🙈|GitHub: `:see_no_evil:`<br>CLDR:&emsp;`:see-no-evil monkey:`|&amp;#128584;<br>&amp;#x1F648;|
 |🙉|GitHub: `:hear_no_evil:`<br>CLDR:&emsp;`:hear-no-evil monkey:`|&amp;#128585;<br>&amp;#x1F649;|
 |🙊|GitHub: `:speak_no_evil:`<br>CLDR:&emsp;`:speak-no-evil monkey:`|&amp;#128586;<br>&amp;#x1F64A;|
+
+<br><br>
 #### Emotion
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💋|GitHub: `:kiss:`<br>CLDR:&emsp;`:kiss mark:`|&amp;#128139;<br>&amp;#x1F48B;|
@@ -208,9 +253,14 @@
 |🗨|GitHub: `:left_speech_bubble:`<br>CLDR:&emsp;`:left speech bubble:`|&amp;#128488;<br>&amp;#x1F5E8;|
 |🗯|GitHub: `:right_anger_bubble:`<br>CLDR:&emsp;`:right anger bubble:`|&amp;#128495;<br>&amp;#x1F5EF;|
 |💭|GitHub: `:thought_balloon:`<br>CLDR:&emsp;`:thought balloon:`|&amp;#128173;<br>&amp;#x1F4AD;|
-|💤|GitHub: `:zzz:`<br>CLDR:&emsp;`:zzz:`|&amp;#128164;<br>&amp;#x1F4A4;|
+|💤|GitHub: `:zzz:`<br>CLDR:&emsp;`:zzz:`|&amp;#128164;<br>&amp;#x1F4A4;:
+
+<br><br><br>
 ## People-and-Body
+
+<br><br>
 #### Hand-Fingers-Open
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👋|GitHub: `:wave:`<br>CLDR:&emsp;`:waving hand:`|&amp;#128075;<br>&amp;#x1F44B;|
@@ -218,7 +268,10 @@
 |🖐|GitHub: `:raised_hand_with_fingers_splayed:`<br>CLDR:&emsp;`:hand with fingers splayed:`|&amp;#128400;<br>&amp;#x1F590;|
 |✋|GitHub: `:hand:`<br>CLDR:&emsp;`:raised hand:`|&amp;#9995;<br>&amp;#x270B;|
 |🖖|GitHub: `:vulcan_salute:`<br>CLDR:&emsp;`:vulcan salute:`|&amp;#128406;<br>&amp;#x1F596;|
+
+<br><br>
 #### Hand-Fingers-Partial
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👌|GitHub: `:ok_hand:`<br>CLDR:&emsp;`:OK hand:`|&amp;#128076;<br>&amp;#x1F44C;|
@@ -229,7 +282,10 @@
 |🤟|GitHub: `:love_you_gesture:`<br>CLDR:&emsp;`:love-you gesture:`|&amp;#129311;<br>&amp;#x1F91F;|
 |🤘|GitHub: `:metal:`<br>CLDR:&emsp;`:sign of the horns:`|&amp;#129304;<br>&amp;#x1F918;|
 |🤙|GitHub: `:call_me_hand:`<br>CLDR:&emsp;`:call me hand:`|&amp;#129305;<br>&amp;#x1F919;|
+
+<br><br>
 #### Hand-Single-Finger
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👈|GitHub: `:point_left:`<br>CLDR:&emsp;`:backhand index pointing left:`|&amp;#128072;<br>&amp;#x1F448;|
@@ -238,7 +294,10 @@
 |🖕|GitHub: `:fu:`<br>CLDR:&emsp;`:middle finger:`|&amp;#128405;<br>&amp;#x1F595;|
 |👇|GitHub: `:point_down:`<br>CLDR:&emsp;`:backhand index pointing down:`|&amp;#128071;<br>&amp;#x1F447;|
 |☝|GitHub: `:point_up:`<br>CLDR:&emsp;`:index pointing up:`|&amp;#9757;<br>&amp;#x261D;|
+
+<br><br>
 #### Hand-Fingers-Closed
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👍|GitHub: `:thumbsup:`<br>CLDR:&emsp;`:thumbs up:`|&amp;#128077;<br>&amp;#x1F44D;|
@@ -247,7 +306,10 @@
 |👊|GitHub: `:punch:`<br>CLDR:&emsp;`:oncoming fist:`|&amp;#128074;<br>&amp;#x1F44A;|
 |🤛|GitHub: `:fist_left:`<br>CLDR:&emsp;`:left-facing fist:`|&amp;#129307;<br>&amp;#x1F91B;|
 |🤜|GitHub: `:fist_right:`<br>CLDR:&emsp;`:right-facing fist:`|&amp;#129308;<br>&amp;#x1F91C;|
+
+<br><br>
 #### Hands
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👏|GitHub: `:clap:`<br>CLDR:&emsp;`:clapping hands:`|&amp;#128079;<br>&amp;#x1F44F;|
@@ -256,13 +318,19 @@
 |🤲|GitHub: `:palms_up_together:`<br>CLDR:&emsp;`:palms up together:`|&amp;#129330;<br>&amp;#x1F932;|
 |🤝|GitHub: `:handshake:`<br>CLDR:&emsp;`:handshake:`|&amp;#129309;<br>&amp;#x1F91D;|
 |🙏|GitHub: `:pray:`<br>CLDR:&emsp;`:folded hands:`|&amp;#128591;<br>&amp;#x1F64F;|
+
+<br><br>
 #### Hand-Prop
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✍|GitHub: `:writing_hand:`<br>CLDR:&emsp;`:writing hand:`|&amp;#9997;<br>&amp;#x270D;|
 |💅|GitHub: `:nail_care:`<br>CLDR:&emsp;`:nail polish:`|&amp;#128133;<br>&amp;#x1F485;|
 |🤳|GitHub: `:selfie:`<br>CLDR:&emsp;`:selfie:`|&amp;#129331;<br>&amp;#x1F933;|
+
+<br><br>
 #### Body-Parts
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💪|GitHub: `:muscle:`<br>CLDR:&emsp;`:flexed biceps:`|&amp;#128170;<br>&amp;#x1F4AA;|
@@ -282,7 +350,10 @@
 |👁|GitHub: `:eye:`<br>CLDR:&emsp;`:eye:`|&amp;#128065;<br>&amp;#x1F441;|
 |👅|GitHub: `:tongue:`<br>CLDR:&emsp;`:tongue:`|&amp;#128069;<br>&amp;#x1F445;|
 |👄|GitHub: `:lips:`<br>CLDR:&emsp;`:mouth:`|&amp;#128068;<br>&amp;#x1F444;|
+
+<br><br>
 #### Person
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👶|GitHub: `:baby:`<br>CLDR:&emsp;`:baby:`|&amp;#128118;<br>&amp;#x1F476;|
@@ -313,7 +384,10 @@
 |🧓|GitHub: `:older_adult:`<br>CLDR:&emsp;`:older person:`|&amp;#129491;<br>&amp;#x1F9D3;|
 |👴|GitHub: `:older_man:`<br>CLDR:&emsp;`:old man:`|&amp;#128116;<br>&amp;#x1F474;|
 |👵|GitHub: `:older_woman:`<br>CLDR:&emsp;`:old woman:`|&amp;#128117;<br>&amp;#x1F475;|
+
+<br><br>
 #### Person-Gesture
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🙍|GitHub: `:frowning_person:`<br>CLDR:&emsp;`:person frowning:`|&amp;#128589;<br>&amp;#x1F64D;|
@@ -346,7 +420,10 @@
 |🤷|GitHub: `:shrug:`<br>CLDR:&emsp;`:person shrugging:`|&amp;#129335;<br>&amp;#x1F937;|
 |🤷‍♂️|GitHub: `:man_shrugging:`<br>CLDR:&emsp;`:man shrugging:`|&amp;#129335;&amp;#8205;&amp;#9794;<br>&amp;#x1F937;&amp;#x200D;&amp;#x2642;|
 |🤷‍♀️|GitHub: `:woman_shrugging:`<br>CLDR:&emsp;`:woman shrugging:`|&amp;#129335;&amp;#8205;&amp;#9792;<br>&amp;#x1F937;&amp;#x200D;&amp;#x2640;|
+
+<br><br>
 #### Person-Role
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🧑‍⚕️|GitHub: `:health_worker:`<br>CLDR:&emsp;`:health worker:`|&amp;#129489;&amp;#8205;&amp;#9877;<br>&amp;#x1F9D1;&amp;#x200D;&amp;#x2695;|
@@ -428,7 +505,10 @@
 |👩‍🍼|GitHub: `:woman_feeding_baby:`<br>CLDR:&emsp;`:woman feeding baby:`|&amp;#128105;&amp;#8205;&amp;#127868;<br>&amp;#x1F469;&amp;#x200D;&amp;#x1F37C;|
 |👨‍🍼|GitHub: `:man_feeding_baby:`<br>CLDR:&emsp;`:man feeding baby:`|&amp;#128104;&amp;#8205;&amp;#127868;<br>&amp;#x1F468;&amp;#x200D;&amp;#x1F37C;|
 |🧑‍🍼|GitHub: `:person_feeding_baby:`<br>CLDR:&emsp;`:person feeding baby:`|&amp;#129489;&amp;#8205;&amp;#127868;<br>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F37C;|
+
+<br><br>
 #### Person-Fantasy
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👼|GitHub: `:angel:`<br>CLDR:&emsp;`:baby angel:`|&amp;#128124;<br>&amp;#x1F47C;|
@@ -462,7 +542,10 @@
 |🧟|GitHub: `:zombie:`<br>CLDR:&emsp;`:zombie:`|&amp;#129503;<br>&amp;#x1F9DF;|
 |🧟‍♂️|GitHub: `:zombie_man:`<br>CLDR:&emsp;`:man zombie:`|&amp;#129503;&amp;#8205;&amp;#9794;<br>&amp;#x1F9DF;&amp;#x200D;&amp;#x2642;|
 |🧟‍♀️|GitHub: `:zombie_woman:`<br>CLDR:&emsp;`:woman zombie:`|&amp;#129503;&amp;#8205;&amp;#9792;<br>&amp;#x1F9DF;&amp;#x200D;&amp;#x2640;|
+
+<br><br>
 #### Person-Activity
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💆|GitHub: `:massage:`<br>CLDR:&emsp;`:person getting massage:`|&amp;#128134;<br>&amp;#x1F486;|
@@ -502,7 +585,10 @@
 |🧗|GitHub: `:climbing:`<br>CLDR:&emsp;`:person climbing:`|&amp;#129495;<br>&amp;#x1F9D7;|
 |🧗‍♂️|GitHub: `:climbing_man:`<br>CLDR:&emsp;`:man climbing:`|&amp;#129495;&amp;#8205;&amp;#9794;<br>&amp;#x1F9D7;&amp;#x200D;&amp;#x2642;|
 |🧗‍♀️|GitHub: `:climbing_woman:`<br>CLDR:&emsp;`:woman climbing:`|&amp;#129495;&amp;#8205;&amp;#9792;<br>&amp;#x1F9D7;&amp;#x200D;&amp;#x2640;|
+
+<br><br>
 #### Person-Sport
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🤺|GitHub: `:person_fencing:`<br>CLDR:&emsp;`:person fencing:`|&amp;#129338;<br>&amp;#x1F93A;|
@@ -548,7 +634,10 @@
 |🤹|GitHub: `:juggling_person:`<br>CLDR:&emsp;`:person juggling:`|&amp;#129337;<br>&amp;#x1F939;|
 |🤹‍♂️|GitHub: `:man_juggling:`<br>CLDR:&emsp;`:man juggling:`|&amp;#129337;&amp;#8205;&amp;#9794;<br>&amp;#x1F939;&amp;#x200D;&amp;#x2642;|
 |🤹‍♀️|GitHub: `:woman_juggling:`<br>CLDR:&emsp;`:woman juggling:`|&amp;#129337;&amp;#8205;&amp;#9792;<br>&amp;#x1F939;&amp;#x200D;&amp;#x2640;|
+
+<br><br>
 #### Person-Resting
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🧘|GitHub: `:lotus_position:`<br>CLDR:&emsp;`:person in lotus position:`|&amp;#129496;<br>&amp;#x1F9D8;|
@@ -556,7 +645,10 @@
 |🧘‍♀️|GitHub: `:lotus_position_woman:`<br>CLDR:&emsp;`:woman in lotus position:`|&amp;#129496;&amp;#8205;&amp;#9792;<br>&amp;#x1F9D8;&amp;#x200D;&amp;#x2640;|
 |🛀|GitHub: `:bath:`<br>CLDR:&emsp;`:person taking bath:`|&amp;#128704;<br>&amp;#x1F6C0;|
 |🛌|GitHub: `:sleeping_bed:`<br>CLDR:&emsp;`:person in bed:`|&amp;#128716;<br>&amp;#x1F6CC;|
+
+<br><br>
 #### Family
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🧑‍🤝‍🧑|GitHub: `:people_holding_hands:`<br>CLDR:&emsp;`:people holding hands:`|&amp;#129489;&amp;#8205;&amp;#129309;&amp;#8205;&amp;#129489;<br>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F91D;&amp;#x200D;&amp;#x1F9D1;|
@@ -594,24 +686,37 @@
 |👩‍👧|GitHub: `:family_woman_girl:`<br>CLDR:&emsp;`:family: woman, girl:`|&amp;#128105;&amp;#8205;&amp;#128103;<br>&amp;#x1F469;&amp;#x200D;&amp;#x1F467;|
 |👩‍👧‍👦|GitHub: `:family_woman_girl_boy:`<br>CLDR:&emsp;`:family: woman, girl, boy:`|&amp;#128105;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128102;<br>&amp;#x1F469;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F466;|
 |👩‍👧‍👧|GitHub: `:family_woman_girl_girl:`<br>CLDR:&emsp;`:family: woman, girl, girl:`|&amp;#128105;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128103;<br>&amp;#x1F469;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F467;|
+
+<br><br>
 #### Person-Symbol
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🗣|GitHub: `:speaking_head:`<br>CLDR:&emsp;`:speaking head:`|&amp;#128483;<br>&amp;#x1F5E3;|
 |👤|GitHub: `:bust_in_silhouette:`<br>CLDR:&emsp;`:bust in silhouette:`|&amp;#128100;<br>&amp;#x1F464;|
 |👥|GitHub: `:busts_in_silhouette:`<br>CLDR:&emsp;`:busts in silhouette:`|&amp;#128101;<br>&amp;#x1F465;|
 |🫂|GitHub: `:people_hugging:`<br>CLDR:&emsp;`:people hugging:`|&amp;#129730;<br>&amp;#x1FAC2;|
-|👣|GitHub: `:footprints:`<br>CLDR:&emsp;`:footprints:`|&amp;#128099;<br>&amp;#x1F463;|
+|👣|GitHub: `:footprints:`<br>CLDR:&emsp;`:footprints:`|&amp;#128099;<br>&amp;#x1F463;
+
+<br><br><br>
 ## Component
+
+<br><br>
 #### Hair-Style
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🦰|GitHub: `NO-CODE`<br>CLDR:&emsp;`:red hair:`|&amp;#129456;<br>&amp;#x1F9B0;|
 |🦱|GitHub: `NO-CODE`<br>CLDR:&emsp;`:curly hair:`|&amp;#129457;<br>&amp;#x1F9B1;|
 |🦳|GitHub: `NO-CODE`<br>CLDR:&emsp;`:white hair:`|&amp;#129459;<br>&amp;#x1F9B3;|
-|🦲|GitHub: `NO-CODE`<br>CLDR:&emsp;`:bald:`|&amp;#129458;<br>&amp;#x1F9B2;|
+|🦲|GitHub: `NO-CODE`<br>CLDR:&emsp;`:bald:`|&amp;#129458;<br>&amp;#x1F9B2;
+
+<br><br><br>
 ## Animals-and-Nature
+
+<br><br>
 #### Animal-Mammal
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐵|GitHub: `:monkey_face:`<br>CLDR:&emsp;`:monkey face:`|&amp;#128053;<br>&amp;#x1F435;|
@@ -678,7 +783,10 @@
 |🦘|GitHub: `:kangaroo:`<br>CLDR:&emsp;`:kangaroo:`|&amp;#129432;<br>&amp;#x1F998;|
 |🦡|GitHub: `:badger:`<br>CLDR:&emsp;`:badger:`|&amp;#129441;<br>&amp;#x1F9A1;|
 |🐾|GitHub: `:paw_prints:`<br>CLDR:&emsp;`:paw prints:`|&amp;#128062;<br>&amp;#x1F43E;|
+
+<br><br>
 #### Animal-Bird
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🦃|GitHub: `:turkey:`<br>CLDR:&emsp;`:turkey:`|&amp;#129411;<br>&amp;#x1F983;|
@@ -699,11 +807,17 @@
 |🦩|GitHub: `:flamingo:`<br>CLDR:&emsp;`:flamingo:`|&amp;#129449;<br>&amp;#x1F9A9;|
 |🦚|GitHub: `:peacock:`<br>CLDR:&emsp;`:peacock:`|&amp;#129434;<br>&amp;#x1F99A;|
 |🦜|GitHub: `:parrot:`<br>CLDR:&emsp;`:parrot:`|&amp;#129436;<br>&amp;#x1F99C;|
+
+<br><br>
 #### Animal-Amphibian
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐸|GitHub: `:frog:`<br>CLDR:&emsp;`:frog:`|&amp;#128056;<br>&amp;#x1F438;|
+
+<br><br>
 #### Animal-Reptile
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐊|GitHub: `:crocodile:`<br>CLDR:&emsp;`:crocodile:`|&amp;#128010;<br>&amp;#x1F40A;|
@@ -714,7 +828,10 @@
 |🐉|GitHub: `:dragon:`<br>CLDR:&emsp;`:dragon:`|&amp;#128009;<br>&amp;#x1F409;|
 |🦕|GitHub: `:sauropod:`<br>CLDR:&emsp;`:sauropod:`|&amp;#129429;<br>&amp;#x1F995;|
 |🦖|GitHub: `:t-rex:`<br>CLDR:&emsp;`:T-Rex:`|&amp;#129430;<br>&amp;#x1F996;|
+
+<br><br>
 #### Animal-Marine
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐳|GitHub: `:whale:`<br>CLDR:&emsp;`:spouting whale:`|&amp;#128051;<br>&amp;#x1F433;|
@@ -727,7 +844,10 @@
 |🦈|GitHub: `:shark:`<br>CLDR:&emsp;`:shark:`|&amp;#129416;<br>&amp;#x1F988;|
 |🐙|GitHub: `:octopus:`<br>CLDR:&emsp;`:octopus:`|&amp;#128025;<br>&amp;#x1F419;|
 |🐚|GitHub: `:shell:`<br>CLDR:&emsp;`:spiral shell:`|&amp;#128026;<br>&amp;#x1F41A;|
+
+<br><br>
 #### Animal-Bug
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐌|GitHub: `:snail:`<br>CLDR:&emsp;`:snail:`|&amp;#128012;<br>&amp;#x1F40C;|
@@ -746,7 +866,10 @@
 |🪰|GitHub: `:fly:`<br>CLDR:&emsp;`:fly:`|&amp;#129712;<br>&amp;#x1FAB0;|
 |🪱|GitHub: `:worm:`<br>CLDR:&emsp;`:worm:`|&amp;#129713;<br>&amp;#x1FAB1;|
 |🦠|GitHub: `:microbe:`<br>CLDR:&emsp;`:microbe:`|&amp;#129440;<br>&amp;#x1F9A0;|
+
+<br><br>
 #### Plant-Flower
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💐|GitHub: `:bouquet:`<br>CLDR:&emsp;`:bouquet:`|&amp;#128144;<br>&amp;#x1F490;|
@@ -759,7 +882,10 @@
 |🌻|GitHub: `:sunflower:`<br>CLDR:&emsp;`:sunflower:`|&amp;#127803;<br>&amp;#x1F33B;|
 |🌼|GitHub: `:blossom:`<br>CLDR:&emsp;`:blossom:`|&amp;#127804;<br>&amp;#x1F33C;|
 |🌷|GitHub: `:tulip:`<br>CLDR:&emsp;`:tulip:`|&amp;#127799;<br>&amp;#x1F337;|
+
+<br><br>
 #### Plant-Other
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🌱|GitHub: `:seedling:`<br>CLDR:&emsp;`:seedling:`|&amp;#127793;<br>&amp;#x1F331;|
@@ -774,9 +900,14 @@
 |🍀|GitHub: `:four_leaf_clover:`<br>CLDR:&emsp;`:four leaf clover:`|&amp;#127808;<br>&amp;#x1F340;|
 |🍁|GitHub: `:maple_leaf:`<br>CLDR:&emsp;`:maple leaf:`|&amp;#127809;<br>&amp;#x1F341;|
 |🍂|GitHub: `:fallen_leaf:`<br>CLDR:&emsp;`:fallen leaf:`|&amp;#127810;<br>&amp;#x1F342;|
-|🍃|GitHub: `:leaves:`<br>CLDR:&emsp;`:leaf fluttering in wind:`|&amp;#127811;<br>&amp;#x1F343;|
+|🍃|GitHub: `:leaves:`<br>CLDR:&emsp;`:leaf fluttering in wind:`|&amp;#127811;<br>&amp;#x1F343;
+
+<br><br><br>
 ## Food-and-Drink
+
+<br><br>
 #### Food-Fruit
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍇|GitHub: `:grapes:`<br>CLDR:&emsp;`:grapes:`|&amp;#127815;<br>&amp;#x1F347;|
@@ -798,7 +929,10 @@
 |🍅|GitHub: `:tomato:`<br>CLDR:&emsp;`:tomato:`|&amp;#127813;<br>&amp;#x1F345;|
 |🫒|GitHub: `:olive:`<br>CLDR:&emsp;`:olive:`|&amp;#129746;<br>&amp;#x1FAD2;|
 |🥥|GitHub: `:coconut:`<br>CLDR:&emsp;`:coconut:`|&amp;#129381;<br>&amp;#x1F965;|
+
+<br><br>
 #### Food-Vegetable
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🥑|GitHub: `:avocado:`<br>CLDR:&emsp;`:avocado:`|&amp;#129361;<br>&amp;#x1F951;|
@@ -816,7 +950,10 @@
 |🍄|GitHub: `:mushroom:`<br>CLDR:&emsp;`:mushroom:`|&amp;#127812;<br>&amp;#x1F344;|
 |🥜|GitHub: `:peanuts:`<br>CLDR:&emsp;`:peanuts:`|&amp;#129372;<br>&amp;#x1F95C;|
 |🌰|GitHub: `:chestnut:`<br>CLDR:&emsp;`:chestnut:`|&amp;#127792;<br>&amp;#x1F330;|
+
+<br><br>
 #### Food-Prepared
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍞|GitHub: `:bread:`<br>CLDR:&emsp;`:bread:`|&amp;#127838;<br>&amp;#x1F35E;|
@@ -853,7 +990,10 @@
 |🧈|GitHub: `:butter:`<br>CLDR:&emsp;`:butter:`|&amp;#129480;<br>&amp;#x1F9C8;|
 |🧂|GitHub: `:salt:`<br>CLDR:&emsp;`:salt:`|&amp;#129474;<br>&amp;#x1F9C2;|
 |🥫|GitHub: `:canned_food:`<br>CLDR:&emsp;`:canned food:`|&amp;#129387;<br>&amp;#x1F96B;|
+
+<br><br>
 #### Food-Asian
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍱|GitHub: `:bento:`<br>CLDR:&emsp;`:bento box:`|&amp;#127857;<br>&amp;#x1F371;|
@@ -873,7 +1013,10 @@
 |🥟|GitHub: `:dumpling:`<br>CLDR:&emsp;`:dumpling:`|&amp;#129375;<br>&amp;#x1F95F;|
 |🥠|GitHub: `:fortune_cookie:`<br>CLDR:&emsp;`:fortune cookie:`|&amp;#129376;<br>&amp;#x1F960;|
 |🥡|GitHub: `:takeout_box:`<br>CLDR:&emsp;`:takeout box:`|&amp;#129377;<br>&amp;#x1F961;|
+
+<br><br>
 #### Food-Marine
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🦀|GitHub: `:crab:`<br>CLDR:&emsp;`:crab:`|&amp;#129408;<br>&amp;#x1F980;|
@@ -881,7 +1024,10 @@
 |🦐|GitHub: `:shrimp:`<br>CLDR:&emsp;`:shrimp:`|&amp;#129424;<br>&amp;#x1F990;|
 |🦑|GitHub: `:squid:`<br>CLDR:&emsp;`:squid:`|&amp;#129425;<br>&amp;#x1F991;|
 |🦪|GitHub: `:oyster:`<br>CLDR:&emsp;`:oyster:`|&amp;#129450;<br>&amp;#x1F9AA;|
+
+<br><br>
 #### Food-Sweet
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍦|GitHub: `:icecream:`<br>CLDR:&emsp;`:soft ice cream:`|&amp;#127846;<br>&amp;#x1F366;|
@@ -898,7 +1044,10 @@
 |🍭|GitHub: `:lollipop:`<br>CLDR:&emsp;`:lollipop:`|&amp;#127853;<br>&amp;#x1F36D;|
 |🍮|GitHub: `:custard:`<br>CLDR:&emsp;`:custard:`|&amp;#127854;<br>&amp;#x1F36E;|
 |🍯|GitHub: `:honey_pot:`<br>CLDR:&emsp;`:honey pot:`|&amp;#127855;<br>&amp;#x1F36F;|
+
+<br><br>
 #### Drink
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍼|GitHub: `:baby_bottle:`<br>CLDR:&emsp;`:baby bottle:`|&amp;#127868;<br>&amp;#x1F37C;|
@@ -920,7 +1069,10 @@
 |🧃|GitHub: `:beverage_box:`<br>CLDR:&emsp;`:beverage box:`|&amp;#129475;<br>&amp;#x1F9C3;|
 |🧉|GitHub: `:mate:`<br>CLDR:&emsp;`:mate:`|&amp;#129481;<br>&amp;#x1F9C9;|
 |🧊|GitHub: `:ice_cube:`<br>CLDR:&emsp;`:ice:`|&amp;#129482;<br>&amp;#x1F9CA;|
+
+<br><br>
 #### Dishware
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🥢|GitHub: `:chopsticks:`<br>CLDR:&emsp;`:chopsticks:`|&amp;#129378;<br>&amp;#x1F962;|
@@ -928,9 +1080,14 @@
 |🍴|GitHub: `:fork_and_knife:`<br>CLDR:&emsp;`:fork and knife:`|&amp;#127860;<br>&amp;#x1F374;|
 |🥄|GitHub: `:spoon:`<br>CLDR:&emsp;`:spoon:`|&amp;#129348;<br>&amp;#x1F944;|
 |🔪|GitHub: `:hocho:`<br>CLDR:&emsp;`:kitchen knife:`|&amp;#128298;<br>&amp;#x1F52A;|
-|🏺|GitHub: `:amphora:`<br>CLDR:&emsp;`:amphora:`|&amp;#127994;<br>&amp;#x1F3FA;|
+|🏺|GitHub: `:amphora:`<br>CLDR:&emsp;`:amphora:`|&amp;#127994;<br>&amp;#x1F3FA;
+
+<br><br><br>
 ## Travel-and-Places
+
+<br><br>
 #### Place-Map
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🌍|GitHub: `:earth_africa:`<br>CLDR:&emsp;`:globe showing Europe-Africa:`|&amp;#127757;<br>&amp;#x1F30D;|
@@ -940,7 +1097,10 @@
 |🗺|GitHub: `:world_map:`<br>CLDR:&emsp;`:world map:`|&amp;#128506;<br>&amp;#x1F5FA;|
 |🗾|GitHub: `:japan:`<br>CLDR:&emsp;`:map of Japan:`|&amp;#128510;<br>&amp;#x1F5FE;|
 |🧭|GitHub: `:compass:`<br>CLDR:&emsp;`:compass:`|&amp;#129517;<br>&amp;#x1F9ED;|
+
+<br><br>
 #### Place-Geographic
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🏔|GitHub: `:mountain_snow:`<br>CLDR:&emsp;`:snow-capped mountain:`|&amp;#127956;<br>&amp;#x1F3D4;|
@@ -952,7 +1112,10 @@
 |🏜|GitHub: `:desert:`<br>CLDR:&emsp;`:desert:`|&amp;#127964;<br>&amp;#x1F3DC;|
 |🏝|GitHub: `:desert_island:`<br>CLDR:&emsp;`:desert island:`|&amp;#127965;<br>&amp;#x1F3DD;|
 |🏞|GitHub: `:national_park:`<br>CLDR:&emsp;`:national park:`|&amp;#127966;<br>&amp;#x1F3DE;|
+
+<br><br>
 #### Place-Building
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🏟|GitHub: `:stadium:`<br>CLDR:&emsp;`:stadium:`|&amp;#127967;<br>&amp;#x1F3DF;|
@@ -982,7 +1145,10 @@
 |💒|GitHub: `:wedding:`<br>CLDR:&emsp;`:wedding:`|&amp;#128146;<br>&amp;#x1F492;|
 |🗼|GitHub: `:tokyo_tower:`<br>CLDR:&emsp;`:Tokyo tower:`|&amp;#128508;<br>&amp;#x1F5FC;|
 |🗽|GitHub: `:statue_of_liberty:`<br>CLDR:&emsp;`:Statue of Liberty:`|&amp;#128509;<br>&amp;#x1F5FD;|
+
+<br><br>
 #### Place-Religious
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⛪|GitHub: `:church:`<br>CLDR:&emsp;`:church:`|&amp;#9962;<br>&amp;#x26EA;|
@@ -991,7 +1157,10 @@
 |🕍|GitHub: `:synagogue:`<br>CLDR:&emsp;`:synagogue:`|&amp;#128333;<br>&amp;#x1F54D;|
 |⛩|GitHub: `:shinto_shrine:`<br>CLDR:&emsp;`:shinto shrine:`|&amp;#9961;<br>&amp;#x26E9;|
 |🕋|GitHub: `:kaaba:`<br>CLDR:&emsp;`:kaaba:`|&amp;#128331;<br>&amp;#x1F54B;|
+
+<br><br>
 #### Place-Other
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⛲|GitHub: `:fountain:`<br>CLDR:&emsp;`:fountain:`|&amp;#9970;<br>&amp;#x26F2;|
@@ -1010,7 +1179,10 @@
 |🎢|GitHub: `:roller_coaster:`<br>CLDR:&emsp;`:roller coaster:`|&amp;#127906;<br>&amp;#x1F3A2;|
 |💈|GitHub: `:barber:`<br>CLDR:&emsp;`:barber pole:`|&amp;#128136;<br>&amp;#x1F488;|
 |🎪|GitHub: `:circus_tent:`<br>CLDR:&emsp;`:circus tent:`|&amp;#127914;<br>&amp;#x1F3AA;|
+
+<br><br>
 #### Transport-Ground
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🚂|GitHub: `:steam_locomotive:`<br>CLDR:&emsp;`:locomotive:`|&amp;#128642;<br>&amp;#x1F682;|
@@ -1062,7 +1234,10 @@
 |🚦|GitHub: `:vertical_traffic_light:`<br>CLDR:&emsp;`:vertical traffic light:`|&amp;#128678;<br>&amp;#x1F6A6;|
 |🛑|GitHub: `:stop_sign:`<br>CLDR:&emsp;`:stop sign:`|&amp;#128721;<br>&amp;#x1F6D1;|
 |🚧|GitHub: `:construction:`<br>CLDR:&emsp;`:construction:`|&amp;#128679;<br>&amp;#x1F6A7;|
+
+<br><br>
 #### Transport-Water
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚓|GitHub: `:anchor:`<br>CLDR:&emsp;`:anchor:`|&amp;#9875;<br>&amp;#x2693;|
@@ -1073,7 +1248,10 @@
 |⛴|GitHub: `:ferry:`<br>CLDR:&emsp;`:ferry:`|&amp;#9972;<br>&amp;#x26F4;|
 |🛥|GitHub: `:motor_boat:`<br>CLDR:&emsp;`:motor boat:`|&amp;#128741;<br>&amp;#x1F6E5;|
 |🚢|GitHub: `:ship:`<br>CLDR:&emsp;`:ship:`|&amp;#128674;<br>&amp;#x1F6A2;|
+
+<br><br>
 #### Transport-Air
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✈|GitHub: `:airplane:`<br>CLDR:&emsp;`:airplane:`|&amp;#9992;<br>&amp;#x2708;|
@@ -1089,12 +1267,18 @@
 |🛰|GitHub: `:satellite:`<br>CLDR:&emsp;`:satellite:`|&amp;#128752;<br>&amp;#x1F6F0;|
 |🚀|GitHub: `:rocket:`<br>CLDR:&emsp;`:rocket:`|&amp;#128640;<br>&amp;#x1F680;|
 |🛸|GitHub: `:flying_saucer:`<br>CLDR:&emsp;`:flying saucer:`|&amp;#128760;<br>&amp;#x1F6F8;|
+
+<br><br>
 #### Hotel
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🛎|GitHub: `:bellhop_bell:`<br>CLDR:&emsp;`:bellhop bell:`|&amp;#128718;<br>&amp;#x1F6CE;|
 |🧳|GitHub: `:luggage:`<br>CLDR:&emsp;`:luggage:`|&amp;#129523;<br>&amp;#x1F9F3;|
+
+<br><br>
 #### Time
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⌛|GitHub: `:hourglass:`<br>CLDR:&emsp;`:hourglass done:`|&amp;#8987;<br>&amp;#x231B;|
@@ -1128,7 +1312,10 @@
 |🕥|GitHub: `:clock1030:`<br>CLDR:&emsp;`:ten-thirty:`|&amp;#128357;<br>&amp;#x1F565;|
 |🕚|GitHub: `:clock11:`<br>CLDR:&emsp;`:eleven o’clock:`|&amp;#128346;<br>&amp;#x1F55A;|
 |🕦|GitHub: `:clock1130:`<br>CLDR:&emsp;`:eleven-thirty:`|&amp;#128358;<br>&amp;#x1F566;|
+
+<br><br>
 #### Sky-And-Weather
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🌑|GitHub: `:new_moon:`<br>CLDR:&emsp;`:new moon:`|&amp;#127761;<br>&amp;#x1F311;|
@@ -1177,9 +1364,14 @@
 |☄|GitHub: `:comet:`<br>CLDR:&emsp;`:comet:`|&amp;#9732;<br>&amp;#x2604;|
 |🔥|GitHub: `:fire:`<br>CLDR:&emsp;`:fire:`|&amp;#128293;<br>&amp;#x1F525;|
 |💧|GitHub: `:droplet:`<br>CLDR:&emsp;`:droplet:`|&amp;#128167;<br>&amp;#x1F4A7;|
-|🌊|GitHub: `:ocean:`<br>CLDR:&emsp;`:water wave:`|&amp;#127754;<br>&amp;#x1F30A;|
+|🌊|GitHub: `:ocean:`<br>CLDR:&emsp;`:water wave:`|&amp;#127754;<br>&amp;#x1F30A;
+
+<br><br><br>
 ## Activities
+
+<br><br>
 #### Event
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎃|GitHub: `:jack_o_lantern:`<br>CLDR:&emsp;`:jack-o-lantern:`|&amp;#127875;<br>&amp;#x1F383;|
@@ -1203,7 +1395,10 @@
 |🎗|GitHub: `:reminder_ribbon:`<br>CLDR:&emsp;`:reminder ribbon:`|&amp;#127895;<br>&amp;#x1F397;|
 |🎟|GitHub: `:tickets:`<br>CLDR:&emsp;`:admission tickets:`|&amp;#127903;<br>&amp;#x1F39F;|
 |🎫|GitHub: `:ticket:`<br>CLDR:&emsp;`:ticket:`|&amp;#127915;<br>&amp;#x1F3AB;|
+
+<br><br>
 #### Award-Medal
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎖|GitHub: `:medal_military:`<br>CLDR:&emsp;`:military medal:`|&amp;#127894;<br>&amp;#x1F396;|
@@ -1212,7 +1407,10 @@
 |🥇|GitHub: `:1st_place_medal:`<br>CLDR:&emsp;`:1st place medal:`|&amp;#129351;<br>&amp;#x1F947;|
 |🥈|GitHub: `:2nd_place_medal:`<br>CLDR:&emsp;`:2nd place medal:`|&amp;#129352;<br>&amp;#x1F948;|
 |🥉|GitHub: `:3rd_place_medal:`<br>CLDR:&emsp;`:3rd place medal:`|&amp;#129353;<br>&amp;#x1F949;|
+
+<br><br>
 #### Sport
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚽|GitHub: `:soccer:`<br>CLDR:&emsp;`:soccer ball:`|&amp;#9917;<br>&amp;#x26BD;|
@@ -1242,7 +1440,10 @@
 |🎿|GitHub: `:ski:`<br>CLDR:&emsp;`:skis:`|&amp;#127935;<br>&amp;#x1F3BF;|
 |🛷|GitHub: `:sled:`<br>CLDR:&emsp;`:sled:`|&amp;#128759;<br>&amp;#x1F6F7;|
 |🥌|GitHub: `:curling_stone:`<br>CLDR:&emsp;`:curling stone:`|&amp;#129356;<br>&amp;#x1F94C;|
+
+<br><br>
 #### Game
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎯|GitHub: `:dart:`<br>CLDR:&emsp;`:bullseye:`|&amp;#127919;<br>&amp;#x1F3AF;|
@@ -1268,7 +1469,10 @@
 |🃏|GitHub: `:black_joker:`<br>CLDR:&emsp;`:joker:`|&amp;#127183;<br>&amp;#x1F0CF;|
 |🀄|GitHub: `:mahjong:`<br>CLDR:&emsp;`:mahjong red dragon:`|&amp;#126980;<br>&amp;#x1F004;|
 |🎴|GitHub: `:flower_playing_cards:`<br>CLDR:&emsp;`:flower playing cards:`|&amp;#127924;<br>&amp;#x1F3B4;|
+
+<br><br>
 #### Arts-And-Crafts
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎭|GitHub: `:performing_arts:`<br>CLDR:&emsp;`:performing arts:`|&amp;#127917;<br>&amp;#x1F3AD;|
@@ -1277,9 +1481,14 @@
 |🧵|GitHub: `:thread:`<br>CLDR:&emsp;`:thread:`|&amp;#129525;<br>&amp;#x1F9F5;|
 |🪡|GitHub: `:sewing_needle:`<br>CLDR:&emsp;`:sewing needle:`|&amp;#129697;<br>&amp;#x1FAA1;|
 |🧶|GitHub: `:yarn:`<br>CLDR:&emsp;`:yarn:`|&amp;#129526;<br>&amp;#x1F9F6;|
-|🪢|GitHub: `:knot:`<br>CLDR:&emsp;`:knot:`|&amp;#129698;<br>&amp;#x1FAA2;|
+|🪢|GitHub: `:knot:`<br>CLDR:&emsp;`:knot:`|&amp;#129698;<br>&amp;#x1FAA2;
+
+<br><br><br>
 ## Objects
+
+<br><br>
 #### Clothing
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👓|GitHub: `:eyeglasses:`<br>CLDR:&emsp;`:glasses:`|&amp;#128083;<br>&amp;#x1F453;|
@@ -1327,7 +1536,10 @@
 |💄|GitHub: `:lipstick:`<br>CLDR:&emsp;`:lipstick:`|&amp;#128132;<br>&amp;#x1F484;|
 |💍|GitHub: `:ring:`<br>CLDR:&emsp;`:ring:`|&amp;#128141;<br>&amp;#x1F48D;|
 |💎|GitHub: `:gem:`<br>CLDR:&emsp;`:gem stone:`|&amp;#128142;<br>&amp;#x1F48E;|
+
+<br><br>
 #### Sound
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔇|GitHub: `:mute:`<br>CLDR:&emsp;`:muted speaker:`|&amp;#128263;<br>&amp;#x1F507;|
@@ -1339,7 +1551,10 @@
 |📯|GitHub: `:postal_horn:`<br>CLDR:&emsp;`:postal horn:`|&amp;#128239;<br>&amp;#x1F4EF;|
 |🔔|GitHub: `:bell:`<br>CLDR:&emsp;`:bell:`|&amp;#128276;<br>&amp;#x1F514;|
 |🔕|GitHub: `:no_bell:`<br>CLDR:&emsp;`:bell with slash:`|&amp;#128277;<br>&amp;#x1F515;|
+
+<br><br>
 #### Music
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎼|GitHub: `:musical_score:`<br>CLDR:&emsp;`:musical score:`|&amp;#127932;<br>&amp;#x1F3BC;|
@@ -1351,7 +1566,10 @@
 |🎤|GitHub: `:microphone:`<br>CLDR:&emsp;`:microphone:`|&amp;#127908;<br>&amp;#x1F3A4;|
 |🎧|GitHub: `:headphones:`<br>CLDR:&emsp;`:headphone:`|&amp;#127911;<br>&amp;#x1F3A7;|
 |📻|GitHub: `:radio:`<br>CLDR:&emsp;`:radio:`|&amp;#128251;<br>&amp;#x1F4FB;|
+
+<br><br>
 #### Musical-Instrument
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎷|GitHub: `:saxophone:`<br>CLDR:&emsp;`:saxophone:`|&amp;#127927;<br>&amp;#x1F3B7;|
@@ -1363,7 +1581,10 @@
 |🪕|GitHub: `:banjo:`<br>CLDR:&emsp;`:banjo:`|&amp;#129685;<br>&amp;#x1FA95;|
 |🥁|GitHub: `:drum:`<br>CLDR:&emsp;`:drum:`|&amp;#129345;<br>&amp;#x1F941;|
 |🪘|GitHub: `:long_drum:`<br>CLDR:&emsp;`:long drum:`|&amp;#129688;<br>&amp;#x1FA98;|
+
+<br><br>
 #### Phone
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |📱|GitHub: `:iphone:`<br>CLDR:&emsp;`:mobile phone:`|&amp;#128241;<br>&amp;#x1F4F1;|
@@ -1372,7 +1593,10 @@
 |📞|GitHub: `:telephone_receiver:`<br>CLDR:&emsp;`:telephone receiver:`|&amp;#128222;<br>&amp;#x1F4DE;|
 |📟|GitHub: `:pager:`<br>CLDR:&emsp;`:pager:`|&amp;#128223;<br>&amp;#x1F4DF;|
 |📠|GitHub: `:fax:`<br>CLDR:&emsp;`:fax machine:`|&amp;#128224;<br>&amp;#x1F4E0;|
+
+<br><br>
 #### Computer
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔋|GitHub: `:battery:`<br>CLDR:&emsp;`:battery:`|&amp;#128267;<br>&amp;#x1F50B;|
@@ -1388,7 +1612,10 @@
 |💿|GitHub: `:cd:`<br>CLDR:&emsp;`:optical disk:`|&amp;#128191;<br>&amp;#x1F4BF;|
 |📀|GitHub: `:dvd:`<br>CLDR:&emsp;`:dvd:`|&amp;#128192;<br>&amp;#x1F4C0;|
 |🧮|GitHub: `:abacus:`<br>CLDR:&emsp;`:abacus:`|&amp;#129518;<br>&amp;#x1F9EE;|
+
+<br><br>
 #### Light-And-Video
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎥|GitHub: `:movie_camera:`<br>CLDR:&emsp;`:movie camera:`|&amp;#127909;<br>&amp;#x1F3A5;|
@@ -1407,7 +1634,10 @@
 |🔦|GitHub: `:flashlight:`<br>CLDR:&emsp;`:flashlight:`|&amp;#128294;<br>&amp;#x1F526;|
 |🏮|GitHub: `:izakaya_lantern:`<br>CLDR:&emsp;`:red paper lantern:`|&amp;#127982;<br>&amp;#x1F3EE;|
 |🪔|GitHub: `:diya_lamp:`<br>CLDR:&emsp;`:diya lamp:`|&amp;#129684;<br>&amp;#x1FA94;|
+
+<br><br>
 #### Book-Paper
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |📔|GitHub: `:notebook_with_decorative_cover:`<br>CLDR:&emsp;`:notebook with decorative cover:`|&amp;#128212;<br>&amp;#x1F4D4;|
@@ -1427,7 +1657,10 @@
 |📑|GitHub: `:bookmark_tabs:`<br>CLDR:&emsp;`:bookmark tabs:`|&amp;#128209;<br>&amp;#x1F4D1;|
 |🔖|GitHub: `:bookmark:`<br>CLDR:&emsp;`:bookmark:`|&amp;#128278;<br>&amp;#x1F516;|
 |🏷|GitHub: `:label:`<br>CLDR:&emsp;`:label:`|&amp;#127991;<br>&amp;#x1F3F7;|
+
+<br><br>
 #### Money
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💰|GitHub: `:moneybag:`<br>CLDR:&emsp;`:money bag:`|&amp;#128176;<br>&amp;#x1F4B0;|
@@ -1440,7 +1673,10 @@
 |💳|GitHub: `:credit_card:`<br>CLDR:&emsp;`:credit card:`|&amp;#128179;<br>&amp;#x1F4B3;|
 |🧾|GitHub: `:receipt:`<br>CLDR:&emsp;`:receipt:`|&amp;#129534;<br>&amp;#x1F9FE;|
 |💹|GitHub: `:chart:`<br>CLDR:&emsp;`:chart increasing with yen:`|&amp;#128185;<br>&amp;#x1F4B9;|
+
+<br><br>
 #### Mail
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✉|GitHub: `:envelope:`<br>CLDR:&emsp;`:envelope:`|&amp;#9993;<br>&amp;#x2709;|
@@ -1456,7 +1692,10 @@
 |📭|GitHub: `:mailbox_with_no_mail:`<br>CLDR:&emsp;`:open mailbox with lowered flag:`|&amp;#128237;<br>&amp;#x1F4ED;|
 |📮|GitHub: `:postbox:`<br>CLDR:&emsp;`:postbox:`|&amp;#128238;<br>&amp;#x1F4EE;|
 |🗳|GitHub: `:ballot_box:`<br>CLDR:&emsp;`:ballot box with ballot:`|&amp;#128499;<br>&amp;#x1F5F3;|
+
+<br><br>
 #### Writing
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✏|GitHub: `:pencil2:`<br>CLDR:&emsp;`:pencil:`|&amp;#9999;<br>&amp;#x270F;|
@@ -1466,7 +1705,10 @@
 |🖌|GitHub: `:paintbrush:`<br>CLDR:&emsp;`:paintbrush:`|&amp;#128396;<br>&amp;#x1F58C;|
 |🖍|GitHub: `:crayon:`<br>CLDR:&emsp;`:crayon:`|&amp;#128397;<br>&amp;#x1F58D;|
 |📝|GitHub: `:memo:`<br>CLDR:&emsp;`:memo:`|&amp;#128221;<br>&amp;#x1F4DD;|
+
+<br><br>
 #### Office
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💼|GitHub: `:briefcase:`<br>CLDR:&emsp;`:briefcase:`|&amp;#128188;<br>&amp;#x1F4BC;|
@@ -1492,7 +1734,10 @@
 |🗃|GitHub: `:card_file_box:`<br>CLDR:&emsp;`:card file box:`|&amp;#128451;<br>&amp;#x1F5C3;|
 |🗄|GitHub: `:file_cabinet:`<br>CLDR:&emsp;`:file cabinet:`|&amp;#128452;<br>&amp;#x1F5C4;|
 |🗑|GitHub: `:wastebasket:`<br>CLDR:&emsp;`:wastebasket:`|&amp;#128465;<br>&amp;#x1F5D1;|
+
+<br><br>
 #### Lock
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔒|GitHub: `:lock:`<br>CLDR:&emsp;`:locked:`|&amp;#128274;<br>&amp;#x1F512;|
@@ -1501,7 +1746,10 @@
 |🔐|GitHub: `:closed_lock_with_key:`<br>CLDR:&emsp;`:locked with key:`|&amp;#128272;<br>&amp;#x1F510;|
 |🔑|GitHub: `:key:`<br>CLDR:&emsp;`:key:`|&amp;#128273;<br>&amp;#x1F511;|
 |🗝|GitHub: `:old_key:`<br>CLDR:&emsp;`:old key:`|&amp;#128477;<br>&amp;#x1F5DD;|
+
+<br><br>
 #### Tool
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔨|GitHub: `:hammer:`<br>CLDR:&emsp;`:hammer:`|&amp;#128296;<br>&amp;#x1F528;|
@@ -1529,7 +1777,10 @@
 |🧰|GitHub: `:toolbox:`<br>CLDR:&emsp;`:toolbox:`|&amp;#129520;<br>&amp;#x1F9F0;|
 |🧲|GitHub: `:magnet:`<br>CLDR:&emsp;`:magnet:`|&amp;#129522;<br>&amp;#x1F9F2;|
 |🪜|GitHub: `:ladder:`<br>CLDR:&emsp;`:ladder:`|&amp;#129692;<br>&amp;#x1FA9C;|
+
+<br><br>
 #### Science
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚗|GitHub: `:alembic:`<br>CLDR:&emsp;`:alembic:`|&amp;#9879;<br>&amp;#x2697;|
@@ -1539,7 +1790,10 @@
 |🔬|GitHub: `:microscope:`<br>CLDR:&emsp;`:microscope:`|&amp;#128300;<br>&amp;#x1F52C;|
 |🔭|GitHub: `:telescope:`<br>CLDR:&emsp;`:telescope:`|&amp;#128301;<br>&amp;#x1F52D;|
 |📡|GitHub: `:satellite:`<br>CLDR:&emsp;`:satellite antenna:`|&amp;#128225;<br>&amp;#x1F4E1;|
+
+<br><br>
 #### Medical
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💉|GitHub: `:syringe:`<br>CLDR:&emsp;`:syringe:`|&amp;#128137;<br>&amp;#x1F489;|
@@ -1547,7 +1801,10 @@
 |💊|GitHub: `:pill:`<br>CLDR:&emsp;`:pill:`|&amp;#128138;<br>&amp;#x1F48A;|
 |🩹|GitHub: `:adhesive_bandage:`<br>CLDR:&emsp;`:adhesive bandage:`|&amp;#129657;<br>&amp;#x1FA79;|
 |🩺|GitHub: `:stethoscope:`<br>CLDR:&emsp;`:stethoscope:`|&amp;#129658;<br>&amp;#x1FA7A;|
+
+<br><br>
 #### Household
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🚪|GitHub: `:door:`<br>CLDR:&emsp;`:door:`|&amp;#128682;<br>&amp;#x1F6AA;|
@@ -1574,7 +1831,10 @@
 |🧽|GitHub: `:sponge:`<br>CLDR:&emsp;`:sponge:`|&amp;#129533;<br>&amp;#x1F9FD;|
 |🧯|GitHub: `:fire_extinguisher:`<br>CLDR:&emsp;`:fire extinguisher:`|&amp;#129519;<br>&amp;#x1F9EF;|
 |🛒|GitHub: `:shopping_cart:`<br>CLDR:&emsp;`:shopping cart:`|&amp;#128722;<br>&amp;#x1F6D2;|
+
+<br><br>
 #### Other-Object
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🚬|GitHub: `:smoking:`<br>CLDR:&emsp;`:cigarette:`|&amp;#128684;<br>&amp;#x1F6AC;|
@@ -1582,9 +1842,14 @@
 |🪦|GitHub: `:headstone:`<br>CLDR:&emsp;`:headstone:`|&amp;#129702;<br>&amp;#x1FAA6;|
 |⚱|GitHub: `:funeral_urn:`<br>CLDR:&emsp;`:funeral urn:`|&amp;#9905;<br>&amp;#x26B1;|
 |🗿|GitHub: `:moyai:`<br>CLDR:&emsp;`:moai:`|&amp;#128511;<br>&amp;#x1F5FF;|
-|🪧|GitHub: `:placard:`<br>CLDR:&emsp;`:placard:`|&amp;#129703;<br>&amp;#x1FAA7;|
+|🪧|GitHub: `:placard:`<br>CLDR:&emsp;`:placard:`|&amp;#129703;<br>&amp;#x1FAA7;
+
+<br><br><br>
 ## Symbols
+
+<br><br>
 #### Transport-Sign
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🏧|GitHub: `:atm:`<br>CLDR:&emsp;`:ATM sign:`|&amp;#127975;<br>&amp;#x1F3E7;|
@@ -1600,7 +1865,10 @@
 |🛃|GitHub: `:customs:`<br>CLDR:&emsp;`:customs:`|&amp;#128707;<br>&amp;#x1F6C3;|
 |🛄|GitHub: `:baggage_claim:`<br>CLDR:&emsp;`:baggage claim:`|&amp;#128708;<br>&amp;#x1F6C4;|
 |🛅|GitHub: `:left_luggage:`<br>CLDR:&emsp;`:left luggage:`|&amp;#128709;<br>&amp;#x1F6C5;|
+
+<br><br>
 #### Warning
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚠|GitHub: `:warning:`<br>CLDR:&emsp;`:warning:`|&amp;#9888;<br>&amp;#x26A0;|
@@ -1616,7 +1884,10 @@
 |🔞|GitHub: `:underage:`<br>CLDR:&emsp;`:no one under eighteen:`|&amp;#128286;<br>&amp;#x1F51E;|
 |☢|GitHub: `:radioactive:`<br>CLDR:&emsp;`:radioactive:`|&amp;#9762;<br>&amp;#x2622;|
 |☣|GitHub: `:biohazard:`<br>CLDR:&emsp;`:biohazard:`|&amp;#9763;<br>&amp;#x2623;|
+
+<br><br>
 #### Arrow
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⬆|GitHub: `:arrow_up:`<br>CLDR:&emsp;`:up arrow:`|&amp;#11014;<br>&amp;#x2B06;|
@@ -1640,7 +1911,10 @@
 |🔛|GitHub: `:on:`<br>CLDR:&emsp;`:ON! arrow:`|&amp;#128283;<br>&amp;#x1F51B;|
 |🔜|GitHub: `:soon:`<br>CLDR:&emsp;`:SOON arrow:`|&amp;#128284;<br>&amp;#x1F51C;|
 |🔝|GitHub: `:top:`<br>CLDR:&emsp;`:TOP arrow:`|&amp;#128285;<br>&amp;#x1F51D;|
+
+<br><br>
 #### Religion
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🛐|GitHub: `:place_of_worship:`<br>CLDR:&emsp;`:place of worship:`|&amp;#128720;<br>&amp;#x1F6D0;|
@@ -1655,7 +1929,10 @@
 |☮|GitHub: `:peace_symbol:`<br>CLDR:&emsp;`:peace symbol:`|&amp;#9774;<br>&amp;#x262E;|
 |🕎|GitHub: `:menorah:`<br>CLDR:&emsp;`:menorah:`|&amp;#128334;<br>&amp;#x1F54E;|
 |🔯|GitHub: `:six_pointed_star:`<br>CLDR:&emsp;`:dotted six-pointed star:`|&amp;#128303;<br>&amp;#x1F52F;|
+
+<br><br>
 #### Zodiac
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |♈|GitHub: `:aries:`<br>CLDR:&emsp;`:Aries:`|&amp;#9800;<br>&amp;#x2648;|
@@ -1671,7 +1948,10 @@
 |♒|GitHub: `:aquarius:`<br>CLDR:&emsp;`:Aquarius:`|&amp;#9810;<br>&amp;#x2652;|
 |♓|GitHub: `:pisces:`<br>CLDR:&emsp;`:Pisces:`|&amp;#9811;<br>&amp;#x2653;|
 |⛎|GitHub: `:ophiuchus`<br>CLDR:&emsp;`:Ophiuchus:`|&amp;#9934;<br>&amp;#x26CE;|
+
+<br><br>
 #### Av-Symbol
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔀|GitHub: `:twisted_rightwards_arrows:`<br>CLDR:&emsp;`:shuffle tracks button:`|&amp;#128256;<br>&amp;#x1F500;|
@@ -1698,13 +1978,19 @@
 |📶|GitHub: `:signal_strength:`<br>CLDR:&emsp;`:antenna bars:`|&amp;#128246;<br>&amp;#x1F4F6;|
 |📳|GitHub: `:vibration_mode:`<br>CLDR:&emsp;`:vibration mode:`|&amp;#128243;<br>&amp;#x1F4F3;|
 |📴|GitHub: `:mobile_phone_off:`<br>CLDR:&emsp;`:mobile phone off:`|&amp;#128244;<br>&amp;#x1F4F4;|
+
+<br><br>
 #### Gender
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |♀|GitHub: `:female_sign:`<br>CLDR:&emsp;`:female sign:`|&amp;#9792;<br>&amp;#x2640;|
 |♂|GitHub: `:male_sign:`<br>CLDR:&emsp;`:male sign:`|&amp;#9794;<br>&amp;#x2642;|
 |⚧|GitHub: `:transgender_symbol:`<br>CLDR:&emsp;`:transgender symbol:`|&amp;#9895;<br>&amp;#x26A7;|
+
+<br><br>
 #### Math
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✖|GitHub: `:heavy_multiplication_x:`<br>CLDR:&emsp;`:multiply:`|&amp;#10006;<br>&amp;#x2716;|
@@ -1712,7 +1998,10 @@
 |➖|GitHub: `:heavy_minus_sign:`<br>CLDR:&emsp;`:minus:`|&amp;#10134;<br>&amp;#x2796;|
 |➗|GitHub: `:heavy_division_sign:`<br>CLDR:&emsp;`:divide:`|&amp;#10135;<br>&amp;#x2797;|
 |♾|GitHub: `:infinity:`<br>CLDR:&emsp;`:infinity:`|&amp;#9854;<br>&amp;#x267E;|
+
+<br><br>
 #### Punctuation
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |‼|GitHub: `:bangbang:`<br>CLDR:&emsp;`:double exclamation mark:`|&amp;#8252;<br>&amp;#x203C;|
@@ -1722,12 +2011,18 @@
 |❕|GitHub: `:grey_exclamation:`<br>CLDR:&emsp;`:white exclamation mark:`|&amp;#10069;<br>&amp;#x2755;|
 |❗|GitHub: `:exclamation:`<br>CLDR:&emsp;`:red exclamation mark:`|&amp;#10071;<br>&amp;#x2757;|
 |〰|GitHub: `:wavy_dash:`<br>CLDR:&emsp;`:wavy dash:`|&amp;#12336;<br>&amp;#x3030;|
+
+<br><br>
 #### Currency
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💱|GitHub: `:currency_exchange:`<br>CLDR:&emsp;`:currency exchange:`|&amp;#128177;<br>&amp;#x1F4B1;|
 |💲|GitHub: `:heavy_dollar_sign:`<br>CLDR:&emsp;`:heavy dollar sign:`|&amp;#128178;<br>&amp;#x1F4B2;|
+
+<br><br>
 #### Other-Symbol
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚕|GitHub: `:medical_symbol:`<br>CLDR:&emsp;`:medical symbol:`|&amp;#9877;<br>&amp;#x2695;|
@@ -1751,7 +2046,10 @@
 |©|GitHub: `:copyright:`<br>CLDR:&emsp;`:copyright:`|&amp;#169;<br>&amp;#x00A9;|
 |®|GitHub: `:registered:`<br>CLDR:&emsp;`:registered:`|&amp;#174;<br>&amp;#x00AE;|
 |™|GitHub: `:tm:`<br>CLDR:&emsp;`:trade mark:`|&amp;#8482;<br>&amp;#x2122;|
+
+<br><br>
 #### Keycap
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |#️⃣|GitHub: `:hash:`<br>CLDR:&emsp;`:keycap: #:`|&amp;#35;&amp;#65039;&amp;#8419;<br>&amp;#x0023;&amp;#xFE0F;&amp;#x20E3;|
@@ -1767,7 +2065,10 @@
 |8️⃣|GitHub: `:eight:`<br>CLDR:&emsp;`:keycap: 8:`|&amp;#56;&amp;#65039;&amp;#8419;<br>&amp;#x0038;&amp;#xFE0F;&amp;#x20E3;|
 |9️⃣|GitHub: `:nine:`<br>CLDR:&emsp;`:keycap: 9:`|&amp;#57;&amp;#65039;&amp;#8419;<br>&amp;#x0039;&amp;#xFE0F;&amp;#x20E3;|
 |🔟|GitHub: `:keycap_ten:`<br>CLDR:&emsp;`:keycap: 10:`|&amp;#128287;<br>&amp;#x1F51F;|
+
+<br><br>
 #### Alphanum
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔠|GitHub: `:capital_abcd:`<br>CLDR:&emsp;`:input latin uppercase:`|&amp;#128288;<br>&amp;#x1F520;|
@@ -1809,7 +2110,10 @@
 |㊙|GitHub: `:secret:`<br>CLDR:&emsp;`:Japanese “secret” button:`|&amp;#12953;<br>&amp;#x3299;|
 |🈺|GitHub: `:u55b6:`<br>CLDR:&emsp;`:Japanese “open for business” button:`|&amp;#127546;<br>&amp;#x1F23A;|
 |🈵|GitHub: `:u6e80:`<br>CLDR:&emsp;`:Japanese “no vacancy” button:`|&amp;#127541;<br>&amp;#x1F235;|
+
+<br><br>
 #### Geometric
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔴|GitHub: `:red_circle:`<br>CLDR:&emsp;`:red circle:`|&amp;#128308;<br>&amp;#x1F534;|
@@ -1846,8 +2150,16 @@
 |🔘|GitHub: `:radio_button:`<br>CLDR:&emsp;`:radio button:`|&amp;#128280;<br>&amp;#x1F518;|
 |🔳|GitHub: `:white_square_button:`<br>CLDR:&emsp;`:white square button:`|&amp;#128307;<br>&amp;#x1F533;|
 |🔲|GitHub: `:black_square_button:`<br>CLDR:&emsp;`:black square button:`|&amp;#128306;<br>&amp;#x1F532;|
+
+<br><br><br>
 ## Flags
+
+<br><br>
+
+<br><br>
 #### Flag
+
+
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🏁|GitHub: `:checkered_flag:`<br>CLDR:&emsp;`:chequered flag:`|&amp;#127937;<br>&amp;#x1F3C1;|
