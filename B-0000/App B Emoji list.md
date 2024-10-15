@@ -7,115 +7,67 @@
 
 # A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Full list of all emoji characters
 
-:couch_and_lamp:
+:call_me_hand:
 
-:person_in_bed:
+:raised_back_of_hand:
 
-:shopping_bags:
+:left-facing_fist:
 
-:bellhop_bell:
+:right-facing_fist:
 
-:bed:
+:handshake:
 
-:place_of_worship:
+:crossed_fingers:
 
-:stop_sign:
+:love-you_gesture:
 
-:shopping_cart:
+:cowboy_hat_face:
 
-:hindu_temple:
+:clown_face:
 
-:hut:
+:nauseated_face:
 
-:elevator:
+:rolling_on_the_floor_laughing:
 
-:hammer_and_wrench:
+:drooling_face:
 
-:shield:
+:lying_face:
 
-:oil_drum:
+:person_facepalming:
 
-:motorway:
+:woman_facepalming:
 
-:railway_track:
+:man_facepalming:
 
-:motor_boat:
+:sneezing_face:
 
-:small_airplane:
+:face_with_raised_eyebrow:
 
-:airplane_departure:
+:star-struck:
 
-:airplane_arrival:
+:zany_face:
 
-:satellite:
+:shushing_face:
 
-:passenger_ship:
+:face_with_symbols_on_mouth:
 
-:kick_scooter:
+:face_with_hand_over_mouth:
 
-:motor_scooter:
+:face_vomiting:
 
-:canoe:
+:exploding_head:
 
-:sled:
+:pregnant_woman:
 
-:flying_saucer:
+:breast-feeding:
 
-:skateboard:
+:palms_up_together:
 
-:auto_rickshaw:
+:selfie:
 
-:pickup_truck:
+:prince:
 
-:roller_skate:
-
-:orange_circle:
-
-:yellow_circle:
-
-:green_circle:
-
-:purple_circle:
-
-:brown_circle:
-
-:red_square:
-
-:blue_square:
-
-:orange_square:
-
-:yellow_square:
-
-:green_square:
-
-:purple_square:
-
-:brown_square:
-
-:pinched_fingers:
-
-:white_heart:
-
-:brown_heart:
-
-:pinching_hand:
-
-:zipper-mouth_face:
-
-:money-mouth_face:
-
-:face_with_thermometer:
-
-:nerd_face:
-
-:thinking_face:
-
-:face_with_head-bandage:
-
-:robot:
-
-:hugging_face:
+:person_in_tuxedo:
 
 
 <br><br><!--END OF PAGE PADDING -->
