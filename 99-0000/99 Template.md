@@ -208,6 +208,7 @@ These are the actual headings with the correct formatting (note the use of emoji
 # 94.&emsp;&ensp;&nbsp;&thinsp;&thinsp;&puncsp;<!-- H1 -->Heading 1 (Chapter)█
 # 97.&emsp;&ensp;&nbsp;&puncsp;&puncsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█
 # A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Heading 1 (Chapter)█ and 2,3,5,6,8,9
+# B.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Heading 1 (Chapter)█ and 2,3,5,6,8,9
 
 
 
@@ -222,7 +223,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus l
 ## 0.1.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
 ## 0.4.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
 ## 0.7.&ensp;&emsp;&emsp;&ensp;&nbsp;&puncsp;<!-- H2 -->Heading 1.1 (Section)█
-## 1.1.&ensp;&emsp;&emsp;&emsp;&thinsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
+## 0.0.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## B.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
+## B.1.&ensp;&emsp;&emsp;&ensp;&emsp14;&emsp13;<!-- H2 -->Heading 1.1 (Section)█
 ## 1.4.&ensp;&emsp;&emsp;&emsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
 ## 1.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
 ## 4.4.&ensp;&emsp;&ensp;&nbsp;&thinsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
@@ -258,6 +261,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus l
 ### 1.1.1&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
 ### 1.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
 ### 1.1.4&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### B.1.1&emsp;&emsp;&emsp;&numsp;&numsp;&thinsp;&emsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### B.1.2&emsp;&emsp;&emsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
 ### 2.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&puncsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
 ### 2.1.4&emsp;&emsp;&emsp;&ensp;&puncsp;&puncsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
 ### 90.2.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
