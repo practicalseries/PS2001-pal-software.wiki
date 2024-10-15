@@ -140,9 +140,8 @@ In most cases short names have been assigned to these combinations.
 &emsp;&ensp; [Drink](#drink)<br>
 &emsp;&ensp; [Dishware](#dishware)<br>
 </details>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 </td>
-
-
 <td>
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
@@ -223,6 +222,7 @@ In most cases short names have been assigned to these combinations.
 
 &emsp;&ensp;  [Flag-General](#flag-general)<br>
 </details>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 </td></tr></table>
 
 
