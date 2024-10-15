@@ -229,7 +229,7 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 &emsp;&ensp;  [Flag-General](#flag-general)<br>
 </details>
 
-&emsp;&emsp;&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+&emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 </td></tr></table>
 
 
