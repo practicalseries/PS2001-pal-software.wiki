@@ -70,13 +70,13 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp; [Face-Smiling]( App-B-Emoji-list##face-smiling)<br>
+&emsp;&ensp; [Face-Smiling]( App-B-Emoji-list#face-smiling)<br>
 &emsp;&ensp; [Face-Affection]( App-B-Emoji-list#face-affection)<br>
 &emsp;&ensp; [Face-Tongue]( App-B-Emoji-list#face-tongue)<br>
-&emsp;&ensp; [Hand]( App-B-Emoji-list#face-hand)<br>
+&emsp;&ensp; [Face-Hand]( App-B-Emoji-list#face-hand)<br>
 &emsp;&ensp; [Face-Neutral-Skeptical]( App-B-Emoji-list#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face-Sleepy]( App-B-Emoji-list#face-sleepy)<br>
-&emsp;&ensp; [Face-Unwell]( App-B-Emoji-list#face-unwlee)<br>
+&emsp;&ensp; [Face-Unwell]( App-B-Emoji-list#face-unwell)<br>
 &emsp;&ensp; [Face-Hat]( App-B-Emoji-list#face-Hat)<br>
 &emsp;&ensp; [Face-Glasses]( App-B-Emoji-list#face-glasses)<br>
 &emsp;&ensp; [Face-Concerned]( App-B-Emoji-list#face-concerned)<br>
