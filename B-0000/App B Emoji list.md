@@ -3961,6 +3961,16 @@ Country codes do not render as flags (this is generlly true for browsers), but a
 | 🇭🇷 |GitHub: `:HR:`<br>CLDR:&emsp;` :flag: Croatia: `|&amp;#127469;&amp;#127479;<br>&amp;#x1F1ED;&amp;#x1F1F7;|
 | 🇭🇹 |GitHub: `:HT:`<br>CLDR:&emsp;` :flag: Haiti: `|&amp;#127469;&amp;#127481;<br>&amp;#x1F1ED;&amp;#x1F1F9;|
 | 🇭🇺 |GitHub: `:HU:`<br>CLDR:&emsp;` :flag: Hungary: `|&amp;#127469;&amp;#127482;<br>&amp;#x1F1ED;&amp;#x1F1FA;|
+
+
+
+
+
+
+
+
+|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
+|:---:|:---|:---|
 | 🇮🇨 |GitHub: `:IC:`<br>CLDR:&emsp;` :flag: Canary Islands: `|&amp;#127470;&amp;#127464;<br>&amp;#x1F1EE;&amp;#x1F1E8;|
 | 🇮🇩 |GitHub: `:ID:`<br>CLDR:&emsp;` :flag: Indonesia: `|&amp;#127470;&amp;#127465;<br>&amp;#x1F1EE;&amp;#x1F1E9;|
 | 🇮🇪 |GitHub: `:IE:`<br>CLDR:&emsp;` :flag: Ireland: `|&amp;#127470;&amp;#127466;<br>&amp;#x1F1EE;&amp;#x1F1EA;|
@@ -3998,17 +4008,6 @@ Country codes do not render as flags (this is generlly true for browsers), but a
 | 🇱🇺 |GitHub: `:LU:`<br>CLDR:&emsp;` :flag: Luxembourg: `|&amp;#127473;&amp;#127482;<br>&amp;#x1F1F1;&amp;#x1F1FA;|
 | 🇱🇻 |GitHub: `:LV:`<br>CLDR:&emsp;` :flag: Latvia: `|&amp;#127473;&amp;#127483;<br>&amp;#x1F1F1;&amp;#x1F1FB;|
 | 🇱🇾 |GitHub: `:LY:`<br>CLDR:&emsp;` :flag: Libya: `|&amp;#127473;&amp;#127486;<br>&amp;#x1F1F1;&amp;#x1F1FE;|
-
-
-
-
-
-
-
-
-
-|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
-|:---:|:---|:---|
 | 🇲🇦 |GitHub: `:MA:`<br>CLDR:&emsp;` :flag: Morocco: `|&amp;#127474;&amp;#127462;<br>&amp;#x1F1F2;&amp;#x1F1E6;|
 | 🇲🇨 |GitHub: `:MC:`<br>CLDR:&emsp;` :flag: Monaco: `|&amp;#127474;&amp;#127464;<br>&amp;#x1F1F2;&amp;#x1F1E8;|
 | 🇲🇩 |GitHub: `:MD:`<br>CLDR:&emsp;` :flag: Moldova: `|&amp;#127474;&amp;#127465;<br>&amp;#x1F1F2;&amp;#x1F1E9;|
