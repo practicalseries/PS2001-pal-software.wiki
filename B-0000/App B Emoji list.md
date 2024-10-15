@@ -3854,7 +3854,7 @@ Country codes do not render as flags (this is generlly true for browsers), but a
 > These abbreviations (in the Emoji column) are special characters (emoji characters) that are a stylised version of the normal alphabet (they are not straight forware letters).
 
 
-|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
+|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 | 🇦🇨 |GitHub: `:AC:`<br>CLDR:&emsp;` :flag: Ascension Island: `|&amp;#127462;&amp;#127464;<br>&amp;#x1F1E6;&amp;#x1F1E8;|
 | 🇦🇩 |GitHub: `:AD:`<br>CLDR:&emsp;` :flag: Andorra: `|&amp;#127462;&amp;#127465;<br>&amp;#x1F1E6;&amp;#x1F1E9;|
@@ -3961,16 +3961,6 @@ Country codes do not render as flags (this is generlly true for browsers), but a
 | 🇭🇷 |GitHub: `:HR:`<br>CLDR:&emsp;` :flag: Croatia: `|&amp;#127469;&amp;#127479;<br>&amp;#x1F1ED;&amp;#x1F1F7;|
 | 🇭🇹 |GitHub: `:HT:`<br>CLDR:&emsp;` :flag: Haiti: `|&amp;#127469;&amp;#127481;<br>&amp;#x1F1ED;&amp;#x1F1F9;|
 | 🇭🇺 |GitHub: `:HU:`<br>CLDR:&emsp;` :flag: Hungary: `|&amp;#127469;&amp;#127482;<br>&amp;#x1F1ED;&amp;#x1F1FA;|
-
-
-
-
-
-
-
-
-|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
-|:---:|:---|:---|
 | 🇮🇨 |GitHub: `:IC:`<br>CLDR:&emsp;` :flag: Canary Islands: `|&amp;#127470;&amp;#127464;<br>&amp;#x1F1EE;&amp;#x1F1E8;|
 | 🇮🇩 |GitHub: `:ID:`<br>CLDR:&emsp;` :flag: Indonesia: `|&amp;#127470;&amp;#127465;<br>&amp;#x1F1EE;&amp;#x1F1E9;|
 | 🇮🇪 |GitHub: `:IE:`<br>CLDR:&emsp;` :flag: Ireland: `|&amp;#127470;&amp;#127466;<br>&amp;#x1F1EE;&amp;#x1F1EA;|
