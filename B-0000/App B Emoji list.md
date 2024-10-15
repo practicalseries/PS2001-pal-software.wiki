@@ -61,9 +61,13 @@ In most cases short names have been assigned to these combinations.
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ## B.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Full list of emojis with short names and escape codes
 
+This is a full list of all Unicode emojis along with the short names (both Unicode CLDR and GitHub). All emojis are shown with both deciaml and hexadecimal espcape codes. All work within GitHub Markdown and Wiki pages.
+
+T
+
 <table><tr valign="top"><td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion🤨</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face-Smiling]( App-B-Emoji-list##face-smiling)<br>
