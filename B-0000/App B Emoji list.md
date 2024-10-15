@@ -48,21 +48,197 @@ Most emojis are a single Unicode character; however, there are emojis made up of
 For example, the emoji ```:face_in_clouds:``` has the escape code: ```&#x1F636;&#x200D;&#x1F32B;&#xFE0F;```.
 The escape code here is made up of four Unicode characters: 
 
-&emsp;&emsp;&emsp;```&#x1F636;``` Face without mouth (&#x1F636)
-&emsp;&emsp;&emsp;```&#x200D;```  (A joining character)
-&emsp;&emsp;&emsp;```&#x1F32B;``` fog (&x1F32B)
+&emsp;&emsp;&emsp;```&#x1F636;``` Face without mouth (&#x1F636;)<br>
+&emsp;&emsp;&emsp;```&#x200D;```  (A joining character)<br>
+&emsp;&emsp;&emsp;```&#x1F32B;``` fog (&#x1F32B;)<br>
 &emsp;&emsp;&emsp;```&#xFE0F;``` (variation selector, renders the emoji as an image or text)
 
-To render these “modified” emojis using escape codes, the full sequence of escape codes should be used without any intervening spaces.
+To render these *“modified”* emojis using escape codes, the full sequence of escape codes should be used without any intervening spaces.
 
 In most cases short names have been assigned to these combinations.
 
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+## B.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Full list of emojis with short names and escape codes
+
+<table>
+<tr>
+<td><details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling]( App-B-Emoji-list##face-smiling)<br>
+&emsp;&ensp; [Face-Affection]( App-B-Emoji-list#face-affection)<br>
+&emsp;&ensp; [Face-Tongue]( App-B-Emoji-list#face-tongue)<br>
+&emsp;&ensp; [Hand]( App-B-Emoji-list#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical]( App-B-Emoji-list#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy]( App-B-Emoji-list#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell]( App-B-Emoji-list#face-unwlee)<br>
+&emsp;&ensp; [Face-Hat]( App-B-Emoji-list#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses]( App-B-Emoji-list#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned]( App-B-Emoji-list#face-concerned)<br>
+&emsp;&ensp; [Face-Negative]( App-B-Emoji-list#face-negative)<br>
+&emsp;&ensp; [Face-Costume]( App-B-Emoji-list#face-costume)<br>
+&emsp;&ensp; [Cat-Face]( App-B-Emoji-list#cat-face)<br>
+&emsp;&ensp; [Monkey-Face]( App-B-Emoji-list#monkey-face)<br>
+&emsp;&ensp; [Emotion]( App-B-Emoji-list#emotion)<br>
+</details></td>
+
+<td><details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp; [Face-Smiling]( App-B-Emoji-list##face-smiling)<br>
+&emsp;&ensp; [Face-Affection]( App-B-Emoji-list#face-affection)<br>
+&emsp;&ensp; [Face-Tongue]( App-B-Emoji-list#face-tongue)<br>
+&emsp;&ensp; [Hand]( App-B-Emoji-list#face-hand)<br>
+&emsp;&ensp; [Face-Neutral-Skeptical]( App-B-Emoji-list#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face-Sleepy]( App-B-Emoji-list#face-sleepy)<br>
+&emsp;&ensp; [Face-Unwell]( App-B-Emoji-list#face-unwlee)<br>
+&emsp;&ensp; [Face-Hat]( App-B-Emoji-list#face-Hat)<br>
+&emsp;&ensp; [Face-Glasses]( App-B-Emoji-list#face-glasses)<br>
+&emsp;&ensp; [Face-Concerned]( App-B-Emoji-list#face-concerned)<br>
+&emsp;&ensp; [Face-Negative]( App-B-Emoji-list#face-negative)<br>
+&emsp;&ensp; [Face-Costume]( App-B-Emoji-list#face-costume)<br>
+&emsp;&ensp; [Cat-Face]( App-B-Emoji-list#cat-face)<br>
+&emsp;&ensp; [Monkey-Face]( App-B-Emoji-list#monkey-face)<br>
+&emsp;&ensp; [Emotion]( App-B-Emoji-list#emotion)<br>
+</details></td>
+
+
+
+
+</tr>
+</table>
+
+
+
+<details>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#xxx">aaa</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [aaa]( App-B-Emoji-list#xxx)<br>
+</details>
+
+
+- 
+    - [Smileys and Emotion](#smileys-and-emotion)
+      - [Face-Smiling](#face-smiling)
+      - [Face-Affection](#face-affection)
+      - [Face-Tongue](#face-tongue)
+      - [Face-Hand](#face-hand)
+      - [Face-Neutral-Skeptical](#face-neutral-skeptical)
+      - [Face-Sleepy](#face-sleepy)
+      - [Face-Unwell](#face-unwell)
+      - [Face-Hat](#face-hat)
+      - [Face-Glasses](#face-glasses)
+      - [Face-Concerned](#face-concerned)
+      - [Face-Negative](#face-negative)
+      - [Face-Costume](#face-costume)
+      - [Cat-Face](#cat-face)
+      - [Monkey-Face](#monkey-face)
+      - [Emotion](#emotion)
+    - [People and Body](#people-and-body)
+      - [Hand-Fingers-Open](#hand-fingers-open)
+      - [Hand-Fingers-Partial](#hand-fingers-partial)
+      - [Hand-Single-Finger](#hand-single-finger)
+      - [Hand-Fingers-Closed](#hand-fingers-closed)
+      - [Hands](#hands)
+      - [Hand-Prop](#hand-prop)
+      - [Body-Parts](#body-parts)
+      - [Person](#person)
+      - [Person-Gesture](#person-gesture)
+      - [Person-Role](#person-role)
+      - [Person-Fantasy](#person-fantasy)
+      - [Person-Activity](#person-activity)
+      - [Person-Sport](#person-sport)
+      - [Person-Resting](#person-resting)
+      - [Family](#family)
+      - [Person-Symbol](#person-symbol)
+    - [Component](#component)
+      - [Hair-Style](#hair-style)
+    - [Animals-and-Nature](#animals-and-nature)
+      - [Animal-Mammal](#animal-mammal)
+      - [Animal-Bird](#animal-bird)
+      - [Animal-Amphibian](#animal-amphibian)
+      - [Animal-Reptile](#animal-reptile)
+      - [Animal-Marine](#animal-marine)
+      - [Animal-Bug](#animal-bug)
+      - [Plant-Flower](#plant-flower)
+      - [Plant-Other](#plant-other)
+    - [Food and Drink](#food-and-drink)
+      - [Food-Fruit](#food-fruit)
+      - [Food-Vegetable](#food-vegetable)
+      - [Food-Prepared](#food-prepared)
+      - [Food-Asian](#food-asian)
+      - [Food-Marine](#food-marine)
+      - [Food-Sweet](#food-sweet)
+      - [Drink](#drink)
+      - [Dishware](#dishware)
+    - [Travel and Places](#travel-and-places)
+      - [Place-Map](#place-map)
+      - [Place-Geographic](#place-geographic)
+      - [Place-Building](#place-building)
+      - [Place-Religious](#place-religious)
+      - [Place-Other](#place-other)
+      - [Transport-Ground](#transport-ground)
+      - [Transport-Water](#transport-water)
+      - [Transport-Air](#transport-air)
+      - [Hotel](#hotel)
+      - [Time](#time)
+      - [Sky-And-Weather](#sky-and-weather)
+    - [Activities](#activities)
+      - [Event](#event)
+      - [Award-Medal](#award-medal)
+      - [Sport](#sport)
+      - [Game](#game)
+      - [Arts-And-Crafts](#arts-and-crafts)
+    - [Objects](#objects)
+      - [Clothing](#clothing)
+      - [Sound](#sound)
+      - [Music](#music)
+      - [Musical-Instrument](#musical-instrument)
+      - [Phone](#phone)
+      - [Computer](#computer)
+      - [Light-And-Video](#light-and-video)
+      - [Book-Paper](#book-paper)
+      - [Money](#money)
+      - [Mail](#mail)
+      - [Writing](#writing)
+      - [Office](#office)
+      - [Lock](#lock)
+      - [Tool](#tool)
+      - [Science](#science)
+      - [Medical](#medical)
+      - [Household](#household)
+      - [Other-Object](#other-object)
+    - [Symbols](#symbols)
+      - [Transport-Sign](#transport-sign)
+      - [Warning](#warning)
+      - [Arrow](#arrow)
+      - [Religion](#religion)
+      - [Zodiac](#zodiac)
+      - [Av-Symbol](#av-symbol)
+      - [Gender](#gender)
+      - [Math](#math)
+      - [Punctuation](#punctuation)
+      - [Currency](#currency)
+      - [Other-Symbol](#other-symbol)
+      - [Keycap](#keycap)
+      - [Alphanum](#alphanum)
+      - [Geometric](#geometric)
+    - [Flags](#flags)
+      - [Flag-General](#flag-general)
 
 
 
 
 
-### Smileys-and-Emotion
+
+
+
+
+### Smileys and Emotion
 
 <br><br>
 #### Face-Smiling
@@ -311,7 +487,7 @@ In most cases short names have been assigned to these combinations.
 |💤|GitHub: `:zzz:`<br>CLDR:&emsp;`zzz`|&amp;#128164;<br>&amp;#x1F4A4;:
 
 <br><br><br>
-### People-and-Body
+### People and Body
 
 <br><br>
 #### Hand-Fingers-Open
@@ -958,7 +1134,7 @@ In most cases short names have been assigned to these combinations.
 |🍃|GitHub: `:leaves:`<br>CLDR:&emsp;`leaf fluttering in wind`|&amp;#127811;<br>&amp;#x1F343;
 
 <br><br><br>
-### Food-and-Drink
+### Food and Drink
 
 <br><br>
 #### Food-Fruit
@@ -1138,7 +1314,7 @@ In most cases short names have been assigned to these combinations.
 |🏺|GitHub: `:amphora:`<br>CLDR:&emsp;`amphora`|&amp;#127994;<br>&amp;#x1F3FA;
 
 <br><br><br>
-### Travel-and-Places
+### Travel and Places
 
 <br><br>
 #### Place-Map
@@ -2212,7 +2388,7 @@ In most cases short names have been assigned to these combinations.
 <br><br>
 
 <br><br>
-#### Flag
+#### Flag-General
 
 
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
