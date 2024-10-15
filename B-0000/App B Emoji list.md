@@ -633,6 +633,7 @@ Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Ma
 </table>
 
 <br><br><br>
+<hr>
 ### People and Body
 
 <br><br>
