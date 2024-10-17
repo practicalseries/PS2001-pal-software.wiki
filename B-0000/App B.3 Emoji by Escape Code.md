@@ -9,7 +9,7 @@
 
 This is a full list of all emojis available to GitHub Wiki pages. 
 
-This page shows a full list of emojis in a single table arranged by ascending  order Unicode.
+This page shows a full list of emojis in a single table arranged by ascending  order of the leading Unicode character number.
 
 To see the emojis organised by category, see [Section B.1](App-B-Emoji-list).
 
