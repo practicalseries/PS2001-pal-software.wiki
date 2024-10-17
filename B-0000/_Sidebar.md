@@ -137,7 +137,7 @@ Licence
 </summary>
 </details>
 
-<details><!-- SECTION B -->
+<details open><!-- SECTION B -->
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list">B.&emsp;Full emoji lists for GitHub and Unicode</a>
 </summary><!-- BLANK LINE BELOW -->
 
