@@ -79,7 +79,7 @@ At the time of writing (October 2024), there were **1910** emojis in the list.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## B.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Full list of emojis with short names and escape codes
+## B.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Full list of emojis by category
 
 This is a full list of all Unicode emojis along with the short names (both Unicode CLDR and GitHub). All emojis are shown with both deciaml and hexadecimal espcape codes. All work within GitHub Markdown and Wiki pages.
 
@@ -4275,7 +4275,7 @@ The emojis are split into the following (Unicode Consortium)categories:
     - [B.1.2     Emoji escape codes](#b12emoji-escape-codes)
     - [B.1.3     Emoji variations](#b13emoji-variations)
     - [B.1.4     Emoji numbers](#b14emoji-numbers)
-  - [B.2.      Full list of emojis with short names and escape codes](#b2full-list-of-emojis-with-short-names-and-escape-codes)
+  - [B.2.      Full list of emojis by category](#b2full-list-of-emojis-by-category)
     - [Smileys and emotion](#smileys-and-emotion)
       - [Face Smiling](#face-smiling)
       - [Face Affection](#face-affection)
