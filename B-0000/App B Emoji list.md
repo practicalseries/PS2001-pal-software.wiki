@@ -645,7 +645,7 @@ The emojis are split into the following categories:
 <hr>
 
 <br><br>
-#### People and Body
+### People and Body
 
 <br><br>
 #### Hand Fingers Open
@@ -1446,7 +1446,7 @@ The emojis are split into the following categories:
 <hr>
 
 <br><br>
-#### Animals and nature
+### Animals and nature
 
 <br><br>
 #### Animal Mammal
@@ -1807,7 +1807,7 @@ The emojis are split into the following categories:
 <hr>
 
 <br><br>
-#### Food and drink
+### Food and drink
 
 <br><br>
 #### Food Fruit
@@ -2136,7 +2136,7 @@ The emojis are split into the following categories:
 <hr>
 
 <br><br>
-#### Travel and places
+### Travel and places
 
 <br><br>
 #### Place Map
@@ -2572,7 +2572,7 @@ The emojis are split into the following categories:
 <hr>
 
 <br><br>
-#### Activities
+### Activities
 
 <br><br>
 #### Event
@@ -2845,7 +2845,7 @@ The emojis are split into the following categories:
 <hr>
 
 <br><br>
-#### Objects
+### Objects
 
 <br><br>
 #### Clothing
@@ -3362,7 +3362,7 @@ The emojis are split into the following categories:
 <hr>
 
 <br><br>
-#### Symbols
+### Symbols
 
 <br><br>
 #### Transport Sign
@@ -3819,7 +3819,7 @@ The emojis are split into the following categories:
 <hr>
 
 <br><br>
-#### Flags
+### Flags
 
 <br><br>
 #### Flag
