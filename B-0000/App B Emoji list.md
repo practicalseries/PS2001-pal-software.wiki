@@ -76,45 +76,45 @@ The emojis are split into the following categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and Emotion</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp; [Face-Smiling](#face-smiling)<br>
-&emsp;&ensp; [Face-Affection](#face-affection)<br>
-&emsp;&ensp; [Face-Tongue](#face-tongue)<br>
-&emsp;&ensp; [Face-Hand](#face-hand)<br>
-&emsp;&ensp; [Face-Neutral-Skeptical](#face-neutral-skeptical)<br>
-&emsp;&ensp; [Face-Sleepy](#face-sleepy)<br>
-&emsp;&ensp; [Face-Unwell](#face-unwell)<br>
-&emsp;&ensp; [Face-Hat](#face-Hat)<br>
-&emsp;&ensp; [Face-Glasses](#face-glasses)<br>
-&emsp;&ensp; [Face-Concerned](#face-concerned)<br>
-&emsp;&ensp; [Face-Negative](#face-negative)<br>
-&emsp;&ensp; [Face-Costume](#face-costume)<br>
-&emsp;&ensp; [Cat-Face](#cat-face)<br>
-&emsp;&ensp; [Monkey-Face](#monkey-face)<br>
+&emsp;&ensp; [Face smiling](#face-smiling)<br>
+&emsp;&ensp; [Face affection](#face-affection)<br>
+&emsp;&ensp; [Face tongue](#face-tongue)<br>
+&emsp;&ensp; [Face hand](#face-hand)<br>
+&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face sleepy](#face-sleepy)<br>
+&emsp;&ensp; [Face unwell](#face-unwell)<br>
+&emsp;&ensp; [Face hat](#face-Hat)<br>
+&emsp;&ensp; [Face glasses](#face-glasses)<br>
+&emsp;&ensp; [Face concerned](#face-concerned)<br>
+&emsp;&ensp; [Face negative](#face-negative)<br>
+&emsp;&ensp; [Face costume](#face-costume)<br>
+&emsp;&ensp; [Cat face](#cat-face)<br>
+&emsp;&ensp; [Monkey face](#monkey-face)<br>
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and Body</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp; [Hand-Fingers-Open](#hand-fingers-open)<br>
-&emsp;&ensp; [Hand-Fingers-Partial](#hand-fingers-partial)<br>
-&emsp;&ensp; [Hand-Single-Finger](#hand-single-finger)<br>
-&emsp;&ensp; [Hand-Fingers-Closed](#hand-fingers-closed)<br>
+&emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
+&emsp;&ensp; [Hand fingers partial](#hand-fingers-partial)<br>
+&emsp;&ensp; [Hand single finger](#hand-single-finger)<br>
+&emsp;&ensp; [Hand fingers closed](#hand-fingers-closed)<br>
 &emsp;&ensp; [Hands](#hands)<br>
-&emsp;&ensp; [Hand-Prop](#hand-prop)<br>
-&emsp;&ensp; [Body-Parts](#body-parts)<br>
+&emsp;&ensp; [Hand prop](#hand-prop)<br>
+&emsp;&ensp; [Body parts](#body-parts)<br>
 &emsp;&ensp; [Person](#person)<br>
-&emsp;&ensp; [Person-Gesture](#person-gesture)<br>
-&emsp;&ensp; [Person-Role](#person-role)<br>
-&emsp;&ensp; [Person-Fantasy](#person-fantasy)<br>
-&emsp;&ensp; [Person-Activity](#person-activity)<br>
-&emsp;&ensp; [Person-Sport](#person-sport)<br>
-&emsp;&ensp; [Person-Resting](#person-resting)<br>
+&emsp;&ensp; [Person gesture](#person-gesture)<br>
+&emsp;&ensp; [Person role](#person-role)<br>
+&emsp;&ensp; [Person fantasy](#person-fantasy)<br>
+&emsp;&ensp; [Person activity](#person-activity)<br>
+&emsp;&ensp; [Person sport](#person-sport)<br>
+&emsp;&ensp; [Person resting](#person-resting)<br>
 &emsp;&ensp; [Family](#family)<br>
-&emsp;&ensp; [Person-Symbol](#person-symbol)<br>
+&emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
@@ -123,28 +123,27 @@ The emojis are split into the following categories:
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals-and-Nature</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp; [Animal-Mammal](#animal-mammal)<br>
-&emsp;&ensp; [Animal-Bird](#animal-bird)<br>
-&emsp;&ensp; [Animal-Amphibian](#animal-amphibian)<br>
-&emsp;&ensp; [Animal-Reptile](#animal-reptile)<br>
-&emsp;&ensp; [Animal-Marine](#animal-marine)<br>
-&emsp;&ensp; [Animal-Bug](#animal-bug)<br>
-&emsp;&ensp; [Plant-Flower](#plant-flower)<br>
-&emsp;&ensp; [Plant-Other](#plant-other)<br>
+&emsp;&ensp; [Animal mammal](#animal-mammal)<br>
+&emsp;&ensp; [Animal bird](#animal-bird)<br>
+&emsp;&ensp; [Animal amphibian](#animal-amphibian)<br>
+&emsp;&ensp; [Animal reptile](#animal-reptile)<br>
+&emsp;&ensp; [Animal marine](#animal-marine)<br>
+&emsp;&ensp; [Animal bug](#animal-bug)<br>
+&emsp;&ensp; [Plant flower](#plant-flower)<br>
+&emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and Drink</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp; [Food-Fruit](#food-fruit)<br>
-&emsp;&ensp; [Food-Vegetable](#food-vegetable)<br>
-&emsp;&ensp; [Food-Prepared](#food-prepared)<br>
-&emsp;&ensp; [Food-Asian](#food-asian)<br>
-&emsp;&ensp; [Food-Marine](#food-marine)<br>
-&emsp;&ensp; [Food-Sweet](#food-sweet)<br>
+&emsp;&ensp; [Food fruit](#food-fruit)<br>
+&emsp;&ensp; [Food vegetable](#food-vegetable)<br>
+&emsp;&ensp; [Food prepared](#food-prepared)<br>
+&emsp;&ensp; [Food asian](#food-asian)<br>
+&emsp;&ensp; [Food sweet](#food-sweet)<br>
 &emsp;&ensp; [Drink](#drink)<br>
 &emsp;&ensp; [Dishware](#dishware)<br>
 </details>
@@ -152,23 +151,23 @@ The emojis are split into the following categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and Places</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;  [Place-Map](#place-map)<br>
-&emsp;&ensp;  [Place-Geographic](#place-geographic)<br>
-&emsp;&ensp;  [Place-Building](#place-building)<br>
-&emsp;&ensp;  [Place-Religious](#place-religious)<br>
-&emsp;&ensp;  [Place-Other](#place-other)<br>
-&emsp;&ensp;  [Transport-Ground](#transport-ground)<br>
-&emsp;&ensp;  [Transport-Water](#transport-water)<br>
-&emsp;&ensp;  [Transport-Air](#transport-air)<br>
+&emsp;&ensp;  [Place map](#place-map)<br>
+&emsp;&ensp;  [Place geographic](#place-geographic)<br>
+&emsp;&ensp;  [Place building](#place-building)<br>
+&emsp;&ensp;  [Place religious](#place-religious)<br>
+&emsp;&ensp;  [Place other](#place-other)<br>
+&emsp;&ensp;  [Transport ground](#transport-ground)<br>
+&emsp;&ensp;  [Transport water](#transport-water)<br>
+&emsp;&ensp;  [Transport air](#transport-air)<br>
 &emsp;&ensp;  [Hotel](#hotel)<br>
 &emsp;&ensp;  [Time](#time)<br>
-&emsp;&ensp;  [Sky-And-Weather](#sky-and-weather)<br>
+&emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">activities</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -184,11 +183,11 @@ The emojis are split into the following categories:
 &emsp;&ensp;  [Clothing](#clothing)<br>
 &emsp;&ensp;  [Sound](#sound)<br>
 &emsp;&ensp;  [Music](#music)<br>
-&emsp;&ensp;  [Musical-Instrument](#musical-instrument)<br>
+&emsp;&ensp;  [Musical instrument](#musical-instrument)<br>
 &emsp;&ensp;  [Phone](#phone)<br>
 &emsp;&ensp;  [Computer](#computer)<br>
-&emsp;&ensp;  [Light-And-Video](#light-and-video)<br>
-&emsp;&ensp;  [Book-Paper](#book-paper)<br>
+&emsp;&ensp;  [Light and Video](#light-and-video)<br>
+&emsp;&ensp;  [Book Paper](#book-paper)<br>
 &emsp;&ensp;  [Money](#money)<br>
 &emsp;&ensp;  [Mail](#mail)<br>
 &emsp;&ensp;  [Writing](#writing)<br>
@@ -198,7 +197,7 @@ The emojis are split into the following categories:
 &emsp;&ensp;  [Science](#science)<br>
 &emsp;&ensp;  [Medical](#medical)<br>
 &emsp;&ensp;  [Household](#household)<br>
-&emsp;&ensp;  [Other-Object](#other-object)<br>
+&emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
@@ -209,12 +208,12 @@ The emojis are split into the following categories:
 &emsp;&ensp;  [Arrow](#arrow)<br>
 &emsp;&ensp;  [Religion](#religion)<br>
 &emsp;&ensp;  [Zodiac](#zodiac)<br>
-&emsp;&ensp;  [Av-Symbol](#av-symbol)<br>
+&emsp;&ensp;  [AV Symbol](#av-symbol)<br>
 &emsp;&ensp;  [Gender](#gender)<br>
 &emsp;&ensp;  [Math](#math)<br>
 &emsp;&ensp;  [Punctuation](#punctuation)<br>
 &emsp;&ensp;  [Currency](#currency)<br>
-&emsp;&ensp;  [Other-Symbol](#other-symbol)<br>
+&emsp;&ensp;  [Other Symbol](#other-symbol)<br>
 &emsp;&ensp;  [Keycap](#keycap)<br>
 &emsp;&ensp;  [Alphanum](#alphanum)<br>
 &emsp;&ensp;  [Geometric](#geometric)<br>
@@ -223,8 +222,8 @@ The emojis are split into the following categories:
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;  [Flag-General](#flag-general)<br>
-</details>
+&emsp;&ensp;  [Country flag](#Country-flag)<br>
+&emsp;&ensp;  [Subdivision flag](#Subdivision-flag)<br></details>
 &emsp;<a href="#idend"><strong>⬇️ End of page</strong></a>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 </td>
 </tr>
