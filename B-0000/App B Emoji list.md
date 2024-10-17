@@ -247,7 +247,9 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Smileys and emotion
-####4 Face Smiling
+
+<br><br>
+#### Face Smiling
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😀|GitHub: `:grinning:`<br>CLDR:&emsp;`grinning face`|<sup>&amp;#128512;</sup><br><sup>&amp;#x1F600;</sup>|
@@ -264,7 +266,9 @@ The emojis are split into the following categories:
 |😉|GitHub: `:wink:`<br>CLDR:&emsp;`winking face`|<sup>&amp;#128521;</sup><br><sup>&amp;#x1F609;</sup>|
 |😊|GitHub: `:blush:`<br>CLDR:&emsp;`smiling face with smiling eyes`|<sup>&amp;#128522;</sup><br><sup>&amp;#x1F60A;</sup>|
 |😇|GitHub: `:innocent:`<br>CLDR:&emsp;`smiling face with halo`|<sup>&amp;#128519;</sup><br><sup>&amp;#x1F607;</sup>|
-####4 Face Affection
+
+<br><br>
+#### Face Affection
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🥰|GitHub: `:smiling_face_with_three_hearts:`<br>CLDR:&emsp;`smiling face with hearts`|<sup>&amp;#129392;</sup><br><sup>&amp;#x1F970;</sup>|
@@ -276,7 +280,9 @@ The emojis are split into the following categories:
 |😚|GitHub: `:kissing_closed_eyes:`<br>CLDR:&emsp;`kissing face with closed eyes`|<sup>&amp;#128538;</sup><br><sup>&amp;#x1F61A;</sup>|
 |😙|GitHub: `:kissing_smiling_eyes:`<br>CLDR:&emsp;`kissing face with smiling eyes`|<sup>&amp;#128537;</sup><br><sup>&amp;#x1F619;</sup>|
 |🥲|GitHub: `:smiling_face_with_tear:`<br>CLDR:&emsp;`smiling face with tear`|<sup>&amp;#129394;</sup><br><sup>&amp;#x1F972;</sup>|
-####4 Face Tongue
+
+<br><br>
+#### Face Tongue
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😋|GitHub: `:yum:`<br>CLDR:&emsp;`face savoring food`|<sup>&amp;#128523;</sup><br><sup>&amp;#x1F60B;</sup>|
@@ -285,7 +291,9 @@ The emojis are split into the following categories:
 |🤪|GitHub: `:zany_face:`<br>CLDR:&emsp;`zany face`|<sup>&amp;#129322;</sup><br><sup>&amp;#x1F92A;</sup>|
 |😝|GitHub: `:stuck_out_tongue_closed_eyes:`<br>CLDR:&emsp;`squinting face with tongue`|<sup>&amp;#128541;</sup><br><sup>&amp;#x1F61D;</sup>|
 |🤑|GitHub: `:money_mouth_face:`<br>CLDR:&emsp;`money-mouth face`|<sup>&amp;#129297;</sup><br><sup>&amp;#x1F911;</sup>|
-####4 Face Hand
+
+<br><br>
+#### Face Hand
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🤗|GitHub: `NO-CODE`<br>CLDR:&emsp;`hugging face`|<sup>&amp;#129303;</sup><br><sup>&amp;#x1F917;</sup>|
@@ -295,7 +303,9 @@ The emojis are split into the following categories:
 |🤫|GitHub: `:shushing_face:`<br>CLDR:&emsp;`shushing face`|<sup>&amp;#129323;</sup><br><sup>&amp;#x1F92B;</sup>|
 |🤔|GitHub: `:thinking:`<br>CLDR:&emsp;`thinking face`|<sup>&amp;#129300;</sup><br><sup>&amp;#x1F914;</sup>|
 |🫡|GitHub: `:saluting_face:`<br>CLDR:&emsp;`saluting face`|<sup>&amp;#129761;</sup><br><sup>&amp;#x1FAE1;</sup>|
-####4 Face Neutral Skeptical
+
+<br><br>
+#### Face Neutral Skeptical
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🤐|GitHub: `:zipper_mouth_face:`<br>CLDR:&emsp;`zipper-mouth face`|<sup>&amp;#129296;</sup><br><sup>&amp;#x1F910;</sup>|
@@ -314,7 +324,9 @@ The emojis are split into the following categories:
 |🫨|GitHub: `:shaking_face:`<br>CLDR:&emsp;`shaking face`|<sup>&amp;#129768;</sup><br><sup>&amp;#x1FAE8;</sup>|
 |🙂‍↔️|GitHub: `NO-CODE`<br>CLDR:&emsp;`head shaking horizontally`|<sup>&amp;#128578;&amp;#8205;&amp;#8596;&amp;#65039;</sup><br><sup>&amp;#x1F642;&amp;#x200D;&amp;#x2194;&amp;#xFE0F;</sup>|
 |🙂‍↕️|GitHub: `NO-CODE`<br>CLDR:&emsp;`head shaking vertically`|<sup>&amp;#128578;&amp;#8205;&amp;#8597;&amp;#65039;</sup><br><sup>&amp;#x1F642;&amp;#x200D;&amp;#x2195;&amp;#xFE0F;</sup>|
-####4 Face Sleepy
+
+<br><br>
+#### Face Sleepy
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😌|GitHub: `:relieved:`<br>CLDR:&emsp;`relieved face`|<sup>&amp;#128524;</sup><br><sup>&amp;#x1F60C;</sup>|
@@ -323,7 +335,9 @@ The emojis are split into the following categories:
 |🤤|GitHub: `:drooling_face:`<br>CLDR:&emsp;`drooling face`|<sup>&amp;#129316;</sup><br><sup>&amp;#x1F924;</sup>|
 |😴|GitHub: `:sleeping:`<br>CLDR:&emsp;`sleeping face`|<sup>&amp;#128564;</sup><br><sup>&amp;#x1F634;</sup>|
 |🫩|GitHub: `FAILS-TO-RENDER`<br>CLDR:&emsp;`face with bags under eyes`|<sup>&amp;#129769;</sup><br><sup>&amp;#x1FAE9;</sup>|
-####4 Face Unwell
+
+<br><br>
+#### Face Unwell
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😷|GitHub: `:mask:`<br>CLDR:&emsp;`face with medical mask`|<sup>&amp;#128567;</sup><br><sup>&amp;#x1F637;</sup>|
@@ -338,13 +352,17 @@ The emojis are split into the following categories:
 |😵|GitHub: `:dizzy_face:`<br>CLDR:&emsp;`knocked-out face`|<sup>&amp;#128565;</sup><br><sup>&amp;#x1F635;</sup>|
 |😵‍💫|GitHub: `:face_with_spiral_eyes:`<br>CLDR:&emsp;`face with spiral eyes`|<sup>&amp;#128565;&amp;#8205;&amp;#128171;</sup><br><sup>&amp;#x1F635;&amp;#x200D;&amp;#x1F4AB;</sup>|
 |🤯|GitHub: `:exploding_head:`<br>CLDR:&emsp;`exploding head`|<sup>&amp;#129327;</sup><br><sup>&amp;#x1F92F;</sup>|
-####4 Face Hat
+
+<br><br>
+#### Face Hat
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🤠|GitHub: `:cowboy_hat_face:`<br>CLDR:&emsp;`cowboy hat face`|<sup>&amp;#129312;</sup><br><sup>&amp;#x1F920;</sup>|
 |🥳|GitHub: `:partying_face:`<br>CLDR:&emsp;`partying face`|<sup>&amp;#129395;</sup><br><sup>&amp;#x1F973;</sup>|
 |🥸|GitHub: `:disguised_face:`<br>CLDR:&emsp;`disguised face`|<sup>&amp;#129400;</sup><br><sup>&amp;#x1F978;</sup>|
-####4 Face Glasses
+
+<br><br>
+#### Face Glasses
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😎|GitHub: `:sunglasses:`<br>CLDR:&emsp;`smiling face with sunglasses`|<sup>&amp;#128526;</sup><br><sup>&amp;#x1F60E;</sup>|
@@ -379,7 +397,9 @@ The emojis are split into the following categories:
 |😩|GitHub: `:weary:`<br>CLDR:&emsp;`weary face`|<sup>&amp;#128553;</sup><br><sup>&amp;#x1F629;</sup>|
 |😫|GitHub: `:tired_face:`<br>CLDR:&emsp;`tired face`|<sup>&amp;#128555;</sup><br><sup>&amp;#x1F62B;</sup>|
 |🥱|GitHub: `:yawning_face:`<br>CLDR:&emsp;`yawning face`|<sup>&amp;#129393;</sup><br><sup>&amp;#x1F971;</sup>|
-####4 Face Negative
+
+<br><br>
+#### Face Negative
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😤|GitHub: `:triumph:`<br>CLDR:&emsp;`face with steam from nose`|<sup>&amp;#128548;</sup><br><sup>&amp;#x1F624;</sup>|
@@ -390,7 +410,9 @@ The emojis are split into the following categories:
 |👿|GitHub: `:imp:`<br>CLDR:&emsp;`angry face with horns`|<sup>&amp;#128127;</sup><br><sup>&amp;#x1F47F;</sup>|
 |💀|GitHub: `:skull:`<br>CLDR:&emsp;`skull`|<sup>&amp;#128128;</sup><br><sup>&amp;#x1F480;</sup>|
 |☠|GitHub: `:skull_and_crossbones:`<br>CLDR:&emsp;`skull and crossbones`|<sup>&amp;#9760;</sup><br><sup>&amp;#x2620;</sup>|
-####4 Face Costume
+
+<br><br>
+#### Face Costume
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💩|GitHub: `:poop:`<br>CLDR:&emsp;`pile of poo`|<sup>&amp;#128169;</sup><br><sup>&amp;#x1F4A9;</sup>|
@@ -401,7 +423,9 @@ The emojis are split into the following categories:
 |👽|GitHub: `:alien:`<br>CLDR:&emsp;`alien`|<sup>&amp;#128125;</sup><br><sup>&amp;#x1F47D;</sup>|
 |👾|GitHub: `:space_invader:`<br>CLDR:&emsp;`alien monster`|<sup>&amp;#128126;</sup><br><sup>&amp;#x1F47E;</sup>|
 |🤖|GitHub: `:robot:`<br>CLDR:&emsp;`robot`|<sup>&amp;#129302;</sup><br><sup>&amp;#x1F916;</sup>|
-####4 Cat Face
+
+<br><br>
+#### Cat Face
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |😺|GitHub: `:smiley_cat:`<br>CLDR:&emsp;`grinning cat`|<sup>&amp;#128570;</sup><br><sup>&amp;#x1F63A;</sup>|
@@ -413,7 +437,9 @@ The emojis are split into the following categories:
 |🙀|GitHub: `:scream_cat:`<br>CLDR:&emsp;`weary cat`|<sup>&amp;#128576;</sup><br><sup>&amp;#x1F640;</sup>|
 |😿|GitHub: `:crying_cat_face:`<br>CLDR:&emsp;`crying cat`|<sup>&amp;#128575;</sup><br><sup>&amp;#x1F63F;</sup>|
 |😾|GitHub: `:pouting_cat:`<br>CLDR:&emsp;`pouting cat`|<sup>&amp;#128574;</sup><br><sup>&amp;#x1F63E;</sup>|
-####4 Monkey Face
+
+<br><br>
+#### Monkey Face
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🙈|GitHub: `:see_no_evil:`<br>CLDR:&emsp;`see-no-evil monkey`|<sup>&amp;#128584;</sup><br><sup>&amp;#x1F648;</sup>|
@@ -464,7 +490,9 @@ The emojis are split into the following categories:
 
 <br><br>
 #### People and Body
-####4 Hand Fingers Open
+
+<br><br>
+#### Hand Fingers Open
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👋|GitHub: `:wave:`<br>CLDR:&emsp;`waving hand`|<sup>&amp;#128075;</sup><br><sup>&amp;#x1F44B;</sup>|
@@ -478,7 +506,9 @@ The emojis are split into the following categories:
 |🫴|GitHub: `:palm_up_hand:`<br>CLDR:&emsp;`palm up hand`|<sup>&amp;#129780;</sup><br><sup>&amp;#x1FAF4;</sup>|
 |🫷|GitHub: `:leftwards_pushing_hand:`<br>CLDR:&emsp;`leftwards pushing hand`|<sup>&amp;#129783;</sup><br><sup>&amp;#x1FAF7;</sup>|
 |🫸|GitHub: `:rightwards_pushing_hand:`<br>CLDR:&emsp;`rightwards pushing hand`|<sup>&amp;#129784;</sup><br><sup>&amp;#x1FAF8;</sup>|
-####4 Hand Fingers Partial
+
+<br><br>
+#### Hand Fingers Partial
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👌|GitHub: `:ok_hand:`<br>CLDR:&emsp;`OK hand`|<sup>&amp;#128076;</sup><br><sup>&amp;#x1F44C;</sup>|
@@ -490,7 +520,9 @@ The emojis are split into the following categories:
 |🤟|GitHub: `:love_you_gesture:`<br>CLDR:&emsp;`love-you gesture`|<sup>&amp;#129311;</sup><br><sup>&amp;#x1F91F;</sup>|
 |🤘|GitHub: `:metal:`<br>CLDR:&emsp;`sign of the horns`|<sup>&amp;#129304;</sup><br><sup>&amp;#x1F918;</sup>|
 |🤙|GitHub: `:call_me_hand:`<br>CLDR:&emsp;`call me hand`|<sup>&amp;#129305;</sup><br><sup>&amp;#x1F919;</sup>|
-####4 Hand Single Finger
+
+<br><br>
+#### Hand Single Finger
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👈|GitHub: `:point_left:`<br>CLDR:&emsp;`backhand index pointing left`|<sup>&amp;#128072;</sup><br><sup>&amp;#x1F448;</sup>|
@@ -500,7 +532,9 @@ The emojis are split into the following categories:
 |👇|GitHub: `:point_down:`<br>CLDR:&emsp;`backhand index pointing down`|<sup>&amp;#128071;</sup><br><sup>&amp;#x1F447;</sup>|
 |☝|GitHub: `:point_up:`<br>CLDR:&emsp;`index pointing up`|<sup>&amp;#9757;</sup><br><sup>&amp;#x261D;</sup>|
 |🫵|GitHub: `:index_pointing_at_the_viewer:`<br>CLDR:&emsp;`index pointing at the viewer`|<sup>&amp;#129781;</sup><br><sup>&amp;#x1FAF5;</sup>|
-####4 Hand Fingers Closed
+
+<br><br>
+#### Hand Fingers Closed
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👍|GitHub: `:thumbsup:`<br>CLDR:&emsp;`thumbs up`|<sup>&amp;#128077;</sup><br><sup>&amp;#x1F44D;</sup>|
@@ -509,7 +543,9 @@ The emojis are split into the following categories:
 |👊|GitHub: `:punch:`<br>CLDR:&emsp;`oncoming fist`|<sup>&amp;#128074;</sup><br><sup>&amp;#x1F44A;</sup>|
 |🤛|GitHub: `:fist_left:`<br>CLDR:&emsp;`left-facing fist`|<sup>&amp;#129307;</sup><br><sup>&amp;#x1F91B;</sup>|
 |🤜|GitHub: `:fist_right:`<br>CLDR:&emsp;`right-facing fist`|<sup>&amp;#129308;</sup><br><sup>&amp;#x1F91C;</sup>|
-####4 Hands
+
+<br><br>
+#### Hands
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👏|GitHub: `:clap:`<br>CLDR:&emsp;`clapping hands`|<sup>&amp;#128079;</sup><br><sup>&amp;#x1F44F;</sup>|
@@ -519,13 +555,17 @@ The emojis are split into the following categories:
 |🤲|GitHub: `:palms_up_together:`<br>CLDR:&emsp;`palms up together`|<sup>&amp;#129330;</sup><br><sup>&amp;#x1F932;</sup>|
 |🤝|GitHub: `:handshake:`<br>CLDR:&emsp;`handshake`|<sup>&amp;#129309;</sup><br><sup>&amp;#x1F91D;</sup>|
 |🙏|GitHub: `:pray:`<br>CLDR:&emsp;`folded hands`|<sup>&amp;#128591;</sup><br><sup>&amp;#x1F64F;</sup>|
-####4 Hand Prop
+
+<br><br>
+#### Hand Prop
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✍|GitHub: `:writing_hand:`<br>CLDR:&emsp;`writing hand`|<sup>&amp;#9997;</sup><br><sup>&amp;#x270D;</sup>|
 |💅|GitHub: `:nail_care:`<br>CLDR:&emsp;`nail polish`|<sup>&amp;#128133;</sup><br><sup>&amp;#x1F485;</sup>|
 |🤳|GitHub: `:selfie:`<br>CLDR:&emsp;`selfie`|<sup>&amp;#129331;</sup><br><sup>&amp;#x1F933;</sup>|
-####4 Body Parts
+
+<br><br>
+#### Body Parts
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💪|GitHub: `:muscle:`<br>CLDR:&emsp;`flexed biceps`|<sup>&amp;#128170;</sup><br><sup>&amp;#x1F4AA;</sup>|
@@ -546,7 +586,9 @@ The emojis are split into the following categories:
 |👅|GitHub: `:tongue:`<br>CLDR:&emsp;`tongue`|<sup>&amp;#128069;</sup><br><sup>&amp;#x1F445;</sup>|
 |👄|GitHub: `:lips:`<br>CLDR:&emsp;`mouth`|<sup>&amp;#128068;</sup><br><sup>&amp;#x1F444;</sup>|
 |🫦|GitHub: `:biting_lip:`<br>CLDR:&emsp;`biting lips`|<sup>&amp;#129766;</sup><br><sup>&amp;#x1FAE6;</sup>|
-####4 Person
+
+<br><br>
+#### Person
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👶|GitHub: `:baby:`<br>CLDR:&emsp;`baby`|<sup>&amp;#128118;</sup><br><sup>&amp;#x1F476;</sup>|
@@ -577,7 +619,9 @@ The emojis are split into the following categories:
 |🧓|GitHub: `:older_adult:`<br>CLDR:&emsp;`older person`|<sup>&amp;#129491;</sup><br><sup>&amp;#x1F9D3;</sup>|
 |👴|GitHub: `:older_man:`<br>CLDR:&emsp;`old man`|<sup>&amp;#128116;</sup><br><sup>&amp;#x1F474;</sup>|
 |👵|GitHub: `:older_woman:`<br>CLDR:&emsp;`old woman`|<sup>&amp;#128117;</sup><br><sup>&amp;#x1F475;</sup>|
-####4 Person Gesture
+
+<br><br>
+#### Person Gesture
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🙍|GitHub: `:frowning_person:`<br>CLDR:&emsp;`person frowning`|<sup>&amp;#128589;</sup><br><sup>&amp;#x1F64D;</sup>|
@@ -610,7 +654,9 @@ The emojis are split into the following categories:
 |🤷|GitHub: `:shrug:`<br>CLDR:&emsp;`person shrugging`|<sup>&amp;#129335;</sup><br><sup>&amp;#x1F937;</sup>|
 |🤷‍♂️|GitHub: `:man_shrugging:`<br>CLDR:&emsp;`man shrugging`|<sup>&amp;#129335;&amp;#8205;&amp;#9794;&amp;#65039;</sup><br><sup>&amp;#x1F937;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;</sup>|
 |🤷‍♀️|GitHub: `:woman_shrugging:`<br>CLDR:&emsp;`woman shrugging`|<sup>&amp;#129335;&amp;#8205;&amp;#9792;&amp;#65039;</sup><br><sup>&amp;#x1F937;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;</sup>|
-####4 Person Role
+
+<br><br>
+#### Person Role
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🧑‍⚕️|GitHub: `:health_worker:`<br>CLDR:&emsp;`health worker`|<sup>&amp;#129489;&amp;#8205;&amp;#9877;&amp;#65039;</sup><br><sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x2695;&amp;#xFE0F;</sup>|
@@ -695,7 +741,9 @@ The emojis are split into the following categories:
 |👩‍🍼|GitHub: `:woman_feeding_baby:`<br>CLDR:&emsp;`woman feeding baby`|<sup>&amp;#128105;&amp;#8205;&amp;#127868;</sup><br><sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F37C;</sup>|
 |👨‍🍼|GitHub: `:man_feeding_baby:`<br>CLDR:&emsp;`man feeding baby`|<sup>&amp;#128104;&amp;#8205;&amp;#127868;</sup><br><sup>&amp;#x1F468;&amp;#x200D;&amp;#x1F37C;</sup>|
 |🧑‍🍼|GitHub: `:person_feeding_baby:`<br>CLDR:&emsp;`person feeding baby`|<sup>&amp;#129489;&amp;#8205;&amp;#127868;</sup><br><sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F37C;</sup>|
-####4 Person Fantasy
+
+<br><br>
+#### Person Fantasy
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👼|GitHub: `:angel:`<br>CLDR:&emsp;`baby angel`|<sup>&amp;#128124;</sup><br><sup>&amp;#x1F47C;</sup>|
@@ -730,7 +778,9 @@ The emojis are split into the following categories:
 |🧟‍♂️|GitHub: `:zombie_man:`<br>CLDR:&emsp;`man zombie`|<sup>&amp;#129503;&amp;#8205;&amp;#9794;&amp;#65039;</sup><br><sup>&amp;#x1F9DF;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;</sup>|
 |🧟‍♀️|GitHub: `:zombie_woman:`<br>CLDR:&emsp;`woman zombie`|<sup>&amp;#129503;&amp;#8205;&amp;#9792;&amp;#65039;</sup><br><sup>&amp;#x1F9DF;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;</sup>|
 |🧌|GitHub: `:troll:`<br>CLDR:&emsp;`troll`|<sup>&amp;#129484;</sup><br><sup>&amp;#x1F9CC;</sup>|
-####4 Person Activity
+
+<br><br>
+#### Person Activity
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💆|GitHub: `:massage:`<br>CLDR:&emsp;`person getting massage`|<sup>&amp;#128134;</sup><br><sup>&amp;#x1F486;</sup>|
@@ -790,7 +840,9 @@ The emojis are split into the following categories:
 |🧗|GitHub: `:climbing:`<br>CLDR:&emsp;`person climbing`|<sup>&amp;#129495;</sup><br><sup>&amp;#x1F9D7;</sup>|
 |🧗‍♂️|GitHub: `:climbing_man:`<br>CLDR:&emsp;`man climbing`|<sup>&amp;#129495;&amp;#8205;&amp;#9794;&amp;#65039;</sup><br><sup>&amp;#x1F9D7;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;</sup>|
 |🧗‍♀️|GitHub: `:climbing_woman:`<br>CLDR:&emsp;`woman climbing`|<sup>&amp;#129495;&amp;#8205;&amp;#9792;&amp;#65039;</sup><br><sup>&amp;#x1F9D7;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;</sup>|
-####4 Person Sport
+
+<br><br>
+#### Person Sport
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🤺|GitHub: `:person_fencing:`<br>CLDR:&emsp;`person fencing`|<sup>&amp;#129338;</sup><br><sup>&amp;#x1F93A;</sup>|
@@ -836,7 +888,9 @@ The emojis are split into the following categories:
 |🤹|GitHub: `:juggling_person:`<br>CLDR:&emsp;`person juggling`|<sup>&amp;#129337;</sup><br><sup>&amp;#x1F939;</sup>|
 |🤹‍♂️|GitHub: `:man_juggling:`<br>CLDR:&emsp;`man juggling`|<sup>&amp;#129337;&amp;#8205;&amp;#9794;&amp;#65039;</sup><br><sup>&amp;#x1F939;&amp;#x200D;&amp;#x2642;&amp;#xFE0F;</sup>|
 |🤹‍♀️|GitHub: `:woman_juggling:`<br>CLDR:&emsp;`woman juggling`|<sup>&amp;#129337;&amp;#8205;&amp;#9792;&amp;#65039;</sup><br><sup>&amp;#x1F939;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;</sup>|
-####4 Person Resting
+
+<br><br>
+#### Person Resting
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🧘|GitHub: `:lotus_position:`<br>CLDR:&emsp;`person in lotus position`|<sup>&amp;#129496;</sup><br><sup>&amp;#x1F9D8;</sup>|
@@ -844,7 +898,9 @@ The emojis are split into the following categories:
 |🧘‍♀️|GitHub: `:lotus_position_woman:`<br>CLDR:&emsp;`woman in lotus position`|<sup>&amp;#129496;&amp;#8205;&amp;#9792;&amp;#65039;</sup><br><sup>&amp;#x1F9D8;&amp;#x200D;&amp;#x2640;&amp;#xFE0F;</sup>|
 |🛀|GitHub: `:bath:`<br>CLDR:&emsp;`person taking bath`|<sup>&amp;#128704;</sup><br><sup>&amp;#x1F6C0;</sup>|
 |🛌|GitHub: `:sleeping_bed:`<br>CLDR:&emsp;`person in bed`|<sup>&amp;#128716;</sup><br><sup>&amp;#x1F6CC;</sup>|
-####4 Family
+
+<br><br>
+#### Family
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🧑‍🤝‍🧑|GitHub: `:people_holding_hands:`<br>CLDR:&emsp;`people holding hands`|<sup>&amp;#129489;&amp;#8205;&amp;#129309;&amp;#8205;&amp;#129489;</sup><br><sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F91D;&amp;#x200D;&amp;#x1F9D1;</sup>|
@@ -884,7 +940,9 @@ The emojis are split into the following categories:
 |👩‍👧|GitHub: `:family_woman_girl:`<br>CLDR:&emsp;`family: woman, girl`|<sup>&amp;#128105;&amp;#8205;&amp;#128103;</sup><br><sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F467;</sup>|
 |👩‍👧‍👦|GitHub: `:family_woman_girl_boy:`<br>CLDR:&emsp;`family: woman, girl, boy`|<sup>&amp;#128105;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128102;</sup><br><sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F466;</sup>|
 |👩‍👧‍👧|GitHub: `:family_woman_girl_girl:`<br>CLDR:&emsp;`family: woman, girl, girl`|<sup>&amp;#128105;&amp;#8205;&amp;#128103;&amp;#8205;&amp;#128103;</sup><br><sup>&amp;#x1F469;&amp;#x200D;&amp;#x1F467;&amp;#x200D;&amp;#x1F467;</sup>|
-####4 Person Symbol
+
+<br><br>
+#### Person Symbol
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🗣|GitHub: `:speaking_head:`<br>CLDR:&emsp;`speaking head`|<sup>&amp;#128483;</sup><br><sup>&amp;#x1F5E3;</sup>|
@@ -911,7 +969,9 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Animals and nature
-####4 Animal Mammal
+
+<br><br>
+#### Animal Mammal
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐵|GitHub: `:monkey_face:`<br>CLDR:&emsp;`monkey face`|<sup>&amp;#128053;</sup><br><sup>&amp;#x1F435;</sup>|
@@ -980,7 +1040,9 @@ The emojis are split into the following categories:
 |🦘|GitHub: `:kangaroo:`<br>CLDR:&emsp;`kangaroo`|<sup>&amp;#129432;</sup><br><sup>&amp;#x1F998;</sup>|
 |🦡|GitHub: `:badger:`<br>CLDR:&emsp;`badger`|<sup>&amp;#129441;</sup><br><sup>&amp;#x1F9A1;</sup>|
 |🐾|GitHub: `:paw_prints:`<br>CLDR:&emsp;`paw prints`|<sup>&amp;#128062;</sup><br><sup>&amp;#x1F43E;</sup>|
-####4 Animal Bird
+
+<br><br>
+#### Animal Bird
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🦃|GitHub: `:turkey:`<br>CLDR:&emsp;`turkey`|<sup>&amp;#129411;</sup><br><sup>&amp;#x1F983;</sup>|
@@ -1005,11 +1067,15 @@ The emojis are split into the following categories:
 |🐦‍⬛|GitHub: `:black_bird:`<br>CLDR:&emsp;`black bird`|<sup>&amp;#128038;&amp;#8205;&amp;#11035;</sup><br><sup>&amp;#x1F426;&amp;#x200D;&amp;#x2B1B;</sup>|
 |🪿|GitHub: `:goose:`<br>CLDR:&emsp;`goose`|<sup>&amp;#129727;</sup><br><sup>&amp;#x1FABF;</sup>|
 |🐦‍🔥|GitHub: `NO-CODE`<br>CLDR:&emsp;`phoenix`|<sup>&amp;#128038;&amp;#8205;&amp;#2052699;</sup><br><sup>&amp;#x1F426;&amp;#x200D;&amp;#x1F525B;</sup>|
-####4 Animal Amphibian
+
+<br><br>
+#### Animal Amphibian
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐸|GitHub: `:frog:`<br>CLDR:&emsp;`frog`|<sup>&amp;#128056;</sup><br><sup>&amp;#x1F438;</sup>|
-####4 Animal Reptile
+
+<br><br>
+#### Animal Reptile
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐊|GitHub: `:crocodile:`<br>CLDR:&emsp;`crocodile`|<sup>&amp;#128010;</sup><br><sup>&amp;#x1F40A;</sup>|
@@ -1020,7 +1086,9 @@ The emojis are split into the following categories:
 |🐉|GitHub: `:dragon:`<br>CLDR:&emsp;`dragon`|<sup>&amp;#128009;</sup><br><sup>&amp;#x1F409;</sup>|
 |🦕|GitHub: `:sauropod:`<br>CLDR:&emsp;`sauropod`|<sup>&amp;#129429;</sup><br><sup>&amp;#x1F995;</sup>|
 |🦖|GitHub: `:t-rex:`<br>CLDR:&emsp;`T-Rex`|<sup>&amp;#129430;</sup><br><sup>&amp;#x1F996;</sup>|
-####4 Animal Marine
+
+<br><br>
+#### Animal Marine
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐳|GitHub: `:whale:`<br>CLDR:&emsp;`spouting whale`|<sup>&amp;#128051;</sup><br><sup>&amp;#x1F433;</sup>|
@@ -1040,7 +1108,9 @@ The emojis are split into the following categories:
 |🦐|GitHub: `:shrimp:`<br>CLDR:&emsp;`shrimp`|<sup>&amp;#129424;</sup><br><sup>&amp;#x1F990;</sup>|
 |🦑|GitHub: `:squid:`<br>CLDR:&emsp;`squid`|<sup>&amp;#129425;</sup><br><sup>&amp;#x1F991;</sup>|
 |🦪|GitHub: `:oyster:`<br>CLDR:&emsp;`oyster`|<sup>&amp;#129450;</sup><br><sup>&amp;#x1F9AA;</sup>|
-####4 Animal Bug
+
+<br><br>
+#### Animal Bug
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🐌|GitHub: `:snail:`<br>CLDR:&emsp;`snail`|<sup>&amp;#128012;</sup><br><sup>&amp;#x1F40C;</sup>|
@@ -1059,7 +1129,9 @@ The emojis are split into the following categories:
 |🪰|GitHub: `:fly:`<br>CLDR:&emsp;`fly`|<sup>&amp;#129712;</sup><br><sup>&amp;#x1FAB0;</sup>|
 |🪱|GitHub: `:worm:`<br>CLDR:&emsp;`worm`|<sup>&amp;#129713;</sup><br><sup>&amp;#x1FAB1;</sup>|
 |🦠|GitHub: `:microbe:`<br>CLDR:&emsp;`microbe`|<sup>&amp;#129440;</sup><br><sup>&amp;#x1F9A0;</sup>|
-####4 Plant Flower
+
+<br><br>
+#### Plant Flower
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💐|GitHub: `:bouquet:`<br>CLDR:&emsp;`bouquet`|<sup>&amp;#128144;</sup><br><sup>&amp;#x1F490;</sup>|
@@ -1073,7 +1145,9 @@ The emojis are split into the following categories:
 |🌻|GitHub: `:sunflower:`<br>CLDR:&emsp;`sunflower`|<sup>&amp;#127803;</sup><br><sup>&amp;#x1F33B;</sup>|
 |🌼|GitHub: `:blossom:`<br>CLDR:&emsp;`blossom`|<sup>&amp;#127804;</sup><br><sup>&amp;#x1F33C;</sup>|
 |🌷|GitHub: `:tulip:`<br>CLDR:&emsp;`tulip`|<sup>&amp;#127799;</sup><br><sup>&amp;#x1F337;</sup>|
-####4 Plant Other
+
+<br><br>
+#### Plant Other
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🌱|GitHub: `:seedling:`<br>CLDR:&emsp;`seedling`|<sup>&amp;#127793;</sup><br><sup>&amp;#x1F331;</sup>|
@@ -1096,7 +1170,9 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Food and drink
-####4 Food Fruit
+
+<br><br>
+#### Food Fruit
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍇|GitHub: `:grapes:`<br>CLDR:&emsp;`grapes`|<sup>&amp;#127815;</sup><br><sup>&amp;#x1F347;</sup>|
@@ -1119,7 +1195,9 @@ The emojis are split into the following categories:
 |🍅|GitHub: `:tomato:`<br>CLDR:&emsp;`tomato`|<sup>&amp;#127813;</sup><br><sup>&amp;#x1F345;</sup>|
 |🫒|GitHub: `:olive:`<br>CLDR:&emsp;`olive`|<sup>&amp;#129746;</sup><br><sup>&amp;#x1FAD2;</sup>|
 |🥥|GitHub: `:coconut:`<br>CLDR:&emsp;`coconut`|<sup>&amp;#129381;</sup><br><sup>&amp;#x1F965;</sup>|
-####4 Food Vegetable
+
+<br><br>
+#### Food Vegetable
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🥑|GitHub: `:avocado:`<br>CLDR:&emsp;`avocado`|<sup>&amp;#129361;</sup><br><sup>&amp;#x1F951;</sup>|
@@ -1141,7 +1219,9 @@ The emojis are split into the following categories:
 |🫛|GitHub: `:pea_pod:`<br>CLDR:&emsp;`pea pod`|<sup>&amp;#129755;</sup><br><sup>&amp;#x1FADB;</sup>|
 |🍄‍🟫|GitHub: `NO-CODE`<br>CLDR:&emsp;`brown mushroom`|<sup>&amp;#127812;&amp;#8205;&amp;#129003;</sup><br><sup>&amp;#x1F344;&amp;#x200D;&amp;#x1F7EB;</sup>|
 |🫜|GitHub: `FAILS-TO-RENDER`<br>CLDR:&emsp;`root vegetable`|<sup>&amp;#129756;</sup><br><sup>&amp;#x1FADC;</sup>|
-####4 Food Prepared
+
+<br><br>
+#### Food Prepared
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍞|GitHub: `:bread:`<br>CLDR:&emsp;`bread`|<sup>&amp;#127838;</sup><br><sup>&amp;#x1F35E;</sup>|
@@ -1178,7 +1258,9 @@ The emojis are split into the following categories:
 |🧈|GitHub: `:butter:`<br>CLDR:&emsp;`butter`|<sup>&amp;#129480;</sup><br><sup>&amp;#x1F9C8;</sup>|
 |🧂|GitHub: `:salt:`<br>CLDR:&emsp;`salt`|<sup>&amp;#129474;</sup><br><sup>&amp;#x1F9C2;</sup>|
 |🥫|GitHub: `:canned_food:`<br>CLDR:&emsp;`canned food`|<sup>&amp;#129387;</sup><br><sup>&amp;#x1F96B;</sup>|
-####4 Food Asian
+
+<br><br>
+#### Food Asian
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍱|GitHub: `:bento:`<br>CLDR:&emsp;`bento box`|<sup>&amp;#127857;</sup><br><sup>&amp;#x1F371;</sup>|
@@ -1198,7 +1280,9 @@ The emojis are split into the following categories:
 |🥟|GitHub: `:dumpling:`<br>CLDR:&emsp;`dumpling`|<sup>&amp;#129375;</sup><br><sup>&amp;#x1F95F;</sup>|
 |🥠|GitHub: `:fortune_cookie:`<br>CLDR:&emsp;`fortune cookie`|<sup>&amp;#129376;</sup><br><sup>&amp;#x1F960;</sup>|
 |🥡|GitHub: `:takeout_box:`<br>CLDR:&emsp;`takeout box`|<sup>&amp;#129377;</sup><br><sup>&amp;#x1F961;</sup>|
-####4 Food Sweet
+
+<br><br>
+#### Food Sweet
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍦|GitHub: `:icecream:`<br>CLDR:&emsp;`soft ice cream`|<sup>&amp;#127846;</sup><br><sup>&amp;#x1F366;</sup>|
@@ -1215,7 +1299,9 @@ The emojis are split into the following categories:
 |🍭|GitHub: `:lollipop:`<br>CLDR:&emsp;`lollipop`|<sup>&amp;#127853;</sup><br><sup>&amp;#x1F36D;</sup>|
 |🍮|GitHub: `:custard:`<br>CLDR:&emsp;`custard`|<sup>&amp;#127854;</sup><br><sup>&amp;#x1F36E;</sup>|
 |🍯|GitHub: `:honey_pot:`<br>CLDR:&emsp;`honey pot`|<sup>&amp;#127855;</sup><br><sup>&amp;#x1F36F;</sup>|
-####4 Drink
+
+<br><br>
+#### Drink
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🍼|GitHub: `:baby_bottle:`<br>CLDR:&emsp;`baby bottle`|<sup>&amp;#127868;</sup><br><sup>&amp;#x1F37C;</sup>|
@@ -1238,7 +1324,9 @@ The emojis are split into the following categories:
 |🧃|GitHub: `:beverage_box:`<br>CLDR:&emsp;`beverage box`|<sup>&amp;#129475;</sup><br><sup>&amp;#x1F9C3;</sup>|
 |🧉|GitHub: `:mate:`<br>CLDR:&emsp;`mate`|<sup>&amp;#129481;</sup><br><sup>&amp;#x1F9C9;</sup>|
 |🧊|GitHub: `:ice_cube:`<br>CLDR:&emsp;`ice`|<sup>&amp;#129482;</sup><br><sup>&amp;#x1F9CA;</sup>|
-####4 Dishware
+
+<br><br>
+#### Dishware
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🥢|GitHub: `:chopsticks:`<br>CLDR:&emsp;`chopsticks`|<sup>&amp;#129378;</sup><br><sup>&amp;#x1F962;</sup>|
@@ -1251,7 +1339,9 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Travel and places
-####4 Place Map
+
+<br><br>
+#### Place Map
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🌍|GitHub: `:earth_africa:`<br>CLDR:&emsp;`globe showing Europe-Africa`|<sup>&amp;#127757;</sup><br><sup>&amp;#x1F30D;</sup>|
@@ -1261,7 +1351,9 @@ The emojis are split into the following categories:
 |🗺|GitHub: `:world_map:`<br>CLDR:&emsp;`world map`|<sup>&amp;#128506;</sup><br><sup>&amp;#x1F5FA;</sup>|
 |🗾|GitHub: `:japan:`<br>CLDR:&emsp;`map of Japan`|<sup>&amp;#128510;</sup><br><sup>&amp;#x1F5FE;</sup>|
 |🧭|GitHub: `:compass:`<br>CLDR:&emsp;`compass`|<sup>&amp;#129517;</sup><br><sup>&amp;#x1F9ED;</sup>|
-####4 Place Geographic
+
+<br><br>
+#### Place Geographic
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🏔|GitHub: `:mountain_snow:`<br>CLDR:&emsp;`snow-capped mountain`|<sup>&amp;#127956;</sup><br><sup>&amp;#x1F3D4;</sup>|
@@ -1273,7 +1365,9 @@ The emojis are split into the following categories:
 |🏜|GitHub: `:desert:`<br>CLDR:&emsp;`desert`|<sup>&amp;#127964;</sup><br><sup>&amp;#x1F3DC;</sup>|
 |🏝|GitHub: `:desert_island:`<br>CLDR:&emsp;`desert island`|<sup>&amp;#127965;</sup><br><sup>&amp;#x1F3DD;</sup>|
 |🏞|GitHub: `:national_park:`<br>CLDR:&emsp;`national park`|<sup>&amp;#127966;</sup><br><sup>&amp;#x1F3DE;</sup>|
-####4 Place Building
+
+<br><br>
+#### Place Building
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🏟|GitHub: `:stadium:`<br>CLDR:&emsp;`stadium`|<sup>&amp;#127967;</sup><br><sup>&amp;#x1F3DF;</sup>|
@@ -1303,7 +1397,9 @@ The emojis are split into the following categories:
 |💒|GitHub: `:wedding:`<br>CLDR:&emsp;`wedding`|<sup>&amp;#128146;</sup><br><sup>&amp;#x1F492;</sup>|
 |🗼|GitHub: `:tokyo_tower:`<br>CLDR:&emsp;`Tokyo tower`|<sup>&amp;#128508;</sup><br><sup>&amp;#x1F5FC;</sup>|
 |🗽|GitHub: `:statue_of_liberty:`<br>CLDR:&emsp;`Statue of Liberty`|<sup>&amp;#128509;</sup><br><sup>&amp;#x1F5FD;</sup>|
-####4 Place Religious
+
+<br><br>
+#### Place Religious
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⛪|GitHub: `:church:`<br>CLDR:&emsp;`church`|<sup>&amp;#9962;</sup><br><sup>&amp;#x26EA;</sup>|
@@ -1312,7 +1408,9 @@ The emojis are split into the following categories:
 |🕍|GitHub: `:synagogue:`<br>CLDR:&emsp;`synagogue`|<sup>&amp;#128333;</sup><br><sup>&amp;#x1F54D;</sup>|
 |⛩|GitHub: `:shinto_shrine:`<br>CLDR:&emsp;`shinto shrine`|<sup>&amp;#9961;</sup><br><sup>&amp;#x26E9;</sup>|
 |🕋|GitHub: `:kaaba:`<br>CLDR:&emsp;`kaaba`|<sup>&amp;#128331;</sup><br><sup>&amp;#x1F54B;</sup>|
-####4 Place Other
+
+<br><br>
+#### Place Other
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⛲|GitHub: `:fountain:`<br>CLDR:&emsp;`fountain`|<sup>&amp;#9970;</sup><br><sup>&amp;#x26F2;</sup>|
@@ -1332,7 +1430,9 @@ The emojis are split into the following categories:
 |🎢|GitHub: `:roller_coaster:`<br>CLDR:&emsp;`roller coaster`|<sup>&amp;#127906;</sup><br><sup>&amp;#x1F3A2;</sup>|
 |💈|GitHub: `:barber:`<br>CLDR:&emsp;`barber pole`|<sup>&amp;#128136;</sup><br><sup>&amp;#x1F488;</sup>|
 |🎪|GitHub: `:circus_tent:`<br>CLDR:&emsp;`circus tent`|<sup>&amp;#127914;</sup><br><sup>&amp;#x1F3AA;</sup>|
-####4 Transport Ground
+
+<br><br>
+#### Transport Ground
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🚂|GitHub: `:steam_locomotive:`<br>CLDR:&emsp;`locomotive`|<sup>&amp;#128642;</sup><br><sup>&amp;#x1F682;</sup>|
@@ -1385,7 +1485,9 @@ The emojis are split into the following categories:
 |🚦|GitHub: `:vertical_traffic_light:`<br>CLDR:&emsp;`vertical traffic light`|<sup>&amp;#128678;</sup><br><sup>&amp;#x1F6A6;</sup>|
 |🛑|GitHub: `:stop_sign:`<br>CLDR:&emsp;`stop sign`|<sup>&amp;#128721;</sup><br><sup>&amp;#x1F6D1;</sup>|
 |🚧|GitHub: `:construction:`<br>CLDR:&emsp;`construction`|<sup>&amp;#128679;</sup><br><sup>&amp;#x1F6A7;</sup>|
-####4 Transport Water
+
+<br><br>
+#### Transport Water
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚓|GitHub: `:anchor:`<br>CLDR:&emsp;`anchor`|<sup>&amp;#9875;</sup><br><sup>&amp;#x2693;</sup>|
@@ -1397,7 +1499,9 @@ The emojis are split into the following categories:
 |⛴|GitHub: `:ferry:`<br>CLDR:&emsp;`ferry`|<sup>&amp;#9972;</sup><br><sup>&amp;#x26F4;</sup>|
 |🛥|GitHub: `:motor_boat:`<br>CLDR:&emsp;`motor boat`|<sup>&amp;#128741;</sup><br><sup>&amp;#x1F6E5;</sup>|
 |🚢|GitHub: `:ship:`<br>CLDR:&emsp;`ship`|<sup>&amp;#128674;</sup><br><sup>&amp;#x1F6A2;</sup>|
-####4 Transport Air
+
+<br><br>
+#### Transport Air
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✈|GitHub: `:airplane:`<br>CLDR:&emsp;`airplane`|<sup>&amp;#9992;</sup><br><sup>&amp;#x2708;</sup>|
@@ -1413,12 +1517,16 @@ The emojis are split into the following categories:
 |🛰|GitHub: `:satellite:`<br>CLDR:&emsp;`satellite`|<sup>&amp;#128752;</sup><br><sup>&amp;#x1F6F0;</sup>|
 |🚀|GitHub: `:rocket:`<br>CLDR:&emsp;`rocket`|<sup>&amp;#128640;</sup><br><sup>&amp;#x1F680;</sup>|
 |🛸|GitHub: `:flying_saucer:`<br>CLDR:&emsp;`flying saucer`|<sup>&amp;#128760;</sup><br><sup>&amp;#x1F6F8;</sup>|
-####4 Hotel
+
+<br><br>
+#### Hotel
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🛎|GitHub: `:bellhop_bell:`<br>CLDR:&emsp;`bellhop bell`|<sup>&amp;#128718;</sup><br><sup>&amp;#x1F6CE;</sup>|
 |🧳|GitHub: `:luggage:`<br>CLDR:&emsp;`luggage`|<sup>&amp;#129523;</sup><br><sup>&amp;#x1F9F3;</sup>|
-####4 Time
+
+<br><br>
+#### Time
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⌛|GitHub: `:hourglass:`<br>CLDR:&emsp;`hourglass done`|<sup>&amp;#8987;</sup><br><sup>&amp;#x231B;</sup>|
@@ -1452,7 +1560,9 @@ The emojis are split into the following categories:
 |🕥|GitHub: `:clock1030:`<br>CLDR:&emsp;`ten-thirty`|<sup>&amp;#128357;</sup><br><sup>&amp;#x1F565;</sup>|
 |🕚|GitHub: `:clock11:`<br>CLDR:&emsp;`eleven o’clock`|<sup>&amp;#128346;</sup><br><sup>&amp;#x1F55A;</sup>|
 |🕦|GitHub: `:clock1130:`<br>CLDR:&emsp;`eleven-thirty`|<sup>&amp;#128358;</sup><br><sup>&amp;#x1F566;</sup>|
-####4 Sky And Weather
+
+<br><br>
+#### Sky And Weather
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🌑|GitHub: `:new_moon:`<br>CLDR:&emsp;`new moon`|<sup>&amp;#127761;</sup><br><sup>&amp;#x1F311;</sup>|
@@ -1505,7 +1615,9 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Activities
-####4 Event
+
+<br><br>
+#### Event
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎃|GitHub: `:jack_o_lantern:`<br>CLDR:&emsp;`jack-o-lantern`|<sup>&amp;#127875;</sup><br><sup>&amp;#x1F383;</sup>|
@@ -1529,7 +1641,9 @@ The emojis are split into the following categories:
 |🎗|GitHub: `:reminder_ribbon:`<br>CLDR:&emsp;`reminder ribbon`|<sup>&amp;#127895;</sup><br><sup>&amp;#x1F397;</sup>|
 |🎟|GitHub: `:tickets:`<br>CLDR:&emsp;`admission tickets`|<sup>&amp;#127903;</sup><br><sup>&amp;#x1F39F;</sup>|
 |🎫|GitHub: `:ticket:`<br>CLDR:&emsp;`ticket`|<sup>&amp;#127915;</sup><br><sup>&amp;#x1F3AB;</sup>|
-####4 Award Medal
+
+<br><br>
+#### Award Medal
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎖|GitHub: `:medal_military:`<br>CLDR:&emsp;`military medal`|<sup>&amp;#127894;</sup><br><sup>&amp;#x1F396;</sup>|
@@ -1538,7 +1652,9 @@ The emojis are split into the following categories:
 |🥇|GitHub: `:1st_place_medal:`<br>CLDR:&emsp;`1st place medal`|<sup>&amp;#129351;</sup><br><sup>&amp;#x1F947;</sup>|
 |🥈|GitHub: `:2nd_place_medal:`<br>CLDR:&emsp;`2nd place medal`|<sup>&amp;#129352;</sup><br><sup>&amp;#x1F948;</sup>|
 |🥉|GitHub: `:3rd_place_medal:`<br>CLDR:&emsp;`3rd place medal`|<sup>&amp;#129353;</sup><br><sup>&amp;#x1F949;</sup>|
-####4 Sport
+
+<br><br>
+#### Sport
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚽|GitHub: `:soccer:`<br>CLDR:&emsp;`soccer ball`|<sup>&amp;#9917;</sup><br><sup>&amp;#x26BD;</sup>|
@@ -1568,7 +1684,9 @@ The emojis are split into the following categories:
 |🎿|GitHub: `:ski:`<br>CLDR:&emsp;`skis`|<sup>&amp;#127935;</sup><br><sup>&amp;#x1F3BF;</sup>|
 |🛷|GitHub: `:sled:`<br>CLDR:&emsp;`sled`|<sup>&amp;#128759;</sup><br><sup>&amp;#x1F6F7;</sup>|
 |🥌|GitHub: `:curling_stone:`<br>CLDR:&emsp;`curling stone`|<sup>&amp;#129356;</sup><br><sup>&amp;#x1F94C;</sup>|
-####4 Game
+
+<br><br>
+#### Game
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎯|GitHub: `:dart:`<br>CLDR:&emsp;`bullseye`|<sup>&amp;#127919;</sup><br><sup>&amp;#x1F3AF;</sup>|
@@ -1595,7 +1713,9 @@ The emojis are split into the following categories:
 |🃏|GitHub: `:black_joker:`<br>CLDR:&emsp;`joker`|<sup>&amp;#127183;</sup><br><sup>&amp;#x1F0CF;</sup>|
 |🀄|GitHub: `:mahjong:`<br>CLDR:&emsp;`mahjong red dragon`|<sup>&amp;#126980;</sup><br><sup>&amp;#x1F004;</sup>|
 |🎴|GitHub: `:flower_playing_cards:`<br>CLDR:&emsp;`flower playing cards`|<sup>&amp;#127924;</sup><br><sup>&amp;#x1F3B4;</sup>|
-####4 Arts And Crafts
+
+<br><br>
+#### Arts And Crafts
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎭|GitHub: `:performing_arts:`<br>CLDR:&emsp;`performing arts`|<sup>&amp;#127917;</sup><br><sup>&amp;#x1F3AD;</sup>|
@@ -1608,7 +1728,9 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Objects
-####4 Clothing
+
+<br><br>
+#### Clothing
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |👓|GitHub: `:eyeglasses:`<br>CLDR:&emsp;`glasses`|<sup>&amp;#128083;</sup><br><sup>&amp;#x1F453;</sup>|
@@ -1658,7 +1780,9 @@ The emojis are split into the following categories:
 |💄|GitHub: `:lipstick:`<br>CLDR:&emsp;`lipstick`|<sup>&amp;#128132;</sup><br><sup>&amp;#x1F484;</sup>|
 |💍|GitHub: `:ring:`<br>CLDR:&emsp;`ring`|<sup>&amp;#128141;</sup><br><sup>&amp;#x1F48D;</sup>|
 |💎|GitHub: `:gem:`<br>CLDR:&emsp;`gem stone`|<sup>&amp;#128142;</sup><br><sup>&amp;#x1F48E;</sup>|
-####4 Sound
+
+<br><br>
+#### Sound
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔇|GitHub: `:mute:`<br>CLDR:&emsp;`muted speaker`|<sup>&amp;#128263;</sup><br><sup>&amp;#x1F507;</sup>|
@@ -1670,7 +1794,9 @@ The emojis are split into the following categories:
 |📯|GitHub: `:postal_horn:`<br>CLDR:&emsp;`postal horn`|<sup>&amp;#128239;</sup><br><sup>&amp;#x1F4EF;</sup>|
 |🔔|GitHub: `:bell:`<br>CLDR:&emsp;`bell`|<sup>&amp;#128276;</sup><br><sup>&amp;#x1F514;</sup>|
 |🔕|GitHub: `:no_bell:`<br>CLDR:&emsp;`bell with slash`|<sup>&amp;#128277;</sup><br><sup>&amp;#x1F515;</sup>|
-####4 Music
+
+<br><br>
+#### Music
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎼|GitHub: `:musical_score:`<br>CLDR:&emsp;`musical score`|<sup>&amp;#127932;</sup><br><sup>&amp;#x1F3BC;</sup>|
@@ -1682,7 +1808,9 @@ The emojis are split into the following categories:
 |🎤|GitHub: `:microphone:`<br>CLDR:&emsp;`microphone`|<sup>&amp;#127908;</sup><br><sup>&amp;#x1F3A4;</sup>|
 |🎧|GitHub: `:headphones:`<br>CLDR:&emsp;`headphone`|<sup>&amp;#127911;</sup><br><sup>&amp;#x1F3A7;</sup>|
 |📻|GitHub: `:radio:`<br>CLDR:&emsp;`radio`|<sup>&amp;#128251;</sup><br><sup>&amp;#x1F4FB;</sup>|
-####4 Musical Instrument
+
+<br><br>
+#### Musical Instrument
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎷|GitHub: `:saxophone:`<br>CLDR:&emsp;`saxophone`|<sup>&amp;#127927;</sup><br><sup>&amp;#x1F3B7;</sup>|
@@ -1697,7 +1825,9 @@ The emojis are split into the following categories:
 |🪇|GitHub: `:flute:`<br>CLDR:&emsp;`maracas`|<sup>&amp;#129671;</sup><br><sup>&amp;#x1FA87;</sup>|
 |🪈|GitHub: `:harp:`<br>CLDR:&emsp;`flute`|<sup>&amp;#129672;</sup><br><sup>&amp;#x1FA88;</sup>|
 |🪉|GitHub: `FAILS-TO-RENDER`<br>CLDR:&emsp;`harp`|<sup>&amp;#129673;</sup><br><sup>&amp;#x1FA89;</sup>|
-####4 Phone
+
+<br><br>
+#### Phone
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |📱|GitHub: `:iphone:`<br>CLDR:&emsp;`mobile phone`|<sup>&amp;#128241;</sup><br><sup>&amp;#x1F4F1;</sup>|
@@ -1706,7 +1836,9 @@ The emojis are split into the following categories:
 |📞|GitHub: `:telephone_receiver:`<br>CLDR:&emsp;`telephone receiver`|<sup>&amp;#128222;</sup><br><sup>&amp;#x1F4DE;</sup>|
 |📟|GitHub: `:pager:`<br>CLDR:&emsp;`pager`|<sup>&amp;#128223;</sup><br><sup>&amp;#x1F4DF;</sup>|
 |📠|GitHub: `:fax:`<br>CLDR:&emsp;`fax machine`|<sup>&amp;#128224;</sup><br><sup>&amp;#x1F4E0;</sup>|
-####4 Computer
+
+<br><br>
+#### Computer
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔋|GitHub: `:battery:`<br>CLDR:&emsp;`battery`|<sup>&amp;#128267;</sup><br><sup>&amp;#x1F50B;</sup>|
@@ -1723,7 +1855,9 @@ The emojis are split into the following categories:
 |💿|GitHub: `:cd:`<br>CLDR:&emsp;`optical disk`|<sup>&amp;#128191;</sup><br><sup>&amp;#x1F4BF;</sup>|
 |📀|GitHub: `:dvd:`<br>CLDR:&emsp;`dvd`|<sup>&amp;#128192;</sup><br><sup>&amp;#x1F4C0;</sup>|
 |🧮|GitHub: `:abacus:`<br>CLDR:&emsp;`abacus`|<sup>&amp;#129518;</sup><br><sup>&amp;#x1F9EE;</sup>|
-####4 Light And Video
+
+<br><br>
+#### Light And Video
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🎥|GitHub: `:movie_camera:`<br>CLDR:&emsp;`movie camera`|<sup>&amp;#127909;</sup><br><sup>&amp;#x1F3A5;</sup>|
@@ -1742,7 +1876,9 @@ The emojis are split into the following categories:
 |🔦|GitHub: `:flashlight:`<br>CLDR:&emsp;`flashlight`|<sup>&amp;#128294;</sup><br><sup>&amp;#x1F526;</sup>|
 |🏮|GitHub: `:izakaya_lantern:`<br>CLDR:&emsp;`red paper lantern`|<sup>&amp;#127982;</sup><br><sup>&amp;#x1F3EE;</sup>|
 |🪔|GitHub: `:diya_lamp:`<br>CLDR:&emsp;`diya lamp`|<sup>&amp;#129684;</sup><br><sup>&amp;#x1FA94;</sup>|
-####4 Book Paper
+
+<br><br>
+#### Book Paper
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |📔|GitHub: `:notebook_with_decorative_cover:`<br>CLDR:&emsp;`notebook with decorative cover`|<sup>&amp;#128212;</sup><br><sup>&amp;#x1F4D4;</sup>|
@@ -1762,7 +1898,9 @@ The emojis are split into the following categories:
 |📑|GitHub: `:bookmark_tabs:`<br>CLDR:&emsp;`bookmark tabs`|<sup>&amp;#128209;</sup><br><sup>&amp;#x1F4D1;</sup>|
 |🔖|GitHub: `:bookmark:`<br>CLDR:&emsp;`bookmark`|<sup>&amp;#128278;</sup><br><sup>&amp;#x1F516;</sup>|
 |🏷|GitHub: `:label:`<br>CLDR:&emsp;`label`|<sup>&amp;#127991;</sup><br><sup>&amp;#x1F3F7;</sup>|
-####4 Money
+
+<br><br>
+#### Money
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💰|GitHub: `:moneybag:`<br>CLDR:&emsp;`money bag`|<sup>&amp;#128176;</sup><br><sup>&amp;#x1F4B0;</sup>|
@@ -1775,7 +1913,9 @@ The emojis are split into the following categories:
 |💳|GitHub: `:credit_card:`<br>CLDR:&emsp;`credit card`|<sup>&amp;#128179;</sup><br><sup>&amp;#x1F4B3;</sup>|
 |🧾|GitHub: `:receipt:`<br>CLDR:&emsp;`receipt`|<sup>&amp;#129534;</sup><br><sup>&amp;#x1F9FE;</sup>|
 |💹|GitHub: `:chart:`<br>CLDR:&emsp;`chart increasing with yen`|<sup>&amp;#128185;</sup><br><sup>&amp;#x1F4B9;</sup>|
-####4 Mail
+
+<br><br>
+#### Mail
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✉|GitHub: `:envelope:`<br>CLDR:&emsp;`envelope`|<sup>&amp;#9993;</sup><br><sup>&amp;#x2709;</sup>|
@@ -1791,7 +1931,9 @@ The emojis are split into the following categories:
 |📭|GitHub: `:mailbox_with_no_mail:`<br>CLDR:&emsp;`open mailbox with lowered flag`|<sup>&amp;#128237;</sup><br><sup>&amp;#x1F4ED;</sup>|
 |📮|GitHub: `:postbox:`<br>CLDR:&emsp;`postbox`|<sup>&amp;#128238;</sup><br><sup>&amp;#x1F4EE;</sup>|
 |🗳|GitHub: `:ballot_box:`<br>CLDR:&emsp;`ballot box with ballot`|<sup>&amp;#128499;</sup><br><sup>&amp;#x1F5F3;</sup>|
-####4 Writing
+
+<br><br>
+#### Writing
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✏|GitHub: `:pencil2:`<br>CLDR:&emsp;`pencil`|<sup>&amp;#9999;</sup><br><sup>&amp;#x270F;</sup>|
@@ -1801,7 +1943,9 @@ The emojis are split into the following categories:
 |🖌|GitHub: `:paintbrush:`<br>CLDR:&emsp;`paintbrush`|<sup>&amp;#128396;</sup><br><sup>&amp;#x1F58C;</sup>|
 |🖍|GitHub: `:crayon:`<br>CLDR:&emsp;`crayon`|<sup>&amp;#128397;</sup><br><sup>&amp;#x1F58D;</sup>|
 |📝|GitHub: `:memo:`<br>CLDR:&emsp;`memo`|<sup>&amp;#128221;</sup><br><sup>&amp;#x1F4DD;</sup>|
-####4 Office
+
+<br><br>
+#### Office
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💼|GitHub: `:briefcase:`<br>CLDR:&emsp;`briefcase`|<sup>&amp;#128188;</sup><br><sup>&amp;#x1F4BC;</sup>|
@@ -1827,7 +1971,9 @@ The emojis are split into the following categories:
 |🗃|GitHub: `:card_file_box:`<br>CLDR:&emsp;`card file box`|<sup>&amp;#128451;</sup><br><sup>&amp;#x1F5C3;</sup>|
 |🗄|GitHub: `:file_cabinet:`<br>CLDR:&emsp;`file cabinet`|<sup>&amp;#128452;</sup><br><sup>&amp;#x1F5C4;</sup>|
 |🗑|GitHub: `:wastebasket:`<br>CLDR:&emsp;`wastebasket`|<sup>&amp;#128465;</sup><br><sup>&amp;#x1F5D1;</sup>|
-####4 Lock
+
+<br><br>
+#### Lock
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔒|GitHub: `:lock:`<br>CLDR:&emsp;`locked`|<sup>&amp;#128274;</sup><br><sup>&amp;#x1F512;</sup>|
@@ -1836,7 +1982,9 @@ The emojis are split into the following categories:
 |🔐|GitHub: `:closed_lock_with_key:`<br>CLDR:&emsp;`locked with key`|<sup>&amp;#128272;</sup><br><sup>&amp;#x1F510;</sup>|
 |🔑|GitHub: `:key:`<br>CLDR:&emsp;`key`|<sup>&amp;#128273;</sup><br><sup>&amp;#x1F511;</sup>|
 |🗝|GitHub: `:old_key:`<br>CLDR:&emsp;`old key`|<sup>&amp;#128477;</sup><br><sup>&amp;#x1F5DD;</sup>|
-####4 Tool
+
+<br><br>
+#### Tool
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔨|GitHub: `:hammer:`<br>CLDR:&emsp;`hammer`|<sup>&amp;#128296;</sup><br><sup>&amp;#x1F528;</sup>|
@@ -1866,7 +2014,9 @@ The emojis are split into the following categories:
 |🧲|GitHub: `:magnet:`<br>CLDR:&emsp;`magnet`|<sup>&amp;#129522;</sup><br><sup>&amp;#x1F9F2;</sup>|
 |🪜|GitHub: `:ladder:`<br>CLDR:&emsp;`ladder`|<sup>&amp;#129692;</sup><br><sup>&amp;#x1FA9C;</sup>|
 |🪏|GitHub: `FAILS-TO-RENDER`<br>CLDR:&emsp;`shovel`|<sup>&amp;#129679;</sup><br><sup>&amp;#x1FA8F;</sup>|
-####4 Science
+
+<br><br>
+#### Science
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚗|GitHub: `:alembic:`<br>CLDR:&emsp;`alembic`|<sup>&amp;#9879;</sup><br><sup>&amp;#x2697;</sup>|
@@ -1876,7 +2026,9 @@ The emojis are split into the following categories:
 |🔬|GitHub: `:microscope:`<br>CLDR:&emsp;`microscope`|<sup>&amp;#128300;</sup><br><sup>&amp;#x1F52C;</sup>|
 |🔭|GitHub: `:telescope:`<br>CLDR:&emsp;`telescope`|<sup>&amp;#128301;</sup><br><sup>&amp;#x1F52D;</sup>|
 |📡|GitHub: `:satellite:`<br>CLDR:&emsp;`satellite antenna`|<sup>&amp;#128225;</sup><br><sup>&amp;#x1F4E1;</sup>|
-####4 Medical
+
+<br><br>
+#### Medical
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💉|GitHub: `:syringe:`<br>CLDR:&emsp;`syringe`|<sup>&amp;#128137;</sup><br><sup>&amp;#x1F489;</sup>|
@@ -1886,7 +2038,9 @@ The emojis are split into the following categories:
 |🩼|GitHub: `:crutch:`<br>CLDR:&emsp;`crutch`|<sup>&amp;#129660;</sup><br><sup>&amp;#x1FA7C;</sup>|
 |🩺|GitHub: `:stethoscope:`<br>CLDR:&emsp;`stethoscope`|<sup>&amp;#129658;</sup><br><sup>&amp;#x1FA7A;</sup>|
 |🩻|GitHub: `:x_ray:`<br>CLDR:&emsp;`x-ray`|<sup>&amp;#129659;</sup><br><sup>&amp;#x1FA7B;</sup>|
-####4 Household
+
+<br><br>
+#### Household
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🚪|GitHub: `:door:`<br>CLDR:&emsp;`door`|<sup>&amp;#128682;</sup><br><sup>&amp;#x1F6AA;</sup>|
@@ -1914,7 +2068,9 @@ The emojis are split into the following categories:
 |🧽|GitHub: `:sponge:`<br>CLDR:&emsp;`sponge`|<sup>&amp;#129533;</sup><br><sup>&amp;#x1F9FD;</sup>|
 |🧯|GitHub: `:fire_extinguisher:`<br>CLDR:&emsp;`fire extinguisher`|<sup>&amp;#129519;</sup><br><sup>&amp;#x1F9EF;</sup>|
 |🛒|GitHub: `:shopping_cart:`<br>CLDR:&emsp;`shopping cart`|<sup>&amp;#128722;</sup><br><sup>&amp;#x1F6D2;</sup>|
-####4 Other Object
+
+<br><br>
+#### Other Object
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🚬|GitHub: `:smoking:`<br>CLDR:&emsp;`cigarette`|<sup>&amp;#128684;</sup><br><sup>&amp;#x1F6AC;</sup>|
@@ -1929,7 +2085,9 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Symbols
-####4 Transport Sign
+
+<br><br>
+#### Transport Sign
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🏧|GitHub: `:atm:`<br>CLDR:&emsp;`ATM sign`|<sup>&amp;#127975;</sup><br><sup>&amp;#x1F3E7;</sup>|
@@ -1945,7 +2103,9 @@ The emojis are split into the following categories:
 |🛃|GitHub: `:customs:`<br>CLDR:&emsp;`customs`|<sup>&amp;#128707;</sup><br><sup>&amp;#x1F6C3;</sup>|
 |🛄|GitHub: `:baggage_claim:`<br>CLDR:&emsp;`baggage claim`|<sup>&amp;#128708;</sup><br><sup>&amp;#x1F6C4;</sup>|
 |🛅|GitHub: `:left_luggage:`<br>CLDR:&emsp;`left luggage`|<sup>&amp;#128709;</sup><br><sup>&amp;#x1F6C5;</sup>|
-####4 Warning
+
+<br><br>
+#### Warning
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚠|GitHub: `:warning:`<br>CLDR:&emsp;`warning`|<sup>&amp;#9888;</sup><br><sup>&amp;#x26A0;</sup>|
@@ -1961,7 +2121,9 @@ The emojis are split into the following categories:
 |🔞|GitHub: `:underage:`<br>CLDR:&emsp;`no one under eighteen`|<sup>&amp;#128286;</sup><br><sup>&amp;#x1F51E;</sup>|
 |☢|GitHub: `:radioactive:`<br>CLDR:&emsp;`radioactive`|<sup>&amp;#9762;</sup><br><sup>&amp;#x2622;</sup>|
 |☣|GitHub: `:biohazard:`<br>CLDR:&emsp;`biohazard`|<sup>&amp;#9763;</sup><br><sup>&amp;#x2623;</sup>|
-####4 Arrow
+
+<br><br>
+#### Arrow
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⬆|GitHub: `:arrow_up:`<br>CLDR:&emsp;`up arrow`|<sup>&amp;#11014;</sup><br><sup>&amp;#x2B06;</sup>|
@@ -1985,7 +2147,9 @@ The emojis are split into the following categories:
 |🔛|GitHub: `:on:`<br>CLDR:&emsp;`ON! arrow`|<sup>&amp;#128283;</sup><br><sup>&amp;#x1F51B;</sup>|
 |🔜|GitHub: `:soon:`<br>CLDR:&emsp;`SOON arrow`|<sup>&amp;#128284;</sup><br><sup>&amp;#x1F51C;</sup>|
 |🔝|GitHub: `:top:`<br>CLDR:&emsp;`TOP arrow`|<sup>&amp;#128285;</sup><br><sup>&amp;#x1F51D;</sup>|
-####4 Religion
+
+<br><br>
+#### Religion
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🛐|GitHub: `:place_of_worship:`<br>CLDR:&emsp;`place of worship`|<sup>&amp;#128720;</sup><br><sup>&amp;#x1F6D0;</sup>|
@@ -2001,7 +2165,9 @@ The emojis are split into the following categories:
 |🕎|GitHub: `:menorah:`<br>CLDR:&emsp;`menorah`|<sup>&amp;#128334;</sup><br><sup>&amp;#x1F54E;</sup>|
 |🔯|GitHub: `:six_pointed_star:`<br>CLDR:&emsp;`dotted six-pointed star`|<sup>&amp;#128303;</sup><br><sup>&amp;#x1F52F;</sup>|
 |🪯|GitHub: `:khanda:`<br>CLDR:&emsp;`khanda`|<sup>&amp;#129711;</sup><br><sup>&amp;#x1FAAF;</sup>|
-####4 Zodiac
+
+<br><br>
+#### Zodiac
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |♈|GitHub: `:aries:`<br>CLDR:&emsp;`Aries`|<sup>&amp;#9800;</sup><br><sup>&amp;#x2648;</sup>|
@@ -2017,7 +2183,9 @@ The emojis are split into the following categories:
 |♒|GitHub: `:aquarius:`<br>CLDR:&emsp;`Aquarius`|<sup>&amp;#9810;</sup><br><sup>&amp;#x2652;</sup>|
 |♓|GitHub: `:pisces:`<br>CLDR:&emsp;`Pisces`|<sup>&amp;#9811;</sup><br><sup>&amp;#x2653;</sup>|
 |⛎|GitHub: `:ophiuchus`<br>CLDR:&emsp;`Ophiuchus`|<sup>&amp;#9934;</sup><br><sup>&amp;#x26CE;</sup>|
-####4 Av Symbol
+
+<br><br>
+#### Av Symbol
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔀|GitHub: `:twisted_rightwards_arrows:`<br>CLDR:&emsp;`shuffle tracks button`|<sup>&amp;#128256;</sup><br><sup>&amp;#x1F500;</sup>|
@@ -2045,13 +2213,17 @@ The emojis are split into the following categories:
 |🛜|GitHub: `:wireless:`<br>CLDR:&emsp;`wireless`|<sup>&amp;#128732;</sup><br><sup>&amp;#x1F6DC;</sup>|
 |📳|GitHub: `:vibration_mode:`<br>CLDR:&emsp;`vibration mode`|<sup>&amp;#128243;</sup><br><sup>&amp;#x1F4F3;</sup>|
 |📴|GitHub: `:mobile_phone_off:`<br>CLDR:&emsp;`mobile phone off`|<sup>&amp;#128244;</sup><br><sup>&amp;#x1F4F4;</sup>|
-####4 Gender
+
+<br><br>
+#### Gender
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |♀|GitHub: `:female_sign:`<br>CLDR:&emsp;`female sign`|<sup>&amp;#9792;</sup><br><sup>&amp;#x2640;</sup>|
 |♂|GitHub: `:male_sign:`<br>CLDR:&emsp;`male sign`|<sup>&amp;#9794;</sup><br><sup>&amp;#x2642;</sup>|
 |⚧|GitHub: `:transgender_symbol:`<br>CLDR:&emsp;`transgender symbol`|<sup>&amp;#9895;</sup><br><sup>&amp;#x26A7;</sup>|
-####4 Math
+
+<br><br>
+#### Math
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |✖|GitHub: `:heavy_multiplication_x:`<br>CLDR:&emsp;`multiply`|<sup>&amp;#10006;</sup><br><sup>&amp;#x2716;</sup>|
@@ -2060,7 +2232,9 @@ The emojis are split into the following categories:
 |➗|GitHub: `:heavy_division_sign:`<br>CLDR:&emsp;`divide`|<sup>&amp;#10135;</sup><br><sup>&amp;#x2797;</sup>|
 |🟰|GitHub: `:heavy_equals_sign:`<br>CLDR:&emsp;`heavy equals sign`|<sup>&amp;#129008;</sup><br><sup>&amp;#x1F7F0;</sup>|
 |♾|GitHub: `:infinity:`<br>CLDR:&emsp;`infinity`|<sup>&amp;#9854;</sup><br><sup>&amp;#x267E;</sup>|
-####4 Punctuation
+
+<br><br>
+#### Punctuation
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |‼|GitHub: `:bangbang:`<br>CLDR:&emsp;`double exclamation mark`|<sup>&amp;#8252;</sup><br><sup>&amp;#x203C;</sup>|
@@ -2070,12 +2244,16 @@ The emojis are split into the following categories:
 |❕|GitHub: `:grey_exclamation:`<br>CLDR:&emsp;`white exclamation mark`|<sup>&amp;#10069;</sup><br><sup>&amp;#x2755;</sup>|
 |❗|GitHub: `:exclamation:`<br>CLDR:&emsp;`red exclamation mark`|<sup>&amp;#10071;</sup><br><sup>&amp;#x2757;</sup>|
 |〰|GitHub: `:wavy_dash:`<br>CLDR:&emsp;`wavy dash`|<sup>&amp;#12336;</sup><br><sup>&amp;#x3030;</sup>|
-####4 Currency
+
+<br><br>
+#### Currency
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |💱|GitHub: `:currency_exchange:`<br>CLDR:&emsp;`currency exchange`|<sup>&amp;#128177;</sup><br><sup>&amp;#x1F4B1;</sup>|
 |💲|GitHub: `:heavy_dollar_sign:`<br>CLDR:&emsp;`heavy dollar sign`|<sup>&amp;#128178;</sup><br><sup>&amp;#x1F4B2;</sup>|
-####4 Other Symbol
+
+<br><br>
+#### Other Symbol
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |⚕|GitHub: `:medical_symbol:`<br>CLDR:&emsp;`medical symbol`|<sup>&amp;#9877;</sup><br><sup>&amp;#x2695;</sup>|
@@ -2100,7 +2278,9 @@ The emojis are split into the following categories:
 |®|GitHub: `:registered:`<br>CLDR:&emsp;`registered`|<sup>&amp;#174;</sup><br><sup>&amp;#x00AE;</sup>|
 |™|GitHub: `:tm:`<br>CLDR:&emsp;`trade mark`|<sup>&amp;#8482;</sup><br><sup>&amp;#x2122;</sup>|
 |🫟|GitHub: `FAILS-TO-RENDER`<br>CLDR:&emsp;`splatter`|<sup>&amp;#129759;</sup><br><sup>&amp;#x1FADF;</sup>|
-####4 Keycap
+
+<br><br>
+#### Keycap
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |#️⃣|GitHub: `:hash:`<br>CLDR:&emsp;`keycap: #`|<sup>&amp;#35;&amp;#65039;&amp;#8419;</sup><br><sup>&amp;#x0023;&amp;#xFE0F;&amp;#x20E3;</sup>|
@@ -2116,7 +2296,9 @@ The emojis are split into the following categories:
 |8️⃣|GitHub: `:eight:`<br>CLDR:&emsp;`keycap: 8`|<sup>&amp;#56;&amp;#65039;&amp;#8419;</sup><br><sup>&amp;#x0038;&amp;#xFE0F;&amp;#x20E3;</sup>|
 |9️⃣|GitHub: `:nine:`<br>CLDR:&emsp;`keycap: 9`|<sup>&amp;#57;&amp;#65039;&amp;#8419;</sup><br><sup>&amp;#x0039;&amp;#xFE0F;&amp;#x20E3;</sup>|
 |🔟|GitHub: `:keycap_ten:`<br>CLDR:&emsp;`keycap: 10`|<sup>&amp;#128287;</sup><br><sup>&amp;#x1F51F;</sup>|
-####4 Alphanum
+
+<br><br>
+#### Alphanum
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔠|GitHub: `:capital_abcd:`<br>CLDR:&emsp;`input latin uppercase`|<sup>&amp;#128288;</sup><br><sup>&amp;#x1F520;</sup>|
@@ -2158,7 +2340,9 @@ The emojis are split into the following categories:
 |㊙|GitHub: `:secret:`<br>CLDR:&emsp;`Japanese “secret” button`|<sup>&amp;#12953;</sup><br><sup>&amp;#x3299;</sup>|
 |🈺|GitHub: `:u55b6:`<br>CLDR:&emsp;`Japanese “open for business” button`|<sup>&amp;#127546;</sup><br><sup>&amp;#x1F23A;</sup>|
 |🈵|GitHub: `:u6e80:`<br>CLDR:&emsp;`Japanese “no vacancy” button`|<sup>&amp;#127541;</sup><br><sup>&amp;#x1F235;</sup>|
-####4 Geometric
+
+<br><br>
+#### Geometric
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🔴|GitHub: `:red_circle:`<br>CLDR:&emsp;`red circle`|<sup>&amp;#128308;</sup><br><sup>&amp;#x1F534;</sup>|
@@ -2198,7 +2382,9 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Flags
-####4 Flag
+
+<br><br>
+#### Flag
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🏁|GitHub: `:checkered_flag:`<br>CLDR:&emsp;`chequered flag`|<sup>&amp;#127937;</sup><br><sup>&amp;#x1F3C1;</sup>|
@@ -2209,7 +2395,9 @@ The emojis are split into the following categories:
 |🏳️‍🌈|GitHub: `:rainbow_flag:`<br>CLDR:&emsp;`rainbow flag`|<sup>&amp;#127987;&amp;#65039;&amp;#8205;&amp;#127752;</sup><br><sup>&amp;#x1F3F3;&amp;#xFE0F;&amp;#x200D;&amp;#x1F308;</sup>|
 |🏳️‍⚧️|GitHub: `:transgender_flag:`<br>CLDR:&emsp;`transgender flag`|<sup>&amp;#127987;&amp;#65039;&amp;#8205;&amp;#9895;&amp;#65039;</sup><br><sup>&amp;#x1F3F3;&amp;#xFE0F;&amp;#x200D;&amp;#x26A7;&amp;#xFE0F;</sup>|
 |🏴‍☠️|GitHub: `:pirate_flag:`<br>CLDR:&emsp;`pirate flag`|<sup>&amp;#127988;&amp;#8205;&amp;#9760;&amp;#65039;</sup><br><sup>&amp;#x1F3F4;&amp;#x200D;&amp;#x2620;&amp;#xFE0F;</sup>|
-####4 Country Flag
+
+<br><br>
+#### Country Flag
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 | 🇦🇨 |GitHub: `:AC:`<br>CLDR:&emsp;`flag: Andorra`|<sup>&amp;#127462;&amp;#127464;</sup><br><sup>&amp;#x1F1E6;&amp;#x1F1E8;</sup>|
@@ -2471,7 +2659,9 @@ The emojis are split into the following categories:
 | 🇿🇦 |GitHub: `:ZA:`<br>CLDR:&emsp;`flag: Zambia`|<sup>&amp;#127487;&amp;#127462;</sup><br><sup>&amp;#x1F1FF;&amp;#x1F1E6;</sup>|
 | 🇿🇲 |GitHub: `:ZM:`<br>CLDR:&emsp;`flag: Zimbabwe`|<sup>&amp;#127487;&amp;#127474;</sup><br><sup>&amp;#x1F1FF;&amp;#x1F1F2;</sup>|
 | 🇿🇼 |GitHub: `:ZW:`<br>CLDR:&emsp;`flag: Zimbabwe`|<sup>&amp;#127487;&amp;#127484;</sup><br><sup>&amp;#x1F1FF;&amp;#x1F1FC;</sup>|
-####4 Subdivision Flag
+
+<br><br>
+#### Subdivision Flag
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 |GitHub: `:england:`<br>CLDR:&emsp;`flag: England`|<sup>&amp;#127988;&amp;#917607;&amp;#917602;&amp;#917605;&amp;#917614;&amp;#917607;&amp;#917631;</sup><br><sup>&amp;#x1F3F4;&amp;#xE0067;&amp;#xE0062;&amp;#xE0065;&amp;#xE006E;&amp;#xE0067;&amp;#xE007F;</sup>|
