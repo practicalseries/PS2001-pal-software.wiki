@@ -19,7 +19,7 @@ All the data in this table is available as an Excel spread sheet *(for convenien
 
 <br><br>
 
-|Emoji<br>No.|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
+|Emoji<br>No.|Short&nbsp;Name (gitHub<br>Short Name (Unicode CDLR)|Esc code (Dec)<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |#️⃣<br>1555|GitHub: `:hash:`<br>CLDR:&emsp;`keycap: #`|<sub>&amp;#35;&amp;#65039;&amp;#8419;</sub><br><sup>&amp;#x0023;&amp;#xFE0F;&amp;#x20E3;</sup>|
 |*️⃣<br>1556|GitHub: `NO-CODE`<br>CLDR:&emsp;`keycap: *`|<sub>&amp;#42;&amp;#65039;&amp;#8419;</sub><br><sup>&amp;#x002A;&amp;#xFE0F;&amp;#x20E3;</sup>|
