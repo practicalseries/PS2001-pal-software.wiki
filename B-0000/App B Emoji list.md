@@ -67,6 +67,8 @@ To render these *“modified”* emojis using escape codes, the full sequence of
 
 In most cases short names have been assigned to these combinations.
 
+In the current list of emojis, no emoji has more than eight Unicode characters in its definition.
+
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### B.1.4&emsp;&emsp;&emsp;&numsp;&numsp;<!-- H3 -->Emoji numbers
