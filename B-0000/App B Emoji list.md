@@ -15,7 +15,7 @@ There is a full list of emojis in a single table arranged by Unicode, this is av
 
 All the data in these tables is available as an Excel spread sheet (for convenience )
 
-<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/93-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet</a>
+<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet</a>
 
 
 ## B.1.&ensp;&emsp;&emsp;&ensp;&emsp14;&emsp13;<!-- H2 -->Emojis, a brief explanation
