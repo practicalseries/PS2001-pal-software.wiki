@@ -3822,265 +3822,264 @@ The emojis are split into the following categories:
 #### Country Flag
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
-| 🇦🇨 |GitHub: `:AC:`<br>CLDR:&emsp;`flag: Andorra`|<sub>&amp;#127462;&amp;#127464;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1E8;</sup>|
-| 🇦🇩 |GitHub: `:AD:`<br>CLDR:&emsp;`flag: United Arab Emirates`|<sub>&amp;#127462;&amp;#127465;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1E9;</sup>|
-| 🇦🇪 |GitHub: `:AE:`<br>CLDR:&emsp;`flag: Afghanistan`|<sub>&amp;#127462;&amp;#127466;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1EA;</sup>|
-| 🇦🇫 |GitHub: `:AF:`<br>CLDR:&emsp;`flag: Antigua & Barbuda`|<sub>&amp;#127462;&amp;#127467;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1EB;</sup>|
-| 🇦🇬 |GitHub: `:AG:`<br>CLDR:&emsp;`flag: Anguilla`|<sub>&amp;#127462;&amp;#127468;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1EC;</sup>|
-| 🇦🇮 |GitHub: `:AI:`<br>CLDR:&emsp;`flag: Albania`|<sub>&amp;#127462;&amp;#127470;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1EE;</sup>|
-| 🇦🇱 |GitHub: `:AL:`<br>CLDR:&emsp;`flag: Armenia`|<sub>&amp;#127462;&amp;#127473;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F1;</sup>|
-| 🇦🇲 |GitHub: `:AM:`<br>CLDR:&emsp;`flag: Angola`|<sub>&amp;#127462;&amp;#127474;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F2;</sup>|
-| 🇦🇴 |GitHub: `:AO:`<br>CLDR:&emsp;`flag: Antarctica`|<sub>&amp;#127462;&amp;#127476;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F4;</sup>|
-| 🇦🇶 |GitHub: `:AQ:`<br>CLDR:&emsp;`flag: Argentina`|<sub>&amp;#127462;&amp;#127478;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F6;</sup>|
-| 🇦🇷 |GitHub: `:AR:`<br>CLDR:&emsp;`flag: American Samoa`|<sub>&amp;#127462;&amp;#127479;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F7;</sup>|
-| 🇦🇸 |GitHub: `:AS:`<br>CLDR:&emsp;`flag: Austria`|<sub>&amp;#127462;&amp;#127480;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F8;</sup>|
-| 🇦🇹 |GitHub: `:AT:`<br>CLDR:&emsp;`flag: Australia`|<sub>&amp;#127462;&amp;#127481;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F9;</sup>|
-| 🇦🇺 |GitHub: `:AU:`<br>CLDR:&emsp;`flag: Aruba`|<sub>&amp;#127462;&amp;#127482;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1FA;</sup>|
-| 🇦🇼 |GitHub: `:AW:`<br>CLDR:&emsp;`flag: Åland Islands`|<sub>&amp;#127462;&amp;#127484;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1FC;</sup>|
-| 🇦🇽 |GitHub: `:AX:`<br>CLDR:&emsp;`flag: Azerbaijan`|<sub>&amp;#127462;&amp;#127485;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1FD;</sup>|
-| 🇦🇿 |GitHub: `:AZ:`<br>CLDR:&emsp;`flag: Bosnia & Herzegovina`|<sub>&amp;#127462;&amp;#127487;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1FF;</sup>|
-| 🇧🇦 |GitHub: `:BA:`<br>CLDR:&emsp;`flag: Barbados`|<sub>&amp;#127463;&amp;#127462;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1E6;</sup>|
-| 🇧🇧 |GitHub: `:BB:`<br>CLDR:&emsp;`flag: Bangladesh`|<sub>&amp;#127463;&amp;#127463;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1E7;</sup>|
-| 🇧🇩 |GitHub: `:BD:`<br>CLDR:&emsp;`flag: Belgium`|<sub>&amp;#127463;&amp;#127465;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1E9;</sup>|
-| 🇧🇪 |GitHub: `:BE:`<br>CLDR:&emsp;`flag: Burkina Faso`|<sub>&amp;#127463;&amp;#127466;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EA;</sup>|
-| 🇧🇫 |GitHub: `:BF:`<br>CLDR:&emsp;`flag: Bulgaria`|<sub>&amp;#127463;&amp;#127467;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EB;</sup>|
-| 🇧🇬 |GitHub: `:BG:`<br>CLDR:&emsp;`flag: Bahrain`|<sub>&amp;#127463;&amp;#127468;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EC;</sup>|
-| 🇧🇭 |GitHub: `:BH:`<br>CLDR:&emsp;`flag: Burundi`|<sub>&amp;#127463;&amp;#127469;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1ED;</sup>|
-| 🇧🇮 |GitHub: `:BI:`<br>CLDR:&emsp;`flag: Benin`|<sub>&amp;#127463;&amp;#127470;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EE;</sup>|
-| 🇧🇯 |GitHub: `:BJ:`<br>CLDR:&emsp;`flag: St. Barthélemy`|<sub>&amp;#127463;&amp;#127471;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EF;</sup>|
-| 🇧🇱 |GitHub: `:BL:`<br>CLDR:&emsp;`flag: Bermuda`|<sub>&amp;#127463;&amp;#127473;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F1;</sup>|
-| 🇧🇲 |GitHub: `:BM:`<br>CLDR:&emsp;`flag: Brunei`|<sub>&amp;#127463;&amp;#127474;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F2;</sup>|
-| 🇧🇳 |GitHub: `:BN:`<br>CLDR:&emsp;`flag: Bolivia`|<sub>&amp;#127463;&amp;#127475;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F3;</sup>|
-| 🇧🇴 |GitHub: `:BO:`<br>CLDR:&emsp;`flag: Caribbean Netherlands`|<sub>&amp;#127463;&amp;#127476;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F4;</sup>|
-| 🇧🇶 |GitHub: `:BQ:`<br>CLDR:&emsp;`flag: Brazil`|<sub>&amp;#127463;&amp;#127478;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F6;</sup>|
-| 🇧🇷 |GitHub: `:BR:`<br>CLDR:&emsp;`flag: Bahamas`|<sub>&amp;#127463;&amp;#127479;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F7;</sup>|
-| 🇧🇸 |GitHub: `:BS:`<br>CLDR:&emsp;`flag: Bhutan`|<sub>&amp;#127463;&amp;#127480;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F8;</sup>|
-| 🇧🇹 |GitHub: `:BT:`<br>CLDR:&emsp;`flag: Bouvet Island`|<sub>&amp;#127463;&amp;#127481;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F9;</sup>|
-| 🇧🇻 |GitHub: `:BV:`<br>CLDR:&emsp;`flag: Botswana`|<sub>&amp;#127463;&amp;#127483;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1FB;</sup>|
-| 🇧🇼 |GitHub: `:BW:`<br>CLDR:&emsp;`flag: Belarus`|<sub>&amp;#127463;&amp;#127484;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1FC;</sup>|
-| 🇧🇾 |GitHub: `:BY:`<br>CLDR:&emsp;`flag: Belize`|<sub>&amp;#127463;&amp;#127486;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1FE;</sup>|
-| 🇧🇿 |GitHub: `:BZ:`<br>CLDR:&emsp;`flag: Canada`|<sub>&amp;#127463;&amp;#127487;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1FF;</sup>|
-| 🇨🇦 |GitHub: `:CA:`<br>CLDR:&emsp;`flag: Cocos (Keeling) Islands`|<sub>&amp;#127464;&amp;#127462;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1E6;</sup>|
-| 🇨🇨 |GitHub: `:CC:`<br>CLDR:&emsp;`flag: Congo - Kinshasa`|<sub>&amp;#127464;&amp;#127464;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1E8;</sup>|
-| 🇨🇩 |GitHub: `:CD:`<br>CLDR:&emsp;`flag: Central African Republic`|<sub>&amp;#127464;&amp;#127465;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1E9;</sup>|
-| 🇨🇫 |GitHub: `:CF:`<br>CLDR:&emsp;`flag: Congo - Brazzaville`|<sub>&amp;#127464;&amp;#127467;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1EB;</sup>|
-| 🇨🇬 |GitHub: `:CG:`<br>CLDR:&emsp;`flag: Switzerland`|<sub>&amp;#127464;&amp;#127468;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1EC;</sup>|
-| 🇨🇭 |GitHub: `:CH:`<br>CLDR:&emsp;`flag: Côte d’Ivoire`|<sub>&amp;#127464;&amp;#127469;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1ED;</sup>|
-| 🇨🇮 |GitHub: `:CI:`<br>CLDR:&emsp;`flag: Cook Islands`|<sub>&amp;#127464;&amp;#127470;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1EE;</sup>|
-| 🇨🇰 |GitHub: `:CK:`<br>CLDR:&emsp;`flag: Chile`|<sub>&amp;#127464;&amp;#127472;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F0;</sup>|
-| 🇨🇱 |GitHub: `:CL:`<br>CLDR:&emsp;`flag: Cameroon`|<sub>&amp;#127464;&amp;#127473;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F1;</sup>|
-| 🇨🇲 |GitHub: `:CM:`<br>CLDR:&emsp;`flag: China`|<sub>&amp;#127464;&amp;#127474;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F2;</sup>|
-| 🇨🇳 |GitHub: `:CN:`<br>CLDR:&emsp;`flag: Colombia`|<sub>&amp;#127464;&amp;#127475;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F3;</sup>|
-| 🇨🇴 |GitHub: `:CO:`<br>CLDR:&emsp;`flag: Clipperton Island`|<sub>&amp;#127464;&amp;#127476;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F4;</sup>|
-| 🇨🇵 |GitHub: `:CP:`<br>CLDR:&emsp;`lag: Sar`|<sub>&amp;#127464;&amp;#127477;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F5;</sup>|
-|🇨🇶|GitHub: `:CQ:`<br>CLDR:&emsp;`flag: Costa Rica`|<sub>&amp;#127464;&amp;#127478;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F6;</sup>|
-| 🇨🇷 |GitHub: `:CR:`<br>CLDR:&emsp;`flag: Cuba`|<sub>&amp;#127464;&amp;#127479;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F7;</sup>|
-| 🇨🇺 |GitHub: `:CU:`<br>CLDR:&emsp;`flag: Cape Verde`|<sub>&amp;#127464;&amp;#127482;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FA;</sup>|
-| 🇨🇻 |GitHub: `:CV:`<br>CLDR:&emsp;`flag: Curaçao`|<sub>&amp;#127464;&amp;#127483;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FB;</sup>|
-| 🇨🇼 |GitHub: `:CW:`<br>CLDR:&emsp;`flag: Christmas Island`|<sub>&amp;#127464;&amp;#127484;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FC;</sup>|
-| 🇨🇽 |GitHub: `:CX:`<br>CLDR:&emsp;`flag: Cyprus`|<sub>&amp;#127464;&amp;#127485;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FD;</sup>|
-| 🇨🇾 |GitHub: `:CY:`<br>CLDR:&emsp;`flag: Czechia`|<sub>&amp;#127464;&amp;#127486;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FE;</sup>|
-| 🇨🇿 |GitHub: `:CZ:`<br>CLDR:&emsp;`flag: Germany`|<sub>&amp;#127464;&amp;#127487;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FF;</sup>|
-| 🇩🇪 |GitHub: `:DE:`<br>CLDR:&emsp;`flag: Diego Garcia`|<sub>&amp;#127465;&amp;#127466;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1EA;</sup>|
-| 🇩🇬 |GitHub: `:DG:`<br>CLDR:&emsp;`flag: Djibouti`|<sub>&amp;#127465;&amp;#127468;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1EC;</sup>|
-| 🇩🇯 |GitHub: `:DJ:`<br>CLDR:&emsp;`flag: Denmark`|<sub>&amp;#127465;&amp;#127471;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1EF;</sup>|
-| 🇩🇰 |GitHub: `:DK:`<br>CLDR:&emsp;`flag: Dominica`|<sub>&amp;#127465;&amp;#127472;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1F0;</sup>|
-| 🇩🇲 |GitHub: `:DM:`<br>CLDR:&emsp;`flag: Dominican Republic`|<sub>&amp;#127465;&amp;#127474;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1F2;</sup>|
-| 🇩🇴 |GitHub: `:DO:`<br>CLDR:&emsp;`flag: Algeria`|<sub>&amp;#127465;&amp;#127476;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1F4;</sup>|
-| 🇩🇿 |GitHub: `:DZ:`<br>CLDR:&emsp;`flag: Ceuta & Melilla`|<sub>&amp;#127465;&amp;#127487;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1FF;</sup>|
-| 🇪🇦 |GitHub: `:EA:`<br>CLDR:&emsp;`flag: Ecuador`|<sub>&amp;#127466;&amp;#127462;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1E6;</sup>|
-| 🇪🇨 |GitHub: `:EC:`<br>CLDR:&emsp;`flag: Estonia`|<sub>&amp;#127466;&amp;#127464;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1E8;</sup>|
-| 🇪🇪 |GitHub: `:EE:`<br>CLDR:&emsp;`flag: Egypt`|<sub>&amp;#127466;&amp;#127466;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1EA;</sup>|
-| 🇪🇬 |GitHub: `:EG:`<br>CLDR:&emsp;`flag: Western Sahara`|<sub>&amp;#127466;&amp;#127468;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1EC;</sup>|
-| 🇪🇭 |GitHub: `:EH:`<br>CLDR:&emsp;`flag: Eritrea`|<sub>&amp;#127466;&amp;#127469;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1ED;</sup>|
-| 🇪🇷 |GitHub: `:ER:`<br>CLDR:&emsp;`flag: Spain`|<sub>&amp;#127466;&amp;#127479;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1F7;</sup>|
-| 🇪🇸 |GitHub: `:ES:`<br>CLDR:&emsp;`flag: Ethiopia`|<sub>&amp;#127466;&amp;#127480;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1F8;</sup>|
-| 🇪🇹 |GitHub: `:ET:`<br>CLDR:&emsp;`flag: European Union`|<sub>&amp;#127466;&amp;#127481;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1F9;</sup>|
-| 🇪🇺 |GitHub: `:EU:`<br>CLDR:&emsp;`flag: Finland`|<sub>&amp;#127466;&amp;#127482;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1FA;</sup>|
-| 🇫🇮 |GitHub: `:FI:`<br>CLDR:&emsp;`flag: Fiji`|<sub>&amp;#127467;&amp;#127470;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1EE;</sup>|
-| 🇫🇯 |GitHub: `:FJ:`<br>CLDR:&emsp;`flag: Falkland Islands`|<sub>&amp;#127467;&amp;#127471;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1EF;</sup>|
-| 🇫🇰 |GitHub: `:FK:`<br>CLDR:&emsp;`flag: Micronesia`|<sub>&amp;#127467;&amp;#127472;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1F0;</sup>|
-| 🇫🇲 |GitHub: `:FM:`<br>CLDR:&emsp;`flag: Faroe Islands`|<sub>&amp;#127467;&amp;#127474;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1F2;</sup>|
-| 🇫🇴 |GitHub: `:FO:`<br>CLDR:&emsp;`flag: France`|<sub>&amp;#127467;&amp;#127476;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1F4;</sup>|
-| 🇫🇷 |GitHub: `:FR:`<br>CLDR:&emsp;`flag: Gabon`|<sub>&amp;#127467;&amp;#127479;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1F7;</sup>|
-| 🇬🇦 |GitHub: `:GA:`<br>CLDR:&emsp;`flag: United Kingdom`|<sub>&amp;#127468;&amp;#127462;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1E6;</sup>|
-| 🇬🇧 |GitHub: `:GB:`<br>CLDR:&emsp;`flag: Grenada`|<sub>&amp;#127468;&amp;#127463;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1E7;</sup>|
-| 🇬🇩 |GitHub: `:GD:`<br>CLDR:&emsp;`flag: Georgia`|<sub>&amp;#127468;&amp;#127465;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1E9;</sup>|
-| 🇬🇪 |GitHub: `:GE:`<br>CLDR:&emsp;`flag: French Guiana`|<sub>&amp;#127468;&amp;#127466;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1EA;</sup>|
-| 🇬🇫 |GitHub: `:GF:`<br>CLDR:&emsp;`flag: Guernsey`|<sub>&amp;#127468;&amp;#127467;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1EB;</sup>|
-| 🇬🇬 |GitHub: `:GG:`<br>CLDR:&emsp;`flag: Ghana`|<sub>&amp;#127468;&amp;#127468;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1EC;</sup>|
-| 🇬🇭 |GitHub: `:GH:`<br>CLDR:&emsp;`flag: Gibraltar`|<sub>&amp;#127468;&amp;#127469;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1ED;</sup>|
-| 🇬🇮 |GitHub: `:GI:`<br>CLDR:&emsp;`flag: Greenland`|<sub>&amp;#127468;&amp;#127470;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1EE;</sup>|
-| 🇬🇱 |GitHub: `:GL:`<br>CLDR:&emsp;`flag: Gambia`|<sub>&amp;#127468;&amp;#127473;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F1;</sup>|
-| 🇬🇲 |GitHub: `:GM:`<br>CLDR:&emsp;`flag: Guinea`|<sub>&amp;#127468;&amp;#127474;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F2;</sup>|
-| 🇬🇳 |GitHub: `:GN:`<br>CLDR:&emsp;`flag: Guadeloupe`|<sub>&amp;#127468;&amp;#127475;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F3;</sup>|
-| 🇬🇵 |GitHub: `:GP:`<br>CLDR:&emsp;`flag: Equatorial Guinea`|<sub>&amp;#127468;&amp;#127477;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F5;</sup>|
-| 🇬🇶 |GitHub: `:GQ:`<br>CLDR:&emsp;`flag: Greece`|<sub>&amp;#127468;&amp;#127478;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F6;</sup>|
-| 🇬🇷 |GitHub: `:GR:`<br>CLDR:&emsp;`flag: South Georgia & South Sandwich Islands`|<sub>&amp;#127468;&amp;#127479;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F7;</sup>|
-| 🇬🇸 |GitHub: `:GS:`<br>CLDR:&emsp;`flag: Guatemala`|<sub>&amp;#127468;&amp;#127480;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F8;</sup>|
-| 🇬🇹 |GitHub: `:GT:`<br>CLDR:&emsp;`flag: Guam`|<sub>&amp;#127468;&amp;#127481;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F9;</sup>|
-| 🇬🇺 |GitHub: `:GU:`<br>CLDR:&emsp;`flag: Guinea-Bissau`|<sub>&amp;#127468;&amp;#127482;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1FA;</sup>|
-| 🇬🇼 |GitHub: `:GW:`<br>CLDR:&emsp;`flag: Guyana`|<sub>&amp;#127468;&amp;#127484;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1FC;</sup>|
-| 🇬🇾 |GitHub: `:GY:`<br>CLDR:&emsp;`flag: Hong Kong SAR China`|<sub>&amp;#127468;&amp;#127486;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1FE;</sup>|
-| 🇭🇰 |GitHub: `:HK:`<br>CLDR:&emsp;`flag: Heard & McDonald Islands`|<sub>&amp;#127469;&amp;#127472;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F0;</sup>|
-| 🇭🇲 |GitHub: `:HM:`<br>CLDR:&emsp;`flag: Honduras`|<sub>&amp;#127469;&amp;#127474;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F2;</sup>|
-| 🇭🇳 |GitHub: `:HN:`<br>CLDR:&emsp;`flag: Croatia`|<sub>&amp;#127469;&amp;#127475;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F3;</sup>|
-| 🇭🇷 |GitHub: `:HR:`<br>CLDR:&emsp;`flag: Haiti`|<sub>&amp;#127469;&amp;#127479;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F7;</sup>|
-| 🇭🇹 |GitHub: `:HT:`<br>CLDR:&emsp;`flag: Hungary`|<sub>&amp;#127469;&amp;#127481;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F9;</sup>|
-| 🇭🇺 |GitHub: `:HU:`<br>CLDR:&emsp;`flag: Canary Islands`|<sub>&amp;#127469;&amp;#127482;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1FA;</sup>|
-| 🇮🇨 |GitHub: `:IC:`<br>CLDR:&emsp;`flag: Indonesia`|<sub>&amp;#127470;&amp;#127464;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1E8;</sup>|
-| 🇮🇩 |GitHub: `:ID:`<br>CLDR:&emsp;`flag: Ireland`|<sub>&amp;#127470;&amp;#127465;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1E9;</sup>|
-| 🇮🇪 |GitHub: `:IE:`<br>CLDR:&emsp;`flag: Israel`|<sub>&amp;#127470;&amp;#127466;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1EA;</sup>|
-| 🇮🇱 |GitHub: `:IL:`<br>CLDR:&emsp;`flag: Isle of Man`|<sub>&amp;#127470;&amp;#127473;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F1;</sup>|
-| 🇮🇲 |GitHub: `:IM:`<br>CLDR:&emsp;`flag: India`|<sub>&amp;#127470;&amp;#127474;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F2;</sup>|
-| 🇮🇳 |GitHub: `:IN:`<br>CLDR:&emsp;`flag: British Indian Ocean Territory`|<sub>&amp;#127470;&amp;#127475;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F3;</sup>|
-| 🇮🇴 |GitHub: `:IO:`<br>CLDR:&emsp;`flag: Iraq`|<sub>&amp;#127470;&amp;#127476;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F4;</sup>|
-| 🇮🇶 |GitHub: `:IQ:`<br>CLDR:&emsp;`flag: Iran`|<sub>&amp;#127470;&amp;#127478;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F6;</sup>|
-| 🇮🇷 |GitHub: `:IR:`<br>CLDR:&emsp;`flag: Iceland`|<sub>&amp;#127470;&amp;#127479;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F7;</sup>|
-| 🇮🇸 |GitHub: `:IS:`<br>CLDR:&emsp;`flag: Italy`|<sub>&amp;#127470;&amp;#127480;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F8;</sup>|
-| 🇮🇹 |GitHub: `:IT:`<br>CLDR:&emsp;`flag: Jersey`|<sub>&amp;#127470;&amp;#127481;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F9;</sup>|
-| 🇯🇪 |GitHub: `:JE:`<br>CLDR:&emsp;`flag: Jamaica`|<sub>&amp;#127471;&amp;#127466;</sub><br><sup>&amp;#x1F1EF;&amp;#x1F1EA;</sup>|
-| 🇯🇲 |GitHub: `:JM:`<br>CLDR:&emsp;`flag: Jordan`|<sub>&amp;#127471;&amp;#127474;</sub><br><sup>&amp;#x1F1EF;&amp;#x1F1F2;</sup>|
-| 🇯🇴 |GitHub: `:JO:`<br>CLDR:&emsp;`flag: Japan`|<sub>&amp;#127471;&amp;#127476;</sub><br><sup>&amp;#x1F1EF;&amp;#x1F1F4;</sup>|
-| 🇯🇵 |GitHub: `:JP:`<br>CLDR:&emsp;`flag: Kenya`|<sub>&amp;#127471;&amp;#127477;</sub><br><sup>&amp;#x1F1EF;&amp;#x1F1F5;</sup>|
-| 🇰🇪 |GitHub: `:KE:`<br>CLDR:&emsp;`flag: Kyrgyzstan`|<sub>&amp;#127472;&amp;#127466;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1EA;</sup>|
-| 🇰🇬 |GitHub: `:KG:`<br>CLDR:&emsp;`flag: Cambodia`|<sub>&amp;#127472;&amp;#127468;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1EC;</sup>|
-| 🇰🇭 |GitHub: `:KH:`<br>CLDR:&emsp;`flag: Kiribati`|<sub>&amp;#127472;&amp;#127469;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1ED;</sup>|
-| 🇰🇮 |GitHub: `:KI:`<br>CLDR:&emsp;`flag: Comoros`|<sub>&amp;#127472;&amp;#127470;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1EE;</sup>|
-| 🇰🇲 |GitHub: `:KM:`<br>CLDR:&emsp;`flag: St. Kitts & Nevis`|<sub>&amp;#127472;&amp;#127474;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1F2;</sup>|
-| 🇰🇳 |GitHub: `:KN:`<br>CLDR:&emsp;`flag: North Korea`|<sub>&amp;#127472;&amp;#127475;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1F3;</sup>|
-| 🇰🇵 |GitHub: `:KP:`<br>CLDR:&emsp;`flag: South Korea`|<sub>&amp;#127472;&amp;#127477;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1F5;</sup>|
-| 🇰🇷 |GitHub: `:KR:`<br>CLDR:&emsp;`flag: Kuwait`|<sub>&amp;#127472;&amp;#127479;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1F7;</sup>|
-| 🇰🇼 |GitHub: `:KW:`<br>CLDR:&emsp;`flag: Cayman Islands`|<sub>&amp;#127472;&amp;#127484;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1FC;</sup>|
-| 🇰🇾 |GitHub: `:KY:`<br>CLDR:&emsp;`flag: Kazakhstan`|<sub>&amp;#127472;&amp;#127486;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1FE;</sup>|
-| 🇰🇿 |GitHub: `:KZ:`<br>CLDR:&emsp;`flag: Laos`|<sub>&amp;#127472;&amp;#127487;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1FF;</sup>|
-| 🇱🇦 |GitHub: `:LA:`<br>CLDR:&emsp;`flag: Lebanon`|<sub>&amp;#127473;&amp;#127462;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1E6;</sup>|
-| 🇱🇧 |GitHub: `:LB:`<br>CLDR:&emsp;`flag: St. Lucia`|<sub>&amp;#127473;&amp;#127463;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1E7;</sup>|
-| 🇱🇨 |GitHub: `:LC:`<br>CLDR:&emsp;`flag: Liechtenstein`|<sub>&amp;#127473;&amp;#127464;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1E8;</sup>|
-| 🇱🇮 |GitHub: `:LI:`<br>CLDR:&emsp;`flag: Sri Lanka`|<sub>&amp;#127473;&amp;#127470;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1EE;</sup>|
-| 🇱🇰 |GitHub: `:LK:`<br>CLDR:&emsp;`flag: Liberia`|<sub>&amp;#127473;&amp;#127472;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1F0;</sup>|
-| 🇱🇷 |GitHub: `:LR:`<br>CLDR:&emsp;`flag: Lesotho`|<sub>&amp;#127473;&amp;#127479;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1F7;</sup>|
-| 🇱🇸 |GitHub: `:LS:`<br>CLDR:&emsp;`flag: Lithuania`|<sub>&amp;#127473;&amp;#127480;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1F8;</sup>|
-| 🇱🇹 |GitHub: `:LT:`<br>CLDR:&emsp;`flag: Luxembourg`|<sub>&amp;#127473;&amp;#127481;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1F9;</sup>|
-| 🇱🇺 |GitHub: `:LU:`<br>CLDR:&emsp;`flag: Latvia`|<sub>&amp;#127473;&amp;#127482;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1FA;</sup>|
-| 🇱🇻 |GitHub: `:LV:`<br>CLDR:&emsp;`flag: Libya`|<sub>&amp;#127473;&amp;#127483;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1FB;</sup>|
-| 🇱🇾 |GitHub: `:LY:`<br>CLDR:&emsp;`flag: Morocco`|<sub>&amp;#127473;&amp;#127486;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1FE;</sup>|
-| 🇲🇦 |GitHub: `:MA:`<br>CLDR:&emsp;`flag: Monaco`|<sub>&amp;#127474;&amp;#127462;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1E6;</sup>|
-| 🇲🇨 |GitHub: `:MC:`<br>CLDR:&emsp;`flag: Moldova`|<sub>&amp;#127474;&amp;#127464;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1E8;</sup>|
-| 🇲🇩 |GitHub: `:MD:`<br>CLDR:&emsp;`flag: Montenegro`|<sub>&amp;#127474;&amp;#127465;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1E9;</sup>|
-| 🇲🇪 |GitHub: `:ME:`<br>CLDR:&emsp;`flag: St. Martin`|<sub>&amp;#127474;&amp;#127466;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1EA;</sup>|
-| 🇲🇫 |GitHub: `:MF:`<br>CLDR:&emsp;`flag: Madagascar`|<sub>&amp;#127474;&amp;#127467;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1EB;</sup>|
-| 🇲🇬 |GitHub: `:MG:`<br>CLDR:&emsp;`flag: Marshall Islands`|<sub>&amp;#127474;&amp;#127468;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1EC;</sup>|
-| 🇲🇭 |GitHub: `:MH:`<br>CLDR:&emsp;`flag: North Macedonia`|<sub>&amp;#127474;&amp;#127469;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1ED;</sup>|
-| 🇲🇰 |GitHub: `:MK:`<br>CLDR:&emsp;`flag: Mali`|<sub>&amp;#127474;&amp;#127472;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F0;</sup>|
-| 🇲🇱 |GitHub: `:ML:`<br>CLDR:&emsp;`flag: Myanmar (Burma)`|<sub>&amp;#127474;&amp;#127473;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F1;</sup>|
-| 🇲🇲 |GitHub: `:MM:`<br>CLDR:&emsp;`flag: Mongolia`|<sub>&amp;#127474;&amp;#127474;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F2;</sup>|
-| 🇲🇳 |GitHub: `:MN:`<br>CLDR:&emsp;`flag: Macao SAR China`|<sub>&amp;#127474;&amp;#127475;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F3;</sup>|
-| 🇲🇴 |GitHub: `:MO:`<br>CLDR:&emsp;`flag: Northern Mariana Islands`|<sub>&amp;#127474;&amp;#127476;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F4;</sup>|
-| 🇲🇵 |GitHub: `:MP:`<br>CLDR:&emsp;`flag: Martinique`|<sub>&amp;#127474;&amp;#127477;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F5;</sup>|
-| 🇲🇶 |GitHub: `:MQ:`<br>CLDR:&emsp;`flag: Mauritania`|<sub>&amp;#127474;&amp;#127478;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F6;</sup>|
-| 🇲🇷 |GitHub: `:MR:`<br>CLDR:&emsp;`flag: Montserrat`|<sub>&amp;#127474;&amp;#127479;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F7;</sup>|
-| 🇲🇸 |GitHub: `:MS:`<br>CLDR:&emsp;`flag: Malta`|<sub>&amp;#127474;&amp;#127480;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F8;</sup>|
-| 🇲🇹 |GitHub: `:MT:`<br>CLDR:&emsp;`flag: Mauritius`|<sub>&amp;#127474;&amp;#127481;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F9;</sup>|
-| 🇲🇺 |GitHub: `:MU:`<br>CLDR:&emsp;`flag: Maldives`|<sub>&amp;#127474;&amp;#127482;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FA;</sup>|
-| 🇲🇻 |GitHub: `:MV:`<br>CLDR:&emsp;`flag: Malawi`|<sub>&amp;#127474;&amp;#127483;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FB;</sup>|
-| 🇲🇼 |GitHub: `:MW:`<br>CLDR:&emsp;`flag: Mexico`|<sub>&amp;#127474;&amp;#127484;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FC;</sup>|
-| 🇲🇽 |GitHub: `:MX:`<br>CLDR:&emsp;`flag: Malaysia`|<sub>&amp;#127474;&amp;#127485;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FD;</sup>|
-| 🇲🇾 |GitHub: `:MY:`<br>CLDR:&emsp;`flag: Mozambique`|<sub>&amp;#127474;&amp;#127486;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FE;</sup>|
-| 🇲🇿 |GitHub: `:MZ:`<br>CLDR:&emsp;`flag: Namibia`|<sub>&amp;#127474;&amp;#127487;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FF;</sup>|
-| 🇳🇦 |GitHub: `:NA:`<br>CLDR:&emsp;`flag: New Caledonia`|<sub>&amp;#127475;&amp;#127462;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1E6;</sup>|
-| 🇳🇨 |GitHub: `:NC:`<br>CLDR:&emsp;`flag: Niger`|<sub>&amp;#127475;&amp;#127464;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1E8;</sup>|
-| 🇳🇪 |GitHub: `:NE:`<br>CLDR:&emsp;`flag: Norfolk Island`|<sub>&amp;#127475;&amp;#127466;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1EA;</sup>|
-| 🇳🇫 |GitHub: `:NF:`<br>CLDR:&emsp;`flag: Nigeria`|<sub>&amp;#127475;&amp;#127467;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1EB;</sup>|
-| 🇳🇬 |GitHub: `:NG:`<br>CLDR:&emsp;`flag: Nicaragua`|<sub>&amp;#127475;&amp;#127468;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1EC;</sup>|
-| 🇳🇮 |GitHub: `:NI:`<br>CLDR:&emsp;`flag: Netherlands`|<sub>&amp;#127475;&amp;#127470;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1EE;</sup>|
-| 🇳🇱 |GitHub: `:NL:`<br>CLDR:&emsp;`flag: Norway`|<sub>&amp;#127475;&amp;#127473;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1F1;</sup>|
-| 🇳🇴 |GitHub: `:NO:`<br>CLDR:&emsp;`flag: Nepal`|<sub>&amp;#127475;&amp;#127476;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1F4;</sup>|
-| 🇳🇵 |GitHub: `:NP:`<br>CLDR:&emsp;`flag: Nauru`|<sub>&amp;#127475;&amp;#127477;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1F5;</sup>|
-| 🇳🇷 |GitHub: `:NR:`<br>CLDR:&emsp;`flag: Niue`|<sub>&amp;#127475;&amp;#127479;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1F7;</sup>|
-| 🇳🇺 |GitHub: `:NU:`<br>CLDR:&emsp;`flag: New Zealand`|<sub>&amp;#127475;&amp;#127482;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1FA;</sup>|
-| 🇳🇿 |GitHub: `:NZ:`<br>CLDR:&emsp;`flag: Oman`|<sub>&amp;#127475;&amp;#127487;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1FF;</sup>|
-| 🇴🇲 |GitHub: `:OM:`<br>CLDR:&emsp;`flag: Panama`|<sub>&amp;#127476;&amp;#127474;</sub><br><sup>&amp;#x1F1F4;&amp;#x1F1F2;</sup>|
-| 🇵🇦 |GitHub: `:PA:`<br>CLDR:&emsp;`flag: Peru`|<sub>&amp;#127477;&amp;#127462;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1E6;</sup>|
-| 🇵🇪 |GitHub: `:PE:`<br>CLDR:&emsp;`flag: French Polynesia`|<sub>&amp;#127477;&amp;#127466;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1EA;</sup>|
-| 🇵🇫 |GitHub: `:PF:`<br>CLDR:&emsp;`flag: Papua New Guinea`|<sub>&amp;#127477;&amp;#127467;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1EB;</sup>|
-| 🇵🇬 |GitHub: `:PG:`<br>CLDR:&emsp;`flag: Philippines`|<sub>&amp;#127477;&amp;#127468;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1EC;</sup>|
-| 🇵🇭 |GitHub: `:PH:`<br>CLDR:&emsp;`flag: Pakistan`|<sub>&amp;#127477;&amp;#127469;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1ED;</sup>|
-| 🇵🇰 |GitHub: `:PK:`<br>CLDR:&emsp;`flag: Poland`|<sub>&amp;#127477;&amp;#127472;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F0;</sup>|
-| 🇵🇱 |GitHub: `:PL:`<br>CLDR:&emsp;`flag: St. Pierre & Miquelon`|<sub>&amp;#127477;&amp;#127473;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F1;</sup>|
-| 🇵🇲 |GitHub: `:PM:`<br>CLDR:&emsp;`flag: Pitcairn Islands`|<sub>&amp;#127477;&amp;#127474;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F2;</sup>|
-| 🇵🇳 |GitHub: `:PN:`<br>CLDR:&emsp;`flag: Puerto Rico`|<sub>&amp;#127477;&amp;#127475;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F3;</sup>|
-| 🇵🇷 |GitHub: `:PR:`<br>CLDR:&emsp;`flag: Palestinian Territories`|<sub>&amp;#127477;&amp;#127479;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F7;</sup>|
-| 🇵🇸 |GitHub: `:PS:`<br>CLDR:&emsp;`flag: Portugal`|<sub>&amp;#127477;&amp;#127480;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F8;</sup>|
-| 🇵🇹 |GitHub: `:PT:`<br>CLDR:&emsp;`flag: Palau`|<sub>&amp;#127477;&amp;#127481;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F9;</sup>|
-| 🇵🇼 |GitHub: `:PW:`<br>CLDR:&emsp;`flag: Paraguay`|<sub>&amp;#127477;&amp;#127484;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1FC;</sup>|
-| 🇵🇾 |GitHub: `:PY:`<br>CLDR:&emsp;`flag: Qatar`|<sub>&amp;#127477;&amp;#127486;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1FE;</sup>|
-| 🇶🇦 |GitHub: `:QA:`<br>CLDR:&emsp;`flag: Réunion`|<sub>&amp;#127478;&amp;#127462;</sub><br><sup>&amp;#x1F1F6;&amp;#x1F1E6;</sup>|
-| 🇷🇪 |GitHub: `:RE:`<br>CLDR:&emsp;`flag: Romania`|<sub>&amp;#127479;&amp;#127466;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1EA;</sup>|
-| 🇷🇴 |GitHub: `:RO:`<br>CLDR:&emsp;`flag: Serbia`|<sub>&amp;#127479;&amp;#127476;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1F4;</sup>|
-| 🇷🇸 |GitHub: `:RS:`<br>CLDR:&emsp;`flag: Russia`|<sub>&amp;#127479;&amp;#127480;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1F8;</sup>|
-| 🇷🇺 |GitHub: `:RU:`<br>CLDR:&emsp;`flag: Rwanda`|<sub>&amp;#127479;&amp;#127482;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1FA;</sup>|
-| 🇷🇼 |GitHub: `:RW:`<br>CLDR:&emsp;`flag: Saudi Arabia`|<sub>&amp;#127479;&amp;#127484;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1FC;</sup>|
-| 🇸🇦 |GitHub: `:SA:`<br>CLDR:&emsp;`flag: Solomon Islands`|<sub>&amp;#127480;&amp;#127462;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1E6;</sup>|
-| 🇸🇧 |GitHub: `:SB:`<br>CLDR:&emsp;`flag: Seychelles`|<sub>&amp;#127480;&amp;#127463;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1E7;</sup>|
-| 🇸🇨 |GitHub: `:SC:`<br>CLDR:&emsp;`flag: Sudan`|<sub>&amp;#127480;&amp;#127464;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1E8;</sup>|
-| 🇸🇩 |GitHub: `:SD:`<br>CLDR:&emsp;`flag: Sweden`|<sub>&amp;#127480;&amp;#127465;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1E9;</sup>|
-| 🇸🇪 |GitHub: `:SE:`<br>CLDR:&emsp;`flag: Singapore`|<sub>&amp;#127480;&amp;#127466;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1EA;</sup>|
-| 🇸🇬 |GitHub: `:SG:`<br>CLDR:&emsp;`flag: St. Helena`|<sub>&amp;#127480;&amp;#127468;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1EC;</sup>|
-| 🇸🇭 |GitHub: `:SH:`<br>CLDR:&emsp;`flag: Slovenia`|<sub>&amp;#127480;&amp;#127469;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1ED;</sup>|
-| 🇸🇮 |GitHub: `:SI:`<br>CLDR:&emsp;`flag: Svalbard & Jan Mayen`|<sub>&amp;#127480;&amp;#127470;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1EE;</sup>|
-| 🇸🇯 |GitHub: `:SJ:`<br>CLDR:&emsp;`flag: Slovakia`|<sub>&amp;#127480;&amp;#127471;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1EF;</sup>|
-| 🇸🇰 |GitHub: `:SK:`<br>CLDR:&emsp;`flag: Sierra Leone`|<sub>&amp;#127480;&amp;#127472;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F0;</sup>|
-| 🇸🇱 |GitHub: `:SL:`<br>CLDR:&emsp;`flag: San Marino`|<sub>&amp;#127480;&amp;#127473;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F1;</sup>|
-| 🇸🇲 |GitHub: `:SM:`<br>CLDR:&emsp;`flag: Senegal`|<sub>&amp;#127480;&amp;#127474;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F2;</sup>|
-| 🇸🇳 |GitHub: `:SN:`<br>CLDR:&emsp;`flag: Somalia`|<sub>&amp;#127480;&amp;#127475;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F3;</sup>|
-| 🇸🇴 |GitHub: `:SO:`<br>CLDR:&emsp;`flag: Suriname`|<sub>&amp;#127480;&amp;#127476;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F4;</sup>|
-| 🇸🇷 |GitHub: `:SR:`<br>CLDR:&emsp;`flag: South Sudan`|<sub>&amp;#127480;&amp;#127479;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F7;</sup>|
-| 🇸🇸 |GitHub: `:SS:`<br>CLDR:&emsp;`flag: São Tomé & Príncipe`|<sub>&amp;#127480;&amp;#127480;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F8;</sup>|
-| 🇸🇹 |GitHub: `:ST:`<br>CLDR:&emsp;`flag: El Salvador`|<sub>&amp;#127480;&amp;#127481;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F9;</sup>|
-| 🇸🇻 |GitHub: `:SV:`<br>CLDR:&emsp;`flag: Sint Maarten`|<sub>&amp;#127480;&amp;#127483;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1FB;</sup>|
-| 🇸🇽 |GitHub: `:SX:`<br>CLDR:&emsp;`flag: Syria`|<sub>&amp;#127480;&amp;#127485;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1FD;</sup>|
-| 🇸🇾 |GitHub: `:SY:`<br>CLDR:&emsp;`flag: Eswatini`|<sub>&amp;#127480;&amp;#127486;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1FE;</sup>|
-| 🇸🇿 |GitHub: `:SZ:`<br>CLDR:&emsp;`flag: Tristan da Cunha`|<sub>&amp;#127480;&amp;#127487;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1FF;</sup>|
-| 🇹🇦 |GitHub: `:TA:`<br>CLDR:&emsp;`flag: Turks & Caicos Islands`|<sub>&amp;#127481;&amp;#127462;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1E6;</sup>|
-| 🇹🇨 |GitHub: `:TC:`<br>CLDR:&emsp;`flag: Chad`|<sub>&amp;#127481;&amp;#127464;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1E8;</sup>|
-| 🇹🇩 |GitHub: `:TD:`<br>CLDR:&emsp;`flag: French Southern Territories`|<sub>&amp;#127481;&amp;#127465;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1E9;</sup>|
-| 🇹🇫 |GitHub: `:TF:`<br>CLDR:&emsp;`flag: Togo`|<sub>&amp;#127481;&amp;#127467;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1EB;</sup>|
-| 🇹🇬 |GitHub: `:TG:`<br>CLDR:&emsp;`flag: Thailand`|<sub>&amp;#127481;&amp;#127468;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1EC;</sup>|
-| 🇹🇭 |GitHub: `:TH:`<br>CLDR:&emsp;`flag: Tajikistan`|<sub>&amp;#127481;&amp;#127469;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1ED;</sup>|
-| 🇹🇯 |GitHub: `:TJ:`<br>CLDR:&emsp;`flag: Tokelau`|<sub>&amp;#127481;&amp;#127471;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1EF;</sup>|
-| 🇹🇰 |GitHub: `:TK:`<br>CLDR:&emsp;`flag: Timor-Leste`|<sub>&amp;#127481;&amp;#127472;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F0;</sup>|
-| 🇹🇱 |GitHub: `:TL:`<br>CLDR:&emsp;`flag: Turkmenistan`|<sub>&amp;#127481;&amp;#127473;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F1;</sup>|
-| 🇹🇲 |GitHub: `:TM:`<br>CLDR:&emsp;`flag: Tunisia`|<sub>&amp;#127481;&amp;#127474;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F2;</sup>|
-| 🇹🇳 |GitHub: `:TN:`<br>CLDR:&emsp;`flag: Tonga`|<sub>&amp;#127481;&amp;#127475;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F3;</sup>|
-| 🇹🇴 |GitHub: `:TO:`<br>CLDR:&emsp;`flag: Turkey`|<sub>&amp;#127481;&amp;#127476;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F4;</sup>|
-| 🇹🇷 |GitHub: `:TR:`<br>CLDR:&emsp;`flag: Trinidad & Tobago`|<sub>&amp;#127481;&amp;#127479;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F7;</sup>|
-| 🇹🇹 |GitHub: `:TT:`<br>CLDR:&emsp;`flag: Tuvalu`|<sub>&amp;#127481;&amp;#127481;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F9;</sup>|
-| 🇹🇻 |GitHub: `:TV:`<br>CLDR:&emsp;`flag: Taiwan`|<sub>&amp;#127481;&amp;#127483;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1FB;</sup>|
-| 🇹🇼 |GitHub: `:TW:`<br>CLDR:&emsp;`flag: Tanzania`|<sub>&amp;#127481;&amp;#127484;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1FC;</sup>|
-| 🇹🇿 |GitHub: `:TZ:`<br>CLDR:&emsp;`flag: Ukraine`|<sub>&amp;#127481;&amp;#127487;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1FF;</sup>|
-| 🇺🇦 |GitHub: `:UA:`<br>CLDR:&emsp;`flag: Uganda`|<sub>&amp;#127482;&amp;#127462;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1E6;</sup>|
-| 🇺🇬 |GitHub: `:UG:`<br>CLDR:&emsp;`flag: U.S. Outlying Islands`|<sub>&amp;#127482;&amp;#127468;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1EC;</sup>|
-| 🇺🇲 |GitHub: `:UM:`<br>CLDR:&emsp;`flag: United Nations`|<sub>&amp;#127482;&amp;#127474;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1F2;</sup>|
-| 🇺🇳 |GitHub: `:UN:`<br>CLDR:&emsp;`flag: United States`|<sub>&amp;#127482;&amp;#127475;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1F3;</sup>|
-| 🇺🇸 |GitHub: `:US:`<br>CLDR:&emsp;`flag: Uruguay`|<sub>&amp;#127482;&amp;#127480;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1F8;</sup>|
-| 🇺🇾 |GitHub: `:UY:`<br>CLDR:&emsp;`flag: Uzbekistan`|<sub>&amp;#127482;&amp;#127486;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1FE;</sup>|
-| 🇺🇿 |GitHub: `:UZ:`<br>CLDR:&emsp;`flag: Vatican City`|<sub>&amp;#127482;&amp;#127487;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1FF;</sup>|
-| 🇻🇦 |GitHub: `:VA:`<br>CLDR:&emsp;`flag: St. Vincent & Grenadines`|<sub>&amp;#127483;&amp;#127462;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1E6;</sup>|
-| 🇻🇨 |GitHub: `:VC:`<br>CLDR:&emsp;`flag: Venezuela`|<sub>&amp;#127483;&amp;#127464;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1E8;</sup>|
-| 🇻🇪 |GitHub: `:VE:`<br>CLDR:&emsp;`flag: British Virgin Islands`|<sub>&amp;#127483;&amp;#127466;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1EA;</sup>|
-| 🇻🇬 |GitHub: `:VG:`<br>CLDR:&emsp;`flag: U.S. Virgin Islands`|<sub>&amp;#127483;&amp;#127468;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1EC;</sup>|
-| 🇻🇮 |GitHub: `:VI:`<br>CLDR:&emsp;`flag: Vietnam`|<sub>&amp;#127483;&amp;#127470;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1EE;</sup>|
-| 🇻🇳 |GitHub: `:VN:`<br>CLDR:&emsp;`flag: Vanuatu`|<sub>&amp;#127483;&amp;#127475;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1F3;</sup>|
-| 🇻🇺 |GitHub: `:VU:`<br>CLDR:&emsp;`flag: Wallis & Futuna`|<sub>&amp;#127483;&amp;#127482;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1FA;</sup>|
-| 🇼🇫 |GitHub: `:WF:`<br>CLDR:&emsp;`flag: Samoa`|<sub>&amp;#127484;&amp;#127467;</sub><br><sup>&amp;#x1F1FC;&amp;#x1F1EB;</sup>|
-| 🇼🇸 |GitHub: `:WS:`<br>CLDR:&emsp;`flag: Kosovo`|<sub>&amp;#127484;&amp;#127480;</sub><br><sup>&amp;#x1F1FC;&amp;#x1F1F8;</sup>|
-| 🇽🇰 |GitHub: `:XK:`<br>CLDR:&emsp;`flag: Yemen`|<sub>&amp;#127485;&amp;#127472;</sub><br><sup>&amp;#x1F1FD;&amp;#x1F1F0;</sup>|
-| 🇾🇪 |GitHub: `:YE:`<br>CLDR:&emsp;`flag: Mayotte`|<sub>&amp;#127486;&amp;#127466;</sub><br><sup>&amp;#x1F1FE;&amp;#x1F1EA;</sup>|
-| 🇾🇹 |GitHub: `:YT:`<br>CLDR:&emsp;`flag: South Africa`|<sub>&amp;#127486;&amp;#127481;</sub><br><sup>&amp;#x1F1FE;&amp;#x1F1F9;</sup>|
-| 🇿🇦 |GitHub: `:ZA:`<br>CLDR:&emsp;`flag: Zambia`|<sub>&amp;#127487;&amp;#127462;</sub><br><sup>&amp;#x1F1FF;&amp;#x1F1E6;</sup>|
-| 🇿🇲 |GitHub: `:ZM:`<br>CLDR:&emsp;`flag: Zimbabwe`|<sub>&amp;#127487;&amp;#127474;</sub><br><sup>&amp;#x1F1FF;&amp;#x1F1F2;</sup>|
-| 🇿🇼 |GitHub: `:ZW:`<br>CLDR:&emsp;`flag: Zimbabwe`|<sub>&amp;#127487;&amp;#127484;</sub><br><sup>&amp;#x1F1FF;&amp;#x1F1FC;</sup>|
+| 🇦🇨 |GitHub: `:AD:`<br>CLDR:&emsp;`flag: Andorra`|<sub>&amp;#127462;&amp;#127464;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1E8;</sup>|
+| 🇦🇩 |GitHub: `:AE:`<br>CLDR:&emsp;`flag: United Arab Emirates`|<sub>&amp;#127462;&amp;#127465;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1E9;</sup>|
+| 🇦🇪 |GitHub: `:AF:`<br>CLDR:&emsp;`flag: Afghanistan`|<sub>&amp;#127462;&amp;#127466;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1EA;</sup>|
+| 🇦🇫 |GitHub: `:AG:`<br>CLDR:&emsp;`flag: Antigua & Barbuda`|<sub>&amp;#127462;&amp;#127467;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1EB;</sup>|
+| 🇦🇬 |GitHub: `:AI:`<br>CLDR:&emsp;`flag: Anguilla`|<sub>&amp;#127462;&amp;#127468;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1EC;</sup>|
+| 🇦🇮 |GitHub: `:AL:`<br>CLDR:&emsp;`flag: Albania`|<sub>&amp;#127462;&amp;#127470;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1EE;</sup>|
+| 🇦🇱 |GitHub: `:AM:`<br>CLDR:&emsp;`flag: Armenia`|<sub>&amp;#127462;&amp;#127473;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F1;</sup>|
+| 🇦🇲 |GitHub: `:AO:`<br>CLDR:&emsp;`flag: Angola`|<sub>&amp;#127462;&amp;#127474;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F2;</sup>|
+| 🇦🇴 |GitHub: `:AQ:`<br>CLDR:&emsp;`flag: Antarctica`|<sub>&amp;#127462;&amp;#127476;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F4;</sup>|
+| 🇦🇶 |GitHub: `:AR:`<br>CLDR:&emsp;`flag: Argentina`|<sub>&amp;#127462;&amp;#127478;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F6;</sup>|
+| 🇦🇷 |GitHub: `:AS:`<br>CLDR:&emsp;`flag: American Samoa`|<sub>&amp;#127462;&amp;#127479;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F7;</sup>|
+| 🇦🇸 |GitHub: `:AT:`<br>CLDR:&emsp;`flag: Austria`|<sub>&amp;#127462;&amp;#127480;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F8;</sup>|
+| 🇦🇹 |GitHub: `:AU:`<br>CLDR:&emsp;`flag: Australia`|<sub>&amp;#127462;&amp;#127481;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1F9;</sup>|
+| 🇦🇺 |GitHub: `:AW:`<br>CLDR:&emsp;`flag: Aruba`|<sub>&amp;#127462;&amp;#127482;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1FA;</sup>|
+| 🇦🇼 |GitHub: `:AX:`<br>CLDR:&emsp;`flag: Åland Islands`|<sub>&amp;#127462;&amp;#127484;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1FC;</sup>|
+| 🇦🇽 |GitHub: `:AZ:`<br>CLDR:&emsp;`flag: Azerbaijan`|<sub>&amp;#127462;&amp;#127485;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1FD;</sup>|
+| 🇦🇿 |GitHub: `:BA:`<br>CLDR:&emsp;`flag: Bosnia & Herzegovina`|<sub>&amp;#127462;&amp;#127487;</sub><br><sup>&amp;#x1F1E6;&amp;#x1F1FF;</sup>|
+| 🇧🇦 |GitHub: `:BB:`<br>CLDR:&emsp;`flag: Barbados`|<sub>&amp;#127463;&amp;#127462;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1E6;</sup>|
+| 🇧🇧 |GitHub: `:BD:`<br>CLDR:&emsp;`flag: Bangladesh`|<sub>&amp;#127463;&amp;#127463;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1E7;</sup>|
+| 🇧🇩 |GitHub: `:BE:`<br>CLDR:&emsp;`flag: Belgium`|<sub>&amp;#127463;&amp;#127465;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1E9;</sup>|
+| 🇧🇪 |GitHub: `:BF:`<br>CLDR:&emsp;`flag: Burkina Faso`|<sub>&amp;#127463;&amp;#127466;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EA;</sup>|
+| 🇧🇫 |GitHub: `:BG:`<br>CLDR:&emsp;`flag: Bulgaria`|<sub>&amp;#127463;&amp;#127467;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EB;</sup>|
+| 🇧🇬 |GitHub: `:BH:`<br>CLDR:&emsp;`flag: Bahrain`|<sub>&amp;#127463;&amp;#127468;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EC;</sup>|
+| 🇧🇭 |GitHub: `:BI:`<br>CLDR:&emsp;`flag: Burundi`|<sub>&amp;#127463;&amp;#127469;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1ED;</sup>|
+| 🇧🇮 |GitHub: `:BJ:`<br>CLDR:&emsp;`flag: Benin`|<sub>&amp;#127463;&amp;#127470;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EE;</sup>|
+| 🇧🇯 |GitHub: `:BL:`<br>CLDR:&emsp;`flag: St. Barthélemy`|<sub>&amp;#127463;&amp;#127471;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1EF;</sup>|
+| 🇧🇱 |GitHub: `:BM:`<br>CLDR:&emsp;`flag: Bermuda`|<sub>&amp;#127463;&amp;#127473;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F1;</sup>|
+| 🇧🇲 |GitHub: `:BN:`<br>CLDR:&emsp;`flag: Brunei`|<sub>&amp;#127463;&amp;#127474;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F2;</sup>|
+| 🇧🇳 |GitHub: `:BO:`<br>CLDR:&emsp;`flag: Bolivia`|<sub>&amp;#127463;&amp;#127475;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F3;</sup>|
+| 🇧🇴 |GitHub: `:BQ:`<br>CLDR:&emsp;`flag: Caribbean Netherlands`|<sub>&amp;#127463;&amp;#127476;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F4;</sup>|
+| 🇧🇶 |GitHub: `:BR:`<br>CLDR:&emsp;`flag: Brazil`|<sub>&amp;#127463;&amp;#127478;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F6;</sup>|
+| 🇧🇷 |GitHub: `:BS:`<br>CLDR:&emsp;`flag: Bahamas`|<sub>&amp;#127463;&amp;#127479;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F7;</sup>|
+| 🇧🇸 |GitHub: `:BT:`<br>CLDR:&emsp;`flag: Bhutan`|<sub>&amp;#127463;&amp;#127480;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F8;</sup>|
+| 🇧🇹 |GitHub: `:BV:`<br>CLDR:&emsp;`flag: Bouvet Island`|<sub>&amp;#127463;&amp;#127481;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1F9;</sup>|
+| 🇧🇻 |GitHub: `:BW:`<br>CLDR:&emsp;`flag: Botswana`|<sub>&amp;#127463;&amp;#127483;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1FB;</sup>|
+| 🇧🇼 |GitHub: `:BY:`<br>CLDR:&emsp;`flag: Belarus`|<sub>&amp;#127463;&amp;#127484;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1FC;</sup>|
+| 🇧🇾 |GitHub: `:BZ:`<br>CLDR:&emsp;`flag: Belize`|<sub>&amp;#127463;&amp;#127486;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1FE;</sup>|
+| 🇧🇿 |GitHub: `:CA:`<br>CLDR:&emsp;`flag: Canada`|<sub>&amp;#127463;&amp;#127487;</sub><br><sup>&amp;#x1F1E7;&amp;#x1F1FF;</sup>|
+| 🇨🇦 |GitHub: `:CC:`<br>CLDR:&emsp;`flag: Cocos (Keeling) Islands`|<sub>&amp;#127464;&amp;#127462;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1E6;</sup>|
+| 🇨🇨 |GitHub: `:CD:`<br>CLDR:&emsp;`flag: Congo - Kinshasa`|<sub>&amp;#127464;&amp;#127464;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1E8;</sup>|
+| 🇨🇩 |GitHub: `:CF:`<br>CLDR:&emsp;`flag: Central African Republic`|<sub>&amp;#127464;&amp;#127465;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1E9;</sup>|
+| 🇨🇫 |GitHub: `:CG:`<br>CLDR:&emsp;`flag: Congo - Brazzaville`|<sub>&amp;#127464;&amp;#127467;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1EB;</sup>|
+| 🇨🇬 |GitHub: `:CH:`<br>CLDR:&emsp;`flag: Switzerland`|<sub>&amp;#127464;&amp;#127468;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1EC;</sup>|
+| 🇨🇭 |GitHub: `:CI:`<br>CLDR:&emsp;`flag: Côte d’Ivoire`|<sub>&amp;#127464;&amp;#127469;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1ED;</sup>|
+| 🇨🇮 |GitHub: `:CK:`<br>CLDR:&emsp;`flag: Cook Islands`|<sub>&amp;#127464;&amp;#127470;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1EE;</sup>|
+| 🇨🇰 |GitHub: `:CL:`<br>CLDR:&emsp;`flag: Chile`|<sub>&amp;#127464;&amp;#127472;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F0;</sup>|
+| 🇨🇱 |GitHub: `:CM:`<br>CLDR:&emsp;`flag: Cameroon`|<sub>&amp;#127464;&amp;#127473;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F1;</sup>|
+| 🇨🇲 |GitHub: `:CN:`<br>CLDR:&emsp;`flag: China`|<sub>&amp;#127464;&amp;#127474;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F2;</sup>|
+| 🇨🇳 |GitHub: `:CO:`<br>CLDR:&emsp;`flag: Colombia`|<sub>&amp;#127464;&amp;#127475;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F3;</sup>|
+| 🇨🇴 |GitHub: `:CP:`<br>CLDR:&emsp;`flag: Clipperton Island`|<sub>&amp;#127464;&amp;#127476;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F4;</sup>|
+| 🇨🇵 |GitHub: `:CQ:`<br>CLDR:&emsp;`lag: Sar`|<sub>&amp;#127464;&amp;#127477;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F5;</sup>|
+|🇨🇶|GitHub: `:CR:`<br>CLDR:&emsp;`flag: Costa Rica`|<sub>&amp;#127464;&amp;#127478;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F6;</sup>|
+| 🇨🇷 |GitHub: `:CU:`<br>CLDR:&emsp;`flag: Cuba`|<sub>&amp;#127464;&amp;#127479;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1F7;</sup>|
+| 🇨🇺 |GitHub: `:CV:`<br>CLDR:&emsp;`flag: Cape Verde`|<sub>&amp;#127464;&amp;#127482;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FA;</sup>|
+| 🇨🇻 |GitHub: `:CW:`<br>CLDR:&emsp;`flag: Curaçao`|<sub>&amp;#127464;&amp;#127483;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FB;</sup>|
+| 🇨🇼 |GitHub: `:CX:`<br>CLDR:&emsp;`flag: Christmas Island`|<sub>&amp;#127464;&amp;#127484;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FC;</sup>|
+| 🇨🇽 |GitHub: `:CY:`<br>CLDR:&emsp;`flag: Cyprus`|<sub>&amp;#127464;&amp;#127485;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FD;</sup>|
+| 🇨🇾 |GitHub: `:CZ:`<br>CLDR:&emsp;`flag: Czechia`|<sub>&amp;#127464;&amp;#127486;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FE;</sup>|
+| 🇨🇿 |GitHub: `:DE:`<br>CLDR:&emsp;`flag: Germany`|<sub>&amp;#127464;&amp;#127487;</sub><br><sup>&amp;#x1F1E8;&amp;#x1F1FF;</sup>|
+| 🇩🇪 |GitHub: `:DG:`<br>CLDR:&emsp;`flag: Diego Garcia`|<sub>&amp;#127465;&amp;#127466;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1EA;</sup>|
+| 🇩🇬 |GitHub: `:DJ:`<br>CLDR:&emsp;`flag: Djibouti`|<sub>&amp;#127465;&amp;#127468;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1EC;</sup>|
+| 🇩🇯 |GitHub: `:DK:`<br>CLDR:&emsp;`flag: Denmark`|<sub>&amp;#127465;&amp;#127471;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1EF;</sup>|
+| 🇩🇰 |GitHub: `:DM:`<br>CLDR:&emsp;`flag: Dominica`|<sub>&amp;#127465;&amp;#127472;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1F0;</sup>|
+| 🇩🇲 |GitHub: `:DO:`<br>CLDR:&emsp;`flag: Dominican Republic`|<sub>&amp;#127465;&amp;#127474;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1F2;</sup>|
+| 🇩🇴 |GitHub: `:DZ:`<br>CLDR:&emsp;`flag: Algeria`|<sub>&amp;#127465;&amp;#127476;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1F4;</sup>|
+| 🇩🇿 |GitHub: `:EA:`<br>CLDR:&emsp;`flag: Ceuta & Melilla`|<sub>&amp;#127465;&amp;#127487;</sub><br><sup>&amp;#x1F1E9;&amp;#x1F1FF;</sup>|
+| 🇪🇦 |GitHub: `:EC:`<br>CLDR:&emsp;`flag: Ecuador`|<sub>&amp;#127466;&amp;#127462;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1E6;</sup>|
+| 🇪🇨 |GitHub: `:EE:`<br>CLDR:&emsp;`flag: Estonia`|<sub>&amp;#127466;&amp;#127464;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1E8;</sup>|
+| 🇪🇪 |GitHub: `:EG:`<br>CLDR:&emsp;`flag: Egypt`|<sub>&amp;#127466;&amp;#127466;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1EA;</sup>|
+| 🇪🇬 |GitHub: `:EH:`<br>CLDR:&emsp;`flag: Western Sahara`|<sub>&amp;#127466;&amp;#127468;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1EC;</sup>|
+| 🇪🇭 |GitHub: `:ER:`<br>CLDR:&emsp;`flag: Eritrea`|<sub>&amp;#127466;&amp;#127469;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1ED;</sup>|
+| 🇪🇷 |GitHub: `:ES:`<br>CLDR:&emsp;`flag: Spain`|<sub>&amp;#127466;&amp;#127479;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1F7;</sup>|
+| 🇪🇸 |GitHub: `:ET:`<br>CLDR:&emsp;`flag: Ethiopia`|<sub>&amp;#127466;&amp;#127480;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1F8;</sup>|
+| 🇪🇹 |GitHub: `:EU:`<br>CLDR:&emsp;`flag: European Union`|<sub>&amp;#127466;&amp;#127481;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1F9;</sup>|
+| 🇪🇺 |GitHub: `:FI:`<br>CLDR:&emsp;`flag: Finland`|<sub>&amp;#127466;&amp;#127482;</sub><br><sup>&amp;#x1F1EA;&amp;#x1F1FA;</sup>|
+| 🇫🇮 |GitHub: `:FJ:`<br>CLDR:&emsp;`flag: Fiji`|<sub>&amp;#127467;&amp;#127470;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1EE;</sup>|
+| 🇫🇯 |GitHub: `:FK:`<br>CLDR:&emsp;`flag: Falkland Islands`|<sub>&amp;#127467;&amp;#127471;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1EF;</sup>|
+| 🇫🇰 |GitHub: `:FM:`<br>CLDR:&emsp;`flag: Micronesia`|<sub>&amp;#127467;&amp;#127472;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1F0;</sup>|
+| 🇫🇲 |GitHub: `:FO:`<br>CLDR:&emsp;`flag: Faroe Islands`|<sub>&amp;#127467;&amp;#127474;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1F2;</sup>|
+| 🇫🇴 |GitHub: `:FR:`<br>CLDR:&emsp;`flag: France`|<sub>&amp;#127467;&amp;#127476;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1F4;</sup>|
+| 🇫🇷 |GitHub: `:GA:`<br>CLDR:&emsp;`flag: Gabon`|<sub>&amp;#127467;&amp;#127479;</sub><br><sup>&amp;#x1F1EB;&amp;#x1F1F7;</sup>|
+| 🇬🇦 |GitHub: `:GB:`<br>CLDR:&emsp;`flag: United Kingdom`|<sub>&amp;#127468;&amp;#127462;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1E6;</sup>|
+| 🇬🇧 |GitHub: `:GD:`<br>CLDR:&emsp;`flag: Grenada`|<sub>&amp;#127468;&amp;#127463;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1E7;</sup>|
+| 🇬🇩 |GitHub: `:GE:`<br>CLDR:&emsp;`flag: Georgia`|<sub>&amp;#127468;&amp;#127465;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1E9;</sup>|
+| 🇬🇪 |GitHub: `:GF:`<br>CLDR:&emsp;`flag: French Guiana`|<sub>&amp;#127468;&amp;#127466;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1EA;</sup>|
+| 🇬🇫 |GitHub: `:GG:`<br>CLDR:&emsp;`flag: Guernsey`|<sub>&amp;#127468;&amp;#127467;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1EB;</sup>|
+| 🇬🇬 |GitHub: `:GH:`<br>CLDR:&emsp;`flag: Ghana`|<sub>&amp;#127468;&amp;#127468;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1EC;</sup>|
+| 🇬🇭 |GitHub: `:GI:`<br>CLDR:&emsp;`flag: Gibraltar`|<sub>&amp;#127468;&amp;#127469;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1ED;</sup>|
+| 🇬🇮 |GitHub: `:GL:`<br>CLDR:&emsp;`flag: Greenland`|<sub>&amp;#127468;&amp;#127470;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1EE;</sup>|
+| 🇬🇱 |GitHub: `:GM:`<br>CLDR:&emsp;`flag: Gambia`|<sub>&amp;#127468;&amp;#127473;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F1;</sup>|
+| 🇬🇲 |GitHub: `:GN:`<br>CLDR:&emsp;`flag: Guinea`|<sub>&amp;#127468;&amp;#127474;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F2;</sup>|
+| 🇬🇳 |GitHub: `:GP:`<br>CLDR:&emsp;`flag: Guadeloupe`|<sub>&amp;#127468;&amp;#127475;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F3;</sup>|
+| 🇬🇵 |GitHub: `:GQ:`<br>CLDR:&emsp;`flag: Equatorial Guinea`|<sub>&amp;#127468;&amp;#127477;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F5;</sup>|
+| 🇬🇶 |GitHub: `:GR:`<br>CLDR:&emsp;`flag: Greece`|<sub>&amp;#127468;&amp;#127478;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F6;</sup>|
+| 🇬🇷 |GitHub: `:GS:`<br>CLDR:&emsp;`flag: South Georgia & South Sandwich Islands`|<sub>&amp;#127468;&amp;#127479;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F7;</sup>|
+| 🇬🇸 |GitHub: `:GT:`<br>CLDR:&emsp;`flag: Guatemala`|<sub>&amp;#127468;&amp;#127480;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F8;</sup>|
+| 🇬🇹 |GitHub: `:GU:`<br>CLDR:&emsp;`flag: Guam`|<sub>&amp;#127468;&amp;#127481;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1F9;</sup>|
+| 🇬🇺 |GitHub: `:GW:`<br>CLDR:&emsp;`flag: Guinea-Bissau`|<sub>&amp;#127468;&amp;#127482;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1FA;</sup>|
+| 🇬🇼 |GitHub: `:GY:`<br>CLDR:&emsp;`flag: Guyana`|<sub>&amp;#127468;&amp;#127484;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1FC;</sup>|
+| 🇬🇾 |GitHub: `:HK:`<br>CLDR:&emsp;`flag: Hong Kong SAR China`|<sub>&amp;#127468;&amp;#127486;</sub><br><sup>&amp;#x1F1EC;&amp;#x1F1FE;</sup>|
+| 🇭🇰 |GitHub: `:HM:`<br>CLDR:&emsp;`flag: Heard & McDonald Islands`|<sub>&amp;#127469;&amp;#127472;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F0;</sup>|
+| 🇭🇲 |GitHub: `:HN:`<br>CLDR:&emsp;`flag: Honduras`|<sub>&amp;#127469;&amp;#127474;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F2;</sup>|
+| 🇭🇳 |GitHub: `:HR:`<br>CLDR:&emsp;`flag: Croatia`|<sub>&amp;#127469;&amp;#127475;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F3;</sup>|
+| 🇭🇷 |GitHub: `:HT:`<br>CLDR:&emsp;`flag: Haiti`|<sub>&amp;#127469;&amp;#127479;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F7;</sup>|
+| 🇭🇹 |GitHub: `:HU:`<br>CLDR:&emsp;`flag: Hungary`|<sub>&amp;#127469;&amp;#127481;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1F9;</sup>|
+| 🇭🇺 |GitHub: `:IC:`<br>CLDR:&emsp;`flag: Canary Islands`|<sub>&amp;#127469;&amp;#127482;</sub><br><sup>&amp;#x1F1ED;&amp;#x1F1FA;</sup>|
+| 🇮🇨 |GitHub: `:ID:`<br>CLDR:&emsp;`flag: Indonesia`|<sub>&amp;#127470;&amp;#127464;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1E8;</sup>|
+| 🇮🇩 |GitHub: `:IE:`<br>CLDR:&emsp;`flag: Ireland`|<sub>&amp;#127470;&amp;#127465;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1E9;</sup>|
+| 🇮🇪 |GitHub: `:IL:`<br>CLDR:&emsp;`flag: Israel`|<sub>&amp;#127470;&amp;#127466;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1EA;</sup>|
+| 🇮🇱 |GitHub: `:IM:`<br>CLDR:&emsp;`flag: Isle of Man`|<sub>&amp;#127470;&amp;#127473;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F1;</sup>|
+| 🇮🇲 |GitHub: `:IN:`<br>CLDR:&emsp;`flag: India`|<sub>&amp;#127470;&amp;#127474;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F2;</sup>|
+| 🇮🇳 |GitHub: `:IO:`<br>CLDR:&emsp;`flag: British Indian Ocean Territory`|<sub>&amp;#127470;&amp;#127475;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F3;</sup>|
+| 🇮🇴 |GitHub: `:IQ:`<br>CLDR:&emsp;`flag: Iraq`|<sub>&amp;#127470;&amp;#127476;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F4;</sup>|
+| 🇮🇶 |GitHub: `:IR:`<br>CLDR:&emsp;`flag: Iran`|<sub>&amp;#127470;&amp;#127478;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F6;</sup>|
+| 🇮🇷 |GitHub: `:IS:`<br>CLDR:&emsp;`flag: Iceland`|<sub>&amp;#127470;&amp;#127479;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F7;</sup>|
+| 🇮🇸 |GitHub: `:IT:`<br>CLDR:&emsp;`flag: Italy`|<sub>&amp;#127470;&amp;#127480;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F8;</sup>|
+| 🇮🇹 |GitHub: `:JE:`<br>CLDR:&emsp;`flag: Jersey`|<sub>&amp;#127470;&amp;#127481;</sub><br><sup>&amp;#x1F1EE;&amp;#x1F1F9;</sup>|
+| 🇯🇪 |GitHub: `:JM:`<br>CLDR:&emsp;`flag: Jamaica`|<sub>&amp;#127471;&amp;#127466;</sub><br><sup>&amp;#x1F1EF;&amp;#x1F1EA;</sup>|
+| 🇯🇲 |GitHub: `:JO:`<br>CLDR:&emsp;`flag: Jordan`|<sub>&amp;#127471;&amp;#127474;</sub><br><sup>&amp;#x1F1EF;&amp;#x1F1F2;</sup>|
+| 🇯🇴 |GitHub: `:JP:`<br>CLDR:&emsp;`flag: Japan`|<sub>&amp;#127471;&amp;#127476;</sub><br><sup>&amp;#x1F1EF;&amp;#x1F1F4;</sup>|
+| 🇯🇵 |GitHub: `:KE:`<br>CLDR:&emsp;`flag: Kenya`|<sub>&amp;#127471;&amp;#127477;</sub><br><sup>&amp;#x1F1EF;&amp;#x1F1F5;</sup>|
+| 🇰🇪 |GitHub: `:KG:`<br>CLDR:&emsp;`flag: Kyrgyzstan`|<sub>&amp;#127472;&amp;#127466;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1EA;</sup>|
+| 🇰🇬 |GitHub: `:KH:`<br>CLDR:&emsp;`flag: Cambodia`|<sub>&amp;#127472;&amp;#127468;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1EC;</sup>|
+| 🇰🇭 |GitHub: `:KI:`<br>CLDR:&emsp;`flag: Kiribati`|<sub>&amp;#127472;&amp;#127469;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1ED;</sup>|
+| 🇰🇮 |GitHub: `:KM:`<br>CLDR:&emsp;`flag: Comoros`|<sub>&amp;#127472;&amp;#127470;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1EE;</sup>|
+| 🇰🇲 |GitHub: `:KN:`<br>CLDR:&emsp;`flag: St. Kitts & Nevis`|<sub>&amp;#127472;&amp;#127474;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1F2;</sup>|
+| 🇰🇳 |GitHub: `:KP:`<br>CLDR:&emsp;`flag: North Korea`|<sub>&amp;#127472;&amp;#127475;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1F3;</sup>|
+| 🇰🇵 |GitHub: `:KR:`<br>CLDR:&emsp;`flag: South Korea`|<sub>&amp;#127472;&amp;#127477;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1F5;</sup>|
+| 🇰🇷 |GitHub: `:KW:`<br>CLDR:&emsp;`flag: Kuwait`|<sub>&amp;#127472;&amp;#127479;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1F7;</sup>|
+| 🇰🇼 |GitHub: `:KY:`<br>CLDR:&emsp;`flag: Cayman Islands`|<sub>&amp;#127472;&amp;#127484;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1FC;</sup>|
+| 🇰🇾 |GitHub: `:KZ:`<br>CLDR:&emsp;`flag: Kazakhstan`|<sub>&amp;#127472;&amp;#127486;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1FE;</sup>|
+| 🇰🇿 |GitHub: `:LA:`<br>CLDR:&emsp;`flag: Laos`|<sub>&amp;#127472;&amp;#127487;</sub><br><sup>&amp;#x1F1F0;&amp;#x1F1FF;</sup>|
+| 🇱🇦 |GitHub: `:LB:`<br>CLDR:&emsp;`flag: Lebanon`|<sub>&amp;#127473;&amp;#127462;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1E6;</sup>|
+| 🇱🇧 |GitHub: `:LC:`<br>CLDR:&emsp;`flag: St. Lucia`|<sub>&amp;#127473;&amp;#127463;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1E7;</sup>|
+| 🇱🇨 |GitHub: `:LI:`<br>CLDR:&emsp;`flag: Liechtenstein`|<sub>&amp;#127473;&amp;#127464;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1E8;</sup>|
+| 🇱🇮 |GitHub: `:LK:`<br>CLDR:&emsp;`flag: Sri Lanka`|<sub>&amp;#127473;&amp;#127470;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1EE;</sup>|
+| 🇱🇰 |GitHub: `:LR:`<br>CLDR:&emsp;`flag: Liberia`|<sub>&amp;#127473;&amp;#127472;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1F0;</sup>|
+| 🇱🇷 |GitHub: `:LS:`<br>CLDR:&emsp;`flag: Lesotho`|<sub>&amp;#127473;&amp;#127479;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1F7;</sup>|
+| 🇱🇸 |GitHub: `:LT:`<br>CLDR:&emsp;`flag: Lithuania`|<sub>&amp;#127473;&amp;#127480;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1F8;</sup>|
+| 🇱🇹 |GitHub: `:LU:`<br>CLDR:&emsp;`flag: Luxembourg`|<sub>&amp;#127473;&amp;#127481;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1F9;</sup>|
+| 🇱🇺 |GitHub: `:LV:`<br>CLDR:&emsp;`flag: Latvia`|<sub>&amp;#127473;&amp;#127482;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1FA;</sup>|
+| 🇱🇻 |GitHub: `:LY:`<br>CLDR:&emsp;`flag: Libya`|<sub>&amp;#127473;&amp;#127483;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1FB;</sup>|
+| 🇱🇾 |GitHub: `:MA:`<br>CLDR:&emsp;`flag: Morocco`|<sub>&amp;#127473;&amp;#127486;</sub><br><sup>&amp;#x1F1F1;&amp;#x1F1FE;</sup>|
+| 🇲🇦 |GitHub: `:MC:`<br>CLDR:&emsp;`flag: Monaco`|<sub>&amp;#127474;&amp;#127462;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1E6;</sup>|
+| 🇲🇨 |GitHub: `:MD:`<br>CLDR:&emsp;`flag: Moldova`|<sub>&amp;#127474;&amp;#127464;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1E8;</sup>|
+| 🇲🇩 |GitHub: `:ME:`<br>CLDR:&emsp;`flag: Montenegro`|<sub>&amp;#127474;&amp;#127465;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1E9;</sup>|
+| 🇲🇪 |GitHub: `:MF:`<br>CLDR:&emsp;`flag: St. Martin`|<sub>&amp;#127474;&amp;#127466;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1EA;</sup>|
+| 🇲🇫 |GitHub: `:MG:`<br>CLDR:&emsp;`flag: Madagascar`|<sub>&amp;#127474;&amp;#127467;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1EB;</sup>|
+| 🇲🇬 |GitHub: `:MH:`<br>CLDR:&emsp;`flag: Marshall Islands`|<sub>&amp;#127474;&amp;#127468;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1EC;</sup>|
+| 🇲🇭 |GitHub: `:MK:`<br>CLDR:&emsp;`flag: North Macedonia`|<sub>&amp;#127474;&amp;#127469;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1ED;</sup>|
+| 🇲🇰 |GitHub: `:ML:`<br>CLDR:&emsp;`flag: Mali`|<sub>&amp;#127474;&amp;#127472;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F0;</sup>|
+| 🇲🇱 |GitHub: `:MM:`<br>CLDR:&emsp;`flag: Myanmar (Burma)`|<sub>&amp;#127474;&amp;#127473;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F1;</sup>|
+| 🇲🇲 |GitHub: `:MN:`<br>CLDR:&emsp;`flag: Mongolia`|<sub>&amp;#127474;&amp;#127474;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F2;</sup>|
+| 🇲🇳 |GitHub: `:MO:`<br>CLDR:&emsp;`flag: Macao SAR China`|<sub>&amp;#127474;&amp;#127475;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F3;</sup>|
+| 🇲🇴 |GitHub: `:MP:`<br>CLDR:&emsp;`flag: Northern Mariana Islands`|<sub>&amp;#127474;&amp;#127476;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F4;</sup>|
+| 🇲🇵 |GitHub: `:MQ:`<br>CLDR:&emsp;`flag: Martinique`|<sub>&amp;#127474;&amp;#127477;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F5;</sup>|
+| 🇲🇶 |GitHub: `:MR:`<br>CLDR:&emsp;`flag: Mauritania`|<sub>&amp;#127474;&amp;#127478;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F6;</sup>|
+| 🇲🇷 |GitHub: `:MS:`<br>CLDR:&emsp;`flag: Montserrat`|<sub>&amp;#127474;&amp;#127479;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F7;</sup>|
+| 🇲🇸 |GitHub: `:MT:`<br>CLDR:&emsp;`flag: Malta`|<sub>&amp;#127474;&amp;#127480;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F8;</sup>|
+| 🇲🇹 |GitHub: `:MU:`<br>CLDR:&emsp;`flag: Mauritius`|<sub>&amp;#127474;&amp;#127481;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1F9;</sup>|
+| 🇲🇺 |GitHub: `:MV:`<br>CLDR:&emsp;`flag: Maldives`|<sub>&amp;#127474;&amp;#127482;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FA;</sup>|
+| 🇲🇻 |GitHub: `:MW:`<br>CLDR:&emsp;`flag: Malawi`|<sub>&amp;#127474;&amp;#127483;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FB;</sup>|
+| 🇲🇼 |GitHub: `:MX:`<br>CLDR:&emsp;`flag: Mexico`|<sub>&amp;#127474;&amp;#127484;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FC;</sup>|
+| 🇲🇽 |GitHub: `:MY:`<br>CLDR:&emsp;`flag: Malaysia`|<sub>&amp;#127474;&amp;#127485;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FD;</sup>|
+| 🇲🇾 |GitHub: `:MZ:`<br>CLDR:&emsp;`flag: Mozambique`|<sub>&amp;#127474;&amp;#127486;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FE;</sup>|
+| 🇲🇿 |GitHub: `:NA:`<br>CLDR:&emsp;`flag: Namibia`|<sub>&amp;#127474;&amp;#127487;</sub><br><sup>&amp;#x1F1F2;&amp;#x1F1FF;</sup>|
+| 🇳🇦 |GitHub: `:NC:`<br>CLDR:&emsp;`flag: New Caledonia`|<sub>&amp;#127475;&amp;#127462;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1E6;</sup>|
+| 🇳🇨 |GitHub: `:NE:`<br>CLDR:&emsp;`flag: Niger`|<sub>&amp;#127475;&amp;#127464;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1E8;</sup>|
+| 🇳🇪 |GitHub: `:NF:`<br>CLDR:&emsp;`flag: Norfolk Island`|<sub>&amp;#127475;&amp;#127466;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1EA;</sup>|
+| 🇳🇫 |GitHub: `:NG:`<br>CLDR:&emsp;`flag: Nigeria`|<sub>&amp;#127475;&amp;#127467;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1EB;</sup>|
+| 🇳🇬 |GitHub: `:NI:`<br>CLDR:&emsp;`flag: Nicaragua`|<sub>&amp;#127475;&amp;#127468;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1EC;</sup>|
+| 🇳🇮 |GitHub: `:NL:`<br>CLDR:&emsp;`flag: Netherlands`|<sub>&amp;#127475;&amp;#127470;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1EE;</sup>|
+| 🇳🇱 |GitHub: `:NO:`<br>CLDR:&emsp;`flag: Norway`|<sub>&amp;#127475;&amp;#127473;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1F1;</sup>|
+| 🇳🇴 |GitHub: `:NP:`<br>CLDR:&emsp;`flag: Nepal`|<sub>&amp;#127475;&amp;#127476;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1F4;</sup>|
+| 🇳🇵 |GitHub: `:NR:`<br>CLDR:&emsp;`flag: Nauru`|<sub>&amp;#127475;&amp;#127477;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1F5;</sup>|
+| 🇳🇷 |GitHub: `:NU:`<br>CLDR:&emsp;`flag: Niue`|<sub>&amp;#127475;&amp;#127479;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1F7;</sup>|
+| 🇳🇺 |GitHub: `:NZ:`<br>CLDR:&emsp;`flag: New Zealand`|<sub>&amp;#127475;&amp;#127482;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1FA;</sup>|
+| 🇳🇿 |GitHub: `:OM:`<br>CLDR:&emsp;`flag: Oman`|<sub>&amp;#127475;&amp;#127487;</sub><br><sup>&amp;#x1F1F3;&amp;#x1F1FF;</sup>|
+| 🇴🇲 |GitHub: `:PA:`<br>CLDR:&emsp;`flag: Panama`|<sub>&amp;#127476;&amp;#127474;</sub><br><sup>&amp;#x1F1F4;&amp;#x1F1F2;</sup>|
+| 🇵🇦 |GitHub: `:PE:`<br>CLDR:&emsp;`flag: Peru`|<sub>&amp;#127477;&amp;#127462;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1E6;</sup>|
+| 🇵🇪 |GitHub: `:PF:`<br>CLDR:&emsp;`flag: French Polynesia`|<sub>&amp;#127477;&amp;#127466;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1EA;</sup>|
+| 🇵🇫 |GitHub: `:PG:`<br>CLDR:&emsp;`flag: Papua New Guinea`|<sub>&amp;#127477;&amp;#127467;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1EB;</sup>|
+| 🇵🇬 |GitHub: `:PH:`<br>CLDR:&emsp;`flag: Philippines`|<sub>&amp;#127477;&amp;#127468;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1EC;</sup>|
+| 🇵🇭 |GitHub: `:PK:`<br>CLDR:&emsp;`flag: Pakistan`|<sub>&amp;#127477;&amp;#127469;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1ED;</sup>|
+| 🇵🇰 |GitHub: `:PL:`<br>CLDR:&emsp;`flag: Poland`|<sub>&amp;#127477;&amp;#127472;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F0;</sup>|
+| 🇵🇱 |GitHub: `:PM:`<br>CLDR:&emsp;`flag: St. Pierre & Miquelon`|<sub>&amp;#127477;&amp;#127473;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F1;</sup>|
+| 🇵🇲 |GitHub: `:PN:`<br>CLDR:&emsp;`flag: Pitcairn Islands`|<sub>&amp;#127477;&amp;#127474;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F2;</sup>|
+| 🇵🇳 |GitHub: `:PR:`<br>CLDR:&emsp;`flag: Puerto Rico`|<sub>&amp;#127477;&amp;#127475;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F3;</sup>|
+| 🇵🇷 |GitHub: `:PS:`<br>CLDR:&emsp;`flag: Palestinian Territories`|<sub>&amp;#127477;&amp;#127479;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F7;</sup>|
+| 🇵🇸 |GitHub: `:PT:`<br>CLDR:&emsp;`flag: Portugal`|<sub>&amp;#127477;&amp;#127480;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F8;</sup>|
+| 🇵🇹 |GitHub: `:PW:`<br>CLDR:&emsp;`flag: Palau`|<sub>&amp;#127477;&amp;#127481;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1F9;</sup>|
+| 🇵🇼 |GitHub: `:PY:`<br>CLDR:&emsp;`flag: Paraguay`|<sub>&amp;#127477;&amp;#127484;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1FC;</sup>|
+| 🇵🇾 |GitHub: `:QA:`<br>CLDR:&emsp;`flag: Qatar`|<sub>&amp;#127477;&amp;#127486;</sub><br><sup>&amp;#x1F1F5;&amp;#x1F1FE;</sup>|
+| 🇶🇦 |GitHub: `:RE:`<br>CLDR:&emsp;`flag: Réunion`|<sub>&amp;#127478;&amp;#127462;</sub><br><sup>&amp;#x1F1F6;&amp;#x1F1E6;</sup>|
+| 🇷🇪 |GitHub: `:RO:`<br>CLDR:&emsp;`flag: Romania`|<sub>&amp;#127479;&amp;#127466;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1EA;</sup>|
+| 🇷🇴 |GitHub: `:RS:`<br>CLDR:&emsp;`flag: Serbia`|<sub>&amp;#127479;&amp;#127476;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1F4;</sup>|
+| 🇷🇸 |GitHub: `:RU:`<br>CLDR:&emsp;`flag: Russia`|<sub>&amp;#127479;&amp;#127480;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1F8;</sup>|
+| 🇷🇺 |GitHub: `:RW:`<br>CLDR:&emsp;`flag: Rwanda`|<sub>&amp;#127479;&amp;#127482;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1FA;</sup>|
+| 🇷🇼 |GitHub: `:SA:`<br>CLDR:&emsp;`flag: Saudi Arabia`|<sub>&amp;#127479;&amp;#127484;</sub><br><sup>&amp;#x1F1F7;&amp;#x1F1FC;</sup>|
+| 🇸🇦 |GitHub: `:SB:`<br>CLDR:&emsp;`flag: Solomon Islands`|<sub>&amp;#127480;&amp;#127462;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1E6;</sup>|
+| 🇸🇧 |GitHub: `:SC:`<br>CLDR:&emsp;`flag: Seychelles`|<sub>&amp;#127480;&amp;#127463;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1E7;</sup>|
+| 🇸🇨 |GitHub: `:SD:`<br>CLDR:&emsp;`flag: Sudan`|<sub>&amp;#127480;&amp;#127464;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1E8;</sup>|
+| 🇸🇩 |GitHub: `:SE:`<br>CLDR:&emsp;`flag: Sweden`|<sub>&amp;#127480;&amp;#127465;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1E9;</sup>|
+| 🇸🇪 |GitHub: `:SG:`<br>CLDR:&emsp;`flag: Singapore`|<sub>&amp;#127480;&amp;#127466;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1EA;</sup>|
+| 🇸🇬 |GitHub: `:SH:`<br>CLDR:&emsp;`flag: St. Helena`|<sub>&amp;#127480;&amp;#127468;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1EC;</sup>|
+| 🇸🇭 |GitHub: `:SI:`<br>CLDR:&emsp;`flag: Slovenia`|<sub>&amp;#127480;&amp;#127469;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1ED;</sup>|
+| 🇸🇮 |GitHub: `:SJ:`<br>CLDR:&emsp;`flag: Svalbard & Jan Mayen`|<sub>&amp;#127480;&amp;#127470;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1EE;</sup>|
+| 🇸🇯 |GitHub: `:SK:`<br>CLDR:&emsp;`flag: Slovakia`|<sub>&amp;#127480;&amp;#127471;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1EF;</sup>|
+| 🇸🇰 |GitHub: `:SL:`<br>CLDR:&emsp;`flag: Sierra Leone`|<sub>&amp;#127480;&amp;#127472;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F0;</sup>|
+| 🇸🇱 |GitHub: `:SM:`<br>CLDR:&emsp;`flag: San Marino`|<sub>&amp;#127480;&amp;#127473;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F1;</sup>|
+| 🇸🇲 |GitHub: `:SN:`<br>CLDR:&emsp;`flag: Senegal`|<sub>&amp;#127480;&amp;#127474;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F2;</sup>|
+| 🇸🇳 |GitHub: `:SO:`<br>CLDR:&emsp;`flag: Somalia`|<sub>&amp;#127480;&amp;#127475;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F3;</sup>|
+| 🇸🇴 |GitHub: `:SR:`<br>CLDR:&emsp;`flag: Suriname`|<sub>&amp;#127480;&amp;#127476;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F4;</sup>|
+| 🇸🇷 |GitHub: `:SS:`<br>CLDR:&emsp;`flag: South Sudan`|<sub>&amp;#127480;&amp;#127479;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F7;</sup>|
+| 🇸🇸 |GitHub: `:ST:`<br>CLDR:&emsp;`flag: São Tomé & Príncipe`|<sub>&amp;#127480;&amp;#127480;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F8;</sup>|
+| 🇸🇹 |GitHub: `:SV:`<br>CLDR:&emsp;`flag: El Salvador`|<sub>&amp;#127480;&amp;#127481;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1F9;</sup>|
+| 🇸🇻 |GitHub: `:SX:`<br>CLDR:&emsp;`flag: Sint Maarten`|<sub>&amp;#127480;&amp;#127483;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1FB;</sup>|
+| 🇸🇽 |GitHub: `:SY:`<br>CLDR:&emsp;`flag: Syria`|<sub>&amp;#127480;&amp;#127485;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1FD;</sup>|
+| 🇸🇾 |GitHub: `:SZ:`<br>CLDR:&emsp;`flag: Eswatini`|<sub>&amp;#127480;&amp;#127486;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1FE;</sup>|
+| 🇸🇿 |GitHub: `:TA:`<br>CLDR:&emsp;`flag: Tristan da Cunha`|<sub>&amp;#127480;&amp;#127487;</sub><br><sup>&amp;#x1F1F8;&amp;#x1F1FF;</sup>|
+| 🇹🇦 |GitHub: `:TC:`<br>CLDR:&emsp;`flag: Turks & Caicos Islands`|<sub>&amp;#127481;&amp;#127462;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1E6;</sup>|
+| 🇹🇨 |GitHub: `:TD:`<br>CLDR:&emsp;`flag: Chad`|<sub>&amp;#127481;&amp;#127464;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1E8;</sup>|
+| 🇹🇩 |GitHub: `:TF:`<br>CLDR:&emsp;`flag: French Southern Territories`|<sub>&amp;#127481;&amp;#127465;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1E9;</sup>|
+| 🇹🇫 |GitHub: `:TG:`<br>CLDR:&emsp;`flag: Togo`|<sub>&amp;#127481;&amp;#127467;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1EB;</sup>|
+| 🇹🇬 |GitHub: `:TH:`<br>CLDR:&emsp;`flag: Thailand`|<sub>&amp;#127481;&amp;#127468;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1EC;</sup>|
+| 🇹🇭 |GitHub: `:TJ:`<br>CLDR:&emsp;`flag: Tajikistan`|<sub>&amp;#127481;&amp;#127469;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1ED;</sup>|
+| 🇹🇯 |GitHub: `:TK:`<br>CLDR:&emsp;`flag: Tokelau`|<sub>&amp;#127481;&amp;#127471;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1EF;</sup>|
+| 🇹🇰 |GitHub: `:TL:`<br>CLDR:&emsp;`flag: Timor-Leste`|<sub>&amp;#127481;&amp;#127472;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F0;</sup>|
+| 🇹🇱 |GitHub: `:TM:`<br>CLDR:&emsp;`flag: Turkmenistan`|<sub>&amp;#127481;&amp;#127473;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F1;</sup>|
+| 🇹🇲 |GitHub: `:TN:`<br>CLDR:&emsp;`flag: Tunisia`|<sub>&amp;#127481;&amp;#127474;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F2;</sup>|
+| 🇹🇳 |GitHub: `:TO:`<br>CLDR:&emsp;`flag: Tonga`|<sub>&amp;#127481;&amp;#127475;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F3;</sup>|
+| 🇹🇴 |GitHub: `:TR:`<br>CLDR:&emsp;`flag: Turkey`|<sub>&amp;#127481;&amp;#127476;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F4;</sup>|
+| 🇹🇷 |GitHub: `:TT:`<br>CLDR:&emsp;`flag: Trinidad & Tobago`|<sub>&amp;#127481;&amp;#127479;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F7;</sup>|
+| 🇹🇹 |GitHub: `:TV:`<br>CLDR:&emsp;`flag: Tuvalu`|<sub>&amp;#127481;&amp;#127481;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1F9;</sup>|
+| 🇹🇻 |GitHub: `:TW:`<br>CLDR:&emsp;`flag: Taiwan`|<sub>&amp;#127481;&amp;#127483;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1FB;</sup>|
+| 🇹🇼 |GitHub: `:TZ:`<br>CLDR:&emsp;`flag: Tanzania`|<sub>&amp;#127481;&amp;#127484;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1FC;</sup>|
+| 🇹🇿 |GitHub: `:UA:`<br>CLDR:&emsp;`flag: Ukraine`|<sub>&amp;#127481;&amp;#127487;</sub><br><sup>&amp;#x1F1F9;&amp;#x1F1FF;</sup>|
+| 🇺🇦 |GitHub: `:UG:`<br>CLDR:&emsp;`flag: Uganda`|<sub>&amp;#127482;&amp;#127462;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1E6;</sup>|
+| 🇺🇬 |GitHub: `:UM:`<br>CLDR:&emsp;`flag: U.S. Outlying Islands`|<sub>&amp;#127482;&amp;#127468;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1EC;</sup>|
+| 🇺🇲 |GitHub: `:UN:`<br>CLDR:&emsp;`flag: United Nations`|<sub>&amp;#127482;&amp;#127474;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1F2;</sup>|
+| 🇺🇳 |GitHub: `:US:`<br>CLDR:&emsp;`flag: United States`|<sub>&amp;#127482;&amp;#127475;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1F3;</sup>|
+| 🇺🇸 |GitHub: `:UY:`<br>CLDR:&emsp;`flag: Uruguay`|<sub>&amp;#127482;&amp;#127480;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1F8;</sup>|
+| 🇺🇾 |GitHub: `:UZ:`<br>CLDR:&emsp;`flag: Uzbekistan`|<sub>&amp;#127482;&amp;#127486;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1FE;</sup>|
+| 🇺🇿 |GitHub: `:VA:`<br>CLDR:&emsp;`flag: Vatican City`|<sub>&amp;#127482;&amp;#127487;</sub><br><sup>&amp;#x1F1FA;&amp;#x1F1FF;</sup>|
+| 🇻🇦 |GitHub: `:VC:`<br>CLDR:&emsp;`flag: St. Vincent & Grenadines`|<sub>&amp;#127483;&amp;#127462;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1E6;</sup>|
+| 🇻🇨 |GitHub: `:VE:`<br>CLDR:&emsp;`flag: Venezuela`|<sub>&amp;#127483;&amp;#127464;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1E8;</sup>|
+| 🇻🇪 |GitHub: `:VG:`<br>CLDR:&emsp;`flag: British Virgin Islands`|<sub>&amp;#127483;&amp;#127466;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1EA;</sup>|
+| 🇻🇬 |GitHub: `:VI:`<br>CLDR:&emsp;`flag: U.S. Virgin Islands`|<sub>&amp;#127483;&amp;#127468;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1EC;</sup>|
+| 🇻🇮 |GitHub: `:VN:`<br>CLDR:&emsp;`flag: Vietnam`|<sub>&amp;#127483;&amp;#127470;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1EE;</sup>|
+| 🇻🇳 |GitHub: `:VU:`<br>CLDR:&emsp;`flag: Vanuatu`|<sub>&amp;#127483;&amp;#127475;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1F3;</sup>|
+| 🇻🇺 |GitHub: `:WF:`<br>CLDR:&emsp;`flag: Wallis & Futuna`|<sub>&amp;#127483;&amp;#127482;</sub><br><sup>&amp;#x1F1FB;&amp;#x1F1FA;</sup>|
+| 🇼🇫 |GitHub: `:WS:`<br>CLDR:&emsp;`flag: Samoa`|<sub>&amp;#127484;&amp;#127467;</sub><br><sup>&amp;#x1F1FC;&amp;#x1F1EB;</sup>|
+| 🇼🇸 |GitHub: `:XK:`<br>CLDR:&emsp;`flag: Kosovo`|<sub>&amp;#127484;&amp;#127480;</sub><br><sup>&amp;#x1F1FC;&amp;#x1F1F8;</sup>|
+| 🇽🇰 |GitHub: `:YE:`<br>CLDR:&emsp;`flag: Yemen`|<sub>&amp;#127485;&amp;#127472;</sub><br><sup>&amp;#x1F1FD;&amp;#x1F1F0;</sup>|
+| 🇾🇪 |GitHub: `:YT:`<br>CLDR:&emsp;`flag: Mayotte`|<sub>&amp;#127486;&amp;#127466;</sub><br><sup>&amp;#x1F1FE;&amp;#x1F1EA;</sup>|
+| 🇾🇹 |GitHub: `:ZA:`<br>CLDR:&emsp;`flag: South Africa`|<sub>&amp;#127486;&amp;#127481;</sub><br><sup>&amp;#x1F1FE;&amp;#x1F1F9;</sup>|
+| 🇿🇦 |GitHub: `:ZM:`<br>CLDR:&emsp;`flag: Zambia`|<sub>&amp;#127487;&amp;#127462;</sub><br><sup>&amp;#x1F1FF;&amp;#x1F1E6;</sup>|
+| 🇿🇲 |GitHub: `:ZW:`<br>CLDR:&emsp;`flag: Zimbabwe`|<sub>&amp;#127487;&amp;#127474;</sub><br><sup>&amp;#x1F1FF;&amp;#x1F1F2;</sup>|
 
 <br><br>
 #### Subdivision Flag
