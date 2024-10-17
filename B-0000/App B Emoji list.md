@@ -99,7 +99,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -504,7 +504,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -1132,7 +1132,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -1303,7 +1303,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -1663,7 +1663,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -1991,7 +1991,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -2426,7 +2426,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -2698,7 +2698,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -3214,7 +3214,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -3670,7 +3670,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>
@@ -4118,7 +4118,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Face affection](#face-affection)<br>
 &emsp;&ensp; [Face tongue](#face-tongue)<br>
 &emsp;&ensp; [Face hand](#face-hand)<br>
-&emsp;&ensp; [Face neutral-Skeptical](#face-neutral-skeptical)<br>
+&emsp;&ensp; [Face neutral skeptical](#face-neutral-skeptical)<br>
 &emsp;&ensp; [Face sleepy](#face-sleepy)<br>
 &emsp;&ensp; [Face unwell](#face-unwell)<br>
 &emsp;&ensp; [Face hat](#face-Hat)<br>

@@ -152,7 +152,7 @@ Licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face affection](App-B-Emoji-list#face-affection)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face tongue](App-B-Emoji-list#face-tongue)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face hand](App-B-Emoji-list#face-hand)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face neutral-Skeptical](App-B-Emoji-list#face-neutral-skeptical)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face neutral skeptical](App-B-Emoji-list#face-neutral-skeptical)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face sleepy](App-B-Emoji-list#face-sleepy)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face unwell](App-B-Emoji-list#face-unwell)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face hat](App-B-Emoji-list#face-Hat)<br>
@@ -160,7 +160,7 @@ Licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face concerned](App-B-Emoji-list#face-concerned)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face negative](App-B-Emoji-list#face-negative)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face costume](App-B-Emoji-list#face-costume)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;; [Cat face](App-B-Emoji-list#cat-face)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Cat face](App-B-Emoji-list#cat-face)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Monkey face](App-B-Emoji-list#monkey-face)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Emotion](App-B-Emoji-list#emotion)<br>
 </details>
