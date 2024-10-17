@@ -138,7 +138,7 @@ Licence
 </details>
 
 <details><!-- SECTION B -->
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list">B.&emsp;App B Full emoji list</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list">B.&emsp;Full emoji lists for GitHub and Unicode</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[B.1. &emsp;&hairsp; &hairsp; Emojis, a brief explanation](App-B-Emoji-list#bfull-list-of-all-emoji-characters)<br>
