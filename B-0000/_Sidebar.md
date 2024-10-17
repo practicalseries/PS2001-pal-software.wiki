@@ -147,27 +147,7 @@ Licence
 &emsp;&emsp;&thinsp;[B.1.3 &ensp;&nbsp;&nbsp;&puncsp;Emoji variations](App-B-Emoji-list#b13emoji-variations)<br>
 &emsp;&emsp;&thinsp;[B.1.4 &ensp;&nbsp;&nbsp;&puncsp;Emoji numbers](App-B-Emoji-list#b14emoji-numbers)<br>
 &emsp;&emsp;&thinsp;[B.2. &emsp;&hairsp; &hairsp; Full list of emojis by category](App-B-Emoji-list#b2full-list-of-emojis-by-category)<br>
-
-&emsp;<details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">&emsp;&emsp;&emsp;&emsp;&emsp; Smileys and emotion</a>
-</summary><!-- BLANK LINE BELOW -->
-
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face smiling](App-B-Emoji-list#face-smiling)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face affection](App-B-Emoji-list#face-affection)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face tongue](App-B-Emoji-list#face-tongue)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face hand](App-B-Emoji-list#face-hand)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face neutral skeptical](App-B-Emoji-list#face-neutral-skeptical)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face sleepy](App-B-Emoji-list#face-sleepy)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face unwell](App-B-Emoji-list#face-unwell)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face hat](App-B-Emoji-list#face-Hat)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face glasses](App-B-Emoji-list#face-glasses)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face concerned](App-B-Emoji-list#face-concerned)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face negative](App-B-Emoji-list#face-negative)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face costume](App-B-Emoji-list#face-costume)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Cat face](App-B-Emoji-list#cat-face)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Monkey face](App-B-Emoji-list#monkey-face)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Emotion](App-B-Emoji-list#emotion)<br>
-        </details>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Smileys and emotion](App-B-Emoji-list#face-smiling)<br>
 </details>
 
 
