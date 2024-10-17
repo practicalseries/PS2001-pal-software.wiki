@@ -5,7 +5,17 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-B--01--djd-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# B.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Full list of all emoji by Escape Code
+# B.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Full list of all emoji characters by Unicode character
+
+This is a full list of all emojis available to GitHub Wiki pages. 
+
+This page shows a full list of emojis in a single table arranged by Unicode.
+
+All the data in this table is available as an Excel spread sheet *(for convenience )*. Download it here:
+
+&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet</a>
+
+<br><br>
 
 |Emoji|Short&nbsp;Name (gitHub)<br>Short Name (Unicode CDLR)|Esc code (Dec)<br>Esc Code (Hex)|
 |:---:|:---|:---|
