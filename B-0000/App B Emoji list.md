@@ -69,7 +69,7 @@ In most cases short names have been assigned to these combinations.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### B.1.3&emsp;&emsp;&emsp;<!-- H3 -->Emoji numbers
+### B.1.4&emsp;&emsp;&emsp;<!-- H3 -->Emoji numbers
 
 The number shown under the emoji *(in the Emoji column of the tables)* refers to the Unicode emoji number (listed here (https://unicode.org/emoji/charts/full-emoji-list.html)). These are assign by the Unicode Consortium and form an index of all emojis. At the time of writing (October 2024), there were 1910 emojis in the list.
 
