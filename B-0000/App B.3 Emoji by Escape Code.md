@@ -11,7 +11,11 @@ This is a full list of all emojis available to GitHub Wiki pages.
 
 This page shows a full list of emojis in a single table arranged by ascending  order Unicode.
 
-To see the emojis organised by category, see [Section B.1](App-B-Emoji-list)
+To see the emojis organised by category, see [Section B.1](App-B-Emoji-list).
+
+The number shown under the emoji *(in the Emoji column of the tables)* refers to the Unicode emoji number (listed here https://unicode.org/emoji/charts/full-emoji-list.html). These are assign by the Unicode Consortium and form an index of all emojis. 
+
+At the time of writing (October 2024), there were **1910** emojis in the list.
 
 All the data in this table is available as an Excel spread sheet *(for convenience )*. Download it here:
 
