@@ -13,9 +13,9 @@ This page shows the emojis split into various categories (smiley faces, travel a
 
 There is a full list of emojis in a single table arranged by Unicode, this is available in [Section B.2](App-B.3-Emoji-by-Escape-Code)
 
-All the data in these tables is available as an Excel spread sheet (for convenience )
+All the data in these tables is available as an Excel spread sheet *(for convenience )*. DOwnload it here:
 
-<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet</a>
+&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet</a>
 
 
 ## B.1.&ensp;&emsp;&emsp;&ensp;&emsp14;&emsp13;<!-- H2 -->Emojis, a brief explanation
