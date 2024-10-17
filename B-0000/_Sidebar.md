@@ -149,10 +149,9 @@ Licence
 &emsp;&emsp;&thinsp;[B.2. &emsp;&hairsp; &hairsp; Full list of emojis by category](App-B-Emoji-list#b2full-list-of-emojis-by-category)<br>
 
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">&emsp;&emsp;&emsp;&emsp;&emsp; Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Smileys and emotion](App-B-Emoji-list#face-smiling)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face smiling](App-B-Emoji-list#face-smiling)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face affection](App-B-Emoji-list#face-affection)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Face tongue](App-B-Emoji-list#face-tongue)<br>
