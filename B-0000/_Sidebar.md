@@ -1,4 +1,4 @@
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-A--00-808080.svg"></p>
+### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-B--00-808080.svg"></p>
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
@@ -137,7 +137,7 @@ Licence
 </summary>
 </details>
 
-<details><!-- SECTION 01 -->
+<details><!-- SECTION B -->
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list">B.&emsp;App B Emoji list by category</a>
 </summary><!-- BLANK LINE BELOW -->
 
