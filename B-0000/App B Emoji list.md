@@ -45,7 +45,7 @@ For completeness, the following tables show both the GitHub short name and the s
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### B.1.2&emsp;&emsp;&emsp;&numsp;&numsp;<!-- H3 -->Emoji escape codes
 
-Most emojis are a single Unicode character. Unicode characters are listed in the form `U+HHHHH` where `HHHH` is the character number in hexadecimal form; `U+1F600` is the standard smiley face emoji 😀. The number following the ```U+``` can be used directly in a hexadecimal escape code, Unicode character `U+1F600` has the hexadecimal escape code ```&#x1F600;```. It can also be given in a decimal escape code format ```&#128512;```.
+Most emojis are a single Unicode character. Unicode characters are listed in the form `U+HHHHH` where `HHHHH` is the character number in hexadecimal form; `U+1F600` is the standard smiley face emoji 😀. The number following the ```U+``` can be used directly in a hexadecimal escape code, Unicode character `U+1F600` has the hexadecimal escape code ```&#x1F600;```. It can also be given in a decimal escape code format ```&#128512;```.
 
 GitHub supports all these escape codes in either decimal format or hexadecimal format, both versions are included in the follow-ing tables.
 
@@ -55,7 +55,7 @@ GitHub supports all these escape codes in either decimal format or hexadecimal f
 
 Most emojis are a single Unicode character; however, there are emojis made up of several Unicode characters, these additional characters modify the original emoji to change some aspect of it (commonly used to change skin tone &c.).
 
-For example, the emoji ```:face_in_clouds:``` has the escape code: ```&#x1F636;&#x200D;&#x1F32B;&#xFE0F;```.
+For example, the emoji ```:face_in_clouds:``` (it looks like this: 😶‍🌫️) has the escape code: ```&#x1F636;&#x200D;&#x1F32B;&#xFE0F;```.
 The escape code here is made up of four Unicode characters: 
 
 &emsp;&emsp;&emsp;```&#x1F636;``` Face without mouth (&#x1F636;)<br>
