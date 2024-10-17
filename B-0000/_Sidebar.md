@@ -148,7 +148,7 @@ Licence
 &emsp;&emsp;&thinsp;[B.1.4 &ensp;&nbsp;&nbsp;&puncsp;Emoji numbers](App-B-Emoji-list#b14emoji-numbers)<br>
 &emsp;&emsp;&thinsp;[B.2. &emsp;&hairsp; &hairsp; Full list of emojis by category](App-B-Emoji-list#b2full-list-of-emojis-by-category)<br>
 
-<details>
+&emsp;<details>
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">&emsp;&emsp;&emsp;&emsp;&emsp; Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -167,7 +167,8 @@ Licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Cat face](App-B-Emoji-list#cat-face)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Monkey face](App-B-Emoji-list#monkey-face)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Emotion](App-B-Emoji-list#emotion)<br>
-</details></details>
+        </details>
+</details>
 
 
 
