@@ -83,7 +83,7 @@ At the time of writing (October 2024), there were **1910** emojis in the list.
 
 This is a full list of all Unicode emojis along with the short names (both Unicode CLDR and GitHub). All emojis are shown with both deciaml and hexadecimal espcape codes. All work within GitHub Markdown and Wiki pages.
 
-Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Markdown or Wiki page. They will also work if pasted directly between HTML tags ```<p>;😀</p>```.
+Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Markdown or Wiki page. They will also work if pasted directly between HTML tags: ```<p>;😀</p>```.
 
 The emojis are split into the following (Unicode Consortium)categories:
 
