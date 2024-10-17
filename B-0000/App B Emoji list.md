@@ -37,7 +37,7 @@ GitHub allows short names to be used, these are surrounded by a colon (:) before
 
 &emsp;&emsp;&emsp;```:crossed_fingers:``` it looks like this: :crossed_fingers:
 
-The problem with this approach is that GitHub in its wisdom, decided not to use the standardised (Unicode CDLR) short names, it uses its own versions with slightly different names.
+The problem with this approach is that GitHub in its wisdom decided not to use the standardised (Unicode CDLR) short names, it uses its own versions with slightly different names.
 
 For completeness, the following tables show both the GitHub short name and the standardised CDLR short name.
 
@@ -85,7 +85,7 @@ This is a full list of all Unicode emojis along with the short names (both Unico
 
 Each emoji (in the emoji column) can simply be cut and pasted into any GitHub Markdown or Wiki page. They will also work if pasted directly between HTML tags ```<p>;😀</p>```.
 
-The emojis are split into the following categories:
+The emojis are split into the following (Unicode Consortium)categories:
 
 
 <table>
