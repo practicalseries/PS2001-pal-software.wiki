@@ -51,7 +51,7 @@ GitHub supports all these escape codes in either decimal format or hexadecimal f
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### B.1.2&emsp;&emsp;&emsp;<!-- H3 -->Emoji variations
+### B.1.3&emsp;&emsp;&emsp;<!-- H3 -->Emoji variations
 
 Most emojis are a single Unicode character; however, there are emojis made up of several Unicode characters, these additional characters modify the original emoji to change some aspect of it (commonly used to change skin tone &c.).
 
@@ -66,6 +66,12 @@ The escape code here is made up of four Unicode characters:
 To render these *“modified”* emojis using escape codes, the full sequence of escape codes should be used without any intervening spaces.
 
 In most cases short names have been assigned to these combinations.
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+### B.1.3&emsp;&emsp;&emsp;<!-- H3 -->Emoji numbers
+
+The number shown under the emoji *(in the Emoji column of the tables)* refers to the Unicode emoji number (listed here (https://unicode.org/emoji/charts/full-emoji-list.html)). These are assign by the Unicode Consortium and form an index of all emojis. At the time of writing (October 2024), there were 1910 emojis in the list.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
