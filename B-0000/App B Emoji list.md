@@ -240,8 +240,6 @@ The emojis are split into the following categories:
 #### HEADING 4
 
 
-
-
 <br><br>
 ### Smileys and emotion
 
@@ -898,7 +896,7 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Family
-|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
+|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |🧑‍🤝‍🧑|GitHub: `:people_holding_hands:`<br>CLDR:&emsp;`people holding hands`|<sub>&amp;#129489;&amp;#8205;&amp;#129309;&amp;#8205;&amp;#129489;</sub><br><sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F91D;&amp;#x200D;&amp;#x1F9D1;</sup>|
 |👭|GitHub: `:two_women_holding_hands:`<br>CLDR:&emsp;`women holding hands`|<sub>&amp;#128109;</sub><br><sup>&amp;#x1F46D;</sup>|
@@ -2659,7 +2657,7 @@ The emojis are split into the following categories:
 
 <br><br>
 #### Subdivision Flag
-|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
+|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
 | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 |GitHub: `:england:`<br>CLDR:&emsp;`flag: England`|<sub>&amp;#127988;&amp;#917607;&amp;#917602;&amp;#917605;&amp;#917614;&amp;#917607;&amp;#917631;</sub><br><sup>&amp;#x1F3F4;&amp;#xE0067;&amp;#xE0062;&amp;#xE0065;&amp;#xE006E;&amp;#xE0067;&amp;#xE007F;</sup>|
 | 🏴󠁧󠁢󠁳󠁣󠁴󠁿 |GitHub: `:scotland:`<br>CLDR:&emsp;`flag: Scotland`|<sub>&amp;#127988;&amp;#917607;&amp;#917602;&amp;#917619;&amp;#917603;&amp;#917620;&amp;#917631;</sub><br><sup>&amp;#x1F3F4;&amp;#xE0067;&amp;#xE0062;&amp;#xE0073;&amp;#xE0063;&amp;#xE0074;&amp;#xE007F;</sup>|
