@@ -241,7 +241,9 @@ The emojis are split into the following categories:
 
 
 
-###3 Smileys and emotion
+
+<br><br>
+### Smileys and emotion
 
 <br><br>
 #### Face Smiling
@@ -482,7 +484,9 @@ The emojis are split into the following categories:
 |🗯|GitHub: `:right_anger_bubble:`<br>CLDR:&emsp;`right anger bubble`|<sub>&amp;#128495;</sub><br><sup>&amp;#x1F5EF;</sup>|
 |💭|GitHub: `:thought_balloon:`<br>CLDR:&emsp;`thought balloon`|<sub>&amp;#128173;</sub><br><sup>&amp;#x1F4AD;</sup>|
 |💤|GitHub: `:zzz:`<br>CLDR:&emsp;`zzz`|<sub>&amp;#128164;</sub><br><sup>&amp;#x1F4A4;</sup>|
-###3 People and Body
+
+<br><br>
+### People and Body
 
 <br><br>
 #### Hand Fingers Open
@@ -949,7 +953,9 @@ The emojis are split into the following categories:
 |🧑‍🧒‍🧒|GitHub: `NO CODE`<br>CLDR:&emsp;`family: adult, child, child`|<sub>&amp;#129489;&amp;#8205;&amp;#129490;&amp;#8205;&amp;#129490;</sub><br><sup>&amp;#x1F9D1;&amp;#x200D;&amp;#x1F9D2;&amp;#x200D;&amp;#x1F9D2;</sup>|
 |👣|GitHub: `:footprints:`<br>CLDR:&emsp;`footprints`|<sub>&amp;#128099;</sub><br><sup>&amp;#x1F463;</sup>|
 |🫆|GitHub: `FAILS-TO-RENDER`<br>CLDR:&emsp;`fingerprint`|<sub>&amp;#129734;</sub><br><sup>&amp;#x1FAC6;</sup>|
-###3 Component
+
+<br><br>
+### Component
 #### Hair Style
 |Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
 |:---:|:---|:---|
@@ -957,7 +963,9 @@ The emojis are split into the following categories:
 |🦱|GitHub: `NO-CODE`<br>CLDR:&emsp;`curly hair`|<sub>&amp;#129457;</sub><br><sup>&amp;#x1F9B1;</sup>|
 |🦳|GitHub: `NO-CODE`<br>CLDR:&emsp;`white hair`|<sub>&amp;#129459;</sub><br><sup>&amp;#x1F9B3;</sup>|
 |🦲|GitHub: `NO-CODE`<br>CLDR:&emsp;`bald`|<sub>&amp;#129458;</sub><br><sup>&amp;#x1F9B2;</sup>|
-###3 Animals and nature
+
+<br><br>
+### Animals and nature
 
 <br><br>
 #### Animal Mammal
@@ -1156,7 +1164,9 @@ The emojis are split into the following categories:
 |🪺|GitHub: `:nest_with_eggs:`<br>CLDR:&emsp;`nest with eggs`|<sub>&amp;#129722;</sub><br><sup>&amp;#x1FABA;</sup>|
 |🍄|GitHub: `:mushroom:`<br>CLDR:&emsp;`mushroom`|<sub>&amp;#127812;</sub><br><sup>&amp;#x1F344;</sup>|
 |🪾|GitHub: `FAILS-TO-RENDER`<br>CLDR:&emsp;`leafless tree`|<sub>&amp;#129726;</sub><br><sup>&amp;#x1FABE;</sup>|
-###3 Food and drink
+
+<br><br>
+### Food and drink
 
 <br><br>
 #### Food Fruit
@@ -1323,7 +1333,9 @@ The emojis are split into the following categories:
 |🔪|GitHub: `:hocho:`<br>CLDR:&emsp;`kitchen knife`|<sub>&amp;#128298;</sub><br><sup>&amp;#x1F52A;</sup>|
 |🫙|GitHub: `:jar:`<br>CLDR:&emsp;`jar`|<sub>&amp;#129753;</sub><br><sup>&amp;#x1FAD9;</sup>|
 |🏺|GitHub: `:amphora:`<br>CLDR:&emsp;`amphora`|<sub>&amp;#127994;</sub><br><sup>&amp;#x1F3FA;</sup>|
-###3 Travel and places
+
+<br><br>
+### Travel and places
 
 <br><br>
 #### Place Map
@@ -1597,7 +1609,9 @@ The emojis are split into the following categories:
 |🔥|GitHub: `:fire:`<br>CLDR:&emsp;`fire`|<sub>&amp;#128293;</sub><br><sup>&amp;#x1F525;</sup>|
 |💧|GitHub: `:droplet:`<br>CLDR:&emsp;`droplet`|<sub>&amp;#128167;</sub><br><sup>&amp;#x1F4A7;</sup>|
 |🌊|GitHub: `:ocean:`<br>CLDR:&emsp;`water wave`|<sub>&amp;#127754;</sub><br><sup>&amp;#x1F30A;</sup>|
-###3 Activities
+
+<br><br>
+### Activities
 
 <br><br>
 #### Event
@@ -1708,7 +1722,9 @@ The emojis are split into the following categories:
 |🪡|GitHub: `:sewing_needle:`<br>CLDR:&emsp;`sewing needle`|<sub>&amp;#129697;</sub><br><sup>&amp;#x1FAA1;</sup>|
 |🧶|GitHub: `:yarn:`<br>CLDR:&emsp;`yarn`|<sub>&amp;#129526;</sub><br><sup>&amp;#x1F9F6;</sup>|
 |🪢|GitHub: `:knot:`<br>CLDR:&emsp;`knot`|<sub>&amp;#129698;</sub><br><sup>&amp;#x1FAA2;</sup>|
-###3 Objects
+
+<br><br>
+### Objects
 
 <br><br>
 #### Clothing
@@ -2063,7 +2079,9 @@ The emojis are split into the following categories:
 |🗿|GitHub: `:moyai:`<br>CLDR:&emsp;`moai`|<sub>&amp;#128511;</sub><br><sup>&amp;#x1F5FF;</sup>|
 |🪧|GitHub: `:placard:`<br>CLDR:&emsp;`placard`|<sub>&amp;#129703;</sub><br><sup>&amp;#x1FAA7;</sup>|
 |🪪|GitHub: `:identification_card:`<br>CLDR:&emsp;`identification card`|<sub>&amp;#129706;</sub><br><sup>&amp;#x1FAAA;</sup>|
-###3 Symbols
+
+<br><br>
+### Symbols
 
 <br><br>
 #### Transport Sign
@@ -2358,7 +2376,9 @@ The emojis are split into the following categories:
 |🔘|GitHub: `:radio_button:`<br>CLDR:&emsp;`radio button`|<sub>&amp;#128280;</sub><br><sup>&amp;#x1F518;</sup>|
 |🔳|GitHub: `:white_square_button:`<br>CLDR:&emsp;`white square button`|<sub>&amp;#128307;</sub><br><sup>&amp;#x1F533;</sup>|
 |🔲|GitHub: `:black_square_button:`<br>CLDR:&emsp;`black square button`|<sub>&amp;#128306;</sub><br><sup>&amp;#x1F532;</sup>|
-###3 Flags
+
+<br><br>
+### Flags
 
 <br><br>
 #### Flag
