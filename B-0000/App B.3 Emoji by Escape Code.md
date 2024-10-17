@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-B--01--djd-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# B.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Full list of all emoji characters by Unicode character
+## B.3.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Full list of all emoji characters by Unicode character
 
 This is a full list of all emojis available to GitHub Wiki pages. 
 
