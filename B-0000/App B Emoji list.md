@@ -238,7 +238,7 @@ The emojis are split into the following categories:
 <br><br><br>
 <hr>
 
-###3 Smileys and emotion
+### Smileys and emotion
 
 <br><br>
 #### Face Smiling
