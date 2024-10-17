@@ -45,7 +45,7 @@ For completeness, the following tables show both the GitHub short name and the s
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 ### B.1.2&emsp;&emsp;&emsp;&numsp;&numsp;<!-- H3 -->Emoji escape codes
 
-Most emojis are a single Unicode character, Unicode character U+1F600 (in the standard Unicode terminology), this is the hexa-decimal escape code ```&#x1F600;``` or in decimal notation```&#128512;```.
+Most emojis are a single Unicode character. Unicode characters are listed in the form `U+HHHHH` where `HHHH` is the character number in hexadecimal form; `U+1F600` is the standard smiley face emoji 😀. The number following the ```U+``` can be used directly in a hexadecimal escape code, Unicode character `U+1F600` has the hexadecimal escape code ```&#x1F600;```. It can also be given in a decimal escape code format ```&#128512;```.
 
 GitHub supports all these escape codes in either decimal format or hexadecimal format, both versions are included in the follow-ing tables.
 
