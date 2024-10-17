@@ -7,7 +7,7 @@
 
 # B.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Full list of all emoji by Escape Code
 
-|Emoji|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
+|Emoji|Short&nbsp;Name (gitHub)<br>Short Name (Unicode CDLR)|Esc code (Dec)<br>Esc Code (Hex)|
 |:---:|:---|:---|
 |#️⃣|GitHub: `:hash:`<br>CLDR:&emsp;`keycap: #`|<sub>&amp;#35;&amp;#65039;&amp;#8419;</sub><br><sup>&amp;#x0023;&amp;#xFE0F;&amp;#x20E3;</sup>|
 |*️⃣|GitHub: `NO-CODE`<br>CLDR:&emsp;`keycap: *`|<sub>&amp;#42;&amp;#65039;&amp;#8419;</sub><br><sup>&amp;#x002A;&amp;#xFE0F;&amp;#x20E3;</sup>|
