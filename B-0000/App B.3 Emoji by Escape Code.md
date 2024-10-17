@@ -17,10 +17,9 @@ The number shown under the emoji *(in the Emoji column of the tables)* refers to
 
 At the time of writing (October 2024), there were **1910** emojis in the list.
 
-All the data in this table is available as an Excel spread sheet *(for convenience )*. Download it here:
+All the data in this table is available as an Excel spread sheet *(for convenience)*. Download it here:
 
-&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet</a>
-
+&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet — click to download</a>
 <br><br>
 
 |Emoji<br>No.|Short&nbsp;Name (gitHub<br>Short Name (Unicode CDLR)|Esc code (Dec)<br>Esc Code (Hex)|

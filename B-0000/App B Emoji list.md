@@ -7,15 +7,15 @@
 
 # B.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Full list of all emoji characters
 
-This is a full list of all emojis available to GitHub Wiki pages. 
+This is a full list of all Unicode emojis. It is specifically orientated towards GitHub and lists all emojis available to GitHub Markdown and Wiki pages. 
 
-This page shows the emojis split into various categories (smiley faces, travel and places &c.).
+This page shows the emojis split into various categories (smiley faces, travel &c.). The categories are allocated by the Unicode Consortium.
 
-There is a full list of emojis in a single table arranged by Unicode, this is available in [Section B.2](App-B.3-Emoji-by-Escape-Code)
+ALternatively, there is a full list of emojis in a single table arranged by Unicode character, this is available in [Section B.2](App-B.3-Emoji-by-Escape-Code)
 
-All the data in these tables is available as an Excel spread sheet *(for convenience )*. Download it here:
+All the data in these tables is available as an Excel spread sheet *(for convenience)*. Download it here:
 
-&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet</a>
+&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet — click to download</a>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
