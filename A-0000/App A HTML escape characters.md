@@ -11,9 +11,11 @@ The following is a list of common Unicode characters *(to a point, there are 155
 
 All numberes are given in both in decimal and hexadecimal and all work in GitHub Markdown files and WIki pages.
 
+All the data in this table is available as an Excel spread sheet *(for convenience)*. Download it here:
 
+&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/a-0000/04-data/html_escape_codes.xlsx" download>HTML escape code data spread sheet — click to download</a>
 
-
+<br><br>
 |Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol|HTML|Escape&nbsp;(dec)<br>Escape (hex)|Description|
 |:---|:---|:---|:---|:---|
 |9<br>U+0009|Tab|`&Tab;`|`&#0009;`<br>`&#x0009;`|Tab|
