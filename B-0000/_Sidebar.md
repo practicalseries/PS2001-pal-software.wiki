@@ -137,7 +137,11 @@ Licence
 </summary>
 </details>
 
-<details open><!-- SECTION B -->
+<!-- APPENDIX A -->
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-A-HTML-escape-characters">A.&emsp;HTML escape characters</a>
+
+
+<details open><!-- APPENDIX B -->
 <summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list">B.&emsp;Full emoji lists for GitHub and Unicode</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -148,12 +152,16 @@ Licence
 &emsp;&emsp;&thinsp;[B.1.4 &ensp;&nbsp;&nbsp;&puncsp;Emoji numbers](App-B-Emoji-list#b14emoji-numbers)<br>
 &emsp;&emsp;&thinsp;[B.2. &emsp;&hairsp; &hairsp; Full list of emojis by category](App-B-Emoji-list#b2full-list-of-emojis-by-category)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Smileys and emotion](App-B-Emoji-list#face-smiling)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [People and body](App-B-Emoji-list#people-and-body)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Component](App-B-Emoji-list#component)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Animals and nature](App-B-Emoji-list#animals-and-nature)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Food and drink](App-B-Emoji-list#food-and-drink)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Travel and places](App-B-Emoji-list#travel-and-places)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Activities](App-B-Emoji-list#activities)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Objects](App-B-Emoji-list#Objects)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Symbols](App-B-Emoji-list#Symbols)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Flags](App-B-Emoji-list#fFlags)<br>
 </details>
-
-
-
-
-
 
 
 
