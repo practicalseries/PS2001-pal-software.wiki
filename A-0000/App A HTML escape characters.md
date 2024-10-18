@@ -11,6 +11,565 @@ The following is a list of common Unicode characters *(to a point, there are 155
 
 All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown files and WIki pages.
 
+| Unicode<br> (dec) | Symbol | Escape code (dec)<br>Escape code (hex) | Description |
+| :--- | :--- | :--- | :--- |
+| 9 | Tab | `&amp#0009;`<br>`&amp#x0009;` | Tab |
+| 10 | New Line | `&amp#0010;`<br>`&amp#x000A;` | New Line |
+| 32 | █ █ | `&amp#0032;`<br>`&amp#x0020;` | Space (between blocks) |
+| 33 | ! | `&amp#0033;`<br>`&amp#x0021;` | Exclamation mark |
+| 34 | “ | `&amp#0034;`<br>`&amp#x0022;` | Quotation mark |
+| 35 | # | `&amp#0035;`<br>`&amp#x0023;` | Number sign |
+| 36 | $ | `&amp#0036;`<br>`&amp#x0024;` | Dollar sign |
+| 37 | % | `&amp#0037;`<br>`&amp#x0025;` | Percent sign |
+| 38 | & | `&amp#0038;`<br>`&amp#x0026;` | Ampersand |
+| 39 | ‘ | `&amp#0039;`<br>`&amp#x0027;` | Apostrophe |
+| 40 | ( | `&amp#0040;`<br>`&amp#x0028;` | Opening/Left Parenthesis |
+| 41 | ) | `&amp#0041;`<br>`&amp#x0029;` | Closing/Right Parenthesis |
+| 42 | * | `&amp#0042;`<br>`&amp#x002A;` | Asterisk |
+| 43 | + | `&amp#0043;`<br>`&amp#x002B;` | Plus sign |
+| 44 | , | `&amp#0044;`<br>`&amp#x002C;` | Comma |
+| 45 | – | `&amp#0045;`<br>`&amp#x002D;` | Hyphen |
+| 46 | . | `&amp#0046;`<br>`&amp#x002E;` | Period |
+| 47 | / | `&amp#0047;`<br>`&amp#x002F;` | Slash |
+| 48 | 0 | `&amp#0048;`<br>`&amp#x0030;` | Digit 0 |
+| 49 | 1 | `&amp#0049;`<br>`&amp#x0031;` | Digit 1 |
+| 50 | 2 | `&amp#0050;`<br>`&amp#x0032;` | Digit 2 |
+| 51 | 3 | `&amp#0051;`<br>`&amp#x0033;` | Digit 3 |
+| 52 | 4 | `&amp#0052;`<br>`&amp#x0034;` | Digit 4 |
+| 53 | 5 | `&amp#0053;`<br>`&amp#x0035;` | Digit 5 |
+| 54 | 6 | `&amp#0054;`<br>`&amp#x0036;` | Digit 6 |
+| 55 | 7 | `&amp#0055;`<br>`&amp#x0037;` | Digit 7 |
+| 56 | 8 | `&amp#0056;`<br>`&amp#x0038;` | Digit 8 |
+| 57 | 9 | `&amp#0057;`<br>`&amp#x0039;` | Digit 9 |
+| 58 | : | `&amp#0058;`<br>`&amp#x003A;` | Colon |
+| 59 | ; | `&amp#0059;`<br>`&amp#x003B;` | Semicolon |
+| 60 | < | `&amp#0060;`<br>`&amp#x003C;` | Less-than |
+| 61 | = | `&amp#0061;`<br>`&amp#x003D;` | Equals sign |
+| 62 | > | `&amp#0062;`<br>`&amp#x003E;` | Greater than |
+| 63 | ? | `&amp#0063;`<br>`&amp#x003F;` | Question mark |
+| 64 | @ | `&amp#0064;`<br>`&amp#x0040;` | At sign |
+| 65 | A | `&amp#0065;`<br>`&amp#x0041;` | Uppercase A |
+| 66 | B | `&amp#0066;`<br>`&amp#x0042;` | Uppercase B |
+| 67 | C | `&amp#0067;`<br>`&amp#x0043;` | Uppercase C |
+| 68 | D | `&amp#0068;`<br>`&amp#x0044;` | Uppercase D |
+| 69 | E | `&amp#0069;`<br>`&amp#x0045;` | Uppercase E |
+| 70 | F | `&amp#0070;`<br>`&amp#x0046;` | Uppercase F |
+| 71 | G | `&amp#0071;`<br>`&amp#x0047;` | Uppercase G |
+| 72 | H | `&amp#0072;`<br>`&amp#x0048;` | Uppercase H |
+| 73 | I | `&amp#0073;`<br>`&amp#x0049;` | Uppercase I |
+| 74 | J | `&amp#0074;`<br>`&amp#x004A;` | Uppercase J |
+| 75 | K | `&amp#0075;`<br>`&amp#x004B;` | Uppercase K |
+| 76 | L | `&amp#0076;`<br>`&amp#x004C;` | Uppercase L |
+| 77 | M | `&amp#0077;`<br>`&amp#x004D;` | Uppercase M |
+| 78 | N | `&amp#0078;`<br>`&amp#x004E;` | Uppercase N |
+| 79 | O | `&amp#0079;`<br>`&amp#x004F;` | Uppercase O |
+| 80 | P | `&amp#0080;`<br>`&amp#x0050;` | Uppercase P |
+| 81 | Q | `&amp#0081;`<br>`&amp#x0051;` | Uppercase Q |
+| 82 | R | `&amp#0082;`<br>`&amp#x0052;` | Uppercase R |
+| 83 | S | `&amp#0083;`<br>`&amp#x0053;` | Uppercase S |
+| 84 | T | `&amp#0084;`<br>`&amp#x0054;` | Uppercase T |
+| 85 | U | `&amp#0085;`<br>`&amp#x0055;` | Uppercase U |
+| 86 | V | `&amp#0086;`<br>`&amp#x0056;` | Uppercase V |
+| 87 | W | `&amp#0087;`<br>`&amp#x0057;` | Uppercase W |
+| 88 | X | `&amp#0088;`<br>`&amp#x0058;` | Uppercase X |
+| 89 | Y | `&amp#0089;`<br>`&amp#x0059;` | Uppercase Y |
+| 90 | Z | `&amp#0090;`<br>`&amp#x005A;` | Uppercase Z |
+| 91 | [ | `&amp#0091;`<br>`&amp#x005B;` | Opening/Left square bracket |
+| 92 | \ | `&amp#0092;`<br>`&amp#x005C;` | Backslash |
+| 93 | ] | `&amp#0093;`<br>`&amp#x005D;` | Closing/Right square bracket |
+| 94 | ^ | `&amp#0094;`<br>`&amp#x005E;` | Caret |
+| 95 | _ | `&amp#0095;`<br>`&amp#x005F;` | Underscore |
+| 96 | ` | `&amp#0096;`<br>`&amp#x0060;` | Grave accent |
+| 97 | a | `&amp#0097;`<br>`&amp#x0061;` | Lowercase a |
+| 98 | b | `&amp#0098;`<br>`&amp#x0062;` | Lowercase b |
+| 99 | c | `&amp#0099;`<br>`&amp#x0063;` | Lowercase c |
+| 100 | d | `&amp#0100;`<br>`&amp#x0064;` | Lowercase d |
+| 101 | e | `&amp#0101;`<br>`&amp#x0065;` | Lowercase e |
+| 102 | f | `&amp#0102;`<br>`&amp#x0066;` | Lowercase f |
+| 103 | g | `&amp#0103;`<br>`&amp#x0067;` | Lowercase g |
+| 104 | h | `&amp#0104;`<br>`&amp#x0068;` | Lowercase h |
+| 105 | i | `&amp#0105;`<br>`&amp#x0069;` | Lowercase i |
+| 106 | j | `&amp#0106;`<br>`&amp#x006A;` | Lowercase j |
+| 107 | k | `&amp#0107;`<br>`&amp#x006B;` | Lowercase k |
+| 108 | l | `&amp#0108;`<br>`&amp#x006C;` | Lowercase l |
+| 109 | m | `&amp#0109;`<br>`&amp#x006D;` | Lowercase m |
+| 110 | n | `&amp#0110;`<br>`&amp#x006E;` | Lowercase n |
+| 111 | o | `&amp#0111;`<br>`&amp#x006F;` | Lowercase o |
+| 112 | p | `&amp#0112;`<br>`&amp#x0070;` | Lowercase p |
+| 113 | q | `&amp#0113;`<br>`&amp#x0071;` | Lowercase q |
+| 114 | r | `&amp#0114;`<br>`&amp#x0072;` | Lowercase r |
+| 115 | s | `&amp#0115;`<br>`&amp#x0073;` | Lowercase s |
+| 116 | t | `&amp#0116;`<br>`&amp#x0074;` | Lowercase t |
+| 117 | u | `&amp#0117;`<br>`&amp#x0075;` | Lowercase u |
+| 118 | v | `&amp#0118;`<br>`&amp#x0076;` | Lowercase v |
+| 119 | w | `&amp#0119;`<br>`&amp#x0077;` | Lowercase w |
+| 120 | x | `&amp#0120;`<br>`&amp#x0078;` | Lowercase x |
+| 121 | y | `&amp#0121;`<br>`&amp#x0079;` | Lowercase y |
+| 122 | z | `&amp#0122;`<br>`&amp#x007A;` | Lowercase z |
+| 123 | { | `&amp#0123;`<br>`&amp#x007B;` | Opening/Left curly brace |
+| 124 | | | `&amp#0124;`<br>`&amp#x007C;` | Vertical bar |
+| 125 | } | `&amp#0125;`<br>`&amp#x007D;` | Closing/Right curly brace |
+| 126 | ~ | `&amp#0126;`<br>`&amp#x007E;` | Tilde |
+| 128 | € | `&amp#0128;`<br>`&amp#x0080;` | Euro sign |
+| 130 | ‚ | `&amp#0130;`<br>`&amp#x0082;` | Punctuation mark |
+| 131 | ƒ | `&amp#0131;`<br>`&amp#x0083;` | Florin sign |
+| 132 | „ | `&amp#0132;`<br>`&amp#x0084;` | Quotation mark |
+| 133 | … | `&amp#0133;`<br>`&amp#x0085;` | Horizontal ellipsis |
+| 134 | † | `&amp#0134;`<br>`&amp#x0086;` | Dagger |
+| 135 | ‡ | `&amp#0135;`<br>`&amp#x0087;` | Double dagger |
+| 136 | ˆ | `&amp#0136;`<br>`&amp#x0088;` | Circumflex |
+| 137 | ‰ | `&amp#0137;`<br>`&amp#x0089;` | Per-mille |
+| 138 | Š | `&amp#0138;`<br>`&amp#x008A;` | Latin capital letter s with caron |
+| 139 | ‹ | `&amp#0139;`<br>`&amp#x008B;` | Single left angle quotation |
+| 140 | Œ | `&amp#0140;`<br>`&amp#x008C;` | Uppercase ligature OE |
+| 142 | Ž | `&amp#0142;`<br>`&amp#x008E;` | Latin capital letter z with caron |
+| 145 | ‘ | `&amp#0145;`<br>`&amp#x0091;` | Opening single quotation mark |
+| 146 | ’ | `&amp#0146;`<br>`&amp#x0092;` | Closing single quotation mark |
+| 147 | “ | `&amp#0147;`<br>`&amp#x0093;` | Opening double quotation mark |
+| 148 | ” | `&amp#0148;`<br>`&amp#x0094;` | Closing double quotation mark |
+| 149 | • | `&amp#0149;`<br>`&amp#x0095;` | Bullet |
+| 150 | – | `&amp#0150;`<br>`&amp#x0096;` | En dash |
+| 151 | — | `&amp#0151;`<br>`&amp#x0097;` | Em dash |
+| 152 | ˜ | `&amp#0152;`<br>`&amp#x0098;` | Tilde |
+| 153 | ™ | `&amp#0153;`<br>`&amp#x0099;` | Trademark |
+| 154 | š | `&amp#0154;`<br>`&amp#x009A;` | Latin small letter s with caron |
+| 155 | › | `&amp#0155;`<br>`&amp#x009B;` | Single right angle quotation |
+| 156 | œ | `&amp#0156;`<br>`&amp#x009C;` | Lowercase ligature OE |
+| 158 | ž | `&amp#0158;`<br>`&amp#x009E;` | Latin small letter z with caron |
+| 159 | Ÿ | `&amp#0159;`<br>`&amp#x009F;` | Latin capital letter y with diaeresis |
+| 160 | █ █ | `&amp#0160;`<br>`&amp#x00A0;` | Non-breaking space (between blocks) |
+| 161 | ¡ | `&amp#0161;`<br>`&amp#x00A1;` | Inverted exclamation mark |
+| 162 | ¢ | `&amp#0162;`<br>`&amp#x00A2;` | Cent |
+| 163 | £ | `&amp#0163;`<br>`&amp#x00A3;` | Pound |
+| 164 | ¤ | `&amp#0164;`<br>`&amp#x00A4;` | Currency |
+| 165 | ¥ | `&amp#0165;`<br>`&amp#x00A5;` | Yen |
+| 166 | ¦ | `&amp#0166;`<br>`&amp#x00A6;` | Broken vertical bar |
+| 167 | § | `&amp#0167;`<br>`&amp#x00A7;` | Section |
+| 168 | ¨ | `&amp#0168;`<br>`&amp#x00A8;` | Spacing diaeresis |
+| 169 | © | `&amp#0169;`<br>`&amp#x00A9;` | Copyright |
+| 170 | ª | `&amp#0170;`<br>`&amp#x00AA;` | Feminine ordinal indicator |
+| 171 | « | `&amp#0171;`<br>`&amp#x00AB;` | Opening/Left angle quotation mark |
+| 172 | ¬ | `&amp#0172;`<br>`&amp#x00AC;` | Negation |
+| 173 | ¬Soft hyphen | `&amp#0173;`<br>`&amp#x00AD;` | Soft hyphen |
+| 174 | ® | `&amp#0174;`<br>`&amp#x00AE;` | Registered trademark |
+| 175 | ¯ | `&amp#0175;`<br>`&amp#x00AF;` | Spacing macron |
+| 176 | ° | `&amp#0176;`<br>`&amp#x00B0;` | Degree |
+| 177 | ± | `&amp#0177;`<br>`&amp#x00B1;` | Plus or minus |
+| 178 | ² | `&amp#0178;`<br>`&amp#x00B2;` | Superscript 2 |
+| 179 | ³ | `&amp#0179;`<br>`&amp#x00B3;` | Superscript 3 |
+| 180 | ´ | `&amp#0180;`<br>`&amp#x00B4;` | Spacing acute |
+| 181 | µ | `&amp#0181;`<br>`&amp#x00B5;` | Micro |
+| 182 | ¶ | `&amp#0182;`<br>`&amp#x00B6;` | Paragraph |
+| 182 | · | `&amp#0183;`<br>`&amp#x00B7;` | Dot |
+| 184 | ¸ | `&amp#0184;`<br>`&amp#x00B8;` | Spacing cedilla |
+| 185 | ¹ | `&amp#0185;`<br>`&amp#x00B9;` | Superscript 1 |
+| 186 | º | `&amp#0186;`<br>`&amp#x00BA;` | Masculine ordinal indicator |
+| 187 | » | `&amp#0187;`<br>`&amp#x00BB;` | Closing/Right angle quotation mark |
+| 188 | ¼ | `&amp#0188;`<br>`&amp#x00BC;` | Fraction 1/4 |
+| 189 | ½ | `&amp#0189;`<br>`&amp#x00BD;` | Fraction 1/2 |
+| 190 | ¾ | `&amp#0190;`<br>`&amp#x00BE;` | Fraction 3/4 |
+| 191 | ¿ | `&amp#0191;`<br>`&amp#x00BF;` | Inverted question mark |
+| 192 | À | `&amp#0192;`<br>`&amp#x00C0;` | Capital a with grave accent |
+| 193 | Á | `&amp#0193;`<br>`&amp#x00C1;` | Capital a with acute accent |
+| 194 | Â | `&amp#0194;`<br>`&amp#x00C2;` | Capital a with circumflex accent |
+| 195 | Ã | `&amp#0195;`<br>`&amp#x00C3;` | Capital a with tilde |
+| 196 | Ä | `&amp#0196;`<br>`&amp#x00C4;` | Capital a with umlaut |
+| 197 | Å | `&amp#0197;`<br>`&amp#x00C5;` | Capital a with ring |
+| 198 | Æ | `&amp#0198;`<br>`&amp#x00C6;` | Capital ae |
+| 199 | Ç | `&amp#0199;`<br>`&amp#x00C7;` | Capital c with cedilla |
+| 200 | È | `&amp#0200;`<br>`&amp#x00C8;` | Capital e with grave accent |
+| 201 | É | `&amp#0201;`<br>`&amp#x00C9;` | Capital e with acute accent |
+| 202 | Ê | `&amp#0202;`<br>`&amp#x00CA;` | Capital e with circumflex accent |
+| 203 | Ë | `&amp#0203;`<br>`&amp#x00CB;` | Capital e with umlaut |
+| 204 | Ì | `&amp#0204;`<br>`&amp#x00CC;` | Capital i with grave accent |
+| 205 | Í | `&amp#0205;`<br>`&amp#x00CD;` | Capital i with accute accent |
+| 206 | Î | `&amp#0206;`<br>`&amp#x00CE;` | Capital i with circumflex accent |
+| 207 | Ï | `&amp#0207;`<br>`&amp#x00CF;` | Capital i with umlaut |
+| 208 | Ð | `&amp#0208;`<br>`&amp#x00D0;` | Capital eth (Icelandic) |
+| 209 | Ñ | `&amp#0209;`<br>`&amp#x00D1;` | Capital n with tilde |
+| 210 | Ò | `&amp#0210;`<br>`&amp#x00D2;` | Capital o with grave accent |
+| 211 | Ó | `&amp#0211;`<br>`&amp#x00D3;` | Capital o with accute accent |
+| 212 | Ô | `&amp#0212;`<br>`&amp#x00D4;` | Capital o with circumflex accent |
+| 213 | Õ | `&amp#0213;`<br>`&amp#x00D5;` | Capital o with tilde |
+| 214 | Ö | `&amp#0214;`<br>`&amp#x00D6;` | Capital o with umlaut |
+| 215 | × | `&amp#0215;`<br>`&amp#x00D7;` | Multiplication |
+| 216 | Ø | `&amp#0216;`<br>`&amp#x00D8;` | Capital o with slash |
+| 217 | Ù | `&amp#0217;`<br>`&amp#x00D9;` | Capital u with grave accent |
+| 218 | Ú | `&amp#0218;`<br>`&amp#x00DA;` | Capital u with acute accent |
+| 219 | Û | `&amp#0219;`<br>`&amp#x00DB;` | Capital u with circumflex accent |
+| 220 | Ü | `&amp#0220;`<br>`&amp#x00DC;` | Capital u with umlaut |
+| 221 | Ý | `&amp#0221;`<br>`&amp#x00DD;` | Capital y with acute accent |
+| 222 | Þ | `&amp#0222;`<br>`&amp#x00DE;` | Capital thorn (Icelandic) |
+| 223 | ß | `&amp#0223;`<br>`&amp#x00DF;` | Lowercase sharp s (German) |
+| 224 | à | `&amp#0224;`<br>`&amp#x00E0;` | Lowercase a with grave accent |
+| 225 | á | `&amp#0225;`<br>`&amp#x00E1;` | Lowercase a with acute accent |
+| 226 | â | `&amp#0226;`<br>`&amp#x00E2;` | Lowercase a with circumflex accent |
+| 227 | ã | `&amp#0227;`<br>`&amp#x00E3;` | Lowercase a with tilde |
+| 228 | ä | `&amp#0228;`<br>`&amp#x00E4;` | Lowercase a with umlaut |
+| 229 | å | `&amp#0229;`<br>`&amp#x00E5;` | Lowercase a with ring |
+| 230 | æ | `&amp#0230;`<br>`&amp#x00E6;` | Lowercase ae |
+| 231 | ç | `&amp#0231;`<br>`&amp#x00E7;` | Lowercase c with cedilla |
+| 232 | è | `&amp#0232;`<br>`&amp#x00E8;` | Lowercase e with grave accent |
+| 233 | é | `&amp#0233;`<br>`&amp#x00E9;` | Lowercase e with acute accent |
+| 234 | ê | `&amp#0234;`<br>`&amp#x00EA;` | Lowercase e with circumflex accent |
+| 235 | ë | `&amp#0235;`<br>`&amp#x00EB;` | Lowercase e with umlaut |
+| 236 | ì | `&amp#0236;`<br>`&amp#x00EC;` | Lowercase i with grave accent |
+| 237 | í | `&amp#0237;`<br>`&amp#x00ED;` | Lowercase i with acute accent |
+| 238 | î | `&amp#0238;`<br>`&amp#x00EE;` | Lowercase i with circumflex accent |
+| 239 | ï | `&amp#0239;`<br>`&amp#x00EF;` | Lowercase i with umlaut |
+| 240 | ð | `&amp#0240;`<br>`&amp#x00F0;` | Lowercase eth (Icelandic) |
+| 241 | ñ | `&amp#0241;`<br>`&amp#x00F1;` | Lowercase n with tilde |
+| 242 | ò | `&amp#0242;`<br>`&amp#x00F2;` | Lowercase o with grave accent |
+| 243 | ó | `&amp#0243;`<br>`&amp#x00F3;` | Lowercase o with acute accent |
+| 244 | ô | `&amp#0244;`<br>`&amp#x00F4;` | Lowercase o with circumflex accent |
+| 245 | õ | `&amp#0245;`<br>`&amp#x00F5;` | Lowercase o with tilde |
+| 246 | ö | `&amp#0246;`<br>`&amp#x00F6;` | Lowercase o with umlaut |
+| 247 | ÷ | `&amp#0247;`<br>`&amp#x00F7;` | Divide |
+| 248 | ø | `&amp#0248;`<br>`&amp#x00F8;` | Lowercase o with slash |
+| 249 | ù | `&amp#0249;`<br>`&amp#x00F9;` | Lowercase u with grave accent |
+| 250 | ú | `&amp#0250;`<br>`&amp#x00FA;` | Lowercase u with acute accent |
+| 251 | û | `&amp#0251;`<br>`&amp#x00FB;` | Lowercase u with circumflex accent |
+| 252 | ü | `&amp#0252;`<br>`&amp#x00FC;` | Lowercase u with umlaut |
+| 253 | ý | `&amp#0253;`<br>`&amp#x00FD;` | Lowercase y with acute accent |
+| 254 | þ | `&amp#0254;`<br>`&amp#x00FE;` | Lowercase thorn (Icelandic) |
+| 255 | ÿ | `&amp#0255;`<br>`&amp#x00FF;` | Lowercase y with umlaut |
+| 256 | Ā | `&amp#0256;`<br>`&amp#x0100;` | Latin capital letter a with macron |
+| 257 | ā | `&amp#0257;`<br>`&amp#x0101;` | Latin small letter a with macron |
+| 258 | Ă | `&amp#0258;`<br>`&amp#x0102;` | Latin capital letter a with breve |
+| 259 | ă | `&amp#0259;`<br>`&amp#x0103;` | Latin small letter a with breve |
+| 260 | Ą | `&amp#0260;`<br>`&amp#x0104;` | Latin capital letter a with ogonek |
+| 261 | ą | `&amp#0261;`<br>`&amp#x0105;` | Latin small letter a with ogonek |
+| 262 | Ć | `&amp#0262;`<br>`&amp#x0106;` | Latin capital letter c with acute |
+| 263 | ć | `&amp#0263;`<br>`&amp#x0107;` | Latin small letter c with acute |
+| 264 | Ĉ | `&amp#0264;`<br>`&amp#x0108;` | Latin capital letter c with circumflex |
+| 265 | ĉ | `&amp#0265;`<br>`&amp#x0109;` | Latin small letter c with circumflex |
+| 266 | Ċ | `&amp#0266;`<br>`&amp#x010A;` | Latin capital letter c with dot above |
+| 267 | ċ | `&amp#0267;`<br>`&amp#x010B;` | Latin small letter c with dot above |
+| 268 | Č | `&amp#0268;`<br>`&amp#x010C;` | Latin capital letter c with caron |
+| 269 | č | `&amp#0269;`<br>`&amp#x010D;` | Latin small letter c with caron |
+| 270 | Ď | `&amp#0270;`<br>`&amp#x010E;` | Latin capital letter d with caron |
+| 271 | ď | `&amp#0271;`<br>`&amp#x010F;` | Latin small letter d with caron |
+| 272 | Đ | `&amp#0272;`<br>`&amp#x0110;` | Latin capital letter d with stroke |
+| 273 | đ | `&amp#0273;`<br>`&amp#x0111;` | Latin small letter d with stroke |
+| 274 | Ē | `&amp#0274;`<br>`&amp#x0112;` | Latin capital letter e with macron |
+| 275 | ē | `&amp#0275;`<br>`&amp#x0113;` | Latin small letter e with macron |
+| 276 | Ĕ | `&amp#0276;`<br>`&amp#x0114;` | Latin capital letter e with breve |
+| 277 | ĕ | `&amp#0277;`<br>`&amp#x0115;` | Latin small letter e with breve |
+| 278 | Ė | `&amp#0278;`<br>`&amp#x0116;` | Latin capital letter e with dot above |
+| 279 | ė | `&amp#0279;`<br>`&amp#x0117;` | Latin small letter e with dot above |
+| 280 | Ę | `&amp#0280;`<br>`&amp#x0118;` | Latin capital letter e with ogonek |
+| 281 | ę | `&amp#0281;`<br>`&amp#x0119;` | Latin small letter e with ogonek |
+| 282 | Ě | `&amp#0282;`<br>`&amp#x011A;` | Latin capital letter e with caron |
+| 283 | ě | `&amp#0283;`<br>`&amp#x011B;` | Latin small letter e with caron |
+| 284 | Ĝ | `&amp#0284;`<br>`&amp#x011C;` | Latin capital letter g with circumflex |
+| 285 | ĝ | `&amp#0285;`<br>`&amp#x011D;` | Latin small letter g with circumflex |
+| 286 | Ğ | `&amp#0286;`<br>`&amp#x011E;` | Latin capital letter g with breve |
+| 287 | ğ | `&amp#0287;`<br>`&amp#x011F;` | Latin small letter g with breve |
+| 288 | Ġ | `&amp#0288;`<br>`&amp#x0120;` | Latin capital letter g with dot above |
+| 289 | ġ | `&amp#0289;`<br>`&amp#x0121;` | Latin small letter g with dot above |
+| 290 | Ģ | `&amp#0290;`<br>`&amp#x0122;` | Latin capital letter g with cedilla |
+| 291 | ģ | `&amp#0291;`<br>`&amp#x0123;` | Latin small letter g with cedilla |
+| 292 | Ĥ | `&amp#0292;`<br>`&amp#x0124;` | Latin capital letter h with circumflex |
+| 293 | ĥ | `&amp#0293;`<br>`&amp#x0125;` | Latin small letter h with circumflex |
+| 294 | Ħ | `&amp#0294;`<br>`&amp#x0126;` | Latin capital letter h with stroke |
+| 295 | ħ | `&amp#0295;`<br>`&amp#x0127;` | Latin small letter h with stroke |
+| 296 | Ĩ | `&amp#0296;`<br>`&amp#x0128;` | Latin capital letter I with tilde |
+| 297 | ĩ | `&amp#0297;`<br>`&amp#x0129;` | Latin small letter I with tilde |
+| 298 | Ī | `&amp#0298;`<br>`&amp#x012A;` | Latin capital letter I with macron |
+| 299 | ī | `&amp#0299;`<br>`&amp#x012B;` | Latin small letter I with macron |
+| 300 | Ĭ | `&amp#0300;`<br>`&amp#x012C;` | Latin capital letter I with breve |
+| 301 | ĭ | `&amp#0301;`<br>`&amp#x012D;` | Latin small letter I with breve |
+| 302 | Į | `&amp#0302;`<br>`&amp#x012E;` | Latin capital letter I with ogonek |
+| 303 | į | `&amp#0303;`<br>`&amp#x012F;` | Latin small letter I with ogonek |
+| 304 | İ | `&amp#0304;`<br>`&amp#x0130;` | Latin capital letter I with dot above |
+| 305 | ı | `&amp#0305;`<br>`&amp#x0131;` | Latin small letter dotless I |
+| 306 | Ĳ | `&amp#0306;`<br>`&amp#x0132;` | Latin capital ligature ij |
+| 307 | ĳ | `&amp#0307;`<br>`&amp#x0133;` | Latin small ligature ij |
+| 308 | Ĵ | `&amp#0308;`<br>`&amp#x0134;` | Latin capital letter j with circumflex |
+| 309 | ĵ | `&amp#0309;`<br>`&amp#x0135;` | Latin small letter j with circumflex |
+| 310 | Ķ | `&amp#0310;`<br>`&amp#x0136;` | Latin capital letter k with cedilla |
+| 311 | ķ | `&amp#0311;`<br>`&amp#x0137;` | Latin small letter k with cedilla |
+| 312 | ĸ | `&amp#0312;`<br>`&amp#x0138;` | Latin small letter kra |
+| 313 | Ĺ | `&amp#0313;`<br>`&amp#x0139;` | Latin capital letter l with acute |
+| 314 | ĺ | `&amp#0314;`<br>`&amp#x013A;` | Latin small letter l with acute |
+| 315 | Ļ | `&amp#0315;`<br>`&amp#x013B;` | Latin capital letter l with cedilla |
+| 316 | ļ | `&amp#0316;`<br>`&amp#x013C;` | Latin small letter l with cedilla |
+| 317 | Ľ | `&amp#0317;`<br>`&amp#x013D;` | Latin capital letter l with caron |
+| 318 | ľ | `&amp#0318;`<br>`&amp#x013E;` | Latin small letter l with caron |
+| 319 | Ŀ | `&amp#0319;`<br>`&amp#x013F;` | Latin capital letter l with middle dot |
+| 320 | ŀ | `&amp#0320;`<br>`&amp#x0140;` | Latin small letter l with middle dot |
+| 321 | Ł | `&amp#0321;`<br>`&amp#x0141;` | Latin capital letter l with stroke |
+| 322 | ł | `&amp#0322;`<br>`&amp#x0142;` | Latin small letter l with stroke |
+| 323 | Ń | `&amp#0323;`<br>`&amp#x0143;` | Latin capital letter n with acute |
+| 324 | ń | `&amp#0324;`<br>`&amp#x0144;` | Latin small letter n with acute |
+| 325 | Ņ | `&amp#0325;`<br>`&amp#x0145;` | Latin capital letter n with cedilla |
+| 326 | ņ | `&amp#0326;`<br>`&amp#x0146;` | Latin small letter n with cedilla |
+| 327 | Ň | `&amp#0327;`<br>`&amp#x0147;` | Latin capital letter n with caron |
+| 328 | ň | `&amp#0328;`<br>`&amp#x0148;` | Latin small letter n with caron |
+| 329 | ŉ | `&amp#0329;`<br>`&amp#x0149;` | Latin small letter n preceded by apostrophe |
+| 330 | Ŋ | `&amp#0330;`<br>`&amp#x014A;` | Latin capital letter eng |
+| 331 | ŋ | `&amp#0331;`<br>`&amp#x014B;` | Latin small letter eng |
+| 332 | Ō | `&amp#0332;`<br>`&amp#x014C;` | Latin capital letter o with macron |
+| 333 | ō | `&amp#0333;`<br>`&amp#x014D;` | Latin small letter o with macron |
+| 334 | Ŏ | `&amp#0334;`<br>`&amp#x014E;` | Latin capital letter o with breve |
+| 335 | ŏ | `&amp#0335;`<br>`&amp#x014F;` | Latin small letter o with breve |
+| 336 | Ő | `&amp#0336;`<br>`&amp#x0150;` | Latin capital letter o with double acute |
+| 337 | ő | `&amp#0337;`<br>`&amp#x0151;` | Latin small letter o with double acute |
+| 338 | Œ | `&amp#0338;`<br>`&amp#x0152;` | Uppercase ligature OE |
+| 339 | œ | `&amp#0339;`<br>`&amp#x0153;` | Lowercase ligature OE |
+| 340 | Ŕ | `&amp#0340;`<br>`&amp#x0154;` | Latin capital letter r with acute |
+| 341 | ŕ | `&amp#0341;`<br>`&amp#x0155;` | Latin small letter r with acute |
+| 342 | Ŗ | `&amp#0342;`<br>`&amp#x0156;` | Latin capital letter r with cedilla |
+| 343 | ŗ | `&amp#0343;`<br>`&amp#x0157;` | Latin small letter r with cedilla |
+| 344 | Ř | `&amp#0344;`<br>`&amp#x0158;` | Latin capital letter r with caron |
+| 345 | ř | `&amp#0345;`<br>`&amp#x0159;` | Latin small letter r with caron |
+| 346 | Ś | `&amp#0346;`<br>`&amp#x015A;` | Latin capital letter s with acute |
+| 347 | ś | `&amp#0347;`<br>`&amp#x015B;` | Latin small letter s with acute |
+| 348 | Ŝ | `&amp#0348;`<br>`&amp#x015C;` | Latin capital letter s with circumflex |
+| 349 | ŝ | `&amp#0349;`<br>`&amp#x015D;` | Latin small letter s with circumflex |
+| 350 | Ş | `&amp#0350;`<br>`&amp#x015E;` | Latin capital letter s with cedilla |
+| 351 | ş | `&amp#0351;`<br>`&amp#x015F;` | Latin small letter s with cedilla |
+| 352 | Š | `&amp#0352;`<br>`&amp#x0160;` | Uppercase S with caron |
+| 353 | š | `&amp#0353;`<br>`&amp#x0161;` | Lowercase S with caron |
+| 354 | Ţ | `&amp#0354;`<br>`&amp#x0162;` | Latin capital letter t with cedilla |
+| 355 | ţ | `&amp#0355;`<br>`&amp#x0163;` | Latin small letter t with cedilla |
+| 356 | Ť | `&amp#0356;`<br>`&amp#x0164;` | Latin capital letter t with caron |
+| 357 | ť | `&amp#0357;`<br>`&amp#x0165;` | Latin small letter t with caron |
+| 358 | Ŧ | `&amp#0358;`<br>`&amp#x0166;` | Latin capital letter t with stroke |
+| 359 | ŧ | `&amp#0359;`<br>`&amp#x0167;` | Latin small letter t with stroke |
+| 360 | Ũ | `&amp#0360;`<br>`&amp#x0168;` | Latin capital letter u with tilde |
+| 361 | ũ | `&amp#0361;`<br>`&amp#x0169;` | Latin small letter u with tilde |
+| 362 | Ū | `&amp#0362;`<br>`&amp#x016A;` | Latin capital letter u with macron |
+| 363 | ū | `&amp#0363;`<br>`&amp#x016B;` | Latin small letter u with macron |
+| 364 | Ŭ | `&amp#0364;`<br>`&amp#x016C;` | Latin capital letter u with breve |
+| 365 | ŭ | `&amp#0365;`<br>`&amp#x016D;` | Latin small letter u with breve |
+| 366 | Ů | `&amp#0366;`<br>`&amp#x016E;` | Latin capital letter u with ring above |
+| 367 | ů | `&amp#0367;`<br>`&amp#x016F;` | Latin small letter u with ring above |
+| 368 | Ű | `&amp#0368;`<br>`&amp#x0170;` | Latin capital letter u with double acute |
+| 369 | ű | `&amp#0369;`<br>`&amp#x0171;` | Latin small letter u with double acute |
+| 370 | Ų | `&amp#0370;`<br>`&amp#x0172;` | Latin capital letter u with ogonek |
+| 371 | ų | `&amp#0371;`<br>`&amp#x0173;` | Latin small letter u with ogonek |
+| 372 | Ŵ | `&amp#0372;`<br>`&amp#x0174;` | Latin capital letter w with circumflex |
+| 373 | ŵ | `&amp#0373;`<br>`&amp#x0175;` | Latin small letter w with circumflex |
+| 374 | Ŷ | `&amp#0374;`<br>`&amp#x0176;` | Latin capital letter y with circumflex |
+| 375 | ŷ | `&amp#0375;`<br>`&amp#x0177;` | Latin small letter y with circumflex |
+| 376 | Ÿ | `&amp#0376;`<br>`&amp#x0178;` | Capital Y with diaeres |
+| 402 | ƒ | `&amp#0402;`<br>`&amp#x0192;` | Lowercase with hook |
+| 710 | ˆ | `&amp#0710;`<br>`&amp#x02C6;` | Circumflex accent |
+| 732 | ˜ | `&amp#0732;`<br>`&amp#x02DC;` | Tilde |
+| 913 | Α | `&amp#0913;`<br>`&amp#x0391;` | Alpha |
+| 914 | Β | `&amp#0914;`<br>`&amp#x0392;` | Beta |
+| 915 | Γ | `&amp#0915;`<br>`&amp#x0393;` | Gamma |
+| 916 | Δ | `&amp#0916;`<br>`&amp#x0394;` | Delta |
+| 917 | Ε | `&amp#0917;`<br>`&amp#x0395;` | Epsilon |
+| 918 | Ζ | `&amp#0918;`<br>`&amp#x0396;` | Zeta |
+| 919 | Η | `&amp#0919;`<br>`&amp#x0397;` | Eta |
+| 920 | Θ | `&amp#0920;`<br>`&amp#x0398;` | Theta |
+| 921 | Ι | `&amp#0921;`<br>`&amp#x0399;` | Iota |
+| 922 | Κ | `&amp#0922;`<br>`&amp#x039A;` | Kappa |
+| 923 | Λ | `&amp#0923;`<br>`&amp#x039B;` | Lambda |
+| 924 | Μ | `&amp#0924;`<br>`&amp#x039C;` | Mu |
+| 925 | Ν | `&amp#0925;`<br>`&amp#x039D;` | Nu |
+| 926 | Ξ | `&amp#0926;`<br>`&amp#x039E;` | Xi |
+| 927 | Ο | `&amp#0927;`<br>`&amp#x039F;` | Omicron |
+| 928 | Π | `&amp#0928;`<br>`&amp#x03A0;` | Pi |
+| 929 | Ρ | `&amp#0929;`<br>`&amp#x03A1;` | Rho |
+| 931 | Σ | `&amp#0931;`<br>`&amp#x03A3;` | Sigma |
+| 932 | Τ | `&amp#0932;`<br>`&amp#x03A4;` | Tau |
+| 933 | Υ | `&amp#0933;`<br>`&amp#x03A5;` | Upsilon |
+| 934 | Φ | `&amp#0934;`<br>`&amp#x03A6;` | Phi |
+| 935 | Χ | `&amp#0935;`<br>`&amp#x03A7;` | Chi |
+| 936 | Ψ | `&amp#0936;`<br>`&amp#x03A8;` | Psi |
+| 937 | Ω | `&amp#0937;`<br>`&amp#x03A9;` | Omega |
+| 945 | α | `&amp#0945;`<br>`&amp#x03B1;` | alpha |
+| 946 | β | `&amp#0946;`<br>`&amp#x03B2;` | beta |
+| 947 | γ | `&amp#0947;`<br>`&amp#x03B3;` | gamma |
+| 948 | δ | `&amp#0948;`<br>`&amp#x03B4;` | delta |
+| 949 | ε | `&amp#0949;`<br>`&amp#x03B5;` | epsilon |
+| 950 | ζ | `&amp#0950;`<br>`&amp#x03B6;` | zeta |
+| 951 | η | `&amp#0951;`<br>`&amp#x03B7;` | eta |
+| 952 | θ | `&amp#0952;`<br>`&amp#x03B8;` | theta |
+| 953 | ι | `&amp#0953;`<br>`&amp#x03B9;` | iota |
+| 954 | κ | `&amp#0954;`<br>`&amp#x03BA;` | kappa |
+| 955 | λ | `&amp#0955;`<br>`&amp#x03BB;` | lambda |
+| 956 | μ | `&amp#0956;`<br>`&amp#x03BC;` | mu |
+| 957 | ν | `&amp#0957;`<br>`&amp#x03BD;` | nu |
+| 958 | ξ | `&amp#0958;`<br>`&amp#x03BE;` | xi |
+| 959 | ο | `&amp#0959;`<br>`&amp#x03BF;` | omicron |
+| 960 | π | `&amp#0960;`<br>`&amp#x03C0;` | pi |
+| 961 | ρ | `&amp#0961;`<br>`&amp#x03C1;` | rho |
+| 962 | ς | `&amp#0962;`<br>`&amp#x03C2;` | sigmaf |
+| 963 | σ | `&amp#0963;`<br>`&amp#x03C3;` | sigma |
+| 964 | τ | `&amp#0964;`<br>`&amp#x03C4;` | tau |
+| 965 | υ | `&amp#0965;`<br>`&amp#x03C5;` | upsilon |
+| 966 | φ | `&amp#0966;`<br>`&amp#x03C6;` | phi |
+| 967 | χ | `&amp#0967;`<br>`&amp#x03C7;` | chi |
+| 968 | ψ | `&amp#0968;`<br>`&amp#x03C8;` | psi |
+| 969 | ω | `&amp#0969;`<br>`&amp#x03C9;` | omega |
+| 977 | ϑ | `&amp#0977;`<br>`&amp#x03D1;` | Theta symbol |
+| 978 | ϒ | `&amp#0978;`<br>`&amp#x03D2;` | Upsilon symbol |
+| 982 | ϖ | `&amp#0982;`<br>`&amp#x03D6;` | Pi symbol |
+| 8194 | █ █ | `&amp#8194;`<br>`&amp#x2002;` | En space (between blocks) |
+| 8195 | █ █ | `&amp#8195;`<br>`&amp#x2003;` | Em space (between blocks) |
+| 8196 | █ █ | `&amp#8196;`<br>`&amp#x2004;` | 1/3 of an em space (between blocks) |
+| 8197 | █ █ | `&amp#8197;`<br>`&amp#x2005;` | 1/4 of an em space (between blocks) |
+| 8199 | █ █ | `&amp#8199;`<br>`&amp#x2007;` | Number space (between blocks) |
+| 8200 | █ █ | `&amp#8200;`<br>`&amp#x2008;` | Punctuation space (between blocks) |
+| 8201 | █ █ | `&amp#8201;`<br>`&amp#x2009;` | Thin space (between blocks) |
+| 8202 | █ █ | `&amp#8202;`<br>`&amp#x200A;` | Hair space (between blocks) |
+| 8204 | Zero width non-joiner | `&amp#8204;`<br>`&amp#x200C;` | Zero width non-joiner |
+| 8205 | Zero width joiner | `&amp#8205;`<br>`&amp#x200D;` | Zero width joiner |
+| 8206 | Left-to-right mark | `&amp#8206;`<br>`&amp#x200E;` | Left-to-right mark |
+| 8207 | Right-to-left mark | `&amp#8207;`<br>`&amp#x200F;` | Right-to-left mark |
+| 8208 | ‐ | `&amp#8208;`<br>`&amp#x2010;` | Hyphen (true graphic) |
+| 8211 | – | `&amp#8211;`<br>`&amp#x2013;` | En dash |
+| 8212 | — | `&amp#8212;`<br>`&amp#x2014;` | Em dash |
+| 8213 | ― | `&amp#8213;`<br>`&amp#x2015;` | Horizontal bar |
+| 8214 | ‖ | `&amp#8214;`<br>`&amp#x2016;` | Double vertical bar |
+| 8216 | ‘ | `&amp#8216;`<br>`&amp#x2018;` | Left single quotation mark |
+| 8217 | ’ | `&amp#8217;`<br>`&amp#x2019;` | Right single quotation mark |
+| 8218 | ‚ | `&amp#8218;`<br>`&amp#x201A;` | Single low-9 quotation mark |
+| 8220 | “ | `&amp#8220;`<br>`&amp#x201C;` | Left double quotation mark |
+| 8221 | ” | `&amp#8221;`<br>`&amp#x201D;` | Right double quotation mark |
+| 8222 | „ | `&amp#8222;`<br>`&amp#x201E;` | Double low-9 quotation mark |
+| 8224 | † | `&amp#8224;`<br>`&amp#x2020;` | Dagger |
+| 8225 | ‡ | `&amp#8225;`<br>`&amp#x2021;` | Double dagger |
+| 8226 | • | `&amp#8226;`<br>`&amp#x2022;` | Bullet |
+| 8229 | ‥ | `&amp#8229;`<br>`&amp#x2025;` | Double baseline dot |
+| 8230 | … | `&amp#8230;`<br>`&amp#x2026;` | Horizontal ellipsis |
+| 8240 | ‰ | `&amp#8240;`<br>`&amp#x2030;` | Per mille |
+| 8242 | ′ | `&amp#8242;`<br>`&amp#x2032;` | Minutes (Degrees) |
+| 8243 | ″ | `&amp#8243;`<br>`&amp#x2033;` | Seconds (Degrees) |
+| 8244 | ‴ | `&amp#8244;`<br>`&amp#x2034;` | Triple prime |
+| 8245 | ‵ | `&amp#8245;`<br>`&amp#x2035;` | Backprime |
+| 8249 | ‹ | `&amp#8249;`<br>`&amp#x2039;` | Single left angle quotation |
+| 8250 | › | `&amp#8250;`<br>`&amp#x203A;` | Single right angle quotation |
+| 8254 | ‾ | `&amp#8254;`<br>`&amp#x203E;` | Overline |
+| 8257 | ⁁ | `&amp#8257;`<br>`&amp#x2041;` | Caret (insertion mark) |
+| 8259 | ⁃ | `&amp#8259;`<br>`&amp#x2043;` | Filled rectangle |
+| 8364 | € | `&amp#8364;`<br>`&amp#x20AC;` | Euro |
+| 8411 | ⃛ | `&amp#8411;`<br>`&amp#x20DB;` | Three dots above |
+| 8412 | ⃜ | `&amp#8412;`<br>`&amp#x20DC;` | Four dots above |
+| 8453 | ℅ | `&amp#8453;`<br>`&amp#x2105;` | In-care-of symbol |
+| 8459 | ℋ | `&amp#8459;`<br>`&amp#x210B;` | Script capital H |
+| 8463 | ℏ | `&amp#8463;`<br>`&amp#x210F;` | Planck's over 2pi |
+| 8465 | ℑ | `&amp#8465;`<br>`&amp#x2111;` | Imaginary |
+| 8466 | ℒ | `&amp#8466;`<br>`&amp#x2112;` | Script capital L |
+| 8467 | ℓ | `&amp#8467;`<br>`&amp#x2113;` | Cursive small l |
+| 8470 | № | `&amp#8470;`<br>`&amp#x2116;` | Numero sign |
+| 8471 | ℗ | `&amp#8471;`<br>`&amp#x2117;` | Sound recording copyright |
+| 8472 | ℘ | `&amp#8472;`<br>`&amp#x2118;` | Weierstrass p |
+| 8476 | ℜ | `&amp#8476;`<br>`&amp#x211C;` | Re - real |
+| 8478 | ℞ | `&amp#8478;`<br>`&amp#x211E;` | pharmaceutical prescription (Rx) |
+| 8482 | ™ | `&amp#8482;`<br>`&amp#x2122;` | Trademark |
+| 8486 | Ω | `&amp#8486;`<br>`&amp#x2126;` | Ohm sign |
+| 8491 | Å | `&amp#8491;`<br>`&amp#x212B;` | Angstrom |
+| 8492 | ℬ | `&amp#8492;`<br>`&amp#x212C;` | Script capital B |
+| 8499 | ℳ | `&amp#8499;`<br>`&amp#x2133;` | Script capital M |
+| 8500 | ℴ | `&amp#8500;`<br>`&amp#x2134;` | Script small o |
+| 8501 | ℵ | `&amp#8501;`<br>`&amp#x2135;` | Aleph, Hebrew |
+| 8502 | ℶ | `&amp#8502;`<br>`&amp#x2136;` | Beth, Hebrew |
+| 8503 | ℷ | `&amp#8503;`<br>`&amp#x2137;` | Gimel, Hebrew |
+| 8504 | ℸ | `&amp#8504;`<br>`&amp#x2138;` | Daleth, Hebrew |
+| 8531 | ⅓ | `&amp#8531;`<br>`&amp#x2153;` | Fraction one-third |
+| 8532 | ⅔ | `&amp#8532;`<br>`&amp#x2154;` | Fraction two-thirds |
+| 8533 | ⅕ | `&amp#8533;`<br>`&amp#x2155;` | Fraction one-fifth |
+| 8534 | ⅖ | `&amp#8534;`<br>`&amp#x2156;` | Fraction two-fifths |
+| 8535 | ⅗ | `&amp#8535;`<br>`&amp#x2157;` | Fraction three-fifths |
+| 8536 | ⅘ | `&amp#8536;`<br>`&amp#x2158;` | Fraction four-fifths |
+| 8537 | ⅙ | `&amp#8537;`<br>`&amp#x2159;` | Fraction one-sixth |
+| 8538 | ⅚ | `&amp#8538;`<br>`&amp#x215A;` | Fraction five-sixths |
+| 8539 | ⅛ | `&amp#8539;`<br>`&amp#x215B;` | Fraction one-eighth |
+| 8540 | ⅜ | `&amp#8540;`<br>`&amp#x215C;` | Fraction three-eighths |
+| 8541 | ⅝ | `&amp#8541;`<br>`&amp#x215D;` | Fraction five-eighths |
+| 8542 | ⅞ | `&amp#8542;`<br>`&amp#x215E;` | Fraction seven-eighths |
+| 8592 | ← | `&amp#8592;`<br>`&amp#x2190;` | Left arrow |
+| 8593 | ↑ | `&amp#8593;`<br>`&amp#x2191;` | Up arrow |
+| 8594 | → | `&amp#8594;`<br>`&amp#x2192;` | Right arrow |
+| 8595 | ↓ | `&amp#8595;`<br>`&amp#x2193;` | Down arrow |
+| 8596 | ↔ | `&amp#8596;`<br>`&amp#x2194;` | Left right arrow |
+| 8597 | ↕ | `&amp#8597;`<br>`&amp#x2195;` | Up & down arrow |
+| 8598 | ↖ | `&amp#8598;`<br>`&amp#x2196;` | NW pointing arrow |
+| 8599 | ↗ | `&amp#8599;`<br>`&amp#x2197;` | NE pointing arrow |
+| 8600 | ↘ | `&amp#8600;`<br>`&amp#x2198;` | SE pointing arrow |
+| 8601 | ↙ | `&amp#8601;`<br>`&amp#x2199;` | SW pointing arrow |
+| 8602 | ↚ | `&amp#8602;`<br>`&amp#x219A;` | Not left arrow |
+| 8603 | ↛ | `&amp#8603;`<br>`&amp#x219B;` | Not right arrow |
+| 8629 | ↵ | `&amp#8629;`<br>`&amp#x21B5;` | Carriage return arrow |
+| 8704 | ∀ | `&amp#8704;`<br>`&amp#x2200;` | For all |
+| 8706 | ∂ | `&amp#8706;`<br>`&amp#x2202;` | Part |
+| 8707 | ∃ | `&amp#8707;`<br>`&amp#x2203;` | Exist |
+| 8709 | ∅ | `&amp#8709;`<br>`&amp#x2205;` | Empty |
+| 8711 | ∇ | `&amp#8711;`<br>`&amp#x2207;` | Nabla |
+| 8712 | ∈ | `&amp#8712;`<br>`&amp#x2208;` | Is in |
+| 8713 | ∉ | `&amp#8713;`<br>`&amp#x2209;` | Not in |
+| 8715 | ∋ | `&amp#8715;`<br>`&amp#x220B;` | Ni |
+| 8719 | ∏ | `&amp#8719;`<br>`&amp#x220F;` | Product |
+| 8721 | ∑ | `&amp#8721;`<br>`&amp#x2211;` | Sum |
+| 8722 | − | `&amp#8722;`<br>`&amp#x2212;` | Minus |
+| 8727 | ∗ | `&amp#8727;`<br>`&amp#x2217;` | Asterisk (Lowast) |
+| 8730 | √ | `&amp#8730;`<br>`&amp#x221A;` | Square root |
+| 8733 | ∝ | `&amp#8733;`<br>`&amp#x221D;` | Proportional to |
+| 8734 | ∞ | `&amp#8734;`<br>`&amp#x221E;` | Infinity |
+| 8736 | ∠ | `&amp#8736;`<br>`&amp#x2220;` | Angle |
+| 8743 | ∧ | `&amp#8743;`<br>`&amp#x2227;` | And |
+| 8744 | ∨ | `&amp#8744;`<br>`&amp#x2228;` | Or |
+| 8745 | ∩ | `&amp#8745;`<br>`&amp#x2229;` | Cap |
+| 8746 | ∪ | `&amp#8746;`<br>`&amp#x222A;` | Cup |
+| 8747 | ∫ | `&amp#8747;`<br>`&amp#x222B;` | Integral |
+| 8756 | ∴ | `&amp#8756;`<br>`&amp#x2234;` | Therefore |
+| 8764 | ∼ | `&amp#8764;`<br>`&amp#x223C;` | Similar to |
+| 8773 | ≅ | `&amp#8773;`<br>`&amp#x2245;` | Congurent to |
+| 8776 | ≈ | `&amp#8776;`<br>`&amp#x2248;` | Almost equal |
+| 8800 | ≠ | `&amp#8800;`<br>`&amp#x2260;` | Not equal |
+| 8801 | ≡ | `&amp#8801;`<br>`&amp#x2261;` | Equivalent |
+| 8804 | ≤ | `&amp#8804;`<br>`&amp#x2264;` | Less or equal |
+| 8805 | ≥ | `&amp#8805;`<br>`&amp#x2265;` | Greater or equal |
+| 8834 | ⊂ | `&amp#8834;`<br>`&amp#x2282;` | Subset of |
+| 8835 | ⊃ | `&amp#8835;`<br>`&amp#x2283;` | Superset of |
+| 8836 | ⊄ | `&amp#8836;`<br>`&amp#x2284;` | Not subset of |
+| 8838 | ⊆ | `&amp#8838;`<br>`&amp#x2286;` | Subset or equal |
+| 8839 | ⊇ | `&amp#8839;`<br>`&amp#x2287;` | Superset or equal |
+| 8853 | ⊕ | `&amp#8853;`<br>`&amp#x2295;` | Circled plus |
+| 8855 | ⊗ | `&amp#8855;`<br>`&amp#x2297;` | Circled times |
+| 8869 | ⊥ | `&amp#8869;`<br>`&amp#x22A5;` | Perpendicular |
+| 8901 | ⋅ | `&amp#8901;`<br>`&amp#x22C5;` | Dot operator |
+| 8968 | ⌈ | `&amp#8968;`<br>`&amp#x2308;` | Left ceiling |
+| 8969 | ⌉ | `&amp#8969;`<br>`&amp#x2309;` | Right ceiling |
+| 8970 | ⌊ | `&amp#8970;`<br>`&amp#x230A;` | Left floor |
+| 8971 | ⌋ | `&amp#8971;`<br>`&amp#x230B;` | Right floor |
+| 9674 | ◊ | `&amp#9674;`<br>`&amp#x25CA;` | Lozenge |
+| 9824 | ♠ | `&amp#9824;`<br>`&amp#x2660;` | Spade |
+| 9827 | ♣ | `&amp#9827;`<br>`&amp#x2663;` | Club |
+| 9829 | ♥ | `&amp#9829;`<br>`&amp#x2665;` | Heart |
+| 9830 | ♦ | `&amp#9830;`<br>`&amp#x2666;` | Diamond |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<hr>
+
 <table><tbody><tr valign="bottom">
 <td><strong>Unicode<br>(decimal)</strong></td><td><strong>Symbol</strong></td><td><strong>HTML&nbsp;escape<br>sequence</strong></td><td><strong>Escape&nbsp;Code<br>(decimal)</strong></td><td><strong>Description</strong></td></tr>
 <tr><td>9</td><td>Tab</td><td>&amp;Tab;</td><td>&amp;#0009;</td><td>Tab</td></tr>
