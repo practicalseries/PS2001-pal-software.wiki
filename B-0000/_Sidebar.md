@@ -138,7 +138,7 @@ Licence
 </details>
 
 <!-- APPENDIX A -->
-<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-A-HTML-escape-characters">A.&emsp;HTML escape characters</a>
+&emsp13;&emsp14;&emsp13;&emsp14;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-A-HTML-escape-characters">A.&emsp;HTML escape characters</a>
 
 
 <details open><!-- APPENDIX B -->
@@ -162,10 +162,6 @@ Licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Symbols](App-B-Emoji-list#Symbols)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Flags](App-B-Emoji-list#fFlags)<br>
 </details>
-
-
-# █&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;█ 30xHair<br>
-
 
 <table align="center"><tr><!-- END OF PAGE -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
