@@ -12,8 +12,6 @@ The following is a list of common Unicode characters *(to a point, there are 155
 All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown files and WIki pages.
 
 
-
-
 |Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol|HTML|Escape&nbsp;(dec)<br>Escape (hex)|Description|
 |:---|:---|:---|:---|:---|
 |9<br>U+0009|Tab|`&Tab;`|`&#0009;`<br>`&#x0009;`|Tab|
@@ -78,7 +76,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 |89<br>U+0059|Y||`&#0089;`<br>`&#x0059;`|Uppercase Y|
 |90<br>U+005A|Z||`&#0090;`<br>`&#x005A;`|Uppercase Z|
 |91<br>U+005B|[||`&#0091;`<br>`&#x005B;`|Opening/Left square bracket|
-|92<br>U+005C|\||`&#0092;`<br>`&#x005C;`|Backslash|
+|92<br>U+005C|&#92;||`&#0092;`<br>`&#x005C;`|Backslash|
 |93<br>U+005D|]||`&#0093;`<br>`&#x005D;`|Closing/Right square bracket|
 |94<br>U+005E|^||`&#0094;`<br>`&#x005E;`|Caret|
 |95<br>U+005F|_||`&#0095;`<br>`&#x005F;`|Underscore|
@@ -110,7 +108,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 |121<br>U+0079|y||`&#0121;`<br>`&#x0079;`|Lowercase y|
 |122<br>U+007A|z||`&#0122;`<br>`&#x007A;`|Lowercase z|
 |123<br>U+007B|{||`&#0123;`<br>`&#x007B;`|Opening/Left curly brace|
-|124<br>U+007C||||`&#0124;`<br>`&#x007C;`|Vertical bar|
+|124<br>U+007C|&#124;||`&#0124;`<br>`&#x007C;`|Vertical bar|
 |125<br>U+007D|}||`&#0125;`<br>`&#x007D;`|Closing/Right curly brace|
 |126<br>U+007E|~||`&#0126;`<br>`&#x007E;`|Tilde|
 |128<br>U+0080|€||`&#0128;`<br>`&#x0080;`|Euro sign|
@@ -546,6 +544,7 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 |9827<br>U+2663|♣|`&clubs;`|`&#9827;`<br>`&#x2663;`|Club|
 |9829<br>U+2665|♥|`&hearts;`|`&#9829;`<br>`&#x2665;`|Heart|
 |9830<br>U+2666|♦|`&diams;`|`&#9830;`<br>`&#x2666;`|Diamond|
+
 
 
 
