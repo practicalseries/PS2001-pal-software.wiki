@@ -11,133 +11,132 @@ The following is a list of common Unicode characters *(to a point, there are 155
 
 All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown files and WIki pages.
 
-
-|Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol|HTML|Escape (dec)<br>Escape (hex)|Description|
-|:---|:---|:---|:---|:---|
+|Unicode (dec)<br>Unicode (hex)|Symbol|HTML|Escape code (dec)<br>Escape code (hex)|Description|
+|:---|:---||:---|:---|
 |9<br>U+0009|Tab|`&Tab;`|`&#0009;`<br>`&#x0009;`|Tab|
 |10<br>U+000A|New Line|`&NewLine;`|`&amp#0010;`<br>`&amp#x000A;`|New Line|
-|32<br>U+0020|█ █|``|`&amp#0032;`<br>`&amp#x0020;`|Space (between blocks)|
-|33<br>U+0021|!|``|`&amp#0033;`<br>`&amp#x0021;`|Exclamation mark|
+|32<br>U+0020|█ █||`&amp#0032;`<br>`&amp#x0020;`|Space (between blocks)|
+|33<br>U+0021|!||`&amp#0033;`<br>`&amp#x0021;`|Exclamation mark|
 |34<br>U+0022|“|`&quot;`|`&amp#0034;`<br>`&amp#x0022;`|Quotation mark|
-|35<br>U+0023|#|``|`&amp#0035;`<br>`&amp#x0023;`|Number sign|
-|36<br>U+0024|$|``|`&amp#0036;`<br>`&amp#x0024;`|Dollar sign|
-|37<br>U+0025|%|``|`&amp#0037;`<br>`&amp#x0025;`|Percent sign|
+|35<br>U+0023|#||`&amp#0035;`<br>`&amp#x0023;`|Number sign|
+|36<br>U+0024|$||`&amp#0036;`<br>`&amp#x0024;`|Dollar sign|
+|37<br>U+0025|%||`&amp#0037;`<br>`&amp#x0025;`|Percent sign|
 |38<br>U+0026|&|`&amp;`|`&amp#0038;`<br>`&amp#x0026;`|Ampersand|
-|39<br>U+0027|‘|``|`&amp#0039;`<br>`&amp#x0027;`|Apostrophe|
-|40<br>U+0028|(|``|`&amp#0040;`<br>`&amp#x0028;`|Opening/Left Parenthesis|
-|41<br>U+0029|)|``|`&amp#0041;`<br>`&amp#x0029;`|Closing/Right Parenthesis|
-|42<br>U+002A|*|``|`&amp#0042;`<br>`&amp#x002A;`|Asterisk|
-|43<br>U+002B|+|``|`&amp#0043;`<br>`&amp#x002B;`|Plus sign|
-|44<br>U+002C|,|``|`&amp#0044;`<br>`&amp#x002C;`|Comma|
-|45<br>U+002D|–|``|`&amp#0045;`<br>`&amp#x002D;`|Hyphen|
-|46<br>U+002E|.|``|`&amp#0046;`<br>`&amp#x002E;`|Period|
-|47<br>U+002F|/|``|`&amp#0047;`<br>`&amp#x002F;`|Slash|
-|48<br>U+0030|0|``|`&amp#0048;`<br>`&amp#x0030;`|Digit 0|
-|49<br>U+0031|1|``|`&amp#0049;`<br>`&amp#x0031;`|Digit 1|
-|50<br>U+0032|2|``|`&amp#0050;`<br>`&amp#x0032;`|Digit 2|
-|51<br>U+0033|3|``|`&amp#0051;`<br>`&amp#x0033;`|Digit 3|
-|52<br>U+0034|4|``|`&amp#0052;`<br>`&amp#x0034;`|Digit 4|
-|53<br>U+0035|5|``|`&amp#0053;`<br>`&amp#x0035;`|Digit 5|
-|54<br>U+0036|6|``|`&amp#0054;`<br>`&amp#x0036;`|Digit 6|
-|55<br>U+0037|7|``|`&amp#0055;`<br>`&amp#x0037;`|Digit 7|
-|56<br>U+0038|8|``|`&amp#0056;`<br>`&amp#x0038;`|Digit 8|
-|57<br>U+0039|9|``|`&amp#0057;`<br>`&amp#x0039;`|Digit 9|
-|58<br>U+003A|:|``|`&amp#0058;`<br>`&amp#x003A;`|Colon|
-|59<br>U+003B|;|``|`&amp#0059;`<br>`&amp#x003B;`|Semicolon|
+|39<br>U+0027|‘||`&amp#0039;`<br>`&amp#x0027;`|Apostrophe|
+|40<br>U+0028|(||`&amp#0040;`<br>`&amp#x0028;`|Opening/Left Parenthesis|
+|41<br>U+0029|)||`&amp#0041;`<br>`&amp#x0029;`|Closing/Right Parenthesis|
+|42<br>U+002A|*||`&amp#0042;`<br>`&amp#x002A;`|Asterisk|
+|43<br>U+002B|+||`&amp#0043;`<br>`&amp#x002B;`|Plus sign|
+|44<br>U+002C|,||`&amp#0044;`<br>`&amp#x002C;`|Comma|
+|45<br>U+002D|–||`&amp#0045;`<br>`&amp#x002D;`|Hyphen|
+|46<br>U+002E|.||`&amp#0046;`<br>`&amp#x002E;`|Period|
+|47<br>U+002F|/||`&amp#0047;`<br>`&amp#x002F;`|Slash|
+|48<br>U+0030|0||`&amp#0048;`<br>`&amp#x0030;`|Digit 0|
+|49<br>U+0031|1||`&amp#0049;`<br>`&amp#x0031;`|Digit 1|
+|50<br>U+0032|2||`&amp#0050;`<br>`&amp#x0032;`|Digit 2|
+|51<br>U+0033|3||`&amp#0051;`<br>`&amp#x0033;`|Digit 3|
+|52<br>U+0034|4||`&amp#0052;`<br>`&amp#x0034;`|Digit 4|
+|53<br>U+0035|5||`&amp#0053;`<br>`&amp#x0035;`|Digit 5|
+|54<br>U+0036|6||`&amp#0054;`<br>`&amp#x0036;`|Digit 6|
+|55<br>U+0037|7||`&amp#0055;`<br>`&amp#x0037;`|Digit 7|
+|56<br>U+0038|8||`&amp#0056;`<br>`&amp#x0038;`|Digit 8|
+|57<br>U+0039|9||`&amp#0057;`<br>`&amp#x0039;`|Digit 9|
+|58<br>U+003A|:||`&amp#0058;`<br>`&amp#x003A;`|Colon|
+|59<br>U+003B|;||`&amp#0059;`<br>`&amp#x003B;`|Semicolon|
 |60<br>U+003C|<|`&lt;`|`&amp#0060;`<br>`&amp#x003C;`|Less-than|
-|61<br>U+003D|=|``|`&amp#0061;`<br>`&amp#x003D;`|Equals sign|
+|61<br>U+003D|=||`&amp#0061;`<br>`&amp#x003D;`|Equals sign|
 |62<br>U+003E|>|`&gt;`|`&amp#0062;`<br>`&amp#x003E;`|Greater than|
-|63<br>U+003F|?|``|`&amp#0063;`<br>`&amp#x003F;`|Question mark|
-|64<br>U+0040|@|``|`&amp#0064;`<br>`&amp#x0040;`|At sign|
-|65<br>U+0041|A|``|`&amp#0065;`<br>`&amp#x0041;`|Uppercase A|
-|66<br>U+0042|B|``|`&amp#0066;`<br>`&amp#x0042;`|Uppercase B|
-|67<br>U+0043|C|``|`&amp#0067;`<br>`&amp#x0043;`|Uppercase C|
-|68<br>U+0044|D|``|`&amp#0068;`<br>`&amp#x0044;`|Uppercase D|
-|69<br>U+0045|E|``|`&amp#0069;`<br>`&amp#x0045;`|Uppercase E|
-|70<br>U+0046|F|``|`&amp#0070;`<br>`&amp#x0046;`|Uppercase F|
-|71<br>U+0047|G|``|`&amp#0071;`<br>`&amp#x0047;`|Uppercase G|
-|72<br>U+0048|H|``|`&amp#0072;`<br>`&amp#x0048;`|Uppercase H|
-|73<br>U+0049|I|``|`&amp#0073;`<br>`&amp#x0049;`|Uppercase I|
-|74<br>U+004A|J|``|`&amp#0074;`<br>`&amp#x004A;`|Uppercase J|
-|75<br>U+004B|K|``|`&amp#0075;`<br>`&amp#x004B;`|Uppercase K|
-|76<br>U+004C|L|``|`&amp#0076;`<br>`&amp#x004C;`|Uppercase L|
-|77<br>U+004D|M|``|`&amp#0077;`<br>`&amp#x004D;`|Uppercase M|
-|78<br>U+004E|N|``|`&amp#0078;`<br>`&amp#x004E;`|Uppercase N|
-|79<br>U+004F|O|``|`&amp#0079;`<br>`&amp#x004F;`|Uppercase O|
-|80<br>U+0050|P|``|`&amp#0080;`<br>`&amp#x0050;`|Uppercase P|
-|81<br>U+0051|Q|``|`&amp#0081;`<br>`&amp#x0051;`|Uppercase Q|
-|82<br>U+0052|R|``|`&amp#0082;`<br>`&amp#x0052;`|Uppercase R|
-|83<br>U+0053|S|``|`&amp#0083;`<br>`&amp#x0053;`|Uppercase S|
-|84<br>U+0054|T|``|`&amp#0084;`<br>`&amp#x0054;`|Uppercase T|
-|85<br>U+0055|U|``|`&amp#0085;`<br>`&amp#x0055;`|Uppercase U|
-|86<br>U+0056|V|``|`&amp#0086;`<br>`&amp#x0056;`|Uppercase V|
-|87<br>U+0057|W|``|`&amp#0087;`<br>`&amp#x0057;`|Uppercase W|
-|88<br>U+0058|X|``|`&amp#0088;`<br>`&amp#x0058;`|Uppercase X|
-|89<br>U+0059|Y|``|`&amp#0089;`<br>`&amp#x0059;`|Uppercase Y|
-|90<br>U+005A|Z|``|`&amp#0090;`<br>`&amp#x005A;`|Uppercase Z|
-|91<br>U+005B|[|``|`&amp#0091;`<br>`&amp#x005B;`|Opening/Left square bracket|
-|92<br>U+005C|\|``|`&amp#0092;`<br>`&amp#x005C;`|Backslash|
-|93<br>U+005D|]|``|`&amp#0093;`<br>`&amp#x005D;`|Closing/Right square bracket|
-|94<br>U+005E|^|``|`&amp#0094;`<br>`&amp#x005E;`|Caret|
-|95<br>U+005F|_|``|`&amp#0095;`<br>`&amp#x005F;`|Underscore|
-|96<br>U+0060|`|``|`&amp#0096;`<br>`&amp#x0060;`|Grave accent|
-|97<br>U+0061|a|``|`&amp#0097;`<br>`&amp#x0061;`|Lowercase a|
-|98<br>U+0062|b|``|`&amp#0098;`<br>`&amp#x0062;`|Lowercase b|
-|99<br>U+0063|c|``|`&amp#0099;`<br>`&amp#x0063;`|Lowercase c|
-|100<br>U+0064|d|``|`&amp#0100;`<br>`&amp#x0064;`|Lowercase d|
-|101<br>U+0065|e|``|`&amp#0101;`<br>`&amp#x0065;`|Lowercase e|
-|102<br>U+0066|f|``|`&amp#0102;`<br>`&amp#x0066;`|Lowercase f|
-|103<br>U+0067|g|``|`&amp#0103;`<br>`&amp#x0067;`|Lowercase g|
-|104<br>U+0068|h|``|`&amp#0104;`<br>`&amp#x0068;`|Lowercase h|
-|105<br>U+0069|i|``|`&amp#0105;`<br>`&amp#x0069;`|Lowercase i|
-|106<br>U+006A|j|``|`&amp#0106;`<br>`&amp#x006A;`|Lowercase j|
-|107<br>U+006B|k|``|`&amp#0107;`<br>`&amp#x006B;`|Lowercase k|
-|108<br>U+006C|l|``|`&amp#0108;`<br>`&amp#x006C;`|Lowercase l|
-|109<br>U+006D|m|``|`&amp#0109;`<br>`&amp#x006D;`|Lowercase m|
-|110<br>U+006E|n|``|`&amp#0110;`<br>`&amp#x006E;`|Lowercase n|
-|111<br>U+006F|o|``|`&amp#0111;`<br>`&amp#x006F;`|Lowercase o|
-|112<br>U+0070|p|``|`&amp#0112;`<br>`&amp#x0070;`|Lowercase p|
-|113<br>U+0071|q|``|`&amp#0113;`<br>`&amp#x0071;`|Lowercase q|
-|114<br>U+0072|r|``|`&amp#0114;`<br>`&amp#x0072;`|Lowercase r|
-|115<br>U+0073|s|``|`&amp#0115;`<br>`&amp#x0073;`|Lowercase s|
-|116<br>U+0074|t|``|`&amp#0116;`<br>`&amp#x0074;`|Lowercase t|
-|117<br>U+0075|u|``|`&amp#0117;`<br>`&amp#x0075;`|Lowercase u|
-|118<br>U+0076|v|``|`&amp#0118;`<br>`&amp#x0076;`|Lowercase v|
-|119<br>U+0077|w|``|`&amp#0119;`<br>`&amp#x0077;`|Lowercase w|
-|120<br>U+0078|x|``|`&amp#0120;`<br>`&amp#x0078;`|Lowercase x|
-|121<br>U+0079|y|``|`&amp#0121;`<br>`&amp#x0079;`|Lowercase y|
-|122<br>U+007A|z|``|`&amp#0122;`<br>`&amp#x007A;`|Lowercase z|
-|123<br>U+007B|{|``|`&amp#0123;`<br>`&amp#x007B;`|Opening/Left curly brace|
-|124<br>U+007C|||``|`&amp#0124;`<br>`&amp#x007C;`|Vertical bar|
-|125<br>U+007D|}|``|`&amp#0125;`<br>`&amp#x007D;`|Closing/Right curly brace|
-|126<br>U+007E|~|``|`&amp#0126;`<br>`&amp#x007E;`|Tilde|
-|128<br>U+0080|€|``|`&amp#0128;`<br>`&amp#x0080;`|Euro sign|
-|130<br>U+0082|‚|``|`&amp#0130;`<br>`&amp#x0082;`|Punctuation mark|
-|131<br>U+0083|ƒ|``|`&amp#0131;`<br>`&amp#x0083;`|Florin sign|
-|132<br>U+0084|„|``|`&amp#0132;`<br>`&amp#x0084;`|Quotation mark|
-|133<br>U+0085|…|``|`&amp#0133;`<br>`&amp#x0085;`|Horizontal ellipsis|
-|134<br>U+0086|†|``|`&amp#0134;`<br>`&amp#x0086;`|Dagger|
-|135<br>U+0087|‡|``|`&amp#0135;`<br>`&amp#x0087;`|Double dagger|
-|136<br>U+0088|ˆ|``|`&amp#0136;`<br>`&amp#x0088;`|Circumflex|
-|137<br>U+0089|‰|``|`&amp#0137;`<br>`&amp#x0089;`|Per-mille|
-|138<br>U+008A|Š|``|`&amp#0138;`<br>`&amp#x008A;`|Latin capital letter s with caron|
-|139<br>U+008B|‹|``|`&amp#0139;`<br>`&amp#x008B;`|Single left angle quotation|
-|140<br>U+008C|Œ|``|`&amp#0140;`<br>`&amp#x008C;`|Uppercase ligature OE|
-|142<br>U+008E|Ž|``|`&amp#0142;`<br>`&amp#x008E;`|Latin capital letter z with caron|
-|145<br>U+0091|‘|``|`&amp#0145;`<br>`&amp#x0091;`|Opening single quotation mark|
-|146<br>U+0092|’|``|`&amp#0146;`<br>`&amp#x0092;`|Closing single quotation mark|
-|147<br>U+0093|“|``|`&amp#0147;`<br>`&amp#x0093;`|Opening double quotation mark|
-|148<br>U+0094|”|``|`&amp#0148;`<br>`&amp#x0094;`|Closing double quotation mark|
-|149<br>U+0095|•|``|`&amp#0149;`<br>`&amp#x0095;`|Bullet|
-|150<br>U+0096|–|``|`&amp#0150;`<br>`&amp#x0096;`|En dash|
-|151<br>U+0097|—|``|`&amp#0151;`<br>`&amp#x0097;`|Em dash|
-|152<br>U+0098|˜|``|`&amp#0152;`<br>`&amp#x0098;`|Tilde|
-|153<br>U+0099|™|``|`&amp#0153;`<br>`&amp#x0099;`|Trademark|
-|154<br>U+009A|š|``|`&amp#0154;`<br>`&amp#x009A;`|Latin small letter s with caron|
-|155<br>U+009B|›|``|`&amp#0155;`<br>`&amp#x009B;`|Single right angle quotation|
-|156<br>U+009C|œ|``|`&amp#0156;`<br>`&amp#x009C;`|Lowercase ligature OE|
-|158<br>U+009E|ž|``|`&amp#0158;`<br>`&amp#x009E;`|Latin small letter z with caron|
-|159<br>U+009F|Ÿ|``|`&amp#0159;`<br>`&amp#x009F;`|Latin capital letter y with diaeresis|
+|63<br>U+003F|?||`&amp#0063;`<br>`&amp#x003F;`|Question mark|
+|64<br>U+0040|@||`&amp#0064;`<br>`&amp#x0040;`|At sign|
+|65<br>U+0041|A||`&amp#0065;`<br>`&amp#x0041;`|Uppercase A|
+|66<br>U+0042|B||`&amp#0066;`<br>`&amp#x0042;`|Uppercase B|
+|67<br>U+0043|C||`&amp#0067;`<br>`&amp#x0043;`|Uppercase C|
+|68<br>U+0044|D||`&amp#0068;`<br>`&amp#x0044;`|Uppercase D|
+|69<br>U+0045|E||`&amp#0069;`<br>`&amp#x0045;`|Uppercase E|
+|70<br>U+0046|F||`&amp#0070;`<br>`&amp#x0046;`|Uppercase F|
+|71<br>U+0047|G||`&amp#0071;`<br>`&amp#x0047;`|Uppercase G|
+|72<br>U+0048|H||`&amp#0072;`<br>`&amp#x0048;`|Uppercase H|
+|73<br>U+0049|I||`&amp#0073;`<br>`&amp#x0049;`|Uppercase I|
+|74<br>U+004A|J||`&amp#0074;`<br>`&amp#x004A;`|Uppercase J|
+|75<br>U+004B|K||`&amp#0075;`<br>`&amp#x004B;`|Uppercase K|
+|76<br>U+004C|L||`&amp#0076;`<br>`&amp#x004C;`|Uppercase L|
+|77<br>U+004D|M||`&amp#0077;`<br>`&amp#x004D;`|Uppercase M|
+|78<br>U+004E|N||`&amp#0078;`<br>`&amp#x004E;`|Uppercase N|
+|79<br>U+004F|O||`&amp#0079;`<br>`&amp#x004F;`|Uppercase O|
+|80<br>U+0050|P||`&amp#0080;`<br>`&amp#x0050;`|Uppercase P|
+|81<br>U+0051|Q||`&amp#0081;`<br>`&amp#x0051;`|Uppercase Q|
+|82<br>U+0052|R||`&amp#0082;`<br>`&amp#x0052;`|Uppercase R|
+|83<br>U+0053|S||`&amp#0083;`<br>`&amp#x0053;`|Uppercase S|
+|84<br>U+0054|T||`&amp#0084;`<br>`&amp#x0054;`|Uppercase T|
+|85<br>U+0055|U||`&amp#0085;`<br>`&amp#x0055;`|Uppercase U|
+|86<br>U+0056|V||`&amp#0086;`<br>`&amp#x0056;`|Uppercase V|
+|87<br>U+0057|W||`&amp#0087;`<br>`&amp#x0057;`|Uppercase W|
+|88<br>U+0058|X||`&amp#0088;`<br>`&amp#x0058;`|Uppercase X|
+|89<br>U+0059|Y||`&amp#0089;`<br>`&amp#x0059;`|Uppercase Y|
+|90<br>U+005A|Z||`&amp#0090;`<br>`&amp#x005A;`|Uppercase Z|
+|91<br>U+005B|[||`&amp#0091;`<br>`&amp#x005B;`|Opening/Left square bracket|
+|92<br>U+005C|\||`&amp#0092;`<br>`&amp#x005C;`|Backslash|
+|93<br>U+005D|]||`&amp#0093;`<br>`&amp#x005D;`|Closing/Right square bracket|
+|94<br>U+005E|^||`&amp#0094;`<br>`&amp#x005E;`|Caret|
+|95<br>U+005F|_||`&amp#0095;`<br>`&amp#x005F;`|Underscore|
+|96<br>U+0060|`||`&amp#0096;`<br>`&amp#x0060;`|Grave accent|
+|97<br>U+0061|a||`&amp#0097;`<br>`&amp#x0061;`|Lowercase a|
+|98<br>U+0062|b||`&amp#0098;`<br>`&amp#x0062;`|Lowercase b|
+|99<br>U+0063|c||`&amp#0099;`<br>`&amp#x0063;`|Lowercase c|
+|100<br>U+0064|d||`&amp#0100;`<br>`&amp#x0064;`|Lowercase d|
+|101<br>U+0065|e||`&amp#0101;`<br>`&amp#x0065;`|Lowercase e|
+|102<br>U+0066|f||`&amp#0102;`<br>`&amp#x0066;`|Lowercase f|
+|103<br>U+0067|g||`&amp#0103;`<br>`&amp#x0067;`|Lowercase g|
+|104<br>U+0068|h||`&amp#0104;`<br>`&amp#x0068;`|Lowercase h|
+|105<br>U+0069|i||`&amp#0105;`<br>`&amp#x0069;`|Lowercase i|
+|106<br>U+006A|j||`&amp#0106;`<br>`&amp#x006A;`|Lowercase j|
+|107<br>U+006B|k||`&amp#0107;`<br>`&amp#x006B;`|Lowercase k|
+|108<br>U+006C|l||`&amp#0108;`<br>`&amp#x006C;`|Lowercase l|
+|109<br>U+006D|m||`&amp#0109;`<br>`&amp#x006D;`|Lowercase m|
+|110<br>U+006E|n||`&amp#0110;`<br>`&amp#x006E;`|Lowercase n|
+|111<br>U+006F|o||`&amp#0111;`<br>`&amp#x006F;`|Lowercase o|
+|112<br>U+0070|p||`&amp#0112;`<br>`&amp#x0070;`|Lowercase p|
+|113<br>U+0071|q||`&amp#0113;`<br>`&amp#x0071;`|Lowercase q|
+|114<br>U+0072|r||`&amp#0114;`<br>`&amp#x0072;`|Lowercase r|
+|115<br>U+0073|s||`&amp#0115;`<br>`&amp#x0073;`|Lowercase s|
+|116<br>U+0074|t||`&amp#0116;`<br>`&amp#x0074;`|Lowercase t|
+|117<br>U+0075|u||`&amp#0117;`<br>`&amp#x0075;`|Lowercase u|
+|118<br>U+0076|v||`&amp#0118;`<br>`&amp#x0076;`|Lowercase v|
+|119<br>U+0077|w||`&amp#0119;`<br>`&amp#x0077;`|Lowercase w|
+|120<br>U+0078|x||`&amp#0120;`<br>`&amp#x0078;`|Lowercase x|
+|121<br>U+0079|y||`&amp#0121;`<br>`&amp#x0079;`|Lowercase y|
+|122<br>U+007A|z||`&amp#0122;`<br>`&amp#x007A;`|Lowercase z|
+|123<br>U+007B|{||`&amp#0123;`<br>`&amp#x007B;`|Opening/Left curly brace|
+|124<br>U+007C||||`&amp#0124;`<br>`&amp#x007C;`|Vertical bar|
+|125<br>U+007D|}||`&amp#0125;`<br>`&amp#x007D;`|Closing/Right curly brace|
+|126<br>U+007E|~||`&amp#0126;`<br>`&amp#x007E;`|Tilde|
+|128<br>U+0080|€||`&amp#0128;`<br>`&amp#x0080;`|Euro sign|
+|130<br>U+0082|‚||`&amp#0130;`<br>`&amp#x0082;`|Punctuation mark|
+|131<br>U+0083|ƒ||`&amp#0131;`<br>`&amp#x0083;`|Florin sign|
+|132<br>U+0084|„||`&amp#0132;`<br>`&amp#x0084;`|Quotation mark|
+|133<br>U+0085|…||`&amp#0133;`<br>`&amp#x0085;`|Horizontal ellipsis|
+|134<br>U+0086|†||`&amp#0134;`<br>`&amp#x0086;`|Dagger|
+|135<br>U+0087|‡||`&amp#0135;`<br>`&amp#x0087;`|Double dagger|
+|136<br>U+0088|ˆ||`&amp#0136;`<br>`&amp#x0088;`|Circumflex|
+|137<br>U+0089|‰||`&amp#0137;`<br>`&amp#x0089;`|Per-mille|
+|138<br>U+008A|Š||`&amp#0138;`<br>`&amp#x008A;`|Latin capital letter s with caron|
+|139<br>U+008B|‹||`&amp#0139;`<br>`&amp#x008B;`|Single left angle quotation|
+|140<br>U+008C|Œ||`&amp#0140;`<br>`&amp#x008C;`|Uppercase ligature OE|
+|142<br>U+008E|Ž||`&amp#0142;`<br>`&amp#x008E;`|Latin capital letter z with caron|
+|145<br>U+0091|‘||`&amp#0145;`<br>`&amp#x0091;`|Opening single quotation mark|
+|146<br>U+0092|’||`&amp#0146;`<br>`&amp#x0092;`|Closing single quotation mark|
+|147<br>U+0093|“||`&amp#0147;`<br>`&amp#x0093;`|Opening double quotation mark|
+|148<br>U+0094|”||`&amp#0148;`<br>`&amp#x0094;`|Closing double quotation mark|
+|149<br>U+0095|•||`&amp#0149;`<br>`&amp#x0095;`|Bullet|
+|150<br>U+0096|–||`&amp#0150;`<br>`&amp#x0096;`|En dash|
+|151<br>U+0097|—||`&amp#0151;`<br>`&amp#x0097;`|Em dash|
+|152<br>U+0098|˜||`&amp#0152;`<br>`&amp#x0098;`|Tilde|
+|153<br>U+0099|™||`&amp#0153;`<br>`&amp#x0099;`|Trademark|
+|154<br>U+009A|š||`&amp#0154;`<br>`&amp#x009A;`|Latin small letter s with caron|
+|155<br>U+009B|›||`&amp#0155;`<br>`&amp#x009B;`|Single right angle quotation|
+|156<br>U+009C|œ||`&amp#0156;`<br>`&amp#x009C;`|Lowercase ligature OE|
+|158<br>U+009E|ž||`&amp#0158;`<br>`&amp#x009E;`|Latin small letter z with caron|
+|159<br>U+009F|Ÿ||`&amp#0159;`<br>`&amp#x009F;`|Latin capital letter y with diaeresis|
 |160<br>U+00A0|█ █|`&nbsp;`|`&amp#0160;`<br>`&amp#x00A0;`|Non-breaking space (between blocks)|
 |161<br>U+00A1|¡|`&iexcl;`|`&amp#0161;`<br>`&amp#x00A1;`|Inverted exclamation mark|
 |162<br>U+00A2|¢|`&cent;`|`&amp#0162;`<br>`&amp#x00A2;`|Cent|
@@ -544,7 +543,6 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 |9827<br>U+2663|♣|`&clubs;`|`&amp#9827;`<br>`&amp#x2663;`|Club|
 |9829<br>U+2665|♥|`&hearts;`|`&amp#9829;`<br>`&amp#x2665;`|Heart|
 |9830<br>U+2666|♦|`&diams;`|`&amp#9830;`<br>`&amp#x2666;`|Diamond|
-
 
 
 
