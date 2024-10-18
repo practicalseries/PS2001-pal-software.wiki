@@ -138,7 +138,7 @@ Licence
 </details>
 
 <!-- APPENDIX A -->
-&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-A-HTML-escape-characters">A.&emsp;HTML escape characters</a>
+<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-A-HTML-escape-characters">A.&emsp;HTML escape characters</a>
 
 
 <details open><!-- APPENDIX B -->
