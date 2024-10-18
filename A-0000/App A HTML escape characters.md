@@ -11,8 +11,10 @@ The following is a list of common Unicode characters *(to a point, there are 155
 
 All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown files and WIki pages.
 
+
+
 |Unicode (dec)<br>Unicode (hex)|Symbol|HTML|Escape code (dec)<br>Escape code (hex)|Description|
-|:---|:---||:---|:---|
+|:---|:---|:---|:---|:---|
 |9<br>U+0009|Tab|`&Tab;`|`&#0009;`<br>`&#x0009;`|Tab|
 |10<br>U+000A|New Line|`&NewLine;`|`&amp#0010;`<br>`&amp#x000A;`|New Line|
 |32<br>U+0020|█ █||`&amp#0032;`<br>`&amp#x0020;`|Space (between blocks)|
@@ -543,7 +545,6 @@ All numberes are in decimal *(not hexadecimal)* and all work in GitHub Markdown 
 |9827<br>U+2663|♣|`&clubs;`|`&amp#9827;`<br>`&amp#x2663;`|Club|
 |9829<br>U+2665|♥|`&hearts;`|`&amp#9829;`<br>`&amp#x2665;`|Heart|
 |9830<br>U+2666|♦|`&diams;`|`&amp#9830;`<br>`&amp#x2666;`|Diamond|
-
 
 
 
