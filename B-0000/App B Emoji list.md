@@ -1282,7 +1282,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <hr>
 
 <br><br>
-#### Component
+### Component
 
 #### Hair Style
 |Emoji<br>(No.)|Short&nbsp;Name (gitHub)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Short Name (Unicode CDLR)|Esc code (Dec)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>Esc Code (Hex)|
@@ -4309,7 +4309,7 @@ The emojis are split into the following (Unicode Consortium)categories:
       - [Person Resting](#person-resting)
       - [Family](#family)
       - [Person Symbol](#person-symbol)
-      - [Component](#component)
+    - [Component](#component)
       - [Hair Style](#hair-style)
     - [Animals and nature](#animals-and-nature)
       - [Animal Mammal](#animal-mammal)

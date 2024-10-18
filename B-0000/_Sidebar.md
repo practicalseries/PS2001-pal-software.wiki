@@ -160,7 +160,7 @@ Licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Activities](App-B-Emoji-list#activities)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Objects](App-B-Emoji-list#Objects)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Symbols](App-B-Emoji-list#Symbols)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Flags](App-B-Emoji-list#fFlags)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [Flags](App-B-Emoji-list#flags)<br>
 </details>
 
 <table align="center"><tr><!-- END OF PAGE -->
