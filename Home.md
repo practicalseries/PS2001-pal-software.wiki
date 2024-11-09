@@ -13,7 +13,7 @@ The Practical Series Automation Library (PAL) is a library of software modules a
 
 The latest version of the PAL software library is available to download here (as a TIA Portal archive):
 
-&emsp;&emsp;&emsp;<!--- Enter URL -->https://practicalseries.com/2001-pal/31-git/81-00-archive.html
+&emsp;&emsp;&emsp;<!--- Enter URL -->https://practicalseries.com/2001-pal/31-git/81-00-archive.html   
 
 
 All the associated documentation is available to down load here:
